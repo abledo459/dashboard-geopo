@@ -1,0 +1,37 @@
+name: Mise a jour quotidienne Geopo
+
+on:
+  schedule:
+    # Tourne tous les jours à 06h00 UTC (07h00 heure de Paris en hiver / 08h00 en été)
+    - cron: '0 6 * * *'
+  workflow_dispatch: # Permet aussi de lancer la mise à jour manuellement d'un clic
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer la librairie Google GenAI
+        run: pip install google-genai
+
+      - name: Générer le nouveau data.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python update_geopo.py
+
+      - name: Sauvegarder data.json sur GitHub
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualisation quotidienne @geopo" && git push)
