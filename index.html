@@ -9,6 +9,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/three@0.149.0/build/three.min.js"></script>
   <script src="https://unpkg.com/globe.gl@2.32.2/dist/globe.gl.min.js"></script>
+  <script src="https://unpkg.com/d3@7/dist/d3.min.js"></script>
   <style>
     :root { color-scheme: dark; }
     html, body {
@@ -72,11 +73,74 @@
       border-color: rgba(255, 255, 255, 0.55);
       background: rgba(15, 23, 42, 0.95);
     }
-    /* Custom scrollbar */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 9999px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.4); }
+    @keyframes francePinFadeIn {
+      from { opacity: 0; transform: scale(0.7); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .france-pin-wrap {
+      animation: francePinFadeIn 0.3s ease forwards;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      pointer-events: none;
+    }
+    .france-pin-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 9999px;
+      background: #38bdf8;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.35), 0 0 14px rgba(56, 189, 248, 0.9);
+    }
+    .france-pin-label {
+      margin-top: 5px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(2, 6, 23, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.7);
+      color: #f8fafc;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    }
+    #franceD3Map {
+      background: #020617;
+      cursor: grab;
+    }
+    #franceD3Map:active {
+      cursor: grabbing;
+    }
+    .france-region-path {
+      fill: #0f172a;
+      stroke: #38bdf8;
+      stroke-opacity: 0.45;
+      stroke-width: 0.7;
+      transition: fill 0.15s ease;
+    }
+    .france-region-path:hover {
+      fill: #172554;
+    }
+    .france-outline-path {
+      fill: none;
+      stroke: #7dd3fc;
+      stroke-opacity: 0.85;
+      stroke-width: 1.25;
+      pointer-events: none;
+    }
+    .france-svg-pin {
+      animation: franceFadeOnly 0.3s ease forwards;
+      pointer-events: none;
+    }
+    @keyframes franceFadeOnly {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
   </style>
 </head>
 <body class="flex flex-col h-screen w-screen bg-slate-950 text-slate-100 select-none">
@@ -125,6 +189,11 @@
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Climat</span>
       </div>
 
+      <!-- Bouton d'accès rapide Zoom France -->
+      <button id="openFranceBtn" type="button" class="absolute top-3 right-3 z-20 px-3 py-1.5 rounded-full bg-slate-950/85 hover:bg-sky-500/20 border border-slate-700/80 hover:border-sky-400/70 text-[11px] font-mono text-slate-200 hover:text-sky-300 backdrop-blur flex items-center gap-1.5 transition shadow-lg">
+        <span>Zoom France</span>
+      </button>
+
       <!-- Carte de détail flottante (bottom sheet sur mobile, priorité z-60 au-dessus des points) -->
       <div id="detailCard" class="hidden fixed inset-x-0 bottom-0 max-h-[52vh] rounded-t-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:top-4 sm:left-4 sm:w-[400px] sm:max-h-[82%] sm:rounded-2xl overflow-y-auto z-[60] bg-[#060b18]/95 border border-slate-800/90 shadow-2xl backdrop-blur-md p-5">
         <div class="sm:hidden w-10 h-1 bg-slate-700 rounded-full mx-auto mb-3"></div>
@@ -137,7 +206,8 @@
           <button id="closeDetailBtn" type="button" aria-label="Fermer" class="w-7 h-7 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 flex items-center justify-center text-slate-400 hover:text-white text-xs shrink-0 transition">✕</button>
         </div>
 
-        <h2 id="detailTitle" class="text-[15px] font-bold text-white leading-snug mb-1.5"></h2>
+        <h2 id="detailTitle" class="text-[15px] font-bold text-white leading-snug mb-1"></h2>
+        <p id="detailPublishedAt" class="text-[11px] font-mono text-slate-400 mb-1.5"></p>
         <p id="detailLocation" class="text-xs font-mono text-sky-400 mb-3.5"></p>
         <p id="detailAnalysis" class="text-[13px] text-slate-200 leading-relaxed mb-4"></p>
 
@@ -162,7 +232,7 @@
         </button>
       </div>
 
-      <!-- Filtres par domaine (visibles sur l'onglet Faits du jour) -->
+      <!-- Filtres par domaine -->
       <div id="filterBar" class="p-2.5 border-b border-slate-800/80 flex flex-wrap gap-1.5 shrink-0">
         <button type="button" data-domain="ALL" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-sky-500/60 bg-sky-500/15 text-sky-300 transition">
           Tous (<span id="count-ALL">0</span>)
@@ -218,6 +288,32 @@
     </div>
   </div>
 
+  <!-- MODALE ZOOM FRANCE (85% de l'écran) -->
+  <div id="franceModal" class="hidden fixed inset-0 z-[80] flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-3 sm:p-6">
+    <div class="w-[96vw] sm:w-[85vw] h-[90vh] sm:h-[85vh] rounded-2xl border border-slate-700/80 bg-[#060b18]/95 shadow-2xl flex flex-col overflow-hidden">
+      <div class="h-14 px-5 border-b border-slate-800/90 flex items-center justify-between shrink-0 bg-slate-950/60">
+        <div class="min-w-0">
+          <h2 class="text-sm sm:text-base font-semibold text-white truncate">Focus France — Actualités nationales</h2>
+        </div>
+        <button id="closeFranceBtn" type="button" aria-label="Fermer" class="w-8 h-8 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 flex items-center justify-center text-slate-300 hover:text-white text-sm transition shrink-0">✕</button>
+      </div>
+
+      <div class="flex-1 flex flex-col lg:flex-row min-h-0 overflow-hidden">
+        <div class="relative flex-1 min-h-[260px] lg:min-h-0 bg-[#020617] border-b lg:border-b-0 lg:border-r border-slate-800/80 overflow-hidden">
+          <div id="franceD3Map" class="w-full h-full"></div>
+          <div id="franceMapLoading" class="absolute inset-0 flex items-center justify-center text-xs font-mono text-slate-400 pointer-events-none">
+            Chargement des frontières exactes…
+          </div>
+          <button id="resetFranceZoomBtn" type="button" class="absolute bottom-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/85 hover:bg-slate-800 border border-slate-700/80 text-[10px] font-mono text-slate-300 transition">
+            Recentrer
+          </button>
+        </div>
+
+        <div class="w-full lg:w-[36%] h-[40vh] lg:h-full overflow-y-auto p-3.5 space-y-2 bg-[#040814]" id="franceNewsList"></div>
+      </div>
+    </div>
+  </div>
+
   <script>
     (() => {
       const byId = (id) => document.getElementById(id);
@@ -232,7 +328,6 @@
 
       const DOMAIN_ORDER = ['Securite', 'Diplomatie', 'Commerce/Tech', 'Energie', 'Climat'];
 
-      // Données de démonstration (remplacées automatiquement par ./data.json sur GitHub)
       const DAILY_FACTS = [
         {
           id: 1,
@@ -284,9 +379,44 @@
         }
       ];
 
+      const FRANCE_FACTS = [
+        { id: 1, title: 'Débat budgétaire à l\'Assemblée nationale sur la transition énergétique', location: 'Paris', lat: 48.8566, lon: 2.3522, published_at: '20 déc. 2026 à 18:15', summary: 'Les députés examinent plusieurs amendements concernant le financement des infrastructures électriques et le soutien aux énergies renouvelables pour l\'année à venir.', sources: 'Le Monde', url: 'https://www.lemonde.fr/politique/' },
+        { id: 2, title: 'Modernisation des liaisons ferroviaires régionales autour de Marseille', location: 'Marseille', lat: 43.2965, lon: 5.3698, published_at: '20 déc. 2026 à 17:40', summary: 'Un nouveau plan d\'investissement prévoit l\'augmentation de la fréquence des trains régionaux et la rénovation de plusieurs gares stratégiques en Provence.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' },
+        { id: 3, title: 'Aéronautique : hausse de la production sur les chaînes d\'assemblage à Toulouse', location: 'Toulouse', lat: 43.6047, lon: 1.4442, published_at: '20 déc. 2026 à 16:50', summary: 'La filière aéronautique toulousaine accélère ses cadences pour répondre aux commandes internationales, accompagnée d\'une vague de recrutements techniques.', sources: 'Le Monde', url: 'https://www.lemonde.fr/economie/' },
+        { id: 4, title: 'Plan de renforcement de la sécurité des transports en commun à Lyon', location: 'Lyon', lat: 45.7640, lon: 4.8357, published_at: '20 déc. 2026 à 15:25', summary: 'La métropole lyonnaise déploie de nouveaux dispositifs de vidéoprotection et augmente les patrouilles sur les lignes les plus fréquentées.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' },
+        { id: 5, title: 'Viticulture : bilan climatique et adaptation des cépages dans le Bordelais', location: 'Bordeaux', lat: 44.8378, lon: -0.5792, published_at: '20 déc. 2026 à 14:10', summary: 'Face aux évolutions météorologiques des dernières années, plusieurs exploitations bordelaises testent de nouveaux cépages plus résistants à la sécheresse.', sources: 'Le Monde', url: 'https://www.lemonde.fr/planete/' },
+        { id: 6, title: 'Innovation maritime : essai d\'un navire à propulsion vélique à Nantes', location: 'Nantes', lat: 47.2184, lon: -1.5536, published_at: '20 déc. 2026 à 13:05', summary: 'Un consortium industriel nantais mène des tests grandeur nature pour réduire les émissions de carbone du transport maritime commercial.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' },
+        { id: 7, title: 'Session plénière européenne à Strasbourg sur la souveraineté numérique', location: 'Strasbourg', lat: 48.5734, lon: 7.7521, published_at: '20 déc. 2026 à 11:55', summary: 'Les eurodéputés débattent de nouvelles mesures visant à encadrer l\'intelligence artificielle et à renforcer les infrastructures cloud européennes.', sources: 'Le Monde', url: 'https://www.lemonde.fr/international/' },
+        { id: 8, title: 'Reconversion industrielle et énergies vertes dans la métropole lilloise', location: 'Lille', lat: 50.6292, lon: 3.0573, published_at: '20 déc. 2026 à 10:30', summary: 'Plusieurs anciens sites industriels des Hauts-de-France accueillent des projets dédiés aux batteries électriques et au recyclage des matériaux.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' },
+        { id: 9, title: 'Renforcement des capacités de cybersécurité pour les collectivités bretonnes', location: 'Rennes', lat: 48.1173, lon: -1.6778, published_at: '20 déc. 2026 à 09:45', summary: 'Le pôle cyber de Rennes lance un programme d\'accompagnement destiné aux communes et hôpitaux régionaux face à la hausse des menaces numériques.', sources: 'Le Monde', url: 'https://www.lemonde.fr/pixels/' },
+        { id: 10, title: 'Tourisme durable et gestion de l\'eau sur le littoral niçois', location: 'Nice', lat: 43.7102, lon: 7.2620, published_at: '20 déc. 2026 à 08:20', summary: 'Les autorités locales présentent une feuille de route pour concilier attractivité touristique et préservation des ressources hydriques estivales.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' }
+      ];
+
+      const FRANCE_POLYGON = [{
+        name: 'France',
+        geometry: {
+          type: 'Polygon',
+          coordinates: [[
+            [-4.8, 48.4], [-1.5, 48.6], [2.5, 51.0], [4.2, 50.0],
+            [6.0, 49.4], [8.1, 49.0], [7.6, 47.6], [6.8, 45.8],
+            [7.5, 43.7], [5.0, 43.2], [3.1, 42.4], [0.0, 42.7],
+            [-1.7, 43.3], [-1.2, 46.2], [-2.5, 47.3], [-4.8, 48.4]
+          ]]
+        }
+      }];
+
       let globeInstance = null;
       let activeDomain = 'ALL';
       let selectedFactId = null;
+      let hoveredFrancePolygon = null;
+      let hoveredFranceFactId = null;
+      let selectedFranceFactId = null;
+      let franceGeoRegions = null;
+      let franceGeoMetropole = null;
+      let franceSvg = null;
+      let franceMapGroup = null;
+      let franceProjection = null;
+      let franceZoom = null;
 
       function getSunLatLng(date = new Date()) {
         const start = new Date(Date.UTC(date.getUTCFullYear(), 0, 0));
@@ -308,12 +438,13 @@
           if (Array.isArray(payload.weekly_facts) && payload.weekly_facts.length > 0) {
             WEEKLY_FACTS.splice(0, WEEKLY_FACTS.length, ...payload.weekly_facts);
           }
+          if (Array.isArray(payload.france_facts) && payload.france_facts.length > 0) {
+            FRANCE_FACTS.splice(0, FRANCE_FACTS.length, ...payload.france_facts);
+          }
           if (payload.updated_at) {
             byId('lastUpdatedLabel').textContent = `Dernière mise à jour : ${payload.updated_at}`;
           }
-        } catch (_) {
-          // Utilise les données locales par défaut si data.json n'est pas accessible
-        }
+        } catch (_) {}
       }
 
       function getFilteredFacts() {
@@ -321,7 +452,6 @@
         return DAILY_FACTS.filter((f) => f.domain === activeDomain);
       }
 
-      // Dispersion anti-superposition : écarte légèrement en petit cercle les points trop proches
       function getSpreadFacts(facts) {
         const placed = [];
         const thresholdDeg = 2.2;
@@ -337,20 +467,20 @@
             placed.push({ ...fact, baseLat, baseLon, renderLat: baseLat, renderLon: baseLon });
           } else {
             const angle = (neighbors.length * 137.5 * Math.PI) / 180;
-            const radius = 1.65 + Math.floor(neighbors.length / 6) * 0.9;
+            const radius = 1.6 + Math.floor(neighbors.length / 6) * 1.1;
+            const cosLat = Math.max(0.25, Math.cos((baseLat * Math.PI) / 180));
             placed.push({
               ...fact,
               baseLat,
               baseLon,
-              renderLat: baseLat + Math.sin(angle) * radius * 0.72,
-              renderLon: baseLon + Math.cos(angle) * radius,
+              renderLat: baseLat + radius * Math.sin(angle),
+              renderLon: baseLon + (radius * Math.cos(angle)) / cosLat,
             });
           }
         });
         return placed;
       }
 
-      // Anneau blanc doux et discret autour du point sélectionné
       function getRingData(spreadFacts) {
         const list = spreadFacts || getSpreadFacts(getFilteredFacts());
         const active = list.find((f) => f.id === selectedFactId);
@@ -392,6 +522,14 @@
 
         byId('detailScoreBadge').textContent = fact.score ? `Criticité ${fact.score}` : 'Criticité —';
         byId('detailTitle').textContent = fact.title || '';
+        const pubEl = byId('detailPublishedAt');
+        if (fact.published_at) {
+          pubEl.textContent = `Publié le ${fact.published_at}`;
+          pubEl.classList.remove('hidden');
+        } else {
+          pubEl.textContent = '';
+          pubEl.classList.add('hidden');
+        }
         byId('detailLocation').textContent = `${fact.location || ''} (${Number(fact.lat).toFixed(2)}, ${Number(fact.lon).toFixed(2)})`;
         byId('detailAnalysis').textContent = fact.analysis || '';
         byId('detailSources').textContent = fact.sources ? `Source(s) : ${fact.sources}` : '';
@@ -445,11 +583,11 @@
                 : 'border-slate-800/80 bg-slate-900/50 hover:border-slate-700'
             }`;
             btn.innerHTML = `
-              <div class="flex items-center justify-between gap-2 text-[10px] font-mono text-slate-400 mb-0.5">
-                <span class="truncate text-sky-400">${f.location || ''}${f.region ? ' • ' + f.region : ''}</span>
-                <span class="shrink-0">${f.score || ''}</span>
+              <div class="flex items-center justify-between gap-2 text-[10px] font-mono mb-1">
+                <span class="text-sky-400 truncate">${f.location || ''}${f.region ? ' • ' + f.region : ''}</span>
+                <span class="text-slate-400 shrink-0">${f.score || ''}</span>
               </div>
-              <div class="text-xs text-slate-100 leading-snug">${f.title || ''}</div>
+              <div class="text-xs font-medium text-slate-100 leading-snug">${f.title || ''}</div>
             `;
             btn.addEventListener('click', () => selectFact(f));
             group.appendChild(btn);
@@ -461,16 +599,204 @@
       function renderWeeklyList() {
         const panel = byId('weeklyPanel');
         panel.innerHTML = '';
-        WEEKLY_FACTS.forEach((w) => {
+        WEEKLY_FACTS.forEach((f) => {
           const card = document.createElement('div');
-          card.className = 'p-3 rounded-xl border border-slate-800/80 bg-slate-900/50';
+          card.className = 'p-3 rounded-xl border border-slate-800/80 bg-slate-900/50 space-y-1.5';
           card.innerHTML = `
-            <div class="text-[10px] font-mono text-sky-400 mb-1">${w.tag || ''}</div>
-            <div class="text-xs font-medium text-white mb-1.5">${w.title || ''}</div>
-            <p class="text-[11px] text-slate-300 leading-relaxed">${w.analysis || ''}</p>
+            <div class="text-[10px] font-mono text-sky-400">${f.tag || ''}</div>
+            <div class="text-xs font-semibold text-white leading-snug">${f.title || ''}</div>
+            <p class="text-[11px] text-slate-300 leading-relaxed">${f.analysis || ''}</p>
           `;
           panel.appendChild(card);
         });
+      }
+
+      async function loadFranceGeoJSON() {
+        if (franceGeoRegions && franceGeoMetropole) return;
+        const [regRes, metRes] = await Promise.all([
+          fetch('https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/regions-version-simplifiee.geojson'),
+          fetch('https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/metropole-version-simplifiee.geojson')
+        ]);
+        franceGeoRegions = await regRes.json();
+        franceGeoMetropole = await metRes.json();
+      }
+
+      async function ensureFranceMap() {
+        const container = byId('franceD3Map');
+        const loading = byId('franceMapLoading');
+        if (!container || typeof d3 === 'undefined') return;
+
+        try {
+          await loadFranceGeoJSON();
+        } catch (err) {
+          if (loading) loading.textContent = 'Impossible de charger les frontières de la France.';
+          return;
+        }
+        if (loading) loading.classList.add('hidden');
+
+        const width = container.clientWidth || 640;
+        const height = container.clientHeight || 520;
+
+        container.innerHTML = '';
+        franceSvg = d3.select(container)
+          .append('svg')
+          .attr('viewBox', `0 0 ${width} ${height}`)
+          .attr('width', '100%')
+          .attr('height', '100%');
+
+        franceMapGroup = franceSvg.append('g');
+
+        franceProjection = d3.geoMercator()
+          .fitExtent([[28, 28], [width - 28, height - 28]], franceGeoMetropole);
+
+        const pathGen = d3.geoPath().projection(franceProjection);
+
+        // Régions exactes de la France métropolitaine + Corse
+        franceMapGroup.selectAll('path.france-region-path')
+          .data(franceGeoRegions.features)
+          .enter()
+          .append('path')
+          .attr('class', 'france-region-path')
+          .attr('d', pathGen);
+
+        // Contour extérieur précis de la France
+        franceMapGroup.append('path')
+          .datum(franceGeoMetropole)
+          .attr('class', 'france-outline-path')
+          .attr('d', pathGen);
+
+        // Couche dédiée au point lumineux actif (au-dessus des frontières)
+        franceMapGroup.append('g').attr('id', 'francePinLayer');
+
+        // Zoom & déplacement fluides verrouillés autour de la France
+        franceZoom = d3.zoom()
+          .scaleExtent([1, 6])
+          .translateExtent([[-width * 0.25, -height * 0.25], [width * 1.25, height * 1.25]])
+          .on('zoom', (event) => {
+            franceMapGroup.attr('transform', event.transform);
+          });
+
+        franceSvg.call(franceZoom);
+      }
+
+      function updateFranceMapMarker() {
+        if (!franceMapGroup || !franceProjection) return;
+        const layer = franceMapGroup.select('#francePinLayer');
+        layer.selectAll('*').remove();
+
+        const activeId = hoveredFranceFactId !== null ? hoveredFranceFactId : selectedFranceFactId;
+        const fact = FRANCE_FACTS.find((f) => f.id === activeId);
+        if (!fact) return;
+
+        const coords = franceProjection([Number(fact.lon), Number(fact.lat)]);
+        if (!coords) return;
+
+        const outerG = layer.append('g')
+          .attr('transform', `translate(${coords[0]}, ${coords[1]})`);
+
+        const g = outerG.append('g')
+          .attr('class', 'france-svg-pin');
+
+        // Halo externe
+        g.append('circle')
+          .attr('cx', 0)
+          .attr('cy', 0)
+          .attr('r', 10)
+          .attr('fill', 'rgba(56, 189, 248, 0.28)');
+
+        // Point lumineux centré exactement sur (lat, lon)
+        g.append('circle')
+          .attr('cx', 0)
+          .attr('cy', 0)
+          .attr('r', 5.5)
+          .attr('fill', '#38bdf8')
+          .attr('stroke', '#ffffff')
+          .attr('stroke-width', 1.8);
+
+        // Étiquette de la ville centrée sous le point
+        const label = fact.location || '';
+        if (label) {
+          const textEl = g.append('text')
+            .attr('x', 0)
+            .attr('y', 22)
+            .attr('text-anchor', 'middle')
+            .attr('fill', '#f8fafc')
+            .attr('font-family', 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace')
+            .attr('font-size', '11px')
+            .attr('font-weight', '600')
+            .text(label);
+
+          const bbox = textEl.node().getBBox();
+          g.insert('rect', 'text')
+            .attr('x', bbox.x - 6)
+            .attr('y', bbox.y - 2)
+            .attr('width', bbox.width + 12)
+            .attr('height', bbox.height + 4)
+            .attr('rx', 5)
+            .attr('fill', 'rgba(2, 6, 23, 0.92)')
+            .attr('stroke', 'rgba(56, 189, 248, 0.7)')
+            .attr('stroke-width', 1);
+        }
+      }
+
+      function renderFranceList() {
+        const container = byId('franceNewsList');
+        if (!container) return;
+        container.innerHTML = '';
+        FRANCE_FACTS.forEach((f) => {
+          const isOpen = f.id === selectedFranceFactId;
+          const card = document.createElement('div');
+          card.className = `rounded-xl border transition cursor-pointer ${
+            isOpen
+              ? 'border-sky-500/70 bg-sky-500/10'
+              : 'border-slate-800/80 bg-slate-900/50 hover:border-sky-500/45 hover:bg-slate-900/90'
+          }`;
+          card.innerHTML = `
+            <div class="p-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                <span class="text-[11px] font-mono text-sky-400 font-semibold">${f.location || ''}</span>
+                ${f.published_at ? `<span class="px-2 py-0.5 rounded bg-slate-800/90 border border-slate-700/80 text-[11px] font-mono font-medium text-slate-100">${f.published_at}</span>` : ''}
+              </div>
+              <div class="text-xs sm:text-[13px] font-medium text-white leading-snug">${f.title || ''}</div>
+              ${isOpen ? `
+                <div class="mt-3 pt-3 border-t border-slate-800/90 space-y-2.5">
+                  <p class="text-xs text-slate-200 leading-relaxed">${f.summary || ''}</p>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                    <span class="text-[11px] font-mono text-slate-400">Source : ${f.sources || ''}</span>
+                    ${f.url ? `<a href="${f.url}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/45 text-sky-300 text-[11px] font-semibold transition" onclick="event.stopPropagation()">Lire l'article ↗</a>` : ''}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+          card.addEventListener('mouseenter', () => {
+            hoveredFranceFactId = f.id;
+            updateFranceMapMarker();
+          });
+          card.addEventListener('mouseleave', () => {
+            hoveredFranceFactId = null;
+            updateFranceMapMarker();
+          });
+          card.addEventListener('click', () => {
+            selectedFranceFactId = selectedFranceFactId === f.id ? null : f.id;
+            renderFranceList();
+            updateFranceMapMarker();
+          });
+          container.appendChild(card);
+        });
+      }
+
+      async function openFranceModal() {
+        hoveredFranceFactId = null;
+        selectedFranceFactId = null;
+        byId('franceModal').classList.remove('hidden');
+        renderFranceList();
+        await ensureFranceMap();
+        updateFranceMapMarker();
+      }
+
+      function closeFranceModal() {
+        byId('franceModal').classList.add('hidden');
       }
 
       function initGlobe() {
@@ -497,31 +823,44 @@
               el.style.setProperty('--pin-glow', cfg.color);
               el.style.zIndex = isSelected ? '20' : String(5 + scoreNum);
               el.title = `${d.location || ''}${d.region ? ' • ' + d.region : ''} — ${d.title || ''}`;
-              el.innerHTML = `
-                <span class="geopo-pin-dot" style="background:${cfg.color};"></span>
-                <span class="geopo-pin-label">${d.location || ''}</span>
-              `;
-              el.addEventListener('click', (ev) => {
-                ev.stopPropagation();
+              el.innerHTML = `<span class="geopo-pin-dot" style="background:${cfg.color};"></span><span class="geopo-pin-label">${d.location || ''}</span>`;
+              el.addEventListener('click', (e) => {
+                e.stopPropagation();
                 selectFact(d);
               });
               return el;
             })
-            .ringsData([])
-            .ringColor(() => () => 'rgba(255, 255, 255, 0.72)')
+            .ringLat('lat')
+            .ringLng('lng')
             .ringMaxRadius('maxR')
             .ringPropagationSpeed('propagationSpeed')
             .ringRepeatPeriod('repeatPeriod')
-            .ringAltitude(0.008);
+            .ringColor(() => (t) => `rgba(255, 255, 255, ${Math.max(0, 0.72 * (1 - t))})`)
+            .polygonsData(FRANCE_POLYGON)
+            .polygonGeoJsonGeometry('geometry')
+            .polygonAltitude((d) => (d === hoveredFrancePolygon ? 0.012 : 0.004))
+            .polygonCapColor((d) => (d === hoveredFrancePolygon ? 'rgba(56, 189, 248, 0.35)' : 'rgba(56, 189, 248, 0.06)'))
+            .polygonSideColor(() => 'rgba(56, 189, 248, 0.15)')
+            .polygonStrokeColor((d) => (d === hoveredFrancePolygon ? 'rgba(125, 211, 252, 0.9)' : 'rgba(56, 189, 248, 0.25)'))
+            .onPolygonHover((p) => {
+              hoveredFrancePolygon = p || null;
+              container.style.cursor = p ? 'pointer' : 'grab';
+              globeInstance
+                .polygonAltitude((d) => (d === hoveredFrancePolygon ? 0.012 : 0.004))
+                .polygonCapColor((d) => (d === hoveredFrancePolygon ? 'rgba(56, 189, 248, 0.35)' : 'rgba(56, 189, 248, 0.06)'))
+                .polygonStrokeColor((d) => (d === hoveredFrancePolygon ? 'rgba(125, 211, 252, 0.9)' : 'rgba(56, 189, 248, 0.25)'));
+            })
+            .onPolygonClick(() => {
+              openFranceModal();
+            });
 
-          // Shader GLSL Jour / Nuit avec transition crépusculaire bleue (sans effet marron)
           const loader = new THREE.TextureLoader();
           const dayTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg');
           const nightTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-night.jpg');
 
-          const s0 = getSunLatLng(new Date());
-          const p0 = globeInstance.getCoords(s0.lat, s0.lng, 1);
-          const sunDir = new THREE.Vector3(p0.x, p0.y, p0.z).normalize();
+          const { lat, lng } = getSunLatLng(new Date());
+          const sunPos = globeInstance.getCoords(lat, lng, 1);
+          const sunDir = new THREE.Vector3(sunPos.x, sunPos.y, sunPos.z).normalize();
 
           const dayNightMaterial = new THREE.ShaderMaterial({
             uniforms: {
@@ -569,7 +908,6 @@
 
           globeInstance.globeMaterial(dayNightMaterial);
 
-          // Mise à jour silencieuse de la position du Soleil chaque minute
           const updateShaderSun = () => {
             const s = getSunLatLng(new Date());
             const p = globeInstance.getCoords(s.lat, s.lng, 1);
@@ -577,18 +915,17 @@
           };
           setInterval(updateShaderSun, 60000);
 
+          refreshGlobeData();
           globeInstance.width(container.clientWidth);
           globeInstance.height(container.clientHeight);
           globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 0);
-          refreshGlobeData();
 
           window.addEventListener('resize', () => {
-            if (!globeInstance) return;
             globeInstance.width(container.clientWidth);
             globeInstance.height(container.clientHeight);
           });
         } catch (err) {
-          console.error('Erreur Globe 3D:', err);
+          console.error(err);
           byId('globeError').classList.remove('hidden');
         }
       }
@@ -604,7 +941,6 @@
           refreshGlobeData();
         });
 
-        // Onglets
         byId('tabDailyBtn').addEventListener('click', () => {
           byId('tabDailyBtn').className = 'flex-1 py-2.5 text-sky-400 border-b-2 border-sky-400 transition';
           byId('tabWeeklyBtn').className = 'flex-1 py-2.5 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition';
@@ -620,7 +956,6 @@
           byId('filterBar').classList.add('hidden');
         });
 
-        // Filtres par domaine
         document.querySelectorAll('.filter-chip').forEach((chip) => {
           chip.addEventListener('click', () => {
             activeDomain = chip.getAttribute('data-domain');
@@ -635,7 +970,6 @@
           });
         });
 
-        // Modal Sources & méthode
         const openModal = () => byId('methodModal').classList.remove('hidden');
         const closeModal = () => byId('methodModal').classList.add('hidden');
         byId('openMethodBtn').addEventListener('click', openModal);
@@ -643,6 +977,17 @@
         byId('closeMethodBtn').addEventListener('click', closeModal);
         byId('methodModal').addEventListener('click', (e) => {
           if (e.target === byId('methodModal')) closeModal();
+        });
+
+        byId('openFranceBtn').addEventListener('click', openFranceModal);
+        byId('closeFranceBtn').addEventListener('click', closeFranceModal);
+        byId('resetFranceZoomBtn').addEventListener('click', () => {
+          if (franceSvg && franceZoom) {
+            franceSvg.transition().duration(450).call(franceZoom.transform, d3.zoomIdentity);
+          }
+        });
+        byId('franceModal').addEventListener('click', (e) => {
+          if (e.target === byId('franceModal')) closeFranceModal();
         });
       }
 
