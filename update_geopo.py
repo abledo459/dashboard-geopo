@@ -221,7 +221,7 @@ for source_name, url in FRANCE_RSS_FEEDS:
 france_news_block = "\n".join(france_articles)
 existing_france_block = json.dumps(existing_france, ensure_ascii=False, indent=2)
 
-# 6. DEUXIÈME APPEL GEMINI : FRANCE (8 importantes + 4 faits divers, 24h max)
+# 6. DEUXIÈME APPEL GEMINI : FRANCE (8 importantes + 4 faits divers, 24h max, anti-bug France)
 france_prompt = f"""
 Tu es un éditeur de veille d'actualité française.
 Date et heure actuelles : {updated_at_str} (ISO: {now_iso}).
@@ -234,11 +234,18 @@ Date et heure actuelles : {updated_at_str} (ISO: {now_iso}).
 
 ### TA MISSION :
 Construis une liste JSON d'EXACTEMENT 12 actualités françaises (< 24h) :
-- 8 news IMPORTANTES (`"category": "importante"`) d'envergure nationale ou régionale majeure (politique, économie, société, justice, climat, transports, énergie), notées de `"1/5"` à `"5/5"` dans `"score"`.
-- 4 FAITS DIVERS (`"category": "fait_divers"`) locaux, insolites ou du quotidien, STRICTEMENT notés `"1/5"` ou `"2/5"` dans `"score"`.
+- 8 news IMPORTANTES (`"category": "importante"`) d'envergure nationale ou régionale majeure (politique, économie, société, justice, climat, transports, énergie, diplomatie française, sport français), notées de `"1/5"` à `"5/5"` dans `"score"`.
+- 4 FAITS DIVERS (`"category": "fait_divers"`) locaux, insolites ou du quotidien en France, STRICTEMENT notés `"1/5"` ou `"2/5"` dans `"score"`.
 
-Règles strictes :
-- Chaque news doit être géolocalisée dans la VRAIE ville ou commune française concernée (`lat`/`lon` exactes). Évite de tout mettre à Paris si la dépêche concerne une autre ville.
+### RÈGLE ANTI-BUG ABSOLUE :
+- **Chaque news DOIT obligatoirement concerner directement la France, une ville/région française, une institution/entreprise française, ou des Français / une équipe de France.**
+- **INTERDICTION STRICTE** de sélectionner une news purement étrangère (ex. élection ou fait divers aux États-Unis, conflit sans implication française directe, catastrophe à l'étranger sans Français concernés). Si un article ne mentionne pas clairement la France ou des Français, ignore-le immédiatement.
+
+### RÈGLE GÉOGRAPHIQUE (`"is_abroad"`) :
+- Si l'événement se déroule en **France métropolitaine ou Corse** : `"is_abroad": false` et `lat`/`lon` de la VRAIE ville ou commune française concernée.
+- Si l'événement concerne directement la France / des Français mais se déroule **hors de France métropolitaine** (ex. Emmanuel Macron à Beyrouth, équipe de France à Katowice, etc.) : `"is_abroad": true` et `lat`/`lon` de la VRAIE ville étrangère concernée.
+
+Autres règles strictes :
 - Chaque `"url"` doit être copiée EXACTEMENT depuis la liste RSS ou l'existant (aucune URL inventée).
 - `"published_at"` : date et heure lisible en français (ex: "{updated_at_str}").
 - `"published_at_iso"` : date ISO (`"{now_iso}"` pour une nouvelle news, ou celle d'origine si conservée).
@@ -252,6 +259,7 @@ Règles strictes :
     "location": "Ville",
     "lat": 48.8566,
     "lon": 2.3522,
+    "is_abroad": false,
     "published_at": "{updated_at_str}",
     "published_at_iso": "{now_iso}",
     "score": "4/5",
