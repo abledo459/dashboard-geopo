@@ -2,9 +2,9 @@ name: Mise a jour quotidienne Geopo
 
 on:
   schedule:
-    # Tourne tous les jours à 06h00 UTC (07h00 heure de Paris en hiver / 08h00 en été)
-    - cron: '0 6 * * *'
-  workflow_dispatch: # Permet aussi de lancer la mise à jour manuellement d'un clic
+    # 7h, 13h, 19h heure de Paris (hiver UTC+1)
+    - cron: '0 6,12,18 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
