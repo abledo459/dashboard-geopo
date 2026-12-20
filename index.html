@@ -21,7 +21,6 @@
       font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       overflow: hidden;
     }
-    /* Barres de défilement discrètes */
     ::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -51,7 +50,7 @@
           @geopo <span class="text-slate-500 font-normal">— Briefing mondial</span>
         </h1>
         <p class="text-[11px] text-slate-400 font-mono truncate" id="headerSubtitle">
-          Veille géopolitique quotidienne • Globe 3D interactif
+          Veille géopolitique mondiale • Actualisation 3×/jour
         </p>
       </div>
     </div>
@@ -82,11 +81,12 @@
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Climat</span>
       </div>
 
-      <!-- Carte de détail flottante (Bottom sheet sur mobile, flottante sur desktop) -->
+      <!-- Carte de détail flottante -->
       <div id="detailCard" class="hidden absolute bottom-3 left-3 right-3 sm:bottom-auto sm:top-4 sm:left-4 sm:right-auto sm:w-96 max-h-[65%] sm:max-h-[82%] overflow-y-auto z-20 rounded-xl bg-slate-950/95 border border-slate-700/80 shadow-2xl backdrop-blur p-4">
         <div class="flex items-start justify-between gap-2 mb-2">
           <div class="flex flex-wrap items-center gap-1.5">
             <span id="detailDomainBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider border"></span>
+            <span id="detailRegionBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-slate-800/80 text-slate-300 border border-slate-700"></span>
             <span id="detailScoreBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-slate-800 text-slate-200 border border-slate-700"></span>
           </div>
           <button id="closeDetailBtn" type="button" aria-label="Fermer la fiche" class="w-6 h-6 rounded-md bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-400 hover:text-white flex items-center justify-center text-xs transition shrink-0">
@@ -119,17 +119,17 @@
       <!-- Onglets -->
       <div class="grid grid-cols-2 border-b border-slate-800/80 shrink-0">
         <button id="tabDaily" type="button" class="py-2.5 text-xs font-medium text-sky-400 border-b-2 border-sky-400 bg-slate-900/40 transition">
-          10 faits du jour
+          Faits actifs (<span id="dailyCountBadge">0</span>)
         </button>
         <button id="tabWeekly" type="button" class="py-2.5 text-xs font-medium text-slate-400 border-b-2 border-transparent hover:text-slate-200 transition">
           5 faits de la semaine
         </button>
       </div>
 
-      <!-- Filtres (visibles sur l'onglet 10 faits du jour) -->
+      <!-- Filtres par domaine -->
       <div id="filterBar" class="px-3 py-2 border-b border-slate-800/80 flex flex-wrap gap-1.5 shrink-0"></div>
 
-      <!-- Liste des faits du jour -->
+      <!-- Liste des faits actifs -->
       <div id="dailyPanel" class="flex-1 overflow-y-auto p-3 space-y-3"></div>
 
       <!-- Liste des faits de la semaine -->
@@ -137,7 +137,7 @@
 
       <!-- Pied de page avec date dynamique -->
       <footer class="px-3 py-2 border-t border-slate-800/80 bg-slate-950/80 flex items-center justify-between text-[10px] font-mono text-slate-400 shrink-0">
-        <span id="lastUpdatedLabel">Dernière mise à jour : 19 déc. 2026</span>
+        <span id="lastUpdatedLabel">Dernière mise à jour : —</span>
         <span class="text-emerald-400">● Sources vérifiées</span>
       </footer>
     </aside>
@@ -154,13 +154,13 @@
       </div>
       <div class="text-xs text-slate-300 leading-relaxed space-y-2.5">
         <p>
-          Ce tableau de bord est mis à jour automatiquement chaque matin via <strong>GitHub Actions</strong> à partir des flux RSS officiels de médias internationaux (<em>Le Monde</em>, <em>France 24</em>, <em>BBC World</em>, <em>The Guardian</em>).
+          Ce tableau de bord est actualisé <strong>3 fois par jour</strong> (7h, 13h, 19h heure de Paris) via <strong>GitHub Actions</strong> à partir des flux RSS officiels régionaux et internationaux (<em>Le Monde</em>, <em>France 24</em>, <em>BBC</em>, <em>The Guardian</em>).
         </p>
         <p>
-          Les dépêches du jour sont ensuite triées, géolocalisées et synthétisées par <strong>Gemini 3.5 Flash Lite</strong> dans le fichier <code class="text-sky-400">data.json</code>, que cette page charge automatiquement à chaque ouverture.
+          La carte maintient un équilibre mondial strict : <strong>Europe (4)</strong>, <strong>Afrique (4)</strong>, <strong>Amérique du Nord (3)</strong>, <strong>Amérique du Sud (3)</strong>, <strong>Moyen-Orient (3)</strong>, <strong>Asie (3)</strong> et <strong>Océanie (0–1 si majeur)</strong>.
         </p>
         <p class="text-slate-400">
-          Les URLs affichées correspondent directement aux articles sources fournis par les flux RSS afin d'éviter tout lien inventé.
+          Une dépêche ne remplace une news existante que si son score d'importance est supérieur ou égal. Un filet de sécurité purge automatiquement toute news dépassant <strong>48 heures</strong>.
         </p>
       </div>
     </div>
@@ -168,10 +168,8 @@
 
   <script>
     (() => {
-      // Helpers DOM
       const byId = (id) => document.getElementById(id);
 
-      // Configuration des domaines (couleurs, libellés, ordre d'affichage)
       const DOMAIN_CONFIG = {
         Securite: { label: 'Sécurité', color: '#f43f5e', badgeClass: 'bg-rose-500/15 text-rose-300 border-rose-500/40' },
         Diplomatie: { label: 'Diplomatie', color: '#38bdf8', badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40' },
@@ -181,12 +179,12 @@
       };
       const DOMAIN_ORDER = ['Securite', 'Diplomatie', 'Commerce/Tech', 'Energie', 'Climat'];
 
-      // Données de secours (affichées uniquement si data.json est introuvable)
       const DAILY_FACTS = [
         {
           id: 1,
           title: 'Tensions maritimes persistantes en mer Rouge',
           location: 'Bab-el-Mandeb',
+          region: 'Moyen-Orient',
           lat: 12.58,
           lon: 43.33,
           domain: 'Securite',
@@ -199,11 +197,12 @@
           id: 2,
           title: 'Réunion ministérielle européenne sur la défense commune',
           location: 'Bruxelles',
+          region: 'Europe',
           lat: 50.85,
           lon: 4.35,
           domain: 'Diplomatie',
           score: '4/5',
-          analysis: 'Les ministres européens discutent du financement conjoint des capacités industrielles de défense et de la coordination des stocks stratégiques pour 2027.',
+          analysis: 'Les ministres européens discutent du financement conjoint des capacités industrielles de défense et de la coordination des stocks stratégiques.',
           sources: 'Le Monde',
           url: 'https://www.lemonde.fr/international/'
         },
@@ -211,6 +210,7 @@
           id: 3,
           title: 'Ajustement des droits de douane sur les semi-conducteurs',
           location: 'Washington',
+          region: 'Amérique du Nord',
           lat: 38.90,
           lon: -77.04,
           domain: 'Commerce/Tech',
@@ -227,27 +227,18 @@
           title: 'Recomposition des alliances énergétiques et industrielles',
           tag: 'Diplomatie · 4/5',
           analysis: 'Les grands blocs régionaux multiplient les accords bilatéraux afin de sécuriser l’accès aux minerais critiques et réduire leur dépendance logistique.'
-        },
-        {
-          id: 2,
-          title: 'Accélération des négociations sur la transition climatique',
-          tag: 'Climat · 3/5',
-          analysis: 'Plusieurs pays émergents demandent un renforcement des mécanismes de financement pour l’adaptation aux événements météorologiques extrêmes.'
         }
       ];
 
-      // État applicatif
       let currentFilter = 'Tous';
       let selectedFactId = null;
       let selectedWeeklyId = null;
       let globeInstance = null;
 
-      // Normalise les libellés pour éviter les caractères mal rendus sur la couche 3D
       function normalizeAscii(str) {
         return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
       }
 
-      // Charge automatiquement data.json (généré par GitHub Actions) avec fallback sur les données intégrées
       async function loadDynamicData() {
         try {
           const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
@@ -264,7 +255,7 @@
             if (label) label.textContent = `Dernière mise à jour : ${payload.updated_at}`;
           }
         } catch (_) {
-          // Conserve silencieusement les données intégrées si data.json n'est pas disponible
+          // Conserve silencieusement les données de secours
         }
       }
 
@@ -273,14 +264,17 @@
         return DAILY_FACTS.filter((f) => f.domain === currentFilter);
       }
 
+      // Anneau blanc statique et rapide (disparition immédiate au changement de sélection)
       function getRingData() {
         const active = DAILY_FACTS.find((f) => f.id === selectedFactId);
         if (!active) return [];
-        return [{ lat: active.lat, lng: active.lon, maxR: 5.5, propagationSpeed: 0, repeatPeriod: 999999 }];
+        return [{ lat: active.lat, lng: active.lon, maxR: 4.5, propagationSpeed: 20, repeatPeriod: 999999 }];
       }
 
-      // Mise à jour de la barre de filtres
       function updateFilterCounts() {
+        const badge = byId('dailyCountBadge');
+        if (badge) badge.textContent = String(DAILY_FACTS.length);
+
         const filterBar = byId('filterBar');
         if (!filterBar) return;
         filterBar.innerHTML = '';
@@ -294,7 +288,7 @@
             isActive
               ? 'bg-sky-500/20 text-sky-300 border-sky-400/60'
               : count === 0
-                ? 'bg-slate-900/50 text-slate-500 border-slate-800 opacity-60'
+                ? 'bg-slate-900/50 text-slate-500 border-slate-800 opacity-50'
                 : 'bg-slate-900 text-slate-300 border-slate-800 hover:border-slate-600'
           ].join(' ');
           btn.textContent = `${label} (${count})`;
@@ -314,7 +308,6 @@
         });
       }
 
-      // Affichage de la liste des 10 faits du jour regroupés par domaine
       function renderDailyList() {
         const container = byId('dailyPanel');
         if (!container) return;
@@ -354,7 +347,7 @@
             ].join(' ');
             card.innerHTML = `
               <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="text-[10px] font-mono text-sky-400 truncate">${fact.location || ''}</span>
+                <span class="text-[10px] font-mono text-sky-400 truncate">${fact.location || ''}${fact.region ? ' • ' + fact.region : ''}</span>
                 <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 shrink-0">${fact.score || ''}</span>
               </div>
               <p class="text-xs font-medium text-slate-100 leading-snug">${fact.title || ''}</p>
@@ -367,7 +360,6 @@
         });
       }
 
-      // Affichage des 5 faits de la semaine
       function renderWeeklyList() {
         const container = byId('weeklyPanel');
         if (!container) return;
@@ -399,7 +391,6 @@
         });
       }
 
-      // Sélection d'un fait (ouvre la fiche et zoome sur le globe)
       function selectFact(fact) {
         selectedFactId = fact.id;
         renderDailyList();
@@ -407,7 +398,7 @@
         refreshGlobeData();
 
         if (globeInstance && typeof fact.lat === 'number' && typeof fact.lon === 'number') {
-          globeInstance.pointOfView({ lat: fact.lat, lng: fact.lon, altitude: 1.65 }, 900);
+          globeInstance.pointOfView({ lat: fact.lat, lng: fact.lon, altitude: 1.65 }, 800);
         }
       }
 
@@ -419,6 +410,14 @@
         const badge = byId('detailDomainBadge');
         badge.textContent = cfg.label;
         badge.className = `px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider border ${cfg.badgeClass}`;
+
+        const regBadge = byId('detailRegionBadge');
+        if (fact.region) {
+          regBadge.textContent = fact.region;
+          regBadge.classList.remove('hidden');
+        } else {
+          regBadge.classList.add('hidden');
+        }
 
         byId('detailScoreBadge').textContent = `Criticité ${fact.score || '-'}`;
         byId('detailTitle').textContent = fact.title || '';
@@ -467,7 +466,7 @@
             .pointRadius((d) => (d.id === selectedFactId ? 0.65 : 0.45))
             .pointLabel((d) => `
               <div style="background:#0f172a;border:1px solid #334155;padding:6px 8px;border-radius:8px;color:#f8fafc;font-size:11px;max-width:220px;">
-                <div style="color:#38bdf8;font-family:monospace;font-size:10px;">${d.location || ''}</div>
+                <div style="color:#38bdf8;font-family:monospace;font-size:10px;">${d.location || ''}${d.region ? ' • ' + d.region : ''}</div>
                 <div style="font-weight:600;margin-top:2px;">${d.title || ''}</div>
               </div>
             `)
@@ -475,8 +474,8 @@
             .labelLat('lat')
             .labelLng('lon')
             .labelText((d) => normalizeAscii(d.location || ''))
-            .labelSize(1.05)
-            .labelDotRadius(0.25)
+            .labelSize(1.0)
+            .labelDotRadius(0.24)
             .labelColor(() => 'rgba(226, 232, 240, 0.85)')
             .labelResolution(2)
             .ringLat('lat')
@@ -486,7 +485,6 @@
             .ringPropagationSpeed('propagationSpeed')
             .ringRepeatPeriod('repeatPeriod');
 
-          // Pas de rotation automatique au repos
           const controls = globeInstance.controls();
           if (controls) {
             controls.autoRotate = false;
@@ -540,7 +538,7 @@
 
         byId('resetViewBtn')?.addEventListener('click', () => {
           if (globeInstance) {
-            globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 900);
+            globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 800);
           }
         });
 
