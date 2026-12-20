@@ -1,5 +1,5 @@
 {
-  "updated_at": "20/12/2026 à 11:49",
+  "updated_at": "20/12/2026 à 13:35",
   "daily_facts": [
     {
       "id": 1,
@@ -299,33 +299,33 @@
   "weekly_facts": [
     {
       "id": 1,
-      "title": "Escalade en mer Noire et violations de l'espace aérien roumain",
+      "title": "Escalade des tensions en mer Noire et violations de l'espace aérien roumain",
       "tag": "Securite · 5/5",
-      "analysis": "La multiplication des attaques de drones contre des navires marchands en mer Noire et l'interception d'un engin dans l'espace aérien roumain confirment l'extension des risques sécuritaires aux frontières orientales de l'OTAN, poussant l'Union européenne à élaborer des protocoles d'urgence."
+      "analysis": "La Roumanie a dû abattre un drone à la suite d'attaques russes contre des navires marchands en mer Noire. Cet incident illustre l'extension continue du risque sécuritaire aux frontières orientales de l'Union européenne et appelle à une réponse concertée."
     },
     {
       "id": 2,
-      "title": "Transition politique mouvementée et contestation de rue en Israël",
-      "tag": "Securite · 4/5",
-      "analysis": "L'arrivée au pouvoir de Gadi Eisenkot se heurte à une violente fronde menée par Benyamin Nétanyahou, entraînant des manifestations massives et des heurts répétés à Tel-Aviv alors que le pays fait face à des pressions régionales accrues."
+      "title": "Destitution historique de la vice-présidente Sara Duterte aux Philippines",
+      "tag": "Diplomatie · 4/5",
+      "analysis": "Le Sénat philippin a prononcé la destitution et l'inéligibilité à vie de Sara Duterte pour enrichissement inexpliqué. Cette décision majeure rebat les cartes du paysage politique national et marque un coup d'arrêt pour l'une des dynasties les plus puissantes du pays."
     },
     {
       "id": 3,
-      "title": "Chute de la dynastie Duterte aux Philippines",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "La destitution et l'inéligibilité à vie de la vice-présidente Sara Duterte prononcées par le Sénat marquent un tournant politique majeur aux Philippines, éliminant une figure clé en vue de l'élection présidentielle de 2028."
+      "title": "Disparition du cacique Raoni Metuktire, figure de la défense de l'Amazonie",
+      "tag": "Climat · 4/5",
+      "analysis": "Le décès à l'âge de 94 ans du célèbre chef autochtone Raoni Metuktire met en lumière des décennies de lutte mondiale pour la préservation de la forêt amazonienne. Son engagement pionnier restera un symbole universel pour les droits des peuples autochtones."
     },
     {
       "id": 4,
-      "title": "Dévastations climatiques majeures liées à El Niño en Amérique latine",
+      "title": "Vague d'intempéries dévastatrices en Amérique du Sud sous l'influence d'El Niño",
       "tag": "Climat · 4/5",
-      "analysis": "Le phénomène climatique El Niño continue de frapper durement l'Amérique du Sud, provoquant des inondations meurtrières et des glissements de terrain dévastateurs au Pérou et en Équateur, tout en fragilisant les infrastructures régionales."
+      "analysis": "Les violentes intempéries et glissements de terrain liés au phénomène El Niño ont causé la mort de dizaines de personnes au Pérou et en Équateur. Cette crise humanitaire et climatique fragilise durablement les infrastructures de la région andine."
     },
     {
       "id": 5,
-      "title": "Disparition de Raoni Metuktire, icône de la lutte environnementale",
-      "tag": "Climat · 4/5",
-      "analysis": "La mort du cacique Raoni Metuktire à l'âge de 94 ans endeuille la cause de la protection amazonienne. Son engagement pionnier restera comme l'un des combats écologiques et indigènes les plus marquants des dernières décennies."
+      "title": "Contestation politique et manifestations sous haute tension à Tel-Aviv",
+      "tag": "Securite · 4/5",
+      "analysis": "La situation politique en Israël s'est tendue avec le lancement de mobilisations de rue orchestrées par Benyamin Nétanyahou contre le gouvernement de Gadi Eisenkot. Les affrontements violents avec les forces de l'ordre témoignent d'une polarisation accrue."
     }
   ]
 }
