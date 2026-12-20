@@ -55,6 +55,18 @@ RSS_FEEDS = [
     ("BBC Latin America", "http://feeds.bbci.co.uk/news/world/latin_america/rss.xml"),
     ("BBC Asia", "http://feeds.bbci.co.uk/news/world/asia/rss.xml"),
     ("The Guardian", "https://www.theguardian.com/world/rss"),
+   
+    # Amérique latine
+    ("BBC Latin America", "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"),
+    ("The Guardian Americas", "https://www.theguardian.com/world/americas/rss"),
+    ("France 24 Amériques", "https://www.france24.com/fr/am%C3%A9riques/rss"),
+    ("MercoPress", "https://en.mercopress.com/rss/"),
+
+    # Asie
+    ("BBC Asia", "https://feeds.bbci.co.uk/news/world/asia/rss.xml"),
+    ("The Guardian Asia Pacific", "https://www.theguardian.com/world/asia-pacific/rss"),
+    ("France 24 Asie-Pacifique", "https://www.france24.com/fr/asie-pacifique/rss"),
+    ("NHK World", "https://www3.nhk.or.jp/rss/news/cat6.xml"),
 ]
 
 articles = []
