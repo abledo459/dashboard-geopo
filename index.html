@@ -3,16 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>@geopo — Briefing mondial</title>
-  <!-- Tailwind CSS pour un design moderne et réactif -->
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Briefing mondial</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2338bdf8' stroke-opacity='0.5' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='ui-sans-serif, system-ui, sans-serif' font-weight='700' font-size='34' fill='%2338bdf8'%3EG%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Three.js (UMD) + Globe.gl épinglé pour le shader Jour/Nuit sans conflit -->
   <script src="https://unpkg.com/three@0.149.0/build/three.min.js"></script>
   <script src="https://unpkg.com/globe.gl@2.32.2/dist/globe.gl.min.js"></script>
   <style>
-    :root {
-      color-scheme: dark;
-    }
+    :root { color-scheme: dark; }
     html, body {
       margin: 0;
       padding: 0;
@@ -22,21 +20,6 @@
       font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       overflow: hidden;
     }
-    ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
-    }
-    ::-webkit-scrollbar-track {
-      background: rgba(15, 23, 42, 0.5);
-    }
-    ::-webkit-scrollbar-thumb {
-      background: rgba(51, 65, 85, 0.8);
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: rgba(71, 85, 105, 1);
-    }
-    /* Pastilles lumineuses ancrées sur le globe 3D */
     .geopo-pin {
       position: relative;
       display: flex;
@@ -46,12 +29,14 @@
       pointer-events: auto;
     }
     .geopo-pin:hover {
-      z-index: 50 !important;
+      z-index: 30 !important;
     }
     .geopo-pin:hover .geopo-pin-dot {
       transform: scale(1.3);
     }
     .geopo-pin-dot {
+      width: 10px;
+      height: 10px;
       border-radius: 9999px;
       border: 1.5px solid rgba(255, 255, 255, 0.9);
       box-shadow: 0 0 10px var(--pin-glow, rgba(56, 189, 248, 0.75));
@@ -60,6 +45,7 @@
     .geopo-pin.is-selected .geopo-pin-dot {
       border: 2px solid #ffffff;
       box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.35), 0 0 16px var(--pin-glow, rgba(56, 189, 248, 0.95));
+      transform: scale(1.25);
     }
     .geopo-pin-label {
       position: absolute;
@@ -74,11 +60,9 @@
       color: #e2e8f0;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 9px;
-      line-height: 1.25;
       white-space: nowrap;
       pointer-events: none;
-      opacity: 0.78;
-      transition: opacity 0.15s ease, transform 0.15s ease;
+      opacity: 0.82;
     }
     .geopo-pin:hover .geopo-pin-label,
     .geopo-pin.is-selected .geopo-pin-label {
@@ -86,8 +70,13 @@
       font-size: 10px;
       color: #ffffff;
       border-color: rgba(255, 255, 255, 0.55);
-      background: rgba(15, 23, 42, 0.94);
+      background: rgba(15, 23, 42, 0.95);
     }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.4); }
   </style>
 </head>
 <body class="flex flex-col h-screen w-screen bg-slate-950 text-slate-100 select-none">
@@ -95,35 +84,37 @@
   <!-- EN-TÊTE -->
   <header class="h-14 px-4 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur flex items-center justify-between shrink-0 z-20">
     <div class="flex items-center gap-3 min-w-0">
-      <div class="w-8 h-8 rounded-lg bg-sky-500/15 border border-sky-500/40 flex items-center justify-center text-sky-400 font-bold text-sm shrink-0">
-        G
-      </div>
+      <div class="w-8 h-8 rounded-lg bg-sky-500/15 border border-sky-500/40 flex items-center justify-center text-sky-400 font-bold text-sm shrink-0">G</div>
       <div class="min-w-0">
-        <h1 class="text-sm sm:text-base font-semibold tracking-tight text-white truncate">
-          @geopo <span class="text-slate-500 font-normal">— Briefing mondial</span>
-        </h1>
-        <p class="text-[11px] text-slate-400 font-mono truncate" id="headerSubtitle">
-          Veille géopolitique mondiale • Actualisation 3×/jour
-        </p>
+        <h1 class="text-sm sm:text-base font-semibold tracking-tight text-white truncate">Briefing mondial</h1>
+        <p class="text-[11px] text-slate-400 font-mono truncate">Veille géopolitique interactive</p>
       </div>
     </div>
 
     <div class="flex items-center gap-2 shrink-0">
+      <button id="openMethodBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 transition hidden sm:inline-flex items-center gap-1.5">
+        Sources &amp; méthode
+      </button>
       <button id="resetViewBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-200 transition">
         Réinitialiser la vue
-      </button>
-      <button id="openMethodBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-xs text-sky-300 transition">
-        Sources & méthode
       </button>
     </div>
   </header>
 
-  <!-- CONTENU PRINCIPAL -->
+  <!-- CORPS PRINCIPAL -->
   <main class="flex-1 flex flex-col lg:flex-row min-h-0 overflow-hidden relative">
 
     <!-- SECTION GLOBE 3D -->
     <section id="globe-section" class="relative flex-1 min-h-[340px] lg:min-h-0 bg-slate-950 overflow-hidden">
-      <div id="globeViz" class="w-full h-full"></div>
+      <div id="globeViz" class="w-full h-full relative z-0 isolate"></div>
+
+      <!-- Message d'erreur WebGL éventuel -->
+      <div id="globeError" class="hidden absolute inset-0 flex items-center justify-center bg-slate-950/90 z-30 p-6 text-center">
+        <div class="max-w-sm rounded-2xl border border-slate-800 bg-slate-900/90 p-5">
+          <h2 class="text-sm font-semibold text-white mb-1">Globe 3D indisponible</h2>
+          <p class="text-xs text-slate-400">Votre navigateur ne permet pas d'afficher WebGL. Vous pouvez consulter l'ensemble des faits dans le panneau latéral.</p>
+        </div>
+      </div>
 
       <!-- Légende discrète des couleurs -->
       <div class="absolute bottom-3 left-3 z-10 hidden sm:flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950/80 border border-slate-800/80 backdrop-blur text-[10px] font-mono text-slate-300">
@@ -134,89 +125,94 @@
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Climat</span>
       </div>
 
-      <!-- Carte de détail flottante -->
-      <div id="detailCard" class="hidden absolute bottom-3 left-3 right-3 sm:bottom-auto sm:top-4 sm:left-4 sm:right-auto sm:w-96 max-h-[65%] sm:max-h-[82%] overflow-y-auto z-20 rounded-xl bg-slate-950/95 border border-slate-700/80 shadow-2xl backdrop-blur p-4">
-        <div class="flex items-start justify-between gap-2 mb-2">
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span id="detailDomainBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider border"></span>
-            <span id="detailRegionBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-slate-800/80 text-slate-300 border border-slate-700"></span>
-            <span id="detailScoreBadge" class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-slate-800 text-slate-200 border border-slate-700"></span>
+      <!-- Carte de détail flottante (bottom sheet sur mobile, priorité z-60 au-dessus des points) -->
+      <div id="detailCard" class="hidden fixed inset-x-0 bottom-0 max-h-[52vh] rounded-t-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:top-4 sm:left-4 sm:w-[400px] sm:max-h-[82%] sm:rounded-2xl overflow-y-auto z-[60] bg-[#060b18]/95 border border-slate-800/90 shadow-2xl backdrop-blur-md p-5">
+        <div class="sm:hidden w-10 h-1 bg-slate-700 rounded-full mx-auto mb-3"></div>
+        <div class="flex items-center justify-between gap-2 mb-3.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="detailDomainBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider border"></span>
+            <span id="detailRegionBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-slate-800/90 border border-slate-700/80 text-slate-200"></span>
+            <span id="detailScoreBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-slate-800/90 border border-slate-700/80 text-slate-200"></span>
           </div>
-          <button id="closeDetailBtn" type="button" aria-label="Fermer la fiche" class="w-6 h-6 rounded-md bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-400 hover:text-white flex items-center justify-center text-xs transition shrink-0">
-            ✕
-          </button>
+          <button id="closeDetailBtn" type="button" aria-label="Fermer" class="w-7 h-7 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 flex items-center justify-center text-slate-400 hover:text-white text-xs shrink-0 transition">✕</button>
         </div>
-        <h2 id="detailTitle" class="text-sm font-semibold text-white leading-snug mb-1"></h2>
-        <p id="detailLocation" class="text-[11px] font-mono text-sky-400 mb-3"></p>
-        <p id="detailAnalysis" class="text-xs text-slate-300 leading-relaxed mb-3 whitespace-pre-line"></p>
-        <div class="pt-3 border-t border-slate-800/80 flex flex-col gap-2">
-          <p id="detailSources" class="text-[11px] text-slate-400"></p>
-          <a id="detailUrl" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 text-xs font-medium transition">
+
+        <h2 id="detailTitle" class="text-[15px] font-bold text-white leading-snug mb-1.5"></h2>
+        <p id="detailLocation" class="text-xs font-mono text-sky-400 mb-3.5"></p>
+        <p id="detailAnalysis" class="text-[13px] text-slate-200 leading-relaxed mb-4"></p>
+
+        <div class="pt-3.5 border-t border-slate-800/90 space-y-2.5">
+          <p id="detailSources" class="text-xs text-slate-400"></p>
+          <a id="detailUrl" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/45 text-sky-300 font-semibold text-xs flex items-center justify-center gap-1.5 transition">
             Consulter la source ↗
           </a>
-        </div>
-      </div>
-
-      <!-- Message de repli si WebGL échoue -->
-      <div id="globeError" class="hidden absolute inset-0 flex items-center justify-center p-6 text-center bg-slate-950/90 z-30">
-        <div class="max-w-sm rounded-xl border border-slate-800 bg-slate-900 p-5">
-          <p class="text-sm font-medium text-white mb-1">Globe 3D indisponible</p>
-          <p class="text-xs text-slate-400">Votre navigateur ne permet pas d'afficher WebGL. Vous pouvez consulter l'ensemble des faits dans le panneau latéral.</p>
         </div>
       </div>
     </section>
 
     <!-- PANNEAU LATÉRAL -->
-    <aside class="w-full lg:w-[410px] xl:w-[440px] h-[46vh] lg:h-full border-t lg:border-t-0 lg:border-l border-slate-800/80 bg-slate-950 flex flex-col shrink-0 z-10">
-
-      <!-- Onglets -->
-      <div class="grid grid-cols-2 border-b border-slate-800/80 shrink-0">
-        <button id="tabDaily" type="button" class="py-2.5 text-xs font-medium text-sky-400 border-b-2 border-sky-400 bg-slate-900/40 transition">
-          Faits actifs (<span id="dailyCountBadge">0</span>)
+    <aside class="w-full lg:w-[400px] h-[44vh] lg:h-full border-t lg:border-t-0 lg:border-l border-slate-800/80 bg-slate-950 flex flex-col shrink-0 z-10">
+      <!-- Onglets Jour / Semaine -->
+      <div class="flex border-b border-slate-800/80 text-xs font-medium shrink-0">
+        <button id="tabDailyBtn" type="button" class="flex-1 py-2.5 text-sky-400 border-b-2 border-sky-400 transition">
+          Faits du jour (<span id="dailyCountBadge">0</span>)
         </button>
-        <button id="tabWeekly" type="button" class="py-2.5 text-xs font-medium text-slate-400 border-b-2 border-transparent hover:text-slate-200 transition">
-          5 faits de la semaine
+        <button id="tabWeeklyBtn" type="button" class="flex-1 py-2.5 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition">
+          Semaine (<span id="weeklyCountBadge">0</span>)
         </button>
       </div>
 
-      <!-- Filtres par domaine -->
-      <div id="filterBar" class="px-3 py-2 border-b border-slate-800/80 flex flex-wrap gap-1.5 shrink-0"></div>
+      <!-- Filtres par domaine (visibles sur l'onglet Faits du jour) -->
+      <div id="filterBar" class="p-2.5 border-b border-slate-800/80 flex flex-wrap gap-1.5 shrink-0">
+        <button type="button" data-domain="ALL" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-sky-500/60 bg-sky-500/15 text-sky-300 transition">
+          Tous (<span id="count-ALL">0</span>)
+        </button>
+        <button type="button" data-domain="Securite" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">
+          Sécurité (<span id="count-Securite">0</span>)
+        </button>
+        <button type="button" data-domain="Diplomatie" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-sky-400/50 transition">
+          Diplomatie (<span id="count-Diplomatie">0</span>)
+        </button>
+        <button type="button" data-domain="Commerce/Tech" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-amber-400/50 transition">
+          Commerce/Tech (<span id="count-Commerce/Tech">0</span>)
+        </button>
+        <button type="button" data-domain="Energie" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-violet-400/50 transition">
+          Énergie (<span id="count-Energie">0</span>)
+        </button>
+        <button type="button" data-domain="Climat" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-emerald-400/50 transition">
+          Climat (<span id="count-Climat">0</span>)
+        </button>
+      </div>
 
-      <!-- Liste des faits actifs -->
+      <!-- Listes scrollables -->
       <div id="dailyPanel" class="flex-1 overflow-y-auto p-3 space-y-3"></div>
-
-      <!-- Liste des faits de la semaine -->
       <div id="weeklyPanel" class="hidden flex-1 overflow-y-auto p-3 space-y-2.5"></div>
 
-      <!-- Pied de page avec date dynamique -->
-      <footer class="px-3 py-2 border-t border-slate-800/80 bg-slate-950/80 flex items-center justify-between text-[10px] font-mono text-slate-400 shrink-0">
+      <!-- Pied de page -->
+      <footer class="px-3 py-2 border-t border-slate-800/80 text-[10px] font-mono text-slate-400 flex items-center justify-between shrink-0">
         <span id="lastUpdatedLabel">Dernière mise à jour : —</span>
-        <span class="text-emerald-400">● Sources vérifiées</span>
+        <button id="openMethodFooterBtn" type="button" class="sm:hidden text-sky-400 hover:underline">Sources</button>
+        <span class="hidden sm:inline text-emerald-400">● En direct</span>
       </footer>
     </aside>
   </main>
 
-  <!-- TIROIR : SOURCES & MÉTHODE -->
-  <div id="methodModal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="w-full max-w-lg rounded-2xl bg-slate-950 border border-slate-800 shadow-2xl p-5 space-y-4">
-      <div class="flex items-center justify-between">
-        <h2 class="text-sm font-semibold text-white">Sources & méthode de veille</h2>
-        <button id="closeMethodBtn" type="button" class="w-7 h-7 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-400 hover:text-white flex items-center justify-center text-xs">
-          ✕
-        </button>
+  <!-- TIROIR SOURCES & MÉTHODE -->
+  <div id="methodModal" class="hidden fixed inset-0 z-[70] flex items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="w-full max-w-lg rounded-2xl border border-slate-700/80 bg-slate-900 shadow-2xl p-5">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-sm font-semibold text-white">Sources &amp; méthode</h2>
+        <button id="closeMethodBtn" type="button" class="w-7 h-7 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs">✕</button>
       </div>
-      <div class="text-xs text-slate-300 leading-relaxed space-y-2.5">
+      <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
         <p>
-          Ce tableau de bord est actualisé <strong>3 fois par jour</strong> (7h, 13h, 19h heure de Paris) via <strong>GitHub Actions</strong> à partir des flux RSS officiels régionaux et internationaux (<em>Le Monde</em>, <em>France 24</em>, <em>BBC</em>, <em>The Guardian</em>).
+          Les actualités affichées sont collectées automatiquement à partir de flux RSS internationaux (Le Monde, France 24, BBC World, The Guardian), puis classées et synthétisées par région et par domaine avec conservation des événements actifs sur 48 heures.
         </p>
         <p>
-          La carte maintient un équilibre mondial strict : <strong>Europe (4)</strong>, <strong>Afrique (4)</strong>, <strong>Amérique du Nord (3)</strong>, <strong>Amérique du Sud (3)</strong>, <strong>Moyen-Orient (3)</strong>, <strong>Asie (3)</strong> et <strong>Océanie (0–1 si majeur)</strong>.
+          <strong class="text-white">Positionnement sur le globe :</strong> lorsque plusieurs actualités sont très proches géographiquement (par exemple deux dépêches situées dans la même capitale), leurs pastilles sont légèrement décalées en cercle afin d'éviter qu'elles ne se superposent et pour que chacune reste lisible et cliquable. Les coordonnées GPS exactes restent indiquées dans la fiche de détail.
         </p>
-        <p class="text-slate-400">
-          Une dépêche ne remplace une news existante que si son score d'importance est supérieur ou égal. Un filet de sécurité purge automatiquement toute news dépassant <strong>48 heures</strong>.
-        </p>
-        <p class="text-slate-400">
-          <strong>Positionnement des repères :</strong> lorsque plusieurs actualités se situent dans la même zone ou la même ville (ex. deux points sur Washington), les marqueurs sont légèrement écartés en cercle sur le globe afin d'éviter toute superposition et de rester tous cliquables. Les coordonnées GPS exactes restent affichées dans la fiche détaillée.
+        <p>
+          <strong class="text-white">Cycle jour/nuit :</strong> la séparation entre la face éclairée et la face nocturne est calculée en temps réel à partir de l'heure UTC et mise à jour automatiquement chaque minute.
         </p>
       </div>
     </div>
@@ -227,14 +223,16 @@
       const byId = (id) => document.getElementById(id);
 
       const DOMAIN_CONFIG = {
-        Securite: { label: 'Sécurité', color: '#f43f5e', badgeClass: 'bg-rose-500/15 text-rose-300 border-rose-500/40' },
-        Diplomatie: { label: 'Diplomatie', color: '#38bdf8', badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/40' },
-        'Commerce/Tech': { label: 'Commerce/Tech', color: '#fbbf24', badgeClass: 'bg-amber-500/15 text-amber-300 border-amber-500/40' },
-        Energie: { label: 'Énergie', color: '#a78bfa', badgeClass: 'bg-violet-500/15 text-violet-300 border-violet-500/40' },
-        Climat: { label: 'Climat', color: '#34d399', badgeClass: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/40' },
+        Securite: { label: 'Sécurité', color: '#f43f5e', badgeClass: 'bg-rose-500/15 text-rose-300 border-rose-500/45' },
+        Diplomatie: { label: 'Diplomatie', color: '#38bdf8', badgeClass: 'bg-sky-500/15 text-sky-300 border-sky-500/45' },
+        'Commerce/Tech': { label: 'Commerce/Tech', color: '#fbbf24', badgeClass: 'bg-amber-500/15 text-amber-300 border-amber-500/45' },
+        Energie: { label: 'Énergie', color: '#a78bfa', badgeClass: 'bg-violet-500/15 text-violet-300 border-violet-500/45' },
+        Climat: { label: 'Climat', color: '#34d399', badgeClass: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/45' },
       };
+
       const DOMAIN_ORDER = ['Securite', 'Diplomatie', 'Commerce/Tech', 'Energie', 'Climat'];
 
+      // Données de démonstration (remplacées automatiquement par ./data.json sur GitHub)
       const DAILY_FACTS = [
         {
           id: 1,
@@ -245,33 +243,33 @@
           lon: 43.33,
           domain: 'Securite',
           score: '5/5',
-          analysis: 'Les perturbations du trafic commercial entre l’océan Indien et le canal de Suez maintiennent une prime d’assurance élevée et obligent plusieurs armateurs à contourner l’Afrique.',
-          sources: 'BBC World / France 24',
-          url: 'https://www.france24.com/fr/monde/'
+          analysis: 'Les perturbations sur le détroit de Bab-el-Mandeb continuent d\'affecter le trafic commercial mondial. Plusieurs armateurs maintiennent le déroutement par le cap de Bonne-Espérance, rallongeant les délais d\'acheminement entre l\'Asie et l\'Europe.',
+          sources: 'BBC World, France 24',
+          url: 'https://www.bbc.com/news/world'
         },
         {
           id: 2,
-          title: 'Réunion ministérielle européenne sur la défense commune',
+          title: 'Réunion européenne sur la défense et le soutien stratégique',
           location: 'Bruxelles',
           region: 'Europe',
           lat: 50.85,
           lon: 4.35,
           domain: 'Diplomatie',
           score: '4/5',
-          analysis: 'Les ministres européens discutent du financement conjoint des capacités industrielles de défense et de la coordination des stocks stratégiques.',
+          analysis: 'Les ministres de la Défense de l\'Union européenne examinent le renforcement des capacités industrielles communes et la coordination des achats d\'équipements critiques sur le continent.',
           sources: 'Le Monde',
           url: 'https://www.lemonde.fr/international/'
         },
         {
           id: 3,
-          title: 'Ajustement des droits de douane sur les semi-conducteurs',
+          title: 'Nouvelles mesures tarifaires sur les semi-conducteurs',
           location: 'Washington',
           region: 'Amérique du Nord',
           lat: 38.90,
           lon: -77.04,
           domain: 'Commerce/Tech',
           score: '4/5',
-          analysis: 'De nouvelles mesures commerciales ciblent les chaînes d’approvisionnement en puces avancées, avec un impact direct sur les industriels asiatiques et européens.',
+          analysis: 'L\'administration américaine annonce un ajustement ciblé des droits de douane visant certains composants électroniques avancés, dans le but de sécuriser les chaînes d\'approvisionnement nationales.',
           sources: 'The Guardian',
           url: 'https://www.theguardian.com/world'
         }
@@ -280,20 +278,16 @@
       const WEEKLY_FACTS = [
         {
           id: 1,
-          title: 'Recomposition des alliances énergétiques et industrielles',
+          title: 'Intensification des discussions diplomatiques internationales',
           tag: 'Diplomatie · 4/5',
-          analysis: 'Les grands blocs régionaux multiplient les accords bilatéraux afin de sécuriser l’accès aux minerais critiques et réduire leur dépendance logistique.'
+          analysis: 'Plusieurs sommets multilatéraux tenus cette semaine ont mis l\'accent sur la désescalade régionale et la sécurisation des corridors commerciaux maritimes.'
         }
       ];
 
-      let currentFilter = 'Tous';
-      let selectedFactId = null;
-      let selectedWeeklyId = null;
       let globeInstance = null;
-      let dayNightMaterialRef = null;
-      let sunTimer = null;
+      let activeDomain = 'ALL';
+      let selectedFactId = null;
 
-      // Calcule la latitude et longitude subsolaire réelles à partir de l'heure UTC
       function getSunLatLng(date = new Date()) {
         const start = new Date(Date.UTC(date.getUTCFullYear(), 0, 0));
         const dayOfYear = Math.floor((date - start) / 86400000);
@@ -301,18 +295,6 @@
         const utcHours = date.getUTCHours() + date.getUTCMinutes() / 60 + date.getUTCSeconds() / 3600;
         const sunLng = (12 - utcHours) * 15;
         return { lat: sunLat, lng: sunLng };
-      }
-
-      // Met à jour silencieusement la position du Soleil dans le shader GLSL
-      function updateShaderSun() {
-        if (!globeInstance || !dayNightMaterialRef) return;
-        const { lat, lng } = getSunLatLng(new Date());
-        const p = globeInstance.getCoords(lat, lng, 1);
-        dayNightMaterialRef.uniforms.sunDirection.value.set(p.x, p.y, p.z).normalize();
-      }
-
-      function normalizeAscii(str) {
-        return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
       }
 
       async function loadDynamicData() {
@@ -327,262 +309,180 @@
             WEEKLY_FACTS.splice(0, WEEKLY_FACTS.length, ...payload.weekly_facts);
           }
           if (payload.updated_at) {
-            const label = byId('lastUpdatedLabel');
-            if (label) label.textContent = `Dernière mise à jour : ${payload.updated_at}`;
+            byId('lastUpdatedLabel').textContent = `Dernière mise à jour : ${payload.updated_at}`;
           }
         } catch (_) {
-          // Conserve silencieusement les données de secours
+          // Utilise les données locales par défaut si data.json n'est pas accessible
         }
       }
 
       function getFilteredFacts() {
-        if (currentFilter === 'Tous') return DAILY_FACTS;
-        return DAILY_FACTS.filter((f) => f.domain === currentFilter);
+        if (activeDomain === 'ALL') return DAILY_FACTS;
+        return DAILY_FACTS.filter((f) => f.domain === activeDomain);
       }
 
-      // Parse le score "5/5" -> 5 pour adapter subtilement la taille du repère
-      function parseScore(scoreStr) {
-        const m = String(scoreStr || '').match(/(\d)/);
-        return m ? Number(m[1]) : 3;
-      }
-
-      // Évite la superposition des points proches (ex. deux news sur Washington)
+      // Dispersion anti-superposition : écarte légèrement en petit cercle les points trop proches
       function getSpreadFacts(facts) {
         const placed = [];
-        const groups = [];
-        const THRESHOLD_DEG = 2.2; // ~240 km
-
+        const thresholdDeg = 2.2;
         facts.forEach((fact) => {
-          const lat = Number(fact.lat || 0);
-          const lon = Number(fact.lon || 0);
-          let group = groups.find((g) => {
-            const dLat = g.centerLat - lat;
-            const dLon = g.centerLon - lon;
-            return Math.hypot(dLat, dLon) < THRESHOLD_DEG;
+          const baseLat = Number(fact.lat) || 0;
+          const baseLon = Number(fact.lon) || 0;
+          const neighbors = placed.filter((p) => {
+            const dLat = p.baseLat - baseLat;
+            const dLon = p.baseLon - baseLon;
+            return Math.hypot(dLat, dLon) < thresholdDeg;
           });
-          if (!group) {
-            group = { centerLat: lat, centerLon: lon, items: [] };
-            groups.push(group);
-          }
-          group.items.push(fact);
-        });
-
-        groups.forEach((group) => {
-          const n = group.items.length;
-          if (n === 1) {
-            const f = group.items[0];
-            placed.push({ ...f, renderLat: Number(f.lat || 0), renderLon: Number(f.lon || 0), isClustered: false });
+          if (neighbors.length === 0) {
+            placed.push({ ...fact, baseLat, baseLon, renderLat: baseLat, renderLon: baseLon });
           } else {
-            const radiusDeg = n === 2 ? 1.55 : 2.1;
-            const cosLat = Math.max(0.35, Math.cos((group.centerLat * Math.PI) / 180));
-            group.items.forEach((f, idx) => {
-              const angle = (2 * Math.PI * idx) / n - Math.PI / 6;
-              placed.push({
-                ...f,
-                renderLat: group.centerLat + radiusDeg * Math.sin(angle),
-                renderLon: group.centerLon + (radiusDeg * Math.cos(angle)) / cosLat,
-                isClustered: true
-              });
+            const angle = (neighbors.length * 137.5 * Math.PI) / 180;
+            const radius = 1.65 + Math.floor(neighbors.length / 6) * 0.9;
+            placed.push({
+              ...fact,
+              baseLat,
+              baseLon,
+              renderLat: baseLat + Math.sin(angle) * radius * 0.72,
+              renderLon: baseLon + Math.cos(angle) * radius,
             });
           }
         });
-
         return placed;
       }
 
-      // Anneau blanc net et instantané autour du point (décalé si nécessaire)
+      // Anneau blanc doux et discret autour du point sélectionné
       function getRingData(spreadFacts) {
         const list = spreadFacts || getSpreadFacts(getFilteredFacts());
         const active = list.find((f) => f.id === selectedFactId);
         if (!active) return [];
-        return [{ lat: active.renderLat, lng: active.renderLon, maxR: 4.2, propagationSpeed: 24, repeatPeriod: 999999 }];
+        return [{ lat: active.renderLat, lng: active.renderLon, maxR: 3.1, propagationSpeed: 3.2, repeatPeriod: 2400 }];
       }
 
       function updateFilterCounts() {
-        const badge = byId('dailyCountBadge');
-        if (badge) badge.textContent = String(DAILY_FACTS.length);
-
-        const filterBar = byId('filterBar');
-        if (!filterBar) return;
-        filterBar.innerHTML = '';
-
-        const makeBtn = (key, label, count) => {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          const isActive = currentFilter === key;
-          btn.className = [
-            'px-2.5 py-1 rounded-full text-[11px] font-mono border transition',
-            isActive
-              ? 'bg-sky-500/20 text-sky-300 border-sky-400/60'
-              : count === 0
-                ? 'bg-slate-900/50 text-slate-500 border-slate-800 opacity-50'
-                : 'bg-slate-900 text-slate-300 border-slate-800 hover:border-slate-600'
-          ].join(' ');
-          btn.textContent = `${label} (${count})`;
-          btn.addEventListener('click', () => {
-            currentFilter = key;
-            updateFilterCounts();
-            renderDailyList();
-            refreshGlobeData();
-          });
-          return btn;
-        };
-
-        filterBar.appendChild(makeBtn('Tous', 'Tous', DAILY_FACTS.length));
-        DOMAIN_ORDER.forEach((domain) => {
-          const count = DAILY_FACTS.filter((f) => f.domain === domain).length;
-          filterBar.appendChild(makeBtn(domain, DOMAIN_CONFIG[domain].label, count));
+        byId('dailyCountBadge').textContent = String(DAILY_FACTS.length);
+        byId('weeklyCountBadge').textContent = String(WEEKLY_FACTS.length);
+        byId('count-ALL').textContent = String(DAILY_FACTS.length);
+        DOMAIN_ORDER.forEach((dom) => {
+          const el = byId(`count-${dom}`);
+          const count = DAILY_FACTS.filter((f) => f.domain === dom).length;
+          if (el) el.textContent = String(count);
         });
-      }
-
-      function renderDailyList() {
-        const container = byId('dailyPanel');
-        if (!container) return;
-        container.innerHTML = '';
-
-        const facts = getFilteredFacts();
-        if (facts.length === 0) {
-          container.innerHTML = '<p class="text-xs text-slate-500 p-2">Aucun fait dans cette catégorie.</p>';
-          return;
-        }
-
-        DOMAIN_ORDER.forEach((domain) => {
-          const group = facts.filter((f) => f.domain === domain);
-          if (group.length === 0) return;
-
-          const cfg = DOMAIN_CONFIG[domain] || DOMAIN_CONFIG.Diplomatie;
-          const groupWrap = document.createElement('div');
-          groupWrap.className = 'space-y-1.5';
-
-          const heading = document.createElement('div');
-          heading.className = 'flex items-center gap-2 px-1 pt-1';
-          heading.innerHTML = `
-            <span class="w-2 h-2 rounded-full" style="background:${cfg.color}"></span>
-            <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400">${cfg.label} • ${group.length}</span>
-          `;
-          groupWrap.appendChild(heading);
-
-          group.forEach((fact) => {
-            const isSelected = fact.id === selectedFactId;
-            const card = document.createElement('button');
-            card.type = 'button';
-            card.className = [
-              'w-full text-left p-3 rounded-xl border transition',
-              isSelected
-                ? 'bg-slate-900 border-sky-400/70 shadow-lg shadow-sky-950/30'
-                : 'bg-slate-900/50 border-slate-800/80 hover:border-slate-700 hover:bg-slate-900/80'
-            ].join(' ');
-            card.innerHTML = `
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="text-[10px] font-mono text-sky-400 truncate">${fact.location || ''}${fact.region ? ' • ' + fact.region : ''}</span>
-                <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700 shrink-0">${fact.score || ''}</span>
-              </div>
-              <p class="text-xs font-medium text-slate-100 leading-snug">${fact.title || ''}</p>
-            `;
-            card.addEventListener('click', () => selectFact(fact));
-            groupWrap.appendChild(card);
-          });
-
-          container.appendChild(groupWrap);
-        });
-      }
-
-      function renderWeeklyList() {
-        const container = byId('weeklyPanel');
-        if (!container) return;
-        container.innerHTML = '';
-
-        WEEKLY_FACTS.forEach((item) => {
-          const isOpen = item.id === selectedWeeklyId;
-          const card = document.createElement('button');
-          card.type = 'button';
-          card.className = [
-            'w-full text-left p-3 rounded-xl border transition',
-            isOpen
-              ? 'bg-slate-900 border-sky-400/60'
-              : 'bg-slate-900/50 border-slate-800/80 hover:border-slate-700'
-          ].join(' ');
-          card.innerHTML = `
-            <div class="flex items-center justify-between gap-2 mb-1">
-              <span class="text-[10px] font-mono text-sky-400">${item.tag || 'Semaine'}</span>
-              <span class="text-[10px] text-slate-500">${isOpen ? '▲' : '▼'}</span>
-            </div>
-            <p class="text-xs font-medium text-slate-100 leading-snug">${item.title || ''}</p>
-            ${isOpen ? `<p class="mt-2 pt-2 border-t border-slate-800 text-xs text-slate-300 leading-relaxed">${item.analysis || ''}</p>` : ''}
-          `;
-          card.addEventListener('click', () => {
-            selectedWeeklyId = isOpen ? null : item.id;
-            renderWeeklyList();
-          });
-          container.appendChild(card);
-        });
-      }
-
-      function selectFact(fact) {
-        selectedFactId = fact.id;
-        renderDailyList();
-        showDetailCard(fact);
-        refreshGlobeData();
-
-        if (globeInstance && typeof fact.lat === 'number' && typeof fact.lon === 'number') {
-          globeInstance.pointOfView({ lat: fact.lat, lng: fact.lon, altitude: 1.65 }, 800);
-        }
-      }
-
-      function showDetailCard(fact) {
-        const card = byId('detailCard');
-        if (!card) return;
-        const cfg = DOMAIN_CONFIG[fact.domain] || DOMAIN_CONFIG.Diplomatie;
-
-        const badge = byId('detailDomainBadge');
-        badge.textContent = cfg.label;
-        badge.className = `px-2 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider border ${cfg.badgeClass}`;
-
-        const regBadge = byId('detailRegionBadge');
-        if (fact.region) {
-          regBadge.textContent = fact.region;
-          regBadge.classList.remove('hidden');
-        } else {
-          regBadge.classList.add('hidden');
-        }
-
-        byId('detailScoreBadge').textContent = `Criticité ${fact.score || '-'}`;
-        byId('detailTitle').textContent = fact.title || '';
-        byId('detailLocation').textContent = `${fact.location || ''} (${Number(fact.lat || 0).toFixed(2)}, ${Number(fact.lon || 0).toFixed(2)})`;
-        byId('detailAnalysis').textContent = fact.analysis || '';
-        byId('detailSources').textContent = `Source(s) : ${fact.sources || 'Non précisée'}`;
-
-        const urlEl = byId('detailUrl');
-        if (fact.url && String(fact.url).startsWith('http')) {
-          urlEl.href = fact.url;
-          urlEl.classList.remove('hidden');
-        } else {
-          urlEl.classList.add('hidden');
-        }
-
-        card.classList.remove('hidden');
       }
 
       function refreshGlobeData() {
         if (!globeInstance) return;
-        const spreadFacts = getSpreadFacts(getFilteredFacts());
-        globeInstance
-          .htmlElementsData(spreadFacts)
-          .ringsData(getRingData(spreadFacts));
+        const spread = getSpreadFacts(getFilteredFacts());
+        globeInstance.htmlElementsData(spread);
+        globeInstance.ringsData(getRingData(spread));
+      }
+
+      function showDetailCard(fact) {
+        const cfg = DOMAIN_CONFIG[fact.domain] || DOMAIN_CONFIG.Diplomatie;
+        const badge = byId('detailDomainBadge');
+        badge.textContent = cfg.label.toUpperCase();
+        badge.className = `px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider border ${cfg.badgeClass}`;
+
+        const regionBadge = byId('detailRegionBadge');
+        if (fact.region) {
+          regionBadge.textContent = fact.region;
+          regionBadge.classList.remove('hidden');
+        } else {
+          regionBadge.classList.add('hidden');
+        }
+
+        byId('detailScoreBadge').textContent = fact.score ? `Criticité ${fact.score}` : 'Criticité —';
+        byId('detailTitle').textContent = fact.title || '';
+        byId('detailLocation').textContent = `${fact.location || ''} (${Number(fact.lat).toFixed(2)}, ${Number(fact.lon).toFixed(2)})`;
+        byId('detailAnalysis').textContent = fact.analysis || '';
+        byId('detailSources').textContent = fact.sources ? `Source(s) : ${fact.sources}` : '';
+
+        const link = byId('detailUrl');
+        if (fact.url) {
+          link.href = fact.url;
+          link.classList.remove('hidden');
+        } else {
+          link.classList.add('hidden');
+        }
+        byId('detailCard').classList.remove('hidden');
+      }
+
+      function selectFact(fact) {
+        selectedFactId = fact.id;
+        showDetailCard(fact);
+        renderDailyList();
+        const spread = getSpreadFacts(getFilteredFacts());
+        refreshGlobeData();
+        const target = spread.find((f) => f.id === fact.id) || fact;
+        globeInstance?.pointOfView({ lat: target.renderLat ?? fact.lat, lng: target.renderLon ?? fact.lon, altitude: 1.65 }, 800);
+      }
+
+      function renderDailyList() {
+        const panel = byId('dailyPanel');
+        panel.innerHTML = '';
+        const filtered = getFilteredFacts();
+        if (filtered.length === 0) {
+          panel.innerHTML = '<div class="text-xs text-slate-500 text-center py-8">Aucun fait dans ce domaine.</div>';
+          return;
+        }
+        DOMAIN_ORDER.forEach((domainKey) => {
+          const items = filtered.filter((f) => f.domain === domainKey);
+          if (items.length === 0) return;
+          const cfg = DOMAIN_CONFIG[domainKey];
+          const group = document.createElement('div');
+          group.className = 'space-y-1.5';
+          const header = document.createElement('div');
+          header.className = 'flex items-center gap-2 text-[10px] font-mono uppercase tracking-wider text-slate-400 px-1 pt-1';
+          header.innerHTML = `<span class="w-2 h-2 rounded-full" style="background:${cfg.color}"></span><span>${cfg.label} (${items.length})</span>`;
+          group.appendChild(header);
+
+          items.forEach((f) => {
+            const btn = document.createElement('button');
+            const isActive = f.id === selectedFactId;
+            btn.type = 'button';
+            btn.className = `w-full text-left p-2.5 rounded-xl border transition ${
+              isActive
+                ? 'border-sky-500/70 bg-sky-500/10'
+                : 'border-slate-800/80 bg-slate-900/50 hover:border-slate-700'
+            }`;
+            btn.innerHTML = `
+              <div class="flex items-center justify-between gap-2 text-[10px] font-mono text-slate-400 mb-0.5">
+                <span class="truncate text-sky-400">${f.location || ''}${f.region ? ' • ' + f.region : ''}</span>
+                <span class="shrink-0">${f.score || ''}</span>
+              </div>
+              <div class="text-xs text-slate-100 leading-snug">${f.title || ''}</div>
+            `;
+            btn.addEventListener('click', () => selectFact(f));
+            group.appendChild(btn);
+          });
+          panel.appendChild(group);
+        });
+      }
+
+      function renderWeeklyList() {
+        const panel = byId('weeklyPanel');
+        panel.innerHTML = '';
+        WEEKLY_FACTS.forEach((w) => {
+          const card = document.createElement('div');
+          card.className = 'p-3 rounded-xl border border-slate-800/80 bg-slate-900/50';
+          card.innerHTML = `
+            <div class="text-[10px] font-mono text-sky-400 mb-1">${w.tag || ''}</div>
+            <div class="text-xs font-medium text-white mb-1.5">${w.title || ''}</div>
+            <p class="text-[11px] text-slate-300 leading-relaxed">${w.analysis || ''}</p>
+          `;
+          panel.appendChild(card);
+        });
       }
 
       function initGlobe() {
         const container = byId('globeViz');
-        if (!container || typeof Globe === 'undefined') {
-          byId('globeError')?.classList.remove('hidden');
+        const THREE = window.THREE;
+        if (!THREE || typeof Globe === 'undefined') {
+          byId('globeError').classList.remove('hidden');
           return;
         }
-
         try {
           globeInstance = Globe()(container)
             .backgroundColor('#020617')
-            .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
-            .bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png')
             .atmosphereColor('#38bdf8')
             .atmosphereAltitude(0.18)
             .htmlLat('renderLat')
@@ -591,102 +491,91 @@
             .htmlElement((d) => {
               const cfg = DOMAIN_CONFIG[d.domain] || DOMAIN_CONFIG.Diplomatie;
               const isSelected = d.id === selectedFactId;
-              const scoreNum = parseScore(d.score);
-              const size = isSelected ? 14 : 10;
-
+              const scoreNum = parseInt(String(d.score || '3'), 10) || 3;
               const el = document.createElement('div');
               el.className = `geopo-pin${isSelected ? ' is-selected' : ''}`;
               el.style.setProperty('--pin-glow', cfg.color);
-              el.style.zIndex = isSelected ? '40' : String(10 + scoreNum);
+              el.style.zIndex = isSelected ? '20' : String(5 + scoreNum);
               el.title = `${d.location || ''}${d.region ? ' • ' + d.region : ''} — ${d.title || ''}`;
-
               el.innerHTML = `
-                <span class="geopo-pin-dot" style="width:${size}px;height:${size}px;background:${cfg.color};"></span>
+                <span class="geopo-pin-dot" style="background:${cfg.color};"></span>
                 <span class="geopo-pin-label">${d.location || ''}</span>
               `;
-              el.addEventListener('click', (e) => {
-                e.stopPropagation();
+              el.addEventListener('click', (ev) => {
+                ev.stopPropagation();
                 selectFact(d);
               });
               return el;
             })
-            .ringLat('lat')
-            .ringLng('lng')
-            .ringColor(() => () => '#ffffff')
+            .ringsData([])
+            .ringColor(() => () => 'rgba(255, 255, 255, 0.72)')
             .ringMaxRadius('maxR')
             .ringPropagationSpeed('propagationSpeed')
-            .ringRepeatPeriod('repeatPeriod');
+            .ringRepeatPeriod('repeatPeriod')
+            .ringAltitude(0.008);
 
-          const controls = globeInstance.controls();
-          if (controls) {
-            controls.autoRotate = false;
-            controls.enableDamping = true;
-          }
+          // Shader GLSL Jour / Nuit avec transition crépusculaire bleue (sans effet marron)
+          const loader = new THREE.TextureLoader();
+          const dayTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg');
+          const nightTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-night.jpg');
 
-          // Cycle jour/nuit en direct (Shader GLSL Jour Blue Marble + Nuit lumières des villes)
-          const THREE = window.THREE;
-          if (THREE) {
-            const loader = new THREE.TextureLoader();
-            const dayTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg');
-            const nightTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-night.jpg');
+          const s0 = getSunLatLng(new Date());
+          const p0 = globeInstance.getCoords(s0.lat, s0.lng, 1);
+          const sunDir = new THREE.Vector3(p0.x, p0.y, p0.z).normalize();
 
-            const { lat, lng } = getSunLatLng(new Date());
-            const sunPos = globeInstance.getCoords(lat, lng, 1);
-            const sunDir = new THREE.Vector3(sunPos.x, sunPos.y, sunPos.z).normalize();
+          const dayNightMaterial = new THREE.ShaderMaterial({
+            uniforms: {
+              dayTexture: { value: dayTexture },
+              nightTexture: { value: nightTexture },
+              sunDirection: { value: sunDir }
+            },
+            vertexShader: `
+              varying vec2 vUv;
+              varying vec3 vNormalWorld;
+              void main() {
+                vUv = uv;
+                vNormalWorld = normalize(mat3(modelMatrix) * normal);
+                gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+              }
+            `,
+            fragmentShader: `
+              uniform sampler2D dayTexture;
+              uniform sampler2D nightTexture;
+              uniform vec3 sunDirection;
+              varying vec2 vUv;
+              varying vec3 vNormalWorld;
+              void main() {
+                float intensity = dot(normalize(vNormalWorld), normalize(sunDirection));
+                float dayFactor = smoothstep(-0.24, 0.28, intensity);
+                dayFactor = dayFactor * dayFactor * (3.0 - 2.0 * dayFactor);
 
-            dayNightMaterialRef = new THREE.ShaderMaterial({
-              uniforms: {
-                dayTexture: { value: dayTexture },
-                nightTexture: { value: nightTexture },
-                sunDirection: { value: sunDir }
-              },
-              vertexShader: `
-                varying vec2 vUv;
-                varying vec3 vNormalWorld;
-                void main() {
-                  vUv = uv;
-                  vNormalWorld = normalize(mat3(modelMatrix) * normal);
-                  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-                }
-              `,
-              fragmentShader: `
-                uniform sampler2D dayTexture;
-                uniform sampler2D nightTexture;
-                uniform vec3 sunDirection;
-                varying vec2 vUv;
-                varying vec3 vNormalWorld;
-                void main() {
-                  float intensity = dot(normalize(vNormalWorld), normalize(sunDirection));
+                vec3 dayColor = texture2D(dayTexture, vUv).rgb;
+                float cityMask = 1.0 - smoothstep(-0.18, 0.08, intensity);
+                vec3 nightBase = texture2D(nightTexture, vUv).rgb;
+                vec3 nightColor = mix(nightBase * 0.35, nightBase * 1.25, cityMask);
 
-                  // Transition crépusculaire élargie et progressive (bleu nuit -> jour)
-                  float dayFactor = smoothstep(-0.24, 0.28, intensity);
-                  dayFactor = dayFactor * dayFactor * (3.0 - 2.0 * dayFactor);
+                float twilightBand = exp(-pow((intensity + 0.02) * 5.0, 2.0));
+                vec3 twilightGlow = mix(
+                  vec3(0.05, 0.12, 0.28),
+                  vec3(0.28, 0.58, 0.90),
+                  smoothstep(-0.14, 0.12, intensity)
+                ) * twilightBand * 0.16;
 
-                  vec3 dayColor = texture2D(dayTexture, vUv).rgb;
-                  float cityMask = 1.0 - smoothstep(-0.18, 0.08, intensity);
-                  vec3 nightBase = texture2D(nightTexture, vUv).rgb;
-                  vec3 nightColor = mix(nightBase * 0.35, nightBase * 1.25, cityMask);
+                vec3 finalColor = mix(nightColor, dayColor, dayFactor) + twilightGlow;
+                gl_FragColor = vec4(finalColor, 1.0);
+              }
+            `
+          });
 
-                  // Halo crépusculaire bleu naturel (sans teinte marron)
-                  float twilightBand = exp(-pow((intensity + 0.02) * 5.0, 2.0));
-                  vec3 twilightGlow = mix(
-                    vec3(0.05, 0.12, 0.28),
-                    vec3(0.28, 0.58, 0.90),
-                    smoothstep(-0.14, 0.12, intensity)
-                  ) * twilightBand * 0.16;
+          globeInstance.globeMaterial(dayNightMaterial);
 
-                  vec3 finalColor = mix(nightColor, dayColor, dayFactor) + twilightGlow;
-                  gl_FragColor = vec4(finalColor, 1.0);
-                }
-              `
-            });
-
-            globeInstance.globeMaterial(dayNightMaterialRef);
-            updateShaderSun();
-            if (sunTimer) clearInterval(sunTimer);
-            // Recalcul silencieux chaque minute tant que la page reste ouverte
-            sunTimer = setInterval(updateShaderSun, 60000);
-          }
+          // Mise à jour silencieuse de la position du Soleil chaque minute
+          const updateShaderSun = () => {
+            const s = getSunLatLng(new Date());
+            const p = globeInstance.getCoords(s.lat, s.lng, 1);
+            dayNightMaterial.uniforms.sunDirection.value.set(p.x, p.y, p.z).normalize();
+          };
+          setInterval(updateShaderSun, 60000);
 
           globeInstance.width(container.clientWidth);
           globeInstance.height(container.clientHeight);
@@ -694,66 +583,75 @@
           refreshGlobeData();
 
           window.addEventListener('resize', () => {
-            if (!globeInstance || !container) return;
+            if (!globeInstance) return;
             globeInstance.width(container.clientWidth);
             globeInstance.height(container.clientHeight);
           });
         } catch (err) {
-          console.error('Erreur initialisation Globe:', err);
-          byId('globeError')?.classList.remove('hidden');
+          console.error('Erreur Globe 3D:', err);
+          byId('globeError').classList.remove('hidden');
         }
       }
 
       function bindUI() {
-        const tabDaily = byId('tabDaily');
-        const tabWeekly = byId('tabWeekly');
-        const dailyPanel = byId('dailyPanel');
-        const weeklyPanel = byId('weeklyPanel');
-        const filterBar = byId('filterBar');
-
-        tabDaily?.addEventListener('click', () => {
-          tabDaily.className = 'py-2.5 text-xs font-medium text-sky-400 border-b-2 border-sky-400 bg-slate-900/40 transition';
-          tabWeekly.className = 'py-2.5 text-xs font-medium text-slate-400 border-b-2 border-transparent hover:text-slate-200 transition';
-          dailyPanel.classList.remove('hidden');
-          filterBar.classList.remove('hidden');
-          weeklyPanel.classList.add('hidden');
+        byId('resetViewBtn').addEventListener('click', () => {
+          globeInstance?.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 800);
         });
-
-        tabWeekly?.addEventListener('click', () => {
-          tabWeekly.className = 'py-2.5 text-xs font-medium text-sky-400 border-b-2 border-sky-400 bg-slate-900/40 transition';
-          tabDaily.className = 'py-2.5 text-xs font-medium text-slate-400 border-b-2 border-transparent hover:text-slate-200 transition';
-          weeklyPanel.classList.remove('hidden');
-          dailyPanel.classList.add('hidden');
-          filterBar.classList.add('hidden');
-        });
-
-        byId('closeDetailBtn')?.addEventListener('click', () => {
+        byId('closeDetailBtn').addEventListener('click', () => {
           selectedFactId = null;
-          byId('detailCard')?.classList.add('hidden');
+          byId('detailCard').classList.add('hidden');
           renderDailyList();
           refreshGlobeData();
         });
 
-        byId('resetViewBtn')?.addEventListener('click', () => {
-          if (globeInstance) {
-            globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 800);
-          }
+        // Onglets
+        byId('tabDailyBtn').addEventListener('click', () => {
+          byId('tabDailyBtn').className = 'flex-1 py-2.5 text-sky-400 border-b-2 border-sky-400 transition';
+          byId('tabWeeklyBtn').className = 'flex-1 py-2.5 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition';
+          byId('dailyPanel').classList.remove('hidden');
+          byId('filterBar').classList.remove('hidden');
+          byId('weeklyPanel').classList.add('hidden');
+        });
+        byId('tabWeeklyBtn').addEventListener('click', () => {
+          byId('tabWeeklyBtn').className = 'flex-1 py-2.5 text-sky-400 border-b-2 border-sky-400 transition';
+          byId('tabDailyBtn').className = 'flex-1 py-2.5 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition';
+          byId('weeklyPanel').classList.remove('hidden');
+          byId('dailyPanel').classList.add('hidden');
+          byId('filterBar').classList.add('hidden');
         });
 
-        const methodModal = byId('methodModal');
-        byId('openMethodBtn')?.addEventListener('click', () => methodModal?.classList.remove('hidden'));
-        byId('closeMethodBtn')?.addEventListener('click', () => methodModal?.classList.add('hidden'));
-        methodModal?.addEventListener('click', (e) => {
-          if (e.target === methodModal) methodModal.classList.add('hidden');
+        // Filtres par domaine
+        document.querySelectorAll('.filter-chip').forEach((chip) => {
+          chip.addEventListener('click', () => {
+            activeDomain = chip.getAttribute('data-domain');
+            document.querySelectorAll('.filter-chip').forEach((c) => {
+              const active = c === chip;
+              c.className = active
+                ? 'filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-sky-500/60 bg-sky-500/15 text-sky-300 transition'
+                : 'filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-600 transition';
+            });
+            renderDailyList();
+            refreshGlobeData();
+          });
+        });
+
+        // Modal Sources & méthode
+        const openModal = () => byId('methodModal').classList.remove('hidden');
+        const closeModal = () => byId('methodModal').classList.add('hidden');
+        byId('openMethodBtn').addEventListener('click', openModal);
+        byId('openMethodFooterBtn').addEventListener('click', openModal);
+        byId('closeMethodBtn').addEventListener('click', closeModal);
+        byId('methodModal').addEventListener('click', (e) => {
+          if (e.target === byId('methodModal')) closeModal();
         });
       }
 
       window.addEventListener('load', async () => {
+        bindUI();
         await loadDynamicData();
         updateFilterCounts();
         renderDailyList();
         renderWeeklyList();
-        bindUI();
         initGlobe();
       });
     })();
