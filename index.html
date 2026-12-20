@@ -6,8 +6,9 @@
   <title>@geopo — Briefing mondial</title>
   <!-- Tailwind CSS pour un design moderne et réactif -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Librairie Globe.gl (inclut Three.js) pour le globe 3D interactif -->
-  <script src="https://unpkg.com/globe.gl"></script>
+  <!-- Three.js (UMD) + Globe.gl épinglé pour le shader Jour/Nuit sans conflit -->
+  <script src="https://unpkg.com/three@0.149.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/globe.gl@2.32.2/dist/globe.gl.min.js"></script>
   <style>
     :root {
       color-scheme: dark;
@@ -214,6 +215,9 @@
         <p class="text-slate-400">
           Une dépêche ne remplace une news existante que si son score d'importance est supérieur ou égal. Un filet de sécurité purge automatiquement toute news dépassant <strong>48 heures</strong>.
         </p>
+        <p class="text-slate-400">
+          <strong>Positionnement des repères :</strong> lorsque plusieurs actualités se situent dans la même zone ou la même ville (ex. deux points sur Washington), les marqueurs sont légèrement écartés en cercle sur le globe afin d'éviter toute superposition et de rester tous cliquables. Les coordonnées GPS exactes restent affichées dans la fiche détaillée.
+        </p>
       </div>
     </div>
   </div>
@@ -286,6 +290,26 @@
       let selectedFactId = null;
       let selectedWeeklyId = null;
       let globeInstance = null;
+      let dayNightMaterialRef = null;
+      let sunTimer = null;
+
+      // Calcule la latitude et longitude subsolaire réelles à partir de l'heure UTC
+      function getSunLatLng(date = new Date()) {
+        const start = new Date(Date.UTC(date.getUTCFullYear(), 0, 0));
+        const dayOfYear = Math.floor((date - start) / 86400000);
+        const sunLat = -23.44 * Math.cos((2 * Math.PI / 365) * (dayOfYear + 10));
+        const utcHours = date.getUTCHours() + date.getUTCMinutes() / 60 + date.getUTCSeconds() / 3600;
+        const sunLng = (12 - utcHours) * 15;
+        return { lat: sunLat, lng: sunLng };
+      }
+
+      // Met à jour silencieusement la position du Soleil dans le shader GLSL
+      function updateShaderSun() {
+        if (!globeInstance || !dayNightMaterialRef) return;
+        const { lat, lng } = getSunLatLng(new Date());
+        const p = globeInstance.getCoords(lat, lng, 1);
+        dayNightMaterialRef.uniforms.sunDirection.value.set(p.x, p.y, p.z).normalize();
+      }
 
       function normalizeAscii(str) {
         return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -557,9 +581,9 @@
         try {
           globeInstance = Globe()(container)
             .backgroundColor('#020617')
-            .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg')
+            .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
             .bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png')
-            .atmosphereColor('#0ea5e9')
+            .atmosphereColor('#38bdf8')
             .atmosphereAltitude(0.18)
             .htmlLat('renderLat')
             .htmlLng('renderLon')
@@ -568,7 +592,7 @@
               const cfg = DOMAIN_CONFIG[d.domain] || DOMAIN_CONFIG.Diplomatie;
               const isSelected = d.id === selectedFactId;
               const scoreNum = parseScore(d.score);
-              const size = isSelected ? 15 : scoreNum >= 5 ? 12 : 9.5;
+              const size = isSelected ? 14 : 10;
 
               const el = document.createElement('div');
               el.className = `geopo-pin${isSelected ? ' is-selected' : ''}`;
@@ -599,6 +623,71 @@
             controls.enableDamping = true;
           }
 
+          // Cycle jour/nuit en direct (Shader GLSL Jour Blue Marble + Nuit lumières des villes)
+          const THREE = window.THREE;
+          if (THREE) {
+            const loader = new THREE.TextureLoader();
+            const dayTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg');
+            const nightTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-night.jpg');
+
+            const { lat, lng } = getSunLatLng(new Date());
+            const sunPos = globeInstance.getCoords(lat, lng, 1);
+            const sunDir = new THREE.Vector3(sunPos.x, sunPos.y, sunPos.z).normalize();
+
+            dayNightMaterialRef = new THREE.ShaderMaterial({
+              uniforms: {
+                dayTexture: { value: dayTexture },
+                nightTexture: { value: nightTexture },
+                sunDirection: { value: sunDir }
+              },
+              vertexShader: `
+                varying vec2 vUv;
+                varying vec3 vNormalWorld;
+                void main() {
+                  vUv = uv;
+                  vNormalWorld = normalize(mat3(modelMatrix) * normal);
+                  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+                }
+              `,
+              fragmentShader: `
+                uniform sampler2D dayTexture;
+                uniform sampler2D nightTexture;
+                uniform vec3 sunDirection;
+                varying vec2 vUv;
+                varying vec3 vNormalWorld;
+                void main() {
+                  float intensity = dot(normalize(vNormalWorld), normalize(sunDirection));
+
+                  // Transition crépusculaire élargie et progressive (bleu nuit -> jour)
+                  float dayFactor = smoothstep(-0.24, 0.28, intensity);
+                  dayFactor = dayFactor * dayFactor * (3.0 - 2.0 * dayFactor);
+
+                  vec3 dayColor = texture2D(dayTexture, vUv).rgb;
+                  float cityMask = 1.0 - smoothstep(-0.18, 0.08, intensity);
+                  vec3 nightBase = texture2D(nightTexture, vUv).rgb;
+                  vec3 nightColor = mix(nightBase * 0.35, nightBase * 1.25, cityMask);
+
+                  // Halo crépusculaire bleu naturel (sans teinte marron)
+                  float twilightBand = exp(-pow((intensity + 0.02) * 5.0, 2.0));
+                  vec3 twilightGlow = mix(
+                    vec3(0.05, 0.12, 0.28),
+                    vec3(0.28, 0.58, 0.90),
+                    smoothstep(-0.14, 0.12, intensity)
+                  ) * twilightBand * 0.16;
+
+                  vec3 finalColor = mix(nightColor, dayColor, dayFactor) + twilightGlow;
+                  gl_FragColor = vec4(finalColor, 1.0);
+                }
+              `
+            });
+
+            globeInstance.globeMaterial(dayNightMaterialRef);
+            updateShaderSun();
+            if (sunTimer) clearInterval(sunTimer);
+            // Recalcul silencieux chaque minute tant que la page reste ouverte
+            sunTimer = setInterval(updateShaderSun, 60000);
+          }
+
           globeInstance.width(container.clientWidth);
           globeInstance.height(container.clientHeight);
           globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 0);
@@ -609,7 +698,8 @@
             globeInstance.width(container.clientWidth);
             globeInstance.height(container.clientHeight);
           });
-        } catch (_) {
+        } catch (err) {
+          console.error('Erreur initialisation Globe:', err);
           byId('globeError')?.classList.remove('hidden');
         }
       }
