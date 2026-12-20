@@ -7,53 +7,124 @@ from google.genai import types
 
 # 1. Connexion à l'API Gemini via le Secret GitHub
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-today_str = datetime.date.today().strftime("%d/%m/%Y")
 
-# 2. Flux RSS gratuits de vrais médias internationaux
+now_utc = datetime.datetime.now(datetime.timezone.utc)
+now_paris = now_utc + datetime.timedelta(hours=1)  # CET (UTC+1) ; +2 en été
+updated_at_str = now_paris.strftime("%d/%m/%Y à %H:%M")
+now_iso = now_utc.isoformat()
+
+# 2. Charger l'existant (data.json) et purger automatiquement les news > 48h
+existing_daily = []
+existing_weekly = []
+if os.path.exists("data.json"):
+    try:
+        with open("data.json", "r", encoding="utf-8") as f:
+            old_data = json.load(f)
+        existing_weekly = old_data.get("weekly_facts", [])
+        for fact in old_data.get("daily_facts", []):
+            pub_str = fact.get("published_at")
+            if pub_str:
+                try:
+                    pub_dt = datetime.datetime.fromisoformat(pub_str)
+                    if pub_dt.tzinfo is None:
+                        pub_dt = pub_dt.replace(tzinfo=datetime.timezone.utc)
+                    age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
+                    if age_hours <= 48:
+                        existing_daily.append(fact)
+                    continue
+                except Exception:
+                    pass
+            # Si une ancienne news n'a pas encore de published_at, on la conserve une fois
+            fact["published_at"] = now_iso
+            existing_daily.append(fact)
+    except Exception as e:
+        print(f"Avertissement lecture data.json : {e}")
+
+print(f"News existantes valides (< 48h) : {len(existing_daily)}")
+
+# 3. Flux RSS gratuits (généralistes + régionaux pour couvrir tous les continents)
 RSS_FEEDS = [
     ("Le Monde", "https://www.lemonde.fr/international/rss_full.xml"),
-    ("France 24", "https://www.france24.com/fr/monde/rss"),
+    ("France 24 Monde", "https://www.france24.com/fr/monde/rss"),
+    ("France 24 Europe", "https://www.france24.com/fr/europe/rss"),
+    ("France 24 Afrique", "https://www.france24.com/fr/afrique/rss"),
+    ("France 24 Amériques", "https://www.france24.com/fr/am%C3%A9riques/rss"),
+    ("France 24 Moyen-Orient", "https://www.france24.com/fr/moyen-orient/rss"),
+    ("France 24 Asie-Pacifique", "https://www.france24.com/fr/asie-pacifique/rss"),
     ("BBC World", "http://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("BBC Latin America", "http://feeds.bbci.co.uk/news/world/latin_america/rss.xml"),
+    ("BBC Asia", "http://feeds.bbci.co.uk/news/world/asia/rss.xml"),
     ("The Guardian", "https://www.theguardian.com/world/rss"),
 ]
 
 articles = []
+seen_links = set()
 for source_name, url in RSS_FEEDS:
     feed = feedparser.parse(url)
-    for entry in feed.entries[:10]:  # 10 derniers titres par média
+    for entry in feed.entries[:8]:
         title = getattr(entry, "title", "").strip()
         link = getattr(entry, "link", "").strip()
         summary = getattr(entry, "summary", "").strip()
-        if title and link.startswith("http"):
+        if title and link.startswith("http") and link not in seen_links:
+            seen_links.add(link)
             articles.append(
-                f"- [{source_name}] {title} | Lien: {link} | Résumé: {summary[:200]}"
+                f"- [{source_name}] {title} | Lien: {link} | Résumé: {summary[:180]}"
             )
 
 news_block = "\n".join(articles)
+existing_block = json.dumps(existing_daily, ensure_ascii=False, indent=2)
 
 prompt = f"""
 Tu es un analyste géopolitique senior.
-Voici les VRAIES dépêches d'actualité du jour ({today_str}) récupérées via flux RSS :
+Date et heure actuelles : {updated_at_str} (ISO: {now_iso}).
 
+### 1. News ACTUELLEMENT affichées sur la carte (toutes < 48h, déjà purgées des > 48h) :
+{existing_block}
+
+### 2. Nouvelles dépêches RSS fraîchement récupérées :
 {news_block}
 
-Sélectionne les 10 faits géopolitiques du jour les plus importants (en les géolocalisant précisément) et synthétise 5 faits marquants de la semaine à partir de ces mêmes sources.
+### TA MISSION :
+Construis la nouvelle liste `"daily_facts"` en respectant STRICTEMENT ces quotas par région :
+- "Europe" : EXACTEMENT 4 news
+- "Afrique" : EXACTEMENT 4 news
+- "Amérique du Nord" : EXACTEMENT 3 news
+- "Amérique du Sud" : EXACTEMENT 3 news
+- "Moyen-Orient" : EXACTEMENT 3 news
+- "Asie" : EXACTEMENT 3 news
+- "Océanie" : 0 ou 1 news (UNIQUEMENT s'il y a un événement majeur de score >= 3/5)
+
+### ÉCHELLE D'IMPORTANCE (score) :
+- 5/5 (Critique) : conflit armé majeur, attaque/frappe, coup d'État, crise nucléaire, décision d'un chef d'État à impact mondial.
+- 4/5 (Majeur) : élection nationale majeure, sanctions économiques lourdes, accord/traité international, crise énergétique ou climatique d'ampleur.
+- 3/5 (Significatif) : tension diplomatique bilatérale, décision commerciale/tech structurante, mouvement social national important.
+- 1/5 à 2/5 (Secondaire) : faits politiques locaux à remplacer dès qu'un sujet >= 3/5 arrive dans la même région.
+
+### RÈGLE DE REMPLACEMENT :
+- Pour chaque région, conserve en priorité les news existantes (< 48h) si elles sont toujours d'actualité.
+- Une nouvelle dépêche RSS ne remplace une news existante de la même région QUE si son score d'importance est **supérieur ou égal** à celle qu'elle remplace (ou pour combler un slot vide suite à une purge de 48h).
+- Si tu **conserves** une news existante, garde EXACTEMENT son champ `"published_at"` d'origine.
+- Si tu **ajoutes** une nouvelle news issue des RSS, mets `"published_at": "{now_iso}"`.
+
+Synthétise aussi 5 faits marquants de la semaine dans `"weekly_facts"`.
 
 Retourne UNIQUEMENT un objet JSON valide (sans texte avant ni après, sans balises markdown) avec cette structure exacte :
 {{
-  "updated_at": "{today_str}",
+  "updated_at": "{updated_at_str}",
   "daily_facts": [
     {{
       "id": 1,
       "title": "Titre court en français",
       "location": "Ville",
+      "region": "Europe",
       "lat": 48.86,
       "lon": 2.35,
       "domain": "Securite",
       "score": "5/5",
       "analysis": "Analyse concise de 3 à 5 lignes en français.",
       "sources": "Nom(s) du média issu des flux RSS.",
-      "url": "COPIE_EXACTE_DU_LIEN_RSS"
+      "url": "COPIE_EXACTE_DU_LIEN_RSS",
+      "published_at": "{now_iso}"
     }}
   ],
   "weekly_facts": [
@@ -67,19 +138,17 @@ Retourne UNIQUEMENT un objet JSON valide (sans texte avant ni après, sans balis
 }}
 
 Règles strictes :
-- EXACTEMENT 10 éléments dans "daily_facts" et 5 dans "weekly_facts".
-- "domain" doit être UNIQUEMENT l'une de ces 5 valeurs exactes : "Securite", "Diplomatie", "Commerce/Tech", "Energie", "Climat".
+- `"region"` doit être UNIQUEMENT l'une de ces valeurs exactes : "Europe", "Afrique", "Amérique du Nord", "Amérique du Sud", "Moyen-Orient", "Asie", "Océanie".
+- `"domain"` doit être UNIQUEMENT l'une de ces 5 valeurs exactes : "Securite", "Diplomatie", "Commerce/Tech", "Energie", "Climat".
 - Coordonnées lat/lon réelles et précises.
-- Chaque "url" doit être copiée EXACTEMENT depuis la liste fournie (aucune URL inventée).
+- Chaque `"url"` doit être copiée EXACTEMENT depuis la liste RSS ou depuis l'existant (aucune URL inventée).
+- Numérote `"id"` de 1 à N sans doublon.
 """
 
-# Appel gratuit (sans google_search) avec Gemini 3.5 Flash Lite
 response = client.models.generate_content(
     model="gemini-3.5-flash-lite",
     contents=prompt,
-    config=types.GenerateContentConfig(
-        temperature=0.2,
-    ),
+    config=types.GenerateContentConfig(temperature=0.2),
 )
 
 raw = response.text.strip()
@@ -94,4 +163,4 @@ data = json.loads(raw)
 with open("data.json", "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
 
-print(f"Mise à jour réussie : {len(data.get('daily_facts', []))} faits du jour.")
+print(f"Mise à jour réussie ({updated_at_str}) : {len(data.get('daily_facts', []))} faits actifs.")
