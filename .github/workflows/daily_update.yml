@@ -22,7 +22,7 @@ jobs:
           python-version: '3.11'
 
       - name: Installer la librairie Google GenAI
-        run: pip install google-genai
+        run: pip install google-genai feedparser
 
       - name: Générer le nouveau data.json
         env:
