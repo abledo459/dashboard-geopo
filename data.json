@@ -1,5 +1,5 @@
 {
-  "updated_at": "20/12/2026 à 13:35",
+  "updated_at": "20/12/2026 à 19:39",
   "daily_facts": [
     {
       "id": 1,
@@ -45,17 +45,17 @@
     },
     {
       "id": 4,
-      "title": "Interdiction de vente du jeu GTA VI en Iran",
-      "location": "Téhéran",
+      "title": "L'Ukraine revendique une nouvelle attaque massive sur le pont de Crimée",
+      "location": "Moscou",
       "region": "Europe",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "analysis": "Le régulateur des jeux vidéo en Iran a officiellement interdit la commercialisation de GTA VI en raison de scènes de nudité, de consommation de drogues et d'activités criminelles. L'application stricte de cette mesure s'annonce toutefois complexe.",
-      "sources": "Le Monde, BBC World",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html",
-      "published_at": "2026-12-20T10:49:36.014101+00:00"
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "domain": "Securite",
+      "score": "5/5",
+      "analysis": "L'Ukraine a intensifié ses actions en frappant massivement le pont de Crimée, suspendant le trafic ferroviaire et marquant une nouvelle escalade stratégique majeure dans le conflit pour couper les lignes logistiques russes.",
+      "sources": "France 24, BBC World",
+      "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e",
+      "published_at": "2026-12-20T18:39:55.703025+00:00"
     },
     {
       "id": 5,
@@ -87,17 +87,17 @@
     },
     {
       "id": 7,
-      "title": "Manifestations pour les 16 ans de la révolution en Tunisie",
-      "location": "Tunis",
+      "title": "Attaques de drones meurtrières dans un camp de déplacés au Darfour",
+      "location": "Khartoum",
       "region": "Afrique",
-      "lat": 36.8065,
-      "lon": 10.1815,
+      "lat": 15.5007,
+      "lon": 32.5599,
       "domain": "Securite",
-      "score": "3/5",
-      "analysis": "Plus de deux mille personnes ont manifesté dans les rues de Tunis à l'occasion du seizième anniversaire de la révolution, dénonçant la dégradation continue des conditions de vie, la cherté de la vie et les atteintes aux libertés publiques.",
-      "sources": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-tunisie-des-manifestations-%C3%A0-tunis-%C3%A0-l-occasion-des-16-ans-de-la-r%C3%A9volution",
-      "published_at": "2026-12-20T10:49:36.014101+00:00"
+      "score": "5/5",
+      "analysis": "Des frappes de drones ont fait des dizaines de morts, dont de nombreux enfants jouant au football dans un camp de déplacés du Darfour au Soudan. Cette recrudescence d'attaques aveugles souligne l'aggravation critique de la crise humanitaire.",
+      "sources": "Le Monde, France 24",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/20/au-soudan-des-attaques-de-drones-font-des-dizaines-de-morts-dont-des-enfants-dans-un-camp-de-deplaces-du-darfour_6823762_3212.html",
+      "published_at": "2026-12-20T18:39:55.703025+00:00"
     },
     {
       "id": 8,
@@ -178,8 +178,8 @@
       "lon": -77.0428,
       "domain": "Climat",
       "score": "4/5",
-      "analysis": "De fortes pluies et des glissements de terrain provoqués par le phénomène El Niño ont fait des dizaines de morts au Pérou et en Équateur, tout en submergeant des milliers de foyers à travers la région andine.",
-      "sources": "The Guardian",
+      "analysis": "De fortes pluies et des glissements de terrain provoqués par le phénomène El Niño ont fait des dizaines de morts au Pérou, en Équateur et dans la région andine, submergeant des milliers de foyers et détruisant des communautés entières.",
+      "sources": "The Guardian, BBC World",
       "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "published_at": "2026-12-20T10:49:36.014101+00:00"
     },
@@ -199,17 +199,17 @@
     },
     {
       "id": 15,
-      "title": "Tensions politiques et heurts à Tel-Aviv",
-      "location": "Tel-Aviv",
+      "title": "Démonstration de force massive du Hezbollah à Beyrouth",
+      "location": "Beyrouth",
       "region": "Moyen-Orient",
-      "lat": 32.0853,
-      "lon": 34.7818,
+      "lat": 33.8938,
+      "lon": 35.5018,
       "domain": "Securite",
       "score": "4/5",
-      "analysis": "Benyamin Nétanyahou engage une vive contestation de la rue contre le gouvernement de Gadi Eisenkot, entraînant de violents affrontements avec la police et l'interpellation de dizaines de manifestants de droite et d'extrême droite.",
+      "analysis": "Le Hezbollah a mobilisé plus de 150 000 partisans dans le centre de Beyrouth pour contester fermement les projets de désarmement du gouvernement libanais. Cette immense démonstration de force intervient sur fond de tensions accrues et de défis institutionnels.",
       "sources": "Le Monde, France 24, BBC World",
-      "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
-      "published_at": "2026-12-20T10:49:36.014101+00:00"
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth-6823734_3210.html",
+      "published_at": "2026-12-20T18:39:55.703025+00:00"
     },
     {
       "id": 16,
@@ -227,16 +227,16 @@
     },
     {
       "id": 17,
-      "title": "Démonstration de force du Hezbollah au centre de Beyrouth",
-      "location": "Beyrouth",
+      "title": "Tensions politiques et heurts à Tel-Aviv",
+      "location": "Tel-Aviv",
       "region": "Moyen-Orient",
-      "lat": 33.8938,
-      "lon": 35.5018,
+      "lat": 32.0853,
+      "lon": 34.7818,
       "domain": "Securite",
       "score": "4/5",
-      "analysis": "Le Hezbollah organise un important rassemblement populaire et une démonstration de force à Beyrouth, en réaction au projet des autorités libanaises visant à engager le désarmement du groupe armé dans un contexte sous haute tension.",
-      "sources": "Le Monde, France 24",
-      "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html",
+      "analysis": "Benyamin Nétanyahou engage une vive contestation de la rue contre le gouvernement de Gadi Eisenkot, entraînant de violents affrontements avec la police et l'interpellation de dizaines de manifestants de droite et d'extrême droite.",
+      "sources": "Le Monde, France 24, BBC World",
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
       "published_at": "2026-12-20T10:49:36.014101+00:00"
     },
     {
@@ -280,52 +280,38 @@
       "sources": "France 24, BBC World",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-philippines-vers-la-fin-de-la-dynastie-duterte",
       "published_at": "2026-12-20T10:49:36.014101+00:00"
-    },
-    {
-      "id": 21,
-      "title": "Cyberattaques contre le ministère australien des Affaires intérieures",
-      "location": "Canberra",
-      "region": "Océanie",
-      "lat": -35.2809,
-      "lon": 149.13,
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "analysis": "Le département australien des Affaires intérieures a été touché par une nouvelle vague de cyberattaques, s'inscrivant dans une série d'incidents informatiques majeurs ayant ciblé plusieurs organisations du pays au cours des dernières semaines.",
-      "sources": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
-      "published_at": "2026-12-20T10:49:36.014101+00:00"
     }
   ],
   "weekly_facts": [
     {
       "id": 1,
-      "title": "Escalade des tensions en mer Noire et violations de l'espace aérien roumain",
+      "title": "Escalade maritime en mer Noire et frappes sur le pont de Crimée",
       "tag": "Securite · 5/5",
-      "analysis": "La Roumanie a dû abattre un drone à la suite d'attaques russes contre des navires marchands en mer Noire. Cet incident illustre l'extension continue du risque sécuritaire aux frontières orientales de l'Union européenne et appelle à une réponse concertée."
+      "analysis": "La mer Noire et la Crimée sont le théâtre d'une recrudescence d'attaques majeures, entre assauts de drones russes contre des navires marchands touchant l'espace aérien roumain et nouvelles frappes ukrainiennes massives sur le pont stratégique de Crimée."
     },
     {
       "id": 2,
-      "title": "Destitution historique de la vice-présidente Sara Duterte aux Philippines",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "Le Sénat philippin a prononcé la destitution et l'inéligibilité à vie de Sara Duterte pour enrichissement inexpliqué. Cette décision majeure rebat les cartes du paysage politique national et marque un coup d'arrêt pour l'une des dynasties les plus puissantes du pays."
+      "title": "Démonstration de force du Hezbollah et crise institutionnelle au Liban",
+      "tag": "Securite · 4/5",
+      "analysis": "Le Liban fait face à un pic de tension politique et sécuritaire marqué par une mobilisation monstre de plus de 150 000 partisans du Hezbollah à Beyrouth pour contrer les velléités de désarmement du gouvernement, sur fond de visites diplomatiques internationales."
     },
     {
       "id": 3,
-      "title": "Disparition du cacique Raoni Metuktire, figure de la défense de l'Amazonie",
-      "tag": "Climat · 4/5",
-      "analysis": "Le décès à l'âge de 94 ans du célèbre chef autochtone Raoni Metuktire met en lumière des décennies de lutte mondiale pour la préservation de la forêt amazonienne. Son engagement pionnier restera un symbole universel pour les droits des peuples autochtones."
+      "title": "Destitution historique de Sara Duterte aux Philippines",
+      "tag": "Diplomatie · 4/5",
+      "analysis": "Le Sénat philippin a prononcé la destitution et l'inéligibilité à vie de la vice-présidente Sara Duterte pour enrichissement illicite, rebattant totalement les cartes politiques de l'archipel à l'horizon des élections présidentielles de 2028."
     },
     {
       "id": 4,
-      "title": "Vague d'intempéries dévastatrices en Amérique du Sud sous l'influence d'El Niño",
+      "title": "Catastrophes climatiques et perte d'une figure de l'Amazonie",
       "tag": "Climat · 4/5",
-      "analysis": "Les violentes intempéries et glissements de terrain liés au phénomène El Niño ont causé la mort de dizaines de personnes au Pérou et en Équateur. Cette crise humanitaire et climatique fragilise durablement les infrastructures de la région andine."
+      "analysis": "L'Amérique latine pleure la disparition du célèbre chef indigène Raoni Metuktire, ardent défenseur de l'Amazonie, tandis que la région subit de plein fouet des intempéries meurtrières et des glissements de terrain dévastateurs attribués à El Niño."
     },
     {
       "id": 5,
-      "title": "Contestation politique et manifestations sous haute tension à Tel-Aviv",
-      "tag": "Securite · 4/5",
-      "analysis": "La situation politique en Israël s'est tendue avec le lancement de mobilisations de rue orchestrées par Benyamin Nétanyahou contre le gouvernement de Gadi Eisenkot. Les affrontements violents avec les forces de l'ordre témoignent d'une polarisation accrue."
+      "title": "Vague d'attaques de drones meurtrières au Darfour",
+      "tag": "Securite · 5/5",
+      "analysis": "Au Soudan, l'utilisation accrue de drones par les belligérants a frappé un camp de déplacés au Darfour, tuant des dizaines de civils dont des enfants en plein match de football, illustrant l'impunité tragique des violences contre les populations."
     }
   ]
 }
