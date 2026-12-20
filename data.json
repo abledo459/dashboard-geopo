@@ -1,5 +1,5 @@
 {
-  "updated_at": "20/12/2026 à 19:39",
+  "updated_at": "20/12/2026 à 21:47",
   "daily_facts": [
     {
       "id": 1,
@@ -101,17 +101,17 @@
     },
     {
       "id": 8,
-      "title": "Accueil incertain pour des nomades arabes chassés du Niger",
-      "location": "Abuja",
+      "title": "Au Mali, une frappe de drone de l'armée fait au moins dix morts civils",
+      "location": "Bamako",
       "region": "Afrique",
-      "lat": 9.0765,
-      "lon": 7.3986,
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "analysis": "Des nomades arabes expulsés du Niger affluent vers le Nigeria voisin dans une situation de grande précarité, leurs habitations et biens ayant été saisis ou détruits lors de leur départ forcé, posant un défi humanitaire régional.",
+      "lat": 12.6392,
+      "lon": -8.0029,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "Une frappe de drone menée par l'armée malienne dans le nord du pays près de la frontière mauritanienne a fait au moins dix morts civils, dont plusieurs enfants, soulevant de vives préoccupations sur la protection des populations civiles.",
       "sources": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-niger-chass%C3%A9s-de-leur-pays-des-nomades-arabes-trouvent-un-accueil-incertain-au-nigeria",
-      "published_at": "2026-12-20T10:49:36.014101+00:00"
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261220-au-mali-une-frappe-de-drone-de-l-arm%C3%A9e-fait-au-moins-dix-morts-civils-dans-le-nord",
+      "published_at": "2026-12-20T20:47:45.786377+00:00"
     },
     {
       "id": 9,
@@ -285,33 +285,203 @@
   "weekly_facts": [
     {
       "id": 1,
-      "title": "Escalade maritime en mer Noire et frappes sur le pont de Crimée",
+      "title": "Escalade majeure en mer Noire et attaques de drones sur la Roumanie",
       "tag": "Securite · 5/5",
-      "analysis": "La mer Noire et la Crimée sont le théâtre d'une recrudescence d'attaques majeures, entre assauts de drones russes contre des navires marchands touchant l'espace aérien roumain et nouvelles frappes ukrainiennes massives sur le pont stratégique de Crimée."
+      "analysis": "La violation de l'espace aérien roumain et les frappes contre des navires marchands marquent un tournant critique dans l'extension des risques sécuritaires en mer Noire, poussant l'Union européenne à concevoir d'urgence de nouveaux protocoles de protection."
     },
     {
       "id": 2,
-      "title": "Démonstration de force du Hezbollah et crise institutionnelle au Liban",
-      "tag": "Securite · 4/5",
-      "analysis": "Le Liban fait face à un pic de tension politique et sécuritaire marqué par une mobilisation monstre de plus de 150 000 partisans du Hezbollah à Beyrouth pour contrer les velléités de désarmement du gouvernement, sur fond de visites diplomatiques internationales."
+      "title": "Destitution historique de Sara Duterte aux Philippines",
+      "tag": "Diplomatie · 4/5",
+      "analysis": "La destitution et l'inéligibilité à vie prononcées par le Sénat philippin à l'encontre de la vice-présidente redessinent radicalement le paysage politique national et mettent un terme brutal à l'influence de la dynastie Duterte en vue de l'échéance présidentielle."
     },
     {
       "id": 3,
-      "title": "Destitution historique de Sara Duterte aux Philippines",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "Le Sénat philippin a prononcé la destitution et l'inéligibilité à vie de la vice-présidente Sara Duterte pour enrichissement illicite, rebattant totalement les cartes politiques de l'archipel à l'horizon des élections présidentielles de 2028."
+      "title": "Démonstration de force du Hezbollah et crise institutionnelle au Liban",
+      "tag": "Securite · 4/5",
+      "analysis": "Le rassemblement massif de plus de 150 000 partisans à Beyrouth illustre la confrontation ouverte entre le mouvement chiite et les autorités étatiques concernant les projets de désarmement, fragilisant davantage les institutions libanaises."
     },
     {
       "id": 4,
-      "title": "Catastrophes climatiques et perte d'une figure de l'Amazonie",
+      "title": "Catastrophe humanitaire et climatique liée au phénomène El Niño dans les Andes",
       "tag": "Climat · 4/5",
-      "analysis": "L'Amérique latine pleure la disparition du célèbre chef indigène Raoni Metuktire, ardent défenseur de l'Amazonie, tandis que la région subit de plein fouet des intempéries meurtrières et des glissements de terrain dévastateurs attribués à El Niño."
+      "analysis": "De violents glissements de terrain et des inondations dévastatrices au Pérou et en Équateur, alimentés par El Niño, ont coûté la vie à de nombreuses personnes et détruit des communautés entières, soulignant la vulnérabilité accrue de la région."
     },
     {
       "id": 5,
-      "title": "Vague d'attaques de drones meurtrières au Darfour",
+      "title": "Frappes meurtrières au Darfour et aggravation de la crise au Soudan",
       "tag": "Securite · 5/5",
-      "analysis": "Au Soudan, l'utilisation accrue de drones par les belligérants a frappé un camp de déplacés au Darfour, tuant des dizaines de civils dont des enfants en plein match de football, illustrant l'impunité tragique des violences contre les populations."
+      "analysis": "La recrudescence des attaques de drones aveugles dans les camps de déplacés du Darfour illustre la dégradation dramatique et continue de la situation humanitaire et sécuritaire au Soudan, malgré les appels répétés de la communauté internationale."
+    }
+  ],
+  "france_facts": [
+    {
+      "id": 1,
+      "category": "importante",
+      "title": "L'équipe de France féminine de handball sacrée championne d'Europe en Pologne",
+      "location": "Katowice",
+      "lat": 50.2649,
+      "lon": 19.0238,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "5/5",
+      "summary": "Portées par une gardienne Laura Glauser infranchissable, les Bleues ont survolé l'Allemagne en finale (28-18) pour s'adjuger le deuxième titre européen de leur histoire.",
+      "sources": "Le Monde",
+      "url": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-portees-par-une-laura-glauser-infranchissable-les-bleues-s-adjugent-un-deuxieme-titre-europeen_6823783_3242.html"
+    },
+    {
+      "id": 2,
+      "category": "importante",
+      "title": "Deux adolescents écroués pour un projet d'attaque terroriste visant notamment LFI",
+      "location": "Versailles",
+      "lat": 48.8014,
+      "lon": 2.1301,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "4/5",
+      "summary": "Originaires des Yvelines, deux jeunes suspects ont été mis en examen pour association de malfaiteurs terroriste criminelle après avoir élaboré un projet d'attaque ciblant le siège de La France insoumise.",
+      "sources": "Le Monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html"
+    },
+    {
+      "id": 3,
+      "category": "importante",
+      "title": "Emmanuel Macron attendu au Liban pour partager un dîner de Noël avec les troupes françaises",
+      "location": "Beyrouth",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "4/5",
+      "summary": "Le chef de l'État se rend au Liban pour assister à des démonstrations militaires et passer du temps avec les quelque 700 soldats français déployés sous mandat de l'ONU au sein de la Finul.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-aupres-des-troupes-francaises-de-la-finul-31995217.php"
+    },
+    {
+      "id": 4,
+      "category": "importante",
+      "title": "E. Leclerc victime d'une cyberattaque compromettant des données de fidélité",
+      "location": "Ivry-sur-Seine",
+      "lat": 48.8115,
+      "lon": 2.3908,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "3/5",
+      "summary": "Le groupe de grande distribution a subi une intrusion informatique ciblant les informations d'identité et les coordonnées des clients détenteurs de cartes de fidélité, appelant à la plus grande vigilance.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/france/e-leclerc-victime-d-une-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises-l-enseigne-appelle-a-la-plus-grande-vigilance-31993633.php"
+    },
+    {
+      "id": 5,
+      "category": "importante",
+      "title": "La tempête Diane provoque d'importantes perturbations et des dégâts dans le Sud-Ouest",
+      "location": "Bordeaux",
+      "lat": 44.8378,
+      "lon": -0.5792,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "3/5",
+      "summary": "La dépression a balayé le littoral atlantique et les massifs pyrénéens ce week-end, entraînant des restrictions de circulation, des chutes de neige et un disparu de l'autre côté de la frontière espagnole.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/environnement/meteo/tempete-diane-un-disparu-en-espagne-et-de-nombreuses-perturbations-dans-le-sud-ouest-31995650.php"
+    },
+    {
+      "id": 6,
+      "category": "importante",
+      "title": "Élection présidentielle : un réveillon de Noël sous haute tension politique",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "3/5",
+      "summary": "À quatre mois du scrutin, la forte polarisation politique s'immisce dans la sphère privée. Selon un sondage, près d'un tiers des Français redoutent des débats houleux et électriques lors des repas de famille.",
+      "sources": "Libération",
+      "url": "https://www.liberation.fr/lifestyle/intimites/je-vais-foutre-un-bordel-pas-possible-a-table-des-fetes-qui-sannoncent-tendues-sous-le-signe-de-lelection-presidentielle-20261220_RY7UQM6CBJC25ELKSX4MAAKOPI/"
+    },
+    {
+      "id": 7,
+      "category": "importante",
+      "title": "Tirage au sort des 16es de finale de la Coupe de France de football",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "2/5",
+      "summary": "Le tirage au sort effectué ce dimanche a réservé de belles affiches, avec notamment un derby enflammé entre Nîmes et Montpellier, ainsi que des confrontations prestigieuses pour les petits poucets.",
+      "sources": "Le Parisien",
+      "url": "https://www.leparisien.fr/sports/football/concarneau-face-au-psg-lorient-pour-les-ulis-chambly-contre-monaco-le-tirage-au-sort-des-16es-de-finale-de-la-coupe-de-france-20-12-2026-ZXWCO55UWRCB5J7ZQYKGG4TBHY.php"
+    },
+    {
+      "id": 8,
+      "category": "importante",
+      "title": "L'OMS signale la détection de trois cas de coronavirus MERS en Chine",
+      "location": "Pékin",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "3/5",
+      "summary": "L'Organisation mondiale de la santé a été notifiée de trois cas confirmés de MERS-CoV à Urumqi, dans la région du Xinjiang, dont un mortel, constituant une première alerte dans le pays depuis 2015.",
+      "sources": "Le Parisien",
+      "url": "https://www.leparisien.fr/societe/sante/chine-trois-cas-de-coronavirus-mers-detectes-dont-un-mortel-indique-loms-20-12-2026-HEYXXTD44NHL3N5CLXD2JSXGMU.php"
+    },
+    {
+      "id": 9,
+      "category": "fait_divers",
+      "title": "Un enfant de 12 ans grièvement blessé après une chute dans une cage d'ascenseur",
+      "location": "Vienne",
+      "lat": 45.5255,
+      "lon": 4.8745,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "2/5",
+      "summary": "Bloqués dans un ascenseur en Isère avec d'autres enfants, un garçon de 12 ans a chuté de plusieurs mètres dans le vide en tentant de s'extraire de la cabine.",
+      "sources": "Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/20/trois-enfants-se-retrouvent-coinces-dans-un-ascenseur-en-tentant-de-sortir-un-garcon-de-12-ans-chute-de-plusieurs-metres-dans-le-vide-13713445.php"
+    },
+    {
+      "id": 10,
+      "category": "fait_divers",
+      "title": "Tentative d'évasion au centre pénitentiaire de Rémire-Montjoly en Guyane",
+      "location": "Rémire-Montjoly",
+      "lat": 4.9167,
+      "lon": -52.2667,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "2/5",
+      "summary": "Trois détenus ont tenté de s'évader de l'établissement carcéral guyanais. Si l'opération a été en grande partie déjouée, l'un des fuyards reste activement recherché par les forces de l'ordre.",
+      "sources": "Le Parisien",
+      "url": "https://www.leparisien.fr/faits-divers/guyane-trois-detenus-tentent-de-sevader-du-centre-penitentiaire-de-remire-montjoly-un-fugitif-reste-activement-recherche-20-12-2026-GNKYH6RKCBESPCTZWJXI4G3GJY.php"
+    },
+    {
+      "id": 11,
+      "category": "fait_divers",
+      "title": "Un homme interpellé après avoir volé les quatre roues de plusieurs véhicules",
+      "location": "Ortaffa",
+      "lat": 42.5833,
+      "lon": 2.9333,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "1/5",
+      "summary": "Repéré à proximité de véhicules ciblés dans les Pyrénées-Orientales, un individu a été arrêté en flagrant délit sur la commune d'Ortaffa pour des vols en série de jantes et de pneus.",
+      "sources": "L'Indépendant",
+      "url": "https://www.lindependant.fr/2026/12/20/il-avait-ete-repere-pres-des-vehicules-cibles-un-homme-arrete-pour-avoir-vole-les-quatre-roues-de-plusieurs-vehicules-pres-de-perpignan-13712967.php"
+    },
+    {
+      "id": 12,
+      "category": "fait_divers",
+      "title": "Sauvetage délicat d'une personne en hypothermie sur le littoral catalan",
+      "location": "Port-Vendres",
+      "lat": 42.5189,
+      "lon": 3.1064,
+      "published_at": "20/12/2026 à 21:47",
+      "published_at_iso": "2026-12-20T20:47:45.786377+00:00",
+      "score": "1/5",
+      "summary": "Les pompiers sont intervenus en urgence sur une plage pour porter secours à une personne dont l'embarcation s'était retournée, allant jusqu'à nager pour tracter l'esquif sur plusieurs centaines de mètres.",
+      "sources": "L'Indépendant",
+      "url": "https://www.lindependant.fr/2026/12/20/elle-etait-en-hypothermie-sur-le-littoral-catalan-les-pompiers-sauvent-une-personne-en-mer-et-tirent-son-embarcation-sur-200-m-a-la-nage-13713332.php"
     }
   ]
 }
