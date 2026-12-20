@@ -3,155 +3,155 @@
   "daily_facts": [
     {
       "id": 1,
-      "title": "Tensions accrues et menaces à Cuba",
-      "location": "La Havane",
-      "lat": 23.1136,
-      "lon": -82.3666,
-      "domain": "Securite",
-      "score": "5/5",
-      "analysis": "Face aux prédictions de Donald Trump concernant des événements majeurs à Cuba, les autorités locales montent au créneau. Elles dénoncent une guerre multidimensionnelle menée par Washington et promettent une résistance acharnée en cas d'intervention militaire.",
-      "sources": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html"
-    },
-    {
-      "id": 2,
-      "title": "Manifestations sous haute tension à Tel-Aviv",
-      "location": "Tel-Aviv",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "domain": "Securite",
-      "score": "4/5",
-      "analysis": "Une mobilisation d'envergure lancée par Benjamin Nétanyahou contre le gouvernement de Gadi Eisenkot a dégénéré en violents heurts à Tel-Aviv. Le bilan fait état de nombreux interpellations et de dizaines de policiers blessés, illustrant la fracturation profonde de la classe politique israélienne.",
-      "sources": "Le Monde, France 24",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html"
-    },
-    {
-      "id": 3,
-      "title": "Implication russe suspectée dans des explosions en Serbie",
-      "location": "Belgrade",
-      "lat": 44.7866,
-      "lon": 20.4489,
-      "domain": "Securite",
-      "score": "5/5",
-      "analysis": "Selon des fuites attribuées aux renseignements américains, les services secrets russes seraient responsables d'explosions meurtrières dans une usine serbe. Face à cette situation délicate, Belgrade réunit d'urgence ses instances de sécurité pour statuer sur sa réponse.",
-      "sources": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
-    },
-    {
-      "id": 4,
-      "title": "Attaques de drones en mer Noire et protocole d'urgence de l'UE",
+      "title": "Attaque de drones contre des navires en mer Noire",
       "location": "Bucarest",
       "lat": 44.4268,
       "lon": 26.1025,
       "domain": "Securite",
       "score": "5/5",
-      "analysis": "La Roumanie accuse la Russie d'avoir ciblé des navires marchands dans ses eaux territoriales en mer Noire, provoquant des incendies et des disparitions en mer. En réponse, l'Union européenne accélère la mise en place d'un protocole d'urgence pour faire face à ces actes hostiles.",
+      "analysis": "La Roumanie a abattu un drone ayant violé son espace aérien après des attaques de drones contre trois navires marchands en mer Noire attribuées à la Russie. L'Union européenne prépare un protocole d'urgence pour faire face à ces actes hostiles.",
       "sources": "Le Monde, BBC World",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html"
+      "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continuent-de-susciter-des-reactions_6823647_3210.html"
+    },
+    {
+      "id": 2,
+      "title": "Soupçons du renseignement américain sur une explosion en Serbie",
+      "location": "Belgrade",
+      "lat": 44.7866,
+      "lon": 20.4489,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "Les services de renseignement américains attribuent au GRU russe des explosions meurtrières dans une usine d'armement en Serbie. Belgrade cherche une assistance internationale pour enquêter sur cette affaire hautement sensible.",
+      "sources": "Le Monde, France 24, BBC World",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
+    },
+    {
+      "id": 3,
+      "title": "Tensions politiques et heurts à Tel-Aviv",
+      "location": "Tel-Aviv",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "Benyamin Nétanyahou engage une vive contestation de la rue contre le gouvernement de Gadi Eisenkot, entraînant de violents affrontements avec la police et l'interpellation de dizaines de manifestants de droite et d'extrême droite.",
+      "sources": "Le Monde, France 24, BBC World",
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html"
+    },
+    {
+      "id": 4,
+      "title": "Exécutions massives pour terrorisme en Jordanie",
+      "location": "Amman",
+      "lat": 31.9454,
+      "lon": 35.9284,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "La Jordanie a procédé à la pendaison de neuf personnes condamnées pour terrorisme, dont trois impliquées dans l'attaque d'une église grecque orthodoxe. Il s'agit de la plus importante vague d'exécutions de ce type dans le pays.",
+      "sources": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
     },
     {
       "id": 5,
-      "title": "Suspension d'une mine géante de cuivre au Chili suite à une pollution",
-      "location": "Santiago",
-      "lat": -33.4489,
-      "lon": -70.6693,
-      "domain": "Climat",
+      "title": "Alerte de Cuba face à une potentielle intervention américaine",
+      "location": "La Havane",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "domain": "Diplomatie",
       "score": "4/5",
-      "analysis": "La justice chilienne a ordonné l'arrêt immédiat des activités de la mine de Los Bronces, l'un des plus grands gisements de cuivre du pays. Un déversement polluant a entraîné un excès de manganèse, forçant la fermeture de plusieurs usines de traitement d'eau potable.",
-      "sources": "Le Monde, BBC World",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html"
+      "analysis": "La Havane a mis en garde contre une intervention américaine et promis l'enfer à tout envahisseur, en réponse aux déclarations de Donald Trump prédisant des événements spectaculaires à Cuba et dénonçant une guerre multidimensionnelle.",
+      "sources": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html"
     },
     {
       "id": 6,
-      "title": "Épreuve de force entre le Hezbollah et l'État libanais",
-      "location": "Beyrouth",
-      "lat": 33.8938,
-      "lon": 35.5018,
-      "domain": "Securite",
-      "score": "4/5",
-      "analysis": "Le Liban fait face à une grave escalade des tensions alors que le Hezbollah multiplie les blocages routiers pour s'opposer aux velléités de désarmement militaire par les autorités. Cette crise attise les fractures confessionnelles au sein d'une société exsangue.",
-      "sources": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html"
-    },
-    {
-      "id": 7,
-      "title": "Naufrage mortel au large de Lampedusa",
-      "location": "Lampedusa",
-      "lat": 35.5033,
-      "lon": 12.6106,
-      "domain": "Securite",
-      "score": "4/5",
-      "analysis": "Un canot pneumatique transportant des migrants partis de Libye s'est échoué contre les rochers de Lampedusa. La découverte de nouveaux corps alourdit le bilan de ce drame migratoire, soulignant la persistance des routes migratoires périlleuses en Méditerranée.",
-      "sources": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/a-lampedusa-deux-nouveaux-corps-retrouves-apres-le-naufrage-d-un-canot-contre-les-rochers-de-l-ile-portant-le-bilan-a-17-morts_6823417_3210.html"
-    },
-    {
-      "id": 8,
-      "title": "Le Népal exige des comptes d'Israël après la mort de Casques bleus",
+      "title": "Le Népal réclame des comptes à Israël après une frappe en Syrie",
       "location": "Katmandou",
       "lat": 27.7172,
       "lon": 85.324,
       "domain": "Diplomatie",
-      "score": "4/5",
-      "analysis": "Le chef de la diplomatie népalaise s'est rendu à Damas pour dénoncer la mort de quatre Casques bleus népalais tués lors d'une frappe israélienne en Syrie. Katmandou intensifie la pression diplomatique sur l'ONU et l'État hébreu pour obtenir des garanties de sécurité.",
+      "score": "3/5",
+      "analysis": "Le chef de la diplomatie népalaise s'est rendu à Damas pour exiger des comptes à Israël après la mort de quatre Casques bleus népalais dans une frappe survenue en territoire syrien, interpellant directement l'ONU.",
       "sources": "France 24",
-      "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ebl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie"
+      "url": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie"
+    },
+    {
+      "id": 7,
+      "title": "Suspension d'une mine de cuivre Anglo American au Chili",
+      "location": "Santiago",
+      "lat": -33.4489,
+      "lon": -70.6693,
+      "domain": "Climat",
+      "score": "3/5",
+      "analysis": "Le régulateur environnemental chilien a ordonné l'arrêt pour dix jours des opérations d'une importante mine de cuivre d'Anglo American située près de la capitale, à la suite d'un déversement polluant.",
+      "sources": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+    },
+    {
+      "id": 8,
+      "title": "Vague d'intempéries meurtrières liées à El Niño en Amérique latine",
+      "location": "Lima",
+      "lat": -12.0464,
+      "lon": -77.0428,
+      "domain": "Climat",
+      "score": "4/5",
+      "analysis": "De fortes pluies et des glissements de terrain provoqués par le phénomène El Niño ont fait des dizaines de morts au Pérou et en Équateur, tout en submergeant des milliers de foyers à travers la région.",
+      "sources": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
     },
     {
       "id": 9,
-      "title": "Intempéries dévastatrices en Équateur et au Pérou liées à El Niño",
-      "location": "Quito",
-      "lat": -0.1807,
-      "lon": -78.4678,
-      "domain": "Climat",
-      "score": "4/5",
-      "analysis": "Le phénomène climatique El Niño continue de provoquer des ravages en Amérique latine. Des pluies torrentielles ont entraîné des glissements de terrain meurtriers au Pérou et des inondations catastrophiques en Équateur, faisant de nombreuses victimes et détruisant des communautés côtières.",
-      "sources": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
-    },
-    {
-      "id": 10,
-      "title": "Controverse autour du plan d'armement américain pour Israël",
+      "title": "Menace d'expulsion de réfugiés somaliens par les États-Unis",
       "location": "Washington",
       "lat": 38.8951,
       "lon": -77.0364,
       "domain": "Diplomatie",
-      "score": "5/5",
-      "analysis": "L'administration américaine fait face à une fronde au Congrès, plusieurs hauts responsables démocrates exprimant leur vive indignation face au projet de vente massive de milliards de dollars d'armes à Israël, en pleine poursuite des opérations au Proche-Orient.",
+      "score": "3/5",
+      "analysis": "Le Département d'État américain a indiqué que des milliers de réfugiés somaliens pourraient faire l'objet de déportations, invoquant un risque persistant de menace terroriste.",
       "sources": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+    },
+    {
+      "id": 10,
+      "title": "Cyberattaques contre le ministère australien des Affaires intérieures",
+      "location": "Canberra",
+      "lat": -35.2809,
+      "lon": 149.13,
+      "domain": "Commerce/Tech",
+      "score": "3/5",
+      "analysis": "Le département australien des Affaires intérieures a été touché par une nouvelle vague de cyberattaques, s'inscrivant dans une série d'incidents informatiques ayant ciblé plusieurs organisations du pays ces dernières semaines.",
+      "sources": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
     }
   ],
   "weekly_facts": [
     {
       "id": 1,
-      "title": "Prolongation du mandat de la Monusco en RDC",
-      "tag": "Securite · 4/5",
-      "analysis": "Les Nations unies ont acté le renouvellement pour une année supplémentaire de la mission de maintien de la paix en République démocratique du Congo (Monusco). Cette décision intervient dans un contexte alarmant marqué par une recrudescence des violences sexuelles et des exactions dans les zones de conflit."
+      "title": "L'arsenalisation de l'espace s'accélère entre superpuissances",
+      "tag": "Securite · 5/5",
+      "analysis": "La rivalité géopolitique s'est déplacée de la simple militarisation vers l'arsenalisation active de l'espace, avec la prolifération d'engins capables d'approcher, d'espionner ou de brouiller les satellites des puissances rivales."
     },
     {
       "id": 2,
-      "title": "Nouvelle architecture sécuritaire à Gaza et plan égyptien",
+      "title": "Restructuration sécuritaire à Gaza sous l'égide de l'administration américaine",
       "tag": "Diplomatie · 5/5",
-      "analysis": "Un accord adossé au Conseil de paix de Donald Trump prévoit la formation par l'Égypte d'une nouvelle force de police civile à Gaza. Cette initiative vise à préparer l'après-Hamas et à restructurer la sécurité de l'enclave palestinienne sous supervision régionale et américaine."
+      "analysis": "Des accords préliminaires menés par le 'Board of Peace' de Donald Trump prévoient la formation d'une nouvelle force de police civile à Gaza, entraînée par l'Égypte pour remplacer l'administration de Hamas."
     },
     {
       "id": 3,
-      "title": "Extension de la crise climatique El Niño dans le Pacifique et les Andes",
-      "tag": "Climat · 5/5",
-      "analysis": "Les répercussions du phénomène El Niño s'intensifient à l'échelle globale. Les Fidji ont prolongé leur état de désastre face à une sécheresse critique menaçant les ressources en eau, tandis que l'Amérique du Sud subit des inondations historiques et des glissements de terrain dévastateurs."
+      "title": "Pression accrue sur le rôle des Émirats arabes unis au Soudan",
+      "tag": "Diplomatie · 4/5",
+      "analysis": "Les diplomates britanniques et internationaux font pression pour la publication urgente d'un rapport de l'ONU accusant les Émirats arabes unis d'armer des factions et des mercenaires dans la guerre civile soudanaise en violation des embargos."
     },
     {
       "id": 4,
-      "title": "Accélération des tensions géopolitiques autour du front ukrainien",
-      "tag": "Securite · 5/5",
-      "analysis": "La guerre en Ukraine continue de déborder sur le plan maritime avec des frappes contre le pont de Crimée et des attaques de drones contre des navires marchands en mer Noire. L'Union européenne et l'OTan renforcent leur coordination pour contrer ces actions hostiles menées dans les eaux de pays alliés."
+      "title": "Changements climatiques extrêmes et impacts régionaux d'El Niño",
+      "tag": "Climat · 4/5",
+      "analysis": "Les effets combinés du phénomène El Niño provoquent des sécheresses sévères (comme aux Fidji) et des inondations catastrophiques en Amérique latine, mettant à rude épreuve les capacités de résilience des gouvernements locaux."
     },
     {
       "id": 5,
-      "title": "Controverses migratoires et expulsions aux États-Unis",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "Washington fait face à des condamnations internationales après avoir procédé à des expulsions de réfugiés vers des pays tiers, malgré les protections accordées initialement. L'ONU s'est notamment émue de la gestion des dossiers de demandeurs d'asile érythréens et somaliens."
+      "title": "Lutte contre le profilage racial par les institutions judiciaires",
+      "tag": "Commerce/Tech · 3/5",
+      "analysis": "Plusieurs cours suprêmes et instances de défense des droits, notamment au Canada, ont renforcé leur jurisprudence en interdisant les contrôles de police arbitraires et le profilage racial, marquant un tournant juridique sociétal."
     }
   ]
 }
