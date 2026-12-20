@@ -35,6 +35,58 @@
     ::-webkit-scrollbar-thumb:hover {
       background: rgba(71, 85, 105, 1);
     }
+    /* Pastilles lumineuses ancrées sur le globe 3D */
+    .geopo-pin {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      pointer-events: auto;
+    }
+    .geopo-pin:hover {
+      z-index: 50 !important;
+    }
+    .geopo-pin:hover .geopo-pin-dot {
+      transform: scale(1.3);
+    }
+    .geopo-pin-dot {
+      border-radius: 9999px;
+      border: 1.5px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 0 10px var(--pin-glow, rgba(56, 189, 248, 0.75));
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .geopo-pin.is-selected .geopo-pin-dot {
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.35), 0 0 16px var(--pin-glow, rgba(56, 189, 248, 0.95));
+    }
+    .geopo-pin-label {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      margin-top: 3px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: rgba(2, 6, 23, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #e2e8f0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9px;
+      line-height: 1.25;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0.78;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+    .geopo-pin:hover .geopo-pin-label,
+    .geopo-pin.is-selected .geopo-pin-label {
+      opacity: 1;
+      font-size: 10px;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.55);
+      background: rgba(15, 23, 42, 0.94);
+    }
   </style>
 </head>
 <body class="flex flex-col h-screen w-screen bg-slate-950 text-slate-100 select-none">
@@ -264,11 +316,62 @@
         return DAILY_FACTS.filter((f) => f.domain === currentFilter);
       }
 
-      // Anneau blanc statique et rapide (disparition immédiate au changement de sélection)
-      function getRingData() {
-        const active = DAILY_FACTS.find((f) => f.id === selectedFactId);
+      // Parse le score "5/5" -> 5 pour adapter subtilement la taille du repère
+      function parseScore(scoreStr) {
+        const m = String(scoreStr || '').match(/(\d)/);
+        return m ? Number(m[1]) : 3;
+      }
+
+      // Évite la superposition des points proches (ex. deux news sur Washington)
+      function getSpreadFacts(facts) {
+        const placed = [];
+        const groups = [];
+        const THRESHOLD_DEG = 2.2; // ~240 km
+
+        facts.forEach((fact) => {
+          const lat = Number(fact.lat || 0);
+          const lon = Number(fact.lon || 0);
+          let group = groups.find((g) => {
+            const dLat = g.centerLat - lat;
+            const dLon = g.centerLon - lon;
+            return Math.hypot(dLat, dLon) < THRESHOLD_DEG;
+          });
+          if (!group) {
+            group = { centerLat: lat, centerLon: lon, items: [] };
+            groups.push(group);
+          }
+          group.items.push(fact);
+        });
+
+        groups.forEach((group) => {
+          const n = group.items.length;
+          if (n === 1) {
+            const f = group.items[0];
+            placed.push({ ...f, renderLat: Number(f.lat || 0), renderLon: Number(f.lon || 0), isClustered: false });
+          } else {
+            const radiusDeg = n === 2 ? 1.55 : 2.1;
+            const cosLat = Math.max(0.35, Math.cos((group.centerLat * Math.PI) / 180));
+            group.items.forEach((f, idx) => {
+              const angle = (2 * Math.PI * idx) / n - Math.PI / 6;
+              placed.push({
+                ...f,
+                renderLat: group.centerLat + radiusDeg * Math.sin(angle),
+                renderLon: group.centerLon + (radiusDeg * Math.cos(angle)) / cosLat,
+                isClustered: true
+              });
+            });
+          }
+        });
+
+        return placed;
+      }
+
+      // Anneau blanc net et instantané autour du point (décalé si nécessaire)
+      function getRingData(spreadFacts) {
+        const list = spreadFacts || getSpreadFacts(getFilteredFacts());
+        const active = list.find((f) => f.id === selectedFactId);
         if (!active) return [];
-        return [{ lat: active.lat, lng: active.lon, maxR: 4.5, propagationSpeed: 20, repeatPeriod: 999999 }];
+        return [{ lat: active.renderLat, lng: active.renderLon, maxR: 4.2, propagationSpeed: 24, repeatPeriod: 999999 }];
       }
 
       function updateFilterCounts() {
@@ -438,11 +541,10 @@
 
       function refreshGlobeData() {
         if (!globeInstance) return;
-        const facts = getFilteredFacts();
+        const spreadFacts = getSpreadFacts(getFilteredFacts());
         globeInstance
-          .pointsData(facts)
-          .labelsData(facts)
-          .ringsData(getRingData());
+          .htmlElementsData(spreadFacts)
+          .ringsData(getRingData(spreadFacts));
       }
 
       function initGlobe() {
@@ -457,27 +559,33 @@
             .backgroundColor('#020617')
             .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg')
             .bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png')
-            .atmosphereColor('#38bdf8')
-            .atmosphereAltitude(0.16)
-            .pointLat('lat')
-            .pointLng('lon')
-            .pointColor((d) => (DOMAIN_CONFIG[d.domain]?.color || '#38bdf8'))
-            .pointAltitude((d) => (d.id === selectedFactId ? 0.08 : 0.035))
-            .pointRadius((d) => (d.id === selectedFactId ? 0.65 : 0.45))
-            .pointLabel((d) => `
-              <div style="background:#0f172a;border:1px solid #334155;padding:6px 8px;border-radius:8px;color:#f8fafc;font-size:11px;max-width:220px;">
-                <div style="color:#38bdf8;font-family:monospace;font-size:10px;">${d.location || ''}${d.region ? ' • ' + d.region : ''}</div>
-                <div style="font-weight:600;margin-top:2px;">${d.title || ''}</div>
-              </div>
-            `)
-            .onPointClick((d) => selectFact(d))
-            .labelLat('lat')
-            .labelLng('lon')
-            .labelText((d) => normalizeAscii(d.location || ''))
-            .labelSize(1.0)
-            .labelDotRadius(0.24)
-            .labelColor(() => 'rgba(226, 232, 240, 0.85)')
-            .labelResolution(2)
+            .atmosphereColor('#0ea5e9')
+            .atmosphereAltitude(0.18)
+            .htmlLat('renderLat')
+            .htmlLng('renderLon')
+            .htmlAltitude(0.01)
+            .htmlElement((d) => {
+              const cfg = DOMAIN_CONFIG[d.domain] || DOMAIN_CONFIG.Diplomatie;
+              const isSelected = d.id === selectedFactId;
+              const scoreNum = parseScore(d.score);
+              const size = isSelected ? 15 : scoreNum >= 5 ? 12 : 9.5;
+
+              const el = document.createElement('div');
+              el.className = `geopo-pin${isSelected ? ' is-selected' : ''}`;
+              el.style.setProperty('--pin-glow', cfg.color);
+              el.style.zIndex = isSelected ? '40' : String(10 + scoreNum);
+              el.title = `${d.location || ''}${d.region ? ' • ' + d.region : ''} — ${d.title || ''}`;
+
+              el.innerHTML = `
+                <span class="geopo-pin-dot" style="width:${size}px;height:${size}px;background:${cfg.color};"></span>
+                <span class="geopo-pin-label">${d.location || ''}</span>
+              `;
+              el.addEventListener('click', (e) => {
+                e.stopPropagation();
+                selectFact(d);
+              });
+              return el;
+            })
             .ringLat('lat')
             .ringLng('lng')
             .ringColor(() => () => '#ffffff')
