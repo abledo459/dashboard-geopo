@@ -10,6 +10,7 @@
   <script src="https://unpkg.com/three@0.149.0/build/three.min.js"></script>
   <script src="https://unpkg.com/globe.gl@2.32.2/dist/globe.gl.min.js"></script>
   <script src="https://unpkg.com/d3@7/dist/d3.min.js"></script>
+  <script src="https://unpkg.com/topojson-client@3/dist/topojson-client.min.js"></script>
   <style>
     :root { color-scheme: dark; }
     html, body {
@@ -88,11 +89,11 @@
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 9999px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.4); }
-    #franceD3Map {
+    #franceD3Map, #conflictD3Map {
       background: #020617;
       cursor: grab;
     }
-    #franceD3Map:active {
+    #franceD3Map:active, #conflictD3Map:active {
       cursor: grabbing;
     }
     .france-region-path {
@@ -116,6 +117,38 @@
       animation: franceFadeOnly 0.3s ease forwards;
       pointer-events: none;
     }
+    .conflict-country-path {
+      fill: #0f172a;
+      stroke: #1e293b;
+      stroke-width: 0.65;
+      transition: fill 0.18s ease, stroke 0.18s ease;
+    }
+    .conflict-country-path:hover {
+      fill: #172554;
+    }
+    .conflict-tactical-zone {
+      cursor: pointer;
+    }
+    .conflict-tactical-fill {
+      transition: fill-opacity 0.18s ease, stroke-width 0.18s ease;
+    }
+    .conflict-tactical-dash {
+      stroke-dasharray: 7 6;
+      stroke-linecap: round;
+      pointer-events: none;
+    }
+    .conflict-tactical-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      fill: #f8fafc;
+      pointer-events: none;
+      paint-order: stroke;
+      stroke: rgba(2, 6, 23, 0.9);
+      stroke-width: 3px;
+      stroke-linejoin: round;
+    }
     @keyframes franceFadeOnly {
       from { opacity: 0; }
       to { opacity: 1; }
@@ -130,11 +163,14 @@
       <div class="w-8 h-8 rounded-lg bg-sky-500/15 border border-sky-500/40 flex items-center justify-center text-sky-400 font-bold text-sm shrink-0">G</div>
       <div class="min-w-0">
         <h1 class="text-sm sm:text-base font-semibold tracking-tight text-white truncate">Briefing mondial</h1>
-        <p class="text-[11px] text-slate-400 font-mono truncate">Veille géopolitique interactive</p>
+        <p id="headerSubtitle" class="text-[11px] text-slate-400 font-mono truncate">Veille géopolitique interactive</p>
       </div>
     </div>
 
     <div class="flex items-center gap-2 shrink-0">
+      <button id="toggleViewModeBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/50 text-xs font-medium text-rose-200 transition inline-flex items-center gap-1.5">
+        <span id="toggleViewModeLabel">Carte Conflits 2D</span>
+      </button>
       <button id="openMethodBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 transition hidden sm:inline-flex items-center gap-1.5">
         Sources &amp; méthode
       </button>
@@ -147,9 +183,18 @@
   <!-- CORPS PRINCIPAL -->
   <main class="flex-1 flex flex-col lg:flex-row min-h-0 overflow-hidden relative">
 
-    <!-- SECTION GLOBE 3D -->
+    <!-- SECTION GLOBE / CARTE -->
     <section id="globe-section" class="relative flex-1 min-h-[340px] lg:min-h-0 bg-slate-950 overflow-hidden">
+      <!-- Globe 3D (visible par défaut) -->
       <div id="globeViz" class="w-full h-full relative z-0 isolate"></div>
+
+      <!-- Carte 2D des conflits -->
+      <div id="conflictMapSection" class="hidden w-full h-full relative z-0 bg-[#020617]">
+        <div id="conflictD3Map" class="w-full h-full"></div>
+        <div id="conflictMapLoading" class="absolute inset-0 flex items-center justify-center text-xs font-mono text-slate-400 pointer-events-none">
+          Chargement de la carte mondiale des conflits…
+        </div>
+      </div>
 
       <!-- Message d'erreur WebGL éventuel -->
       <div id="globeError" class="hidden absolute inset-0 flex items-center justify-center bg-slate-950/90 z-30 p-6 text-center">
@@ -159,8 +204,8 @@
         </div>
       </div>
 
-      <!-- Légende discrète des couleurs -->
-      <div class="absolute bottom-3 left-3 z-10 hidden sm:flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950/80 border border-slate-800/80 backdrop-blur text-[10px] font-mono text-slate-300">
+      <!-- Légende Globe 3D -->
+      <div id="globeLegend" class="absolute bottom-3 left-3 z-10 hidden sm:flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950/80 border border-slate-800/80 backdrop-blur text-[10px] font-mono text-slate-300">
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-rose-500"></span>Sécurité</span>
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-sky-400"></span>Diplomatie</span>
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-400"></span>Commerce/Tech</span>
@@ -168,12 +213,19 @@
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Climat</span>
       </div>
 
+      <!-- Légende Carte Conflits 2D -->
+      <div id="conflictLegend" class="hidden flex-wrap items-center gap-2.5 absolute bottom-3 left-3 z-10 px-3 py-1.5 rounded-full bg-slate-950/85 border border-slate-800/80 backdrop-blur text-[10px] font-mono text-slate-300">
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#ef4444]"></span>International</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#f97316]"></span>Guerre civile</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#eab308]"></span>Insurrection / Régional</span>
+      </div>
+
       <!-- Bouton d'accès rapide Zoom France -->
       <button id="openFranceBtn" type="button" class="absolute top-3 right-3 z-20 px-3 py-1.5 rounded-full bg-slate-950/85 hover:bg-sky-500/20 border border-slate-700/80 hover:border-sky-400/70 text-[11px] font-mono text-slate-200 hover:text-sky-300 backdrop-blur flex items-center gap-1.5 transition shadow-lg">
         <span>Zoom France</span>
       </button>
 
-      <!-- Carte de détail flottante -->
+      <!-- Carte de détail flottante (Globe 3D) -->
       <div id="detailCard" class="hidden fixed inset-x-0 bottom-0 max-h-[52vh] rounded-t-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:top-4 sm:left-4 sm:w-[400px] sm:max-h-[82%] sm:rounded-2xl overflow-y-auto z-[60] bg-[#060b18]/95 border border-slate-800/90 shadow-2xl backdrop-blur-md p-5">
         <div class="sm:hidden w-10 h-1 bg-slate-700 rounded-full mx-auto mb-3"></div>
         <div class="flex items-center justify-between gap-2 mb-3.5">
@@ -198,11 +250,36 @@
           </a>
         </div>
       </div>
+
+      <!-- Carte de détail flottante (Conflits 2D) -->
+      <div id="conflictDetailCard" class="hidden fixed inset-x-0 bottom-0 max-h-[52vh] rounded-t-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:top-4 sm:left-4 sm:w-[400px] sm:max-h-[82%] sm:rounded-2xl overflow-y-auto z-[60] bg-[#060b18]/95 border border-slate-800/90 shadow-2xl backdrop-blur-md p-5">
+        <div class="sm:hidden w-10 h-1 bg-slate-700 rounded-full mx-auto mb-3"></div>
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="conflictTypeBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider border"></span>
+            <span id="conflictZoneLabelBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-slate-800/90 border border-slate-700/80 text-slate-200"></span>
+          </div>
+          <button id="closeConflictDetailBtn" type="button" aria-label="Fermer" class="w-7 h-7 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 flex items-center justify-center text-slate-400 hover:text-white text-xs shrink-0 transition">✕</button>
+        </div>
+
+        <h2 id="conflictCountryTitle" class="text-base font-bold text-white leading-snug mb-1"></h2>
+        <p id="conflictStatusLine" class="text-[11px] font-mono text-slate-300 mb-2.5"></p>
+        <p id="conflictBelligerents" class="text-xs font-mono text-slate-300 mb-3"></p>
+        <p id="conflictSummary" class="text-[13px] text-slate-200 leading-relaxed mb-4"></p>
+
+        <div class="pt-3 border-t border-slate-800/90 space-y-2.5">
+          <p id="conflictSourceLine" class="text-xs text-slate-400"></p>
+          <a id="conflictUrl" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 border border-slate-600/60 text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition">
+            Consulter la source ↗
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- PANNEAU LATÉRAL -->
     <aside class="w-full lg:w-[400px] h-[44vh] lg:h-full border-t lg:border-t-0 lg:border-l border-slate-800/80 bg-slate-950 flex flex-col shrink-0 z-10">
-      <div class="flex border-b border-slate-800/80 text-xs font-medium shrink-0">
+      <!-- Onglets Globe 3D -->
+      <div id="globeTabsBar" class="flex border-b border-slate-800/80 text-xs font-medium shrink-0">
         <button id="tabDailyBtn" type="button" class="flex-1 py-2.5 text-sky-400 border-b-2 border-sky-400 transition">
           Faits du jour (<span id="dailyCountBadge">0</span>)
         </button>
@@ -211,6 +288,7 @@
         </button>
       </div>
 
+      <!-- Filtres domaines (Globe 3D) -->
       <div id="filterBar" class="p-2.5 border-b border-slate-800/80 flex flex-wrap gap-1.5 shrink-0">
         <button type="button" data-domain="ALL" class="filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-sky-500/60 bg-sky-500/15 text-sky-300 transition">
           Tous (<span id="count-ALL">0</span>)
@@ -232,8 +310,23 @@
         </button>
       </div>
 
+      <!-- En-tête & filtres Conflits 2D -->
+      <div id="conflictHeaderBar" class="hidden p-2.5 border-b border-slate-800/80 space-y-2 shrink-0">
+        <div class="flex items-center justify-between px-0.5">
+          <span class="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-semibold">Zones de conflit actives</span>
+          <span id="conflictCountBadge" class="text-[10px] font-mono text-slate-400">0</span>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" data-ctype="ALL" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-rose-500/60 bg-rose-500/15 text-rose-200 transition">Tous</button>
+          <button type="button" data-ctype="international" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-red-500/50 transition">International</button>
+          <button type="button" data-ctype="intra_national" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-orange-500/50 transition">Guerre civile</button>
+          <button type="button" data-ctype="insurrection" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-yellow-500/50 transition">Insurrection</button>
+        </div>
+      </div>
+
       <div id="dailyPanel" class="flex-1 overflow-y-auto p-3 space-y-3"></div>
       <div id="weeklyPanel" class="hidden flex-1 overflow-y-auto p-3 space-y-2.5"></div>
+      <div id="conflictPanel" class="hidden flex-1 overflow-y-auto p-3 space-y-2"></div>
 
       <footer class="px-3 py-2 border-t border-slate-800/80 text-[10px] font-mono text-slate-400 flex items-center justify-between shrink-0">
         <span id="lastUpdatedLabel">Dernière mise à jour : —</span>
@@ -252,13 +345,13 @@
       </div>
       <div class="space-y-3 text-xs text-slate-300 leading-relaxed">
         <p>
-          Les actualités affichées sont collectées automatiquement à partir de flux RSS internationaux (Le Monde, France 24, BBC World, The Guardian), puis classées et synthétisées par région et par domaine avec conservation des événements actifs sur 48 heures.
+          Les actualités affichées sur le globe sont collectées à partir de flux RSS internationaux (Le Monde, France 24, BBC World, The Guardian) avec conservation des événements actifs sur 48 heures.
         </p>
         <p>
-          <strong class="text-white">Positionnement sur le globe :</strong> lorsque plusieurs actualités sont très proches géographiquement (par exemple deux dépêches situées dans la même capitale), leurs pastilles sont légèrement décalées en cercle afin d'éviter qu'elles ne se superposent et pour que chacune reste lisible et cliquable. Les coordonnées GPS exactes restent indiquées dans la fiche de détail.
+          <strong class="text-white">Carte des conflits 2D :</strong> polygones tactiques semi-transparents (rouge = international, orange = guerre civile, jaune = insurrection/régional) avec contour, tirets et repères.
         </p>
         <p>
-          <strong class="text-white">Cycle jour/nuit :</strong> la séparation entre la face éclairée et la face nocturne est calculée en temps réel à partir de l'heure UTC et mise à jour automatiquement chaque minute.
+          <strong class="text-white">Cycle jour/nuit :</strong> calculé en temps réel à partir de l'heure UTC et mis à jour chaque minute sur le globe 3D.
         </p>
       </div>
     </div>
@@ -304,6 +397,12 @@
 
       const DOMAIN_ORDER = ['Securite', 'Diplomatie', 'Commerce/Tech', 'Energie', 'Climat'];
 
+      const CONFLICT_TYPE_CONFIG = {
+        international: { label: 'International', color: '#ef4444', badgeClass: 'bg-red-500/20 text-red-200 border-red-500/60' },
+        intra_national: { label: 'Guerre civile', color: '#f97316', badgeClass: 'bg-orange-500/20 text-orange-200 border-orange-500/60' },
+        insurrection: { label: 'Insurrection / Régional', color: '#eab308', badgeClass: 'bg-yellow-500/20 text-yellow-200 border-yellow-500/60' },
+      };
+
       function escapeHtml(val) {
         return String(val ?? '')
           .replace(/&/g, '&amp;')
@@ -335,48 +434,9 @@
           score: '5/5',
           is_new: true,
           published_at: new Date().toISOString(),
-          analysis: 'Les perturbations sur le détroit de Bab-el-Mandeb continuent d\'affecter le trafic commercial mondial. Plusieurs armateurs maintiennent le déroutement par le cap de Bonne-Espérance, rallongeant les délais d\'acheminement entre l\'Asie et l\'Europe.',
+          analysis: 'Les perturbations sur le détroit de Bab-el-Mandeb continuent d\'affecter le trafic commercial mondial.',
           sources: 'BBC World, France 24',
           url: 'https://www.bbc.com/news/world'
-        },
-        {
-          id: 2,
-          title: 'Réunion européenne sur la défense et le soutien stratégique',
-          location: 'Bruxelles',
-          region: 'Europe',
-          lat: 50.85,
-          lon: 4.35,
-          domain: 'Diplomatie',
-          score: '4/5',
-          is_new: false,
-          published_at: new Date(Date.now() - 86400000).toISOString(),
-          targets: [
-            { location: 'Paris', lat: 48.86, lon: 2.35 },
-            { location: 'Berlin', lat: 52.52, lon: 13.40 },
-            { location: 'Rome', lat: 41.90, lon: 12.50 },
-            { location: 'Madrid', lat: 40.42, lon: -3.70 }
-          ],
-          analysis: 'Les ministres de la Défense de l\'Union européenne examinent le renforcement des capacités industrielles communes et la coordination des achats d\'équipements critiques sur le continent.',
-          sources: 'Le Monde',
-          url: 'https://www.lemonde.fr/international/'
-        },
-        {
-          id: 3,
-          title: 'Nouvelles mesures tarifaires sur les semi-conducteurs',
-          location: 'Washington',
-          region: 'Amérique du Nord',
-          lat: 38.90,
-          lon: -77.04,
-          domain: 'Commerce/Tech',
-          score: '4/5',
-          is_new: false,
-          published_at: '2026-12-20T10:49:36.014101+00:00',
-          target_location: 'Pékin',
-          target_lat: 39.90,
-          target_lon: 116.41,
-          analysis: 'L\'administration américaine annonce un ajustement ciblé des droits de douane visant certains composants électroniques avancés, dans le but de sécuriser les chaînes d\'approvisionnement nationales.',
-          sources: 'The Guardian',
-          url: 'https://www.theguardian.com/world'
         }
       ];
 
@@ -385,15 +445,100 @@
           id: 1,
           title: 'Intensification des discussions diplomatiques internationales',
           tag: 'Diplomatie · 4/5',
-          analysis: 'Plusieurs sommets multilatéraux tenus cette semaine ont mis l\'accent sur la désescalade régionale et la sécurisation des corridors commerciaux maritimes.'
+          analysis: 'Plusieurs sommets multilatéraux tenus cette semaine ont mis l\'accent sur la désescalade régionale.'
         }
       ];
 
       const FRANCE_FACTS = [
-        { id: 1, category: 'importante', title: 'Débat budgétaire à l\'Assemblée nationale sur la transition énergétique', location: 'Paris', lat: 48.8566, lon: 2.3522, is_abroad: false, is_new: true, published_at: new Date().toISOString(), summary: 'Les députés examinent plusieurs amendements concernant le financement des infrastructures électriques et le soutien aux énergies renouvelables pour l\'année à venir.', sources: 'Le Monde', url: 'https://www.lemonde.fr/politique/' },
-        { id: 2, category: 'importante', title: 'Modernisation des liaisons ferroviaires régionales autour de Marseille', location: 'Marseille', lat: 43.2965, lon: 5.3698, is_abroad: false, is_new: false, published_at: '20 déc. 2026 à 17:40', summary: 'Un nouveau plan d\'investissement prévoit l\'augmentation de la fréquence des trains régionaux et la rénovation de plusieurs gares stratégiques en Provence.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' },
-        { id: 3, category: 'importante', title: 'Déplacement diplomatique français à Beyrouth', location: 'Beyrouth', lat: 33.8938, lon: 35.5018, is_abroad: true, is_new: false, published_at: '20 déc. 2026 à 16:50', summary: 'La délégation française mène des entretiens bilatéraux avec les autorités libanaises sur la stabilité régionale et l\'aide humanitaire.', sources: 'Le Monde', url: 'https://www.lemonde.fr/international/' },
-        { id: 4, category: 'fait_divers', title: 'Perturbations temporaires sur le réseau de tramway à Lyon', location: 'Lyon', lat: 45.7640, lon: 4.8357, is_abroad: false, is_new: true, published_at: '2026-12-20T15:25:00+00:00', summary: 'Un incident technique a brièvement interrompu la circulation sur une ligne majeure du centre-ville avant un retour progressif à la normale.', sources: 'Le Parisien', url: 'https://www.leparisien.fr/' }
+        {
+          id: 1,
+          category: 'importante',
+          title: 'Débat budgétaire à l\'Assemblée nationale sur la transition énergétique',
+          location: 'Paris',
+          lat: 48.8566,
+          lon: 2.3522,
+          is_abroad: false,
+          is_new: true,
+          published_at: new Date().toISOString(),
+          summary: 'Examen des amendements sur les infrastructures électriques.',
+          sources: 'Le Monde',
+          url: 'https://www.lemonde.fr/politique/'
+        }
+      ];
+
+      // Polygones GeoJSON multi-sommets (sens horaire CW pour D3 v7) suivant la forme réelle des théâtres
+      const CONFLICT_ZONES = [
+        {
+          id: 1,
+          iso_n3: '804',
+          country: 'Ukraine',
+          zone_label: 'EST & SUD UKRAINE',
+          type: 'international',
+          lat: 48.1,
+          lon: 36.8,
+          zone_polygon: {
+            type: 'Polygon',
+            coordinates: [[
+              [31.8, 46.1], [32.7, 47.0], [34.2, 47.6], [35.4, 48.5],
+              [36.3, 49.6], [37.4, 50.3], [38.9, 50.1], [40.2, 49.5],
+              [40.1, 48.2], [38.8, 47.2], [37.6, 46.8], [36.2, 46.1],
+              [34.5, 45.3], [33.3, 45.5], [31.8, 46.1]
+            ]]
+          },
+          belligerents: 'Ukraine vs Russie',
+          since: '2022',
+          status: 'Actif — haute intensité',
+          summary: 'Guerre interétatique majeure le long de la ligne de front orientale et méridionale.',
+          source: 'Presse internationale',
+          url: 'https://www.bbc.com/news/world-europe'
+        },
+        {
+          id: 2,
+          iso_n3: '729',
+          country: 'Soudan',
+          zone_label: 'KHARTOUM & DARFOUR',
+          type: 'intra_national',
+          lat: 14.5,
+          lon: 28.0,
+          zone_polygon: {
+            type: 'Polygon',
+            coordinates: [[
+              [22.4, 12.1], [23.1, 14.8], [24.6, 16.2], [27.5, 16.5],
+              [30.2, 16.8], [32.9, 16.4], [34.1, 15.2], [33.5, 13.4],
+              [31.6, 12.2], [29.2, 11.4], [26.8, 10.6], [24.5, 10.3],
+              [22.8, 10.9], [22.4, 12.1]
+            ]]
+          },
+          belligerents: 'SAF vs RSF',
+          since: '2023',
+          status: 'Actif — guerre civile',
+          summary: 'Affrontements armés majeurs entre Khartoum, le Kordofan et le Darfour.',
+          source: 'ReliefWeb',
+          url: 'https://reliefweb.int/'
+        },
+        {
+          id: 3,
+          iso_n3: '180',
+          country: 'RD Congo',
+          zone_label: 'EST RDC (KIVU / ITURI)',
+          type: 'insurrection',
+          lat: -1.4,
+          lon: 29.0,
+          zone_polygon: {
+            type: 'Polygon',
+            coordinates: [[
+              [27.4, -4.6], [27.2, -2.5], [27.6, -0.4], [28.4, 1.8],
+              [29.8, 3.1], [30.8, 2.2], [30.1, 0.4], [29.5, -1.6],
+              [29.2, -3.5], [29.0, -5.2], [28.1, -5.4], [27.4, -4.6]
+            ]]
+          },
+          belligerents: 'FARDC vs M23 / groupes armés',
+          since: '2021',
+          status: 'Actif — foyer oriental',
+          summary: 'Affrontements concentrés dans le couloir oriental (Ituri, Nord-Kivu et Sud-Kivu).',
+          source: 'ReliefWeb',
+          url: 'https://reliefweb.int/'
+        }
       ];
 
       const FRANCE_POLYGON = [{
@@ -409,10 +554,15 @@
         }
       }];
 
+      let viewMode = 'globe';
       let globeInstance = null;
+      let globeInitialized = false;
       let activeDomain = 'ALL';
+      let activeConflictType = 'ALL';
       let selectedFactId = null;
       let hoveredFactId = null;
+      let selectedConflictId = null;
+      let hoveredConflictId = null;
       let hoveredFrancePolygon = null;
       let hoveredFranceFactId = null;
       let selectedFranceFactId = null;
@@ -424,26 +574,29 @@
       let franceProjection = null;
       let franceZoom = null;
 
+      let conflictWorldGeo = null;
+      let conflictSvg = null;
+      let conflictMapGroup = null;
+      let conflictZoneLayer = null;
+      let conflictProjection = null;
+      let conflictZoom = null;
+
       function formatPublishedAt(raw) {
         if (!raw) return '';
         const str = String(raw).trim();
         if (!/^\d{4}-\d{2}-\d{2}T/.test(str)) return str;
-
         const dt = new Date(str);
         if (Number.isNaN(dt.getTime())) return str;
-
         const tz = 'Europe/Paris';
         const dayKeyFmt = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' });
         const timeFmt = new Intl.DateTimeFormat('fr-FR', { timeZone: tz, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
         const dateFmt = new Intl.DateTimeFormat('fr-FR', { timeZone: tz, day: 'numeric', month: 'short', year: 'numeric' });
-
         const now = new Date();
         const yesterday = new Date(now.getTime() - 86400000);
         const dtKey = dayKeyFmt.format(dt);
         const nowKey = dayKeyFmt.format(now);
         const yestKey = dayKeyFmt.format(yesterday);
         const timeStr = timeFmt.format(dt);
-
         if (dtKey === nowKey) return `Aujourd'hui à ${timeStr}`;
         if (dtKey === yestKey) return `Hier à ${timeStr}`;
         return `${dateFmt.format(dt)} à ${timeStr}`;
@@ -472,12 +625,293 @@
           if (Array.isArray(payload.france_facts) && payload.france_facts.length > 0) {
             FRANCE_FACTS.splice(0, FRANCE_FACTS.length, ...payload.france_facts);
           }
+          if (Array.isArray(payload.conflict_zones) && payload.conflict_zones.length > 0) {
+            CONFLICT_ZONES.splice(0, CONFLICT_ZONES.length, ...payload.conflict_zones);
+          }
           if (payload.updated_at) {
             byId('lastUpdatedLabel').textContent = `Dernière mise à jour : ${payload.updated_at}`;
           }
         } catch (_) {}
       }
 
+      function getFilteredConflicts() {
+        if (activeConflictType === 'ALL') return CONFLICT_ZONES;
+        return CONFLICT_ZONES.filter((c) => c.type === activeConflictType);
+      }
+
+      /**
+       * Corrige automatiquement le sens de rotation (winding order) d'un polygone GeoJSON
+       * pour éviter le bug D3 où toute la Terre est colorée sauf la zone ciblée.
+       */
+      function fixWindingOrder(geom) {
+        if (!geom || typeof d3 === 'undefined') return geom;
+        const clone = JSON.parse(JSON.stringify(geom));
+        try {
+          if (clone.type === 'Polygon' && Array.isArray(clone.coordinates)) {
+            if (d3.geoArea(clone) > 2 * Math.PI) {
+              clone.coordinates = clone.coordinates.map((ring) => [...ring].reverse());
+            }
+          } else if (clone.type === 'MultiPolygon' && Array.isArray(clone.coordinates)) {
+            if (d3.geoArea(clone) > 2 * Math.PI) {
+              clone.coordinates = clone.coordinates.map((poly) =>
+                poly.map((ring) => [...ring].reverse())
+              );
+            }
+          }
+        } catch (_) {}
+        return clone;
+      }
+
+      function normalizeConflictPolygon(conflict) {
+        const poly = conflict.zone_polygon;
+        if (poly && (poly.type === 'Polygon' || poly.type === 'MultiPolygon')) {
+          return fixWindingOrder(poly);
+        }
+        const lat = Number(conflict.lat);
+        const lon = Number(conflict.lon);
+        if (!Number.isFinite(lat) || !Number.isFinite(lon)) return null;
+        const dLat = 3.2;
+        const dLon = 4.2;
+        return {
+          type: 'Polygon',
+          coordinates: [[
+            [lon - dLon, lat - dLat],
+            [lon - dLon, lat + dLat],
+            [lon + dLon, lat + dLat],
+            [lon + dLon, lat - dLat],
+            [lon - dLon, lat - dLat]
+          ]]
+        };
+      }
+
+      function renderConflictZonesOverlay() {
+        if (!conflictZoneLayer || !conflictProjection) return;
+        conflictZoneLayer.selectAll('*').remove();
+
+        const pathGen = d3.geoPath().projection(conflictProjection);
+        const activeId = hoveredConflictId !== null ? hoveredConflictId : selectedConflictId;
+        const list = getFilteredConflicts();
+
+        list.forEach((c) => {
+          const cfg = CONFLICT_TYPE_CONFIG[c.type] || CONFLICT_TYPE_CONFIG.insurrection;
+          const geom = normalizeConflictPolygon(c);
+          if (!geom) return;
+
+          const feature = { type: 'Feature', geometry: geom };
+          const dPath = pathGen(feature);
+          if (!dPath) return;
+
+          const bounds = pathGen.bounds(feature);
+          const [x0, y0] = bounds[0];
+          const [x1, y1] = bounds[1];
+          const cx = (x0 + x1) / 2;
+          const cy = (y0 + y1) / 2;
+          const isSelected = c.id === selectedConflictId;
+          const isActive = c.id === activeId;
+
+          const g = conflictZoneLayer.append('g')
+            .attr('class', `conflict-tactical-zone${isSelected ? ' is-selected' : ''}${isActive ? ' is-active' : ''}`);
+
+          // Ombre flottante décalée
+          g.append('path')
+            .attr('d', dPath)
+            .attr('transform', 'translate(0, 4)')
+            .attr('fill', 'rgba(2, 6, 23, 0.45)')
+            .attr('stroke', 'none')
+            .attr('pointer-events', 'none');
+
+          // Polygone tactique semi-transparent + bordure nette
+          g.append('path')
+            .attr('class', 'conflict-tactical-fill')
+            .attr('d', dPath)
+            .attr('transform', 'translate(0, -1.5)')
+            .attr('fill', cfg.color)
+            .attr('fill-opacity', isSelected || isActive ? 0.36 : 0.22)
+            .attr('stroke', isSelected ? '#ffffff' : cfg.color)
+            .attr('stroke-width', isSelected || isActive ? 2.0 : 1.35)
+            .attr('stroke-opacity', 0.95);
+
+          // Tirets de démarcation internes discrets
+          g.append('path')
+            .attr('class', 'conflict-tactical-dash')
+            .attr('d', dPath)
+            .attr('transform', 'translate(0, -1.5)')
+            .attr('fill', 'none')
+            .attr('stroke', '#94a3b8')
+            .attr('stroke-opacity', 0.45)
+            .attr('stroke-width', 1.0);
+
+          // Petite croix centrale discrète (+)
+          if (Number.isFinite(cx) && Number.isFinite(cy)) {
+            g.append('path')
+              .attr('d', `M ${cx - 4} ${cy - 1.5} H ${cx + 4} M ${cx} ${cy - 5.5} V ${cy + 2.5}`)
+              .attr('stroke', '#cbd5e1')
+              .attr('stroke-opacity', 0.6)
+              .attr('stroke-width', 1)
+              .attr('pointer-events', 'none');
+
+            const labelText = (c.zone_label || c.country || '').toUpperCase();
+            if (labelText && (x1 - x0) > 18) {
+              g.append('text')
+                .attr('class', 'conflict-tactical-label')
+                .attr('x', x0 + 4)
+                .attr('y', y0 - 5)
+                .text(labelText);
+            }
+          }
+
+          g.on('mouseenter', () => {
+            hoveredConflictId = c.id;
+            renderConflictZonesOverlay();
+          });
+          g.on('mouseleave', () => {
+            hoveredConflictId = null;
+            renderConflictZonesOverlay();
+          });
+          g.on('click', (e) => {
+            e.stopPropagation();
+            selectConflict(c);
+          });
+        });
+      }
+
+      function showConflictDetail(conflict) {
+        if (!conflict) return;
+        const cfg = CONFLICT_TYPE_CONFIG[conflict.type] || CONFLICT_TYPE_CONFIG.insurrection;
+        const badge = byId('conflictTypeBadge');
+        badge.textContent = cfg.label.toUpperCase();
+        badge.className = `px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider border ${cfg.badgeClass}`;
+
+        const zoneBadge = byId('conflictZoneLabelBadge');
+        if (conflict.zone_label) {
+          zoneBadge.textContent = conflict.zone_label;
+          zoneBadge.classList.remove('hidden');
+        } else {
+          zoneBadge.classList.add('hidden');
+        }
+
+        byId('conflictCountryTitle').textContent = conflict.country || '';
+        byId('conflictStatusLine').textContent = `${conflict.status || 'Actif'}${conflict.since ? ' · Depuis ' + conflict.since : ''}`;
+        byId('conflictBelligerents').textContent = conflict.belligerents ? `Acteurs : ${conflict.belligerents}` : '';
+        byId('conflictSummary').textContent = conflict.summary || '';
+        byId('conflictSourceLine').textContent = conflict.source ? `Source : ${conflict.source}` : '';
+
+        const link = byId('conflictUrl');
+        const safeHref = safeUrl(conflict.url);
+        if (safeHref) {
+          link.href = safeHref;
+          link.classList.remove('hidden');
+        } else {
+          link.removeAttribute('href');
+          link.classList.add('hidden');
+        }
+        byId('conflictDetailCard').classList.remove('hidden');
+      }
+
+      function selectConflict(conflict) {
+        selectedConflictId = conflict.id;
+        showConflictDetail(conflict);
+        renderConflictList();
+        renderConflictZonesOverlay();
+      }
+
+      function renderConflictList() {
+        const panel = byId('conflictPanel');
+        const filtered = getFilteredConflicts();
+        byId('conflictCountBadge').textContent = `${filtered.length} zone(s)`;
+        panel.innerHTML = '';
+
+        if (filtered.length === 0) {
+          panel.innerHTML = '<div class="text-xs text-slate-500 text-center py-8">Aucune zone pour ce filtre.</div>';
+          return;
+        }
+
+        filtered.forEach((c) => {
+          const cfg = CONFLICT_TYPE_CONFIG[c.type] || CONFLICT_TYPE_CONFIG.insurrection;
+          const isSel = c.id === selectedConflictId;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `w-full text-left p-2.5 rounded-xl border transition ${
+            isSel
+              ? 'border-slate-300/80 bg-slate-800/80'
+              : 'border-slate-800/80 bg-slate-900/50 hover:border-slate-700'
+          }`;
+          btn.innerHTML = `
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="flex items-center gap-1.5 text-xs font-semibold text-white">
+                <span class="w-2.5 h-2.5 rounded-sm shrink-0" style="background:${escapeHtml(cfg.color)}"></span>
+                <span>${escapeHtml(c.country || '')}</span>
+              </span>
+              <span class="text-[10px] font-mono text-slate-400">${escapeHtml(cfg.label)}</span>
+            </div>
+            <div class="text-[10px] font-mono text-slate-400 mb-1">${escapeHtml(c.zone_label || '')}</div>
+            <div class="text-[11px] text-slate-300 line-clamp-2 leading-snug">${escapeHtml(c.summary || '')}</div>
+          `;
+          btn.addEventListener('click', () => selectConflict(c));
+          btn.addEventListener('mouseenter', () => {
+            hoveredConflictId = c.id;
+            renderConflictZonesOverlay();
+          });
+          btn.addEventListener('mouseleave', () => {
+            hoveredConflictId = null;
+            renderConflictZonesOverlay();
+          });
+          panel.appendChild(btn);
+        });
+      }
+
+      async function ensureConflictMap() {
+        const container = byId('conflictD3Map');
+        const loading = byId('conflictMapLoading');
+        if (!container || typeof d3 === 'undefined' || typeof topojson === 'undefined') return;
+
+        if (!conflictWorldGeo) {
+          try {
+            const res = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json');
+            const topo = await res.json();
+            conflictWorldGeo = topojson.feature(topo, topo.objects.countries);
+          } catch (_) {
+            if (loading) loading.textContent = 'Impossible de charger le fond de carte mondial.';
+            return;
+          }
+        }
+        if (loading) loading.classList.add('hidden');
+
+        const width = container.clientWidth || 900;
+        const height = container.clientHeight || 540;
+
+        container.innerHTML = '';
+        conflictSvg = d3.select(container)
+          .append('svg')
+          .attr('viewBox', `0 0 ${width} ${height}`)
+          .attr('width', '100%')
+          .attr('height', '100%');
+
+        conflictMapGroup = conflictSvg.append('g');
+        conflictProjection = d3.geoNaturalEarth1().fitExtent([[18, 18], [width - 18, height - 18]], conflictWorldGeo);
+        const pathGen = d3.geoPath().projection(conflictProjection);
+
+        conflictMapGroup.selectAll('path.conflict-country-path')
+          .data(conflictWorldGeo.features)
+          .enter()
+          .append('path')
+          .attr('class', 'conflict-country-path')
+          .attr('d', pathGen);
+
+        conflictZoneLayer = conflictMapGroup.append('g').attr('id', 'conflictZoneLayer');
+
+        conflictZoom = d3.zoom()
+          .scaleExtent([1, 8])
+          .translateExtent([[-width * 0.25, -height * 0.25], [width * 1.25, height * 1.25]])
+          .on('zoom', (event) => {
+            conflictMapGroup.attr('transform', event.transform);
+          });
+
+        conflictSvg.call(conflictZoom);
+        renderConflictZonesOverlay();
+      }
+
+      // --- Fonctions Globe 3D ---
       function getFilteredFacts() {
         if (activeDomain === 'ALL') return DAILY_FACTS;
         return DAILY_FACTS.filter((f) => f.domain === activeDomain);
@@ -489,11 +923,7 @@
         facts.forEach((fact) => {
           const baseLat = Number(fact.lat) || 0;
           const baseLon = Number(fact.lon) || 0;
-          const neighbors = placed.filter((p) => {
-            const dLat = p.baseLat - baseLat;
-            const dLon = p.baseLon - baseLon;
-            return Math.hypot(dLat, dLon) < thresholdDeg;
-          });
+          const neighbors = placed.filter((p) => Math.hypot(p.baseLat - baseLat, p.baseLon - baseLon) < thresholdDeg);
           if (neighbors.length === 0) {
             placed.push({ ...fact, baseLat, baseLon, renderLat: baseLat, renderLon: baseLon });
           } else {
@@ -544,13 +974,8 @@
           active.target_lon !== undefined && active.target_lon !== null &&
           Number.isFinite(Number(active.target_lat)) && Number.isFinite(Number(active.target_lon))
         ) {
-          targets.push({
-            lat: Number(active.target_lat),
-            lon: Number(active.target_lon),
-            location: active.target_location || ''
-          });
+          targets.push({ lat: Number(active.target_lat), lon: Number(active.target_lon), location: active.target_location || '' });
         }
-
         if (targets.length === 0 || targets.length > 8) return [];
 
         return targets
@@ -610,31 +1035,21 @@
         } else {
           regionBadge.classList.add('hidden');
         }
-
         byId('detailScoreBadge').textContent = fact.score ? `Criticité ${fact.score}` : 'Criticité —';
-
-        const newBadge = byId('detailNewBadge');
-        if (fact.is_new === true) {
-          newBadge.classList.remove('hidden');
-        } else {
-          newBadge.classList.add('hidden');
-        }
-
+        byId('detailNewBadge').classList.toggle('hidden', fact.is_new !== true);
         byId('detailTitle').textContent = fact.title || '';
+
         const pubEl = byId('detailPublishedAt');
         const formattedDate = formatPublishedAt(fact.published_at);
         if (formattedDate) {
           pubEl.textContent = `Publié : ${formattedDate}`;
           pubEl.classList.remove('hidden');
         } else {
-          pubEl.textContent = '';
           pubEl.classList.add('hidden');
         }
         const latNum = Number(fact.lat);
         const lonNum = Number(fact.lon);
-        const coordsText = Number.isFinite(latNum) && Number.isFinite(lonNum)
-          ? ` (${latNum.toFixed(2)}, ${lonNum.toFixed(2)})`
-          : '';
+        const coordsText = Number.isFinite(latNum) && Number.isFinite(lonNum) ? ` (${latNum.toFixed(2)}, ${lonNum.toFixed(2)})` : '';
         byId('detailLocation').textContent = `${fact.location || ''}${coordsText}`;
         byId('detailAnalysis').textContent = fact.analysis || '';
         byId('detailSources').textContent = fact.sources ? `Source(s) : ${fact.sources}` : '';
@@ -688,9 +1103,7 @@
               : '';
             btn.type = 'button';
             btn.className = `w-full text-left p-2.5 rounded-xl border transition ${
-              isActive
-                ? 'border-sky-500/70 bg-sky-500/10'
-                : 'border-slate-800/80 bg-slate-900/50 hover:border-slate-700'
+              isActive ? 'border-sky-500/70 bg-sky-500/10' : 'border-slate-800/80 bg-slate-900/50 hover:border-slate-700'
             }`;
             const locRegion = `${escapeHtml(f.location || '')}${f.region ? ' • ' + escapeHtml(f.region) : ''}`;
             btn.innerHTML = `
@@ -754,54 +1167,25 @@
         const container = byId('franceD3Map');
         const loading = byId('franceMapLoading');
         if (!container || typeof d3 === 'undefined') return;
-
         try {
           await loadFranceGeoJSON();
-        } catch (err) {
+        } catch (_) {
           if (loading) loading.textContent = 'Impossible de charger les frontières de la France.';
           return;
         }
         if (loading) loading.classList.add('hidden');
-
         const width = container.clientWidth || 640;
         const height = container.clientHeight || 520;
-
         container.innerHTML = '';
-        franceSvg = d3.select(container)
-          .append('svg')
-          .attr('viewBox', `0 0 ${width} ${height}`)
-          .attr('width', '100%')
-          .attr('height', '100%');
-
+        franceSvg = d3.select(container).append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('width', '100%').attr('height', '100%');
         franceMapGroup = franceSvg.append('g');
         franceEdgeLayer = franceSvg.append('g').attr('id', 'franceEdgeLayer');
-
-        franceProjection = d3.geoMercator()
-          .fitExtent([[28, 28], [width - 28, height - 28]], franceGeoMetropole);
-
+        franceProjection = d3.geoMercator().fitExtent([[28, 28], [width - 28, height - 28]], franceGeoMetropole);
         const pathGen = d3.geoPath().projection(franceProjection);
-
-        franceMapGroup.selectAll('path.france-region-path')
-          .data(franceGeoRegions.features)
-          .enter()
-          .append('path')
-          .attr('class', 'france-region-path')
-          .attr('d', pathGen);
-
-        franceMapGroup.append('path')
-          .datum(franceGeoMetropole)
-          .attr('class', 'france-outline-path')
-          .attr('d', pathGen);
-
+        franceMapGroup.selectAll('path.france-region-path').data(franceGeoRegions.features).enter().append('path').attr('class', 'france-region-path').attr('d', pathGen);
+        franceMapGroup.append('path').datum(franceGeoMetropole).attr('class', 'france-outline-path').attr('d', pathGen);
         franceMapGroup.append('g').attr('id', 'francePinLayer');
-
-        franceZoom = d3.zoom()
-          .scaleExtent([1, 6])
-          .translateExtent([[-width * 0.25, -height * 0.25], [width * 1.25, height * 1.25]])
-          .on('zoom', (event) => {
-            franceMapGroup.attr('transform', event.transform);
-          });
-
+        franceZoom = d3.zoom().scaleExtent([1, 6]).translateExtent([[-width * 0.25, -height * 0.25], [width * 1.25, height * 1.25]]).on('zoom', (e) => franceMapGroup.attr('transform', e.transform));
         franceSvg.call(franceZoom);
       }
 
@@ -1035,6 +1419,7 @@
       }
 
       function initGlobe() {
+        if (globeInitialized) return;
         const container = byId('globeViz');
         const THREE = window.THREE;
         if (!THREE || typeof Globe === 'undefined') {
@@ -1058,24 +1443,13 @@
                 const dot = document.createElement('span');
                 dot.className = 'geopo-target-dot';
                 el.appendChild(dot);
-                if (d.location) {
-                  const lbl = document.createElement('span');
-                  lbl.className = 'geopo-pin-label';
-                  lbl.style.opacity = '0.95';
-                  lbl.style.borderColor = d.color || '#38bdf8';
-                  lbl.textContent = d.location;
-                  el.appendChild(lbl);
-                }
                 return el;
               }
               const cfg = DOMAIN_CONFIG[d.domain] || DOMAIN_CONFIG.Diplomatie;
               const isSelected = d.id === selectedFactId;
-              const scoreNum = parseInt(String(d.score || '3'), 10) || 3;
               const el = document.createElement('div');
               el.className = `geopo-pin${isSelected ? ' is-selected' : ''}`;
               el.style.setProperty('--pin-glow', cfg.color);
-              el.style.zIndex = isSelected ? '20' : String(5 + scoreNum);
-              el.title = `${d.location || ''}${d.region ? ' • ' + d.region : ''} — ${d.title || ''}`;
               const dot = document.createElement('span');
               dot.className = 'geopo-pin-dot';
               dot.style.background = cfg.color;
@@ -1084,38 +1458,16 @@
               lbl.textContent = d.location || '';
               el.appendChild(dot);
               el.appendChild(lbl);
-              el.addEventListener('click', (e) => {
-                e.stopPropagation();
-                selectFact(d);
-              });
-              el.addEventListener('mouseenter', () => {
-                hoveredFactId = d.id;
-                refreshGlobeData(true);
-              });
-              el.addEventListener('mouseleave', () => {
-                hoveredFactId = null;
-                refreshGlobeData(true);
-              });
+              el.addEventListener('click', (e) => { e.stopPropagation(); selectFact(d); });
+              el.addEventListener('mouseenter', () => { hoveredFactId = d.id; refreshGlobeData(true); });
+              el.addEventListener('mouseleave', () => { hoveredFactId = null; refreshGlobeData(true); });
               return el;
             })
-            .arcStartLat('startLat')
-            .arcStartLng('startLng')
-            .arcEndLat('endLat')
-            .arcEndLng('endLng')
-            .arcColor('color')
-            .arcStroke(0.55)
-            .arcDashLength(0.45)
-            .arcDashGap(0.25)
-            .arcDashAnimateTime(1800)
-            .arcAltitudeAutoScale(0.35)
-            .ringLat('lat')
-            .ringLng('lng')
-            .ringMaxRadius('maxR')
-            .ringPropagationSpeed('propagationSpeed')
-            .ringRepeatPeriod('repeatPeriod')
+            .arcStartLat('startLat').arcStartLng('startLng').arcEndLat('endLat').arcEndLng('endLng')
+            .arcColor('color').arcStroke(0.55).arcDashLength(0.45).arcDashGap(0.25).arcDashAnimateTime(1800).arcAltitudeAutoScale(0.35)
+            .ringLat('lat').ringLng('lng').ringMaxRadius('maxR').ringPropagationSpeed('propagationSpeed').ringRepeatPeriod('repeatPeriod')
             .ringColor(() => (t) => `rgba(255, 255, 255, ${Math.max(0, 0.72 * (1 - t))})`)
-            .polygonsData(FRANCE_POLYGON)
-            .polygonGeoJsonGeometry('geometry')
+            .polygonsData(FRANCE_POLYGON).polygonGeoJsonGeometry('geometry')
             .polygonAltitude((d) => (d === hoveredFrancePolygon ? 0.012 : 0.004))
             .polygonCapColor((d) => (d === hoveredFrancePolygon ? 'rgba(56, 189, 248, 0.35)' : 'rgba(56, 189, 248, 0.06)'))
             .polygonSideColor(() => 'rgba(56, 189, 248, 0.15)')
@@ -1128,95 +1480,117 @@
                 .polygonCapColor((d) => (d === hoveredFrancePolygon ? 'rgba(56, 189, 248, 0.35)' : 'rgba(56, 189, 248, 0.06)'))
                 .polygonStrokeColor((d) => (d === hoveredFrancePolygon ? 'rgba(125, 211, 252, 0.9)' : 'rgba(56, 189, 248, 0.25)'));
             })
-            .onPolygonClick(() => {
-              openFranceModal();
-            });
+            .onPolygonClick(() => openFranceModal());
 
           const loader = new THREE.TextureLoader();
           const dayTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg');
           const nightTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-night.jpg');
-
           const { lat, lng } = getSunLatLng(new Date());
           const sunPos = globeInstance.getCoords(lat, lng, 1);
           const sunDir = new THREE.Vector3(sunPos.x, sunPos.y, sunPos.z).normalize();
 
           const dayNightMaterial = new THREE.ShaderMaterial({
-            uniforms: {
-              dayTexture: { value: dayTexture },
-              nightTexture: { value: nightTexture },
-              sunDirection: { value: sunDir }
-            },
-            vertexShader: `
-              varying vec2 vUv;
-              varying vec3 vNormalWorld;
-              void main() {
-                vUv = uv;
-                vNormalWorld = normalize(mat3(modelMatrix) * normal);
-                gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-              }
-            `,
-            fragmentShader: `
-              uniform sampler2D dayTexture;
-              uniform sampler2D nightTexture;
-              uniform vec3 sunDirection;
-              varying vec2 vUv;
-              varying vec3 vNormalWorld;
-              void main() {
-                float intensity = dot(normalize(vNormalWorld), normalize(sunDirection));
-                float dayFactor = smoothstep(-0.24, 0.28, intensity);
-                dayFactor = dayFactor * dayFactor * (3.0 - 2.0 * dayFactor);
-
-                vec3 dayColor = texture2D(dayTexture, vUv).rgb;
-                float cityMask = 1.0 - smoothstep(-0.18, 0.08, intensity);
-                vec3 nightBase = texture2D(nightTexture, vUv).rgb;
-                vec3 nightColor = mix(nightBase * 0.35, nightBase * 1.25, cityMask);
-
-                float twilightBand = exp(-pow((intensity + 0.02) * 5.0, 2.0));
-                vec3 twilightGlow = mix(
-                  vec3(0.05, 0.12, 0.28),
-                  vec3(0.28, 0.58, 0.90),
-                  smoothstep(-0.14, 0.12, intensity)
-                ) * twilightBand * 0.16;
-
-                vec3 finalColor = mix(nightColor, dayColor, dayFactor) + twilightGlow;
-                gl_FragColor = vec4(finalColor, 1.0);
-              }
-            `
+            uniforms: { dayTexture: { value: dayTexture }, nightTexture: { value: nightTexture }, sunDirection: { value: sunDir } },
+            vertexShader: `varying vec2 vUv; varying vec3 vNormalWorld; void main() { vUv = uv; vNormalWorld = normalize(mat3(modelMatrix) * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+            fragmentShader: `uniform sampler2D dayTexture; uniform sampler2D nightTexture; uniform vec3 sunDirection; varying vec2 vUv; varying vec3 vNormalWorld; void main() { float i = dot(normalize(vNormalWorld), normalize(sunDirection)); float df = smoothstep(-0.24, 0.28, i); df = df * df * (3.0 - 2.0 * df); vec3 dc = texture2D(dayTexture, vUv).rgb; vec3 nc = texture2D(nightTexture, vUv).rgb * 0.75; gl_FragColor = vec4(mix(nc, dc, df), 1.0); }`
           });
-
           globeInstance.globeMaterial(dayNightMaterial);
-
-          const updateShaderSun = () => {
-            const s = getSunLatLng(new Date());
-            const p = globeInstance.getCoords(s.lat, s.lng, 1);
-            dayNightMaterial.uniforms.sunDirection.value.set(p.x, p.y, p.z).normalize();
-          };
-          setInterval(updateShaderSun, 60000);
 
           refreshGlobeData(false);
           globeInstance.width(container.clientWidth);
           globeInstance.height(container.clientHeight);
           globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 0);
+          globeInitialized = true;
 
           window.addEventListener('resize', () => {
-            globeInstance.width(container.clientWidth);
-            globeInstance.height(container.clientHeight);
+            if (globeInstance && viewMode === 'globe') {
+              globeInstance.width(container.clientWidth);
+              globeInstance.height(container.clientHeight);
+            }
           });
-        } catch (err) {
-          console.error(err);
+        } catch (_) {
           byId('globeError').classList.remove('hidden');
         }
       }
 
+      async function setViewMode(mode) {
+        viewMode = mode;
+        const isConflicts = mode === 'conflicts';
+
+        byId('conflictMapSection').classList.toggle('hidden', !isConflicts);
+        byId('globeViz').classList.toggle('hidden', isConflicts);
+        byId('conflictLegend').classList.toggle('hidden', !isConflicts);
+        byId('conflictLegend').classList.toggle('flex', isConflicts);
+        byId('globeLegend').classList.toggle('hidden', isConflicts);
+        byId('openFranceBtn').classList.toggle('hidden', isConflicts);
+        byId('conflictHeaderBar').classList.toggle('hidden', !isConflicts);
+        byId('conflictPanel').classList.toggle('hidden', !isConflicts);
+        byId('globeTabsBar').classList.toggle('hidden', isConflicts);
+        byId('filterBar').classList.toggle('hidden', isConflicts);
+        byId('dailyPanel').classList.toggle('hidden', isConflicts);
+        byId('weeklyPanel').classList.add('hidden');
+
+        if (isConflicts) {
+          byId('headerSubtitle').textContent = 'Carte des conflits 2D — Zones tactiques';
+          byId('toggleViewModeLabel').textContent = 'Globe 3D';
+          byId('detailCard').classList.add('hidden');
+          await ensureConflictMap();
+          renderConflictList();
+        } else {
+          byId('headerSubtitle').textContent = 'Veille géopolitique interactive';
+          byId('toggleViewModeLabel').textContent = 'Carte Conflits 2D';
+          byId('conflictDetailCard').classList.add('hidden');
+          initGlobe();
+          if (globeInstance) {
+            const container = byId('globeViz');
+            globeInstance.width(container.clientWidth);
+            globeInstance.height(container.clientHeight);
+            refreshGlobeData(false);
+          }
+        }
+      }
+
       function bindUI() {
-        byId('resetViewBtn').addEventListener('click', () => {
-          globeInstance?.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 800);
+        byId('toggleViewModeBtn').addEventListener('click', () => {
+          setViewMode(viewMode === 'globe' ? 'conflicts' : 'globe');
         });
+
+        byId('resetViewBtn').addEventListener('click', () => {
+          if (viewMode === 'conflicts') {
+            if (conflictSvg && conflictZoom) {
+              conflictSvg.transition().duration(450).call(conflictZoom.transform, d3.zoomIdentity);
+            }
+          } else {
+            globeInstance?.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 800);
+          }
+        });
+
         byId('closeDetailBtn').addEventListener('click', () => {
           selectedFactId = null;
           byId('detailCard').classList.add('hidden');
           renderDailyList();
           refreshGlobeData(false);
+        });
+
+        byId('closeConflictDetailBtn').addEventListener('click', () => {
+          selectedConflictId = null;
+          byId('conflictDetailCard').classList.add('hidden');
+          renderConflictList();
+          renderConflictZonesOverlay();
+        });
+
+        document.querySelectorAll('.cfilter-chip').forEach((chip) => {
+          chip.addEventListener('click', () => {
+            activeConflictType = chip.getAttribute('data-ctype');
+            document.querySelectorAll('.cfilter-chip').forEach((c) => {
+              const active = c === chip;
+              c.className = active
+                ? 'cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-rose-500/60 bg-rose-500/15 text-rose-200 transition'
+                : 'cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition';
+            });
+            renderConflictList();
+            renderConflictZonesOverlay();
+          });
         });
 
         byId('tabDailyBtn').addEventListener('click', () => {
@@ -1253,30 +1627,21 @@
         byId('openMethodBtn').addEventListener('click', openModal);
         byId('openMethodFooterBtn').addEventListener('click', openModal);
         byId('closeMethodBtn').addEventListener('click', closeModal);
-        byId('methodModal').addEventListener('click', (e) => {
-          if (e.target === byId('methodModal')) closeModal();
-        });
+        byId('methodModal').addEventListener('click', (e) => { if (e.target === byId('methodModal')) closeModal(); });
 
         byId('openFranceBtn').addEventListener('click', openFranceModal);
         byId('closeFranceBtn').addEventListener('click', closeFranceModal);
         byId('resetFranceZoomBtn').addEventListener('click', () => {
-          if (franceSvg && franceZoom) {
-            franceSvg.transition().duration(450).call(franceZoom.transform, d3.zoomIdentity);
-          }
+          if (franceSvg && franceZoom) franceSvg.transition().duration(450).call(franceZoom.transform, d3.zoomIdentity);
         });
-        byId('franceModal').addEventListener('click', (e) => {
-          if (e.target === byId('franceModal')) closeFranceModal();
-        });
+        byId('franceModal').addEventListener('click', (e) => { if (e.target === byId('franceModal')) closeFranceModal(); });
 
         document.addEventListener('keydown', (e) => {
           if (e.key !== 'Escape') return;
-          if (!byId('franceModal').classList.contains('hidden')) {
-            closeFranceModal();
-          } else if (!byId('methodModal').classList.contains('hidden')) {
-            closeModal();
-          } else if (!byId('detailCard').classList.contains('hidden')) {
-            byId('closeDetailBtn').click();
-          }
+          if (!byId('franceModal').classList.contains('hidden')) closeFranceModal();
+          else if (!byId('methodModal').classList.contains('hidden')) closeModal();
+          else if (!byId('conflictDetailCard').classList.contains('hidden')) byId('closeConflictDetailBtn').click();
+          else if (!byId('detailCard').classList.contains('hidden')) byId('closeDetailBtn').click();
         });
       }
 
@@ -1286,7 +1651,7 @@
         updateFilterCounts();
         renderDailyList();
         renderWeeklyList();
-        initGlobe();
+        await setViewMode('globe');
       });
     })();
   </script>
