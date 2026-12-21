@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12/2026 15:41 UTC",
+  "updated_at": "21/12/2026 15:57 UTC",
   "daily_facts": [
     {
       "title": "Chine : mesures de rétorsion contre les lois américaines sur les puces d'IA",
@@ -338,10 +338,9 @@
   ],
   "conflict_zones": [
     {
-      "id": 1,
       "iso_n3": "804",
       "country": "Ukraine",
-      "zone_label": "FRONT DU DONBASS ET SUD",
+      "zone_label": "DONBASS ET FRONT SUD",
       "type": "international",
       "lat": 48.0,
       "lon": 37.8,
@@ -354,44 +353,36 @@
               47.2
             ],
             [
-              36.2,
-              47.8
+              36.8,
+              46.9
             ],
             [
-              37.0,
-              48.3
+              38.2,
+              47.5
             ],
             [
-              37.9,
-              48.7
+              39.1,
+              48.1
             ],
             [
               38.5,
+              48.9
+            ],
+            [
+              37.9,
+              49.3
+            ],
+            [
+              37.2,
               49.0
             ],
             [
-              39.0,
-              48.8
+              36.5,
+              48.5
             ],
             [
-              38.4,
-              48.2
-            ],
-            [
-              37.6,
-              47.7
-            ],
-            [
-              36.8,
-              47.1
-            ],
-            [
-              36.0,
-              46.8
-            ],
-            [
-              35.2,
-              46.9
+              35.8,
+              48.1
             ],
             [
               35.5,
@@ -400,193 +391,15 @@
           ]
         ]
       },
-      "belligerents": "Forces armées ukrainiennes vs Forces armées de la Fédération de Russie",
+      "belligerents": "Forces armées de la Fédération de Russie vs Forces armées de l'Ukraine",
       "since": "2014",
-      "status": "Guerre de haute intensité",
-      "summary": "Conflit armé interétatique majeur impliquant des lignes de front étendues dans l'est et le sud de l'Ukraine, marqué récemment par des frappes stratégiques, notamment sur le pont de Crimée.",
+      "status": "Conflit armé interétatique de haute intensité",
+      "summary": "Les combats se poursuivent intensément le long de la ligne de front dans l'est et le sud de l'Ukraine, marqués par des frappes stratégiques régulières.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "id": 1
     },
     {
-      "id": 2,
-      "iso_n3": "422",
-      "country": "Liban",
-      "zone_label": "LIBAN SUD ET BEYROUTH",
-      "type": "international",
-      "lat": 33.5,
-      "lon": 35.5,
-      "zone_polygon": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              35.2,
-              33.1
-            ],
-            [
-              35.4,
-              33.3
-            ],
-            [
-              35.6,
-              33.5
-            ],
-            [
-              35.8,
-              33.8
-            ],
-            [
-              35.6,
-              34.0
-            ],
-            [
-              35.5,
-              33.9
-            ],
-            [
-              35.4,
-              33.7
-            ],
-            [
-              35.2,
-              33.5
-            ],
-            [
-              35.0,
-              33.3
-            ],
-            [
-              35.2,
-              33.1
-            ]
-          ]
-        ]
-      },
-      "belligerents": "Hezbollah vs Forces armées libanaises et internationales (FINUL)",
-      "since": "2023",
-      "status": "Tensions armées et opérations de stabilisation",
-      "summary": "Le Liban fait face à des tensions sécuritaires intérieures accrues, des efforts de désarmement du Hezbollah et une présence internationale renforcée, sur fond de crises politiques persistantes.",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-arriv%C3%A9-dans-un-liban-sous-tension-pour-f%C3%AAter-no%C3%ABl-avec-les-soldats-fran%C3%A7ais-de-la-finul"
-    },
-    {
-      "id": 3,
-      "iso_n3": "760",
-      "country": "Syrie",
-      "zone_label": "LITTORAL SYRIEN ET NORD",
-      "type": "intra_national",
-      "lat": 35.5,
-      "lon": 35.9,
-      "zone_polygon": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              35.7,
-              34.8
-            ],
-            [
-              36.1,
-              35.2
-            ],
-            [
-              36.3,
-              35.7
-            ],
-            [
-              36.0,
-              36.2
-            ],
-            [
-              35.7,
-              36.5
-            ],
-            [
-              35.4,
-              36.3
-            ],
-            [
-              35.5,
-              35.8
-            ],
-            [
-              35.6,
-              35.3
-            ],
-            [
-              35.5,
-              34.9
-            ],
-            [
-              35.7,
-              34.8
-            ]
-          ]
-        ]
-      },
-      "belligerents": "Fractions rebelles, forces étatiques de transition et minorités locales",
-      "since": "2011",
-      "status": "Recomposition post-chute du régime",
-      "summary": "La côte syrienne alaouite connaît un profond sentiment d'abandon et des bouleversements sécuritaires majeurs suite au retrait des forces russes et à la chute du régime de Damas.",
-      "source": "Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html"
-    },
-    {
-      "id": 4,
-      "iso_n3": "434",
-      "country": "Libye",
-      "zone_label": "EST ET BASSIN DE SYRTE",
-      "type": "intra_national",
-      "lat": 31.0,
-      "lon": 18.0,
-      "zone_polygon": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              20.0,
-              30.5
-            ],
-            [
-              22.5,
-              31.2
-            ],
-            [
-              24.0,
-              32.0
-            ],
-            [
-              22.0,
-              32.5
-            ],
-            [
-              20.5,
-              32.1
-            ],
-            [
-              19.0,
-              31.5
-            ],
-            [
-              18.5,
-              30.8
-            ],
-            [
-              20.0,
-              30.5
-            ]
-          ]
-        ]
-      },
-      "belligerents": "Armée nationale libyenne (ANL) vs Gouvernement de Tripoli",
-      "since": "2014",
-      "status": "Partition politique et militaire",
-      "summary": "La Libye demeure divisée entre l'est et l'ouest, marquée par des luttes de pouvoir internes pour le contrôle de l'Armée nationale libyenne suite à des transitions familiales à la tête de la faction.",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam"
-    },
-    {
-      "id": 5,
       "iso_n3": "729",
       "country": "Soudan",
       "zone_label": "KHARTOUM ET DARFOUR",
@@ -599,57 +412,53 @@
           [
             [
               31.8,
+              15.0
+            ],
+            [
+              32.3,
               14.8
             ],
             [
-              32.5,
+              33.1,
               15.2
             ],
             [
-              33.2,
+              33.5,
+              15.9
+            ],
+            [
+              33.0,
+              16.5
+            ],
+            [
+              32.2,
+              16.3
+            ],
+            [
+              31.6,
               15.8
             ],
             [
-              33.8,
-              15.5
-            ],
-            [
-              34.1,
-              14.9
-            ],
-            [
-              33.5,
-              14.2
-            ],
-            [
-              32.8,
-              14.0
-            ],
-            [
-              32.0,
-              14.4
-            ],
-            [
               31.8,
-              14.8
+              15.0
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées soudanaises (FAS) vs Forces de soutien rapide (FSR)",
+      "belligerents": "Forces armées soudanaises (SAF) vs Forces de soutien rapide (RSF)",
       "since": "2023",
-      "status": "Guerre civile destructrice",
-      "summary": "Conflit armé interne d'une extrême violence opposant l'armée régulière aux paramilitaires des FSR, entraînant une crise humanitaire majeure à travers le pays.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/"
+      "status": "Guerre civile majeure",
+      "summary": "Le conflit entre l'armée régulière et les paramilitaires ravage la capitale et plusieurs régions, provoquant une crise humanitaire catastrophique.",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr",
+      "id": 2
     },
     {
-      "id": 6,
       "iso_n3": "180",
       "country": "République démocratique du Congo",
-      "zone_label": "KIVU ET NORD-EST",
+      "zone_label": "EST KIVU",
       "type": "insurrection",
-      "lat": -1.5,
+      "lat": -1.6,
       "lon": 29.2,
       "zone_polygon": {
         "type": "Polygon",
@@ -661,31 +470,27 @@
             ],
             [
               29.0,
-              -2.0
+              -2.8
             ],
             [
-              29.6,
+              29.8,
+              -2.2
+            ],
+            [
+              30.2,
               -1.5
             ],
             [
-              29.9,
-              -0.8
-            ],
-            [
-              29.4,
-              -0.5
-            ],
-            [
-              29.0,
+              29.7,
               -1.0
             ],
             [
-              28.7,
-              -1.6
+              29.1,
+              -1.2
             ],
             [
-              28.3,
-              -2.1
+              28.7,
+              -1.8
             ],
             [
               28.5,
@@ -694,20 +499,20 @@
           ]
         ]
       },
-      "belligerents": "FARDC vs M23 et groupes armés supplétifs",
-      "since": "2012",
-      "status": "Insururrection armée active",
-      "summary": "L'est de la RDC reste le théâtre d'affrontements chroniques entre l'armée congolaise et divers groupes rebelles, provoquant instabilité régionale et déplacements massifs de populations.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/"
+      "belligerents": "FARDC vs M23 et diverses milices armées",
+      "since": "1996",
+      "status": "Insurrection armée chronique et violences intercommunautaires",
+      "summary": "L'est de la RDC reste le théâtre d'affrontements constants entre l'armée congolaise et de multiples groupes rebelles, dont le M23.",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/",
+      "id": 3
     },
     {
-      "id": 7,
       "iso_n3": "104",
       "country": "Birmanie",
       "zone_label": "ETAT SHAN ET FRONTIÈRES",
       "type": "insurrection",
-      "lat": 22.0,
+      "lat": 21.0,
       "lon": 97.0,
       "zone_polygon": {
         "type": "Polygon",
@@ -715,49 +520,258 @@
           [
             [
               96.0,
-              21.0
+              19.5
             ],
             [
-              97.0,
-              21.5
-            ],
-            [
-              98.0,
-              22.2
+              97.2,
+              19.8
             ],
             [
               98.5,
-              23.0
+              20.8
             ],
             [
-              97.8,
-              23.8
+              99.1,
+              22.0
+            ],
+            [
+              98.3,
+              23.1
             ],
             [
               97.0,
-              23.2
-            ],
-            [
-              96.2,
               22.5
             ],
             [
-              95.8,
-              21.8
+              96.1,
+              21.0
             ],
             [
               96.0,
-              21.0
+              19.5
             ]
           ]
         ]
       },
-      "belligerents": "Junte militaire (Tatmadaw) vs Alliances de forces ethniques et milices pro-démocratie",
+      "belligerents": "Junte militaire (Tatmadaw) vs Forces de défense du peuple (PDF) et armées ethniques",
       "since": "2021",
-      "status": "Guerre civile multifronts",
-      "summary": "La Birmanie continue de subir une guerre civile généralisée où la junte militaire perd progressivement le contrôle de vastes portions territoriales au profit de coalitions rebelles.",
+      "status": "Guerre civile généralisée",
+      "summary": "La junte au pouvoir fait face à une offensive coordonnée d'organisations armées ethniques et de mouvements pro-démocratie à travers le pays.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/"
+      "url": "https://www.bbc.co.uk/news",
+      "id": 4
+    },
+    {
+      "iso_n3": "760",
+      "country": "Syrie",
+      "zone_label": "NORD-OUEST ET LITTORAL",
+      "type": "intra_national",
+      "lat": 35.8,
+      "lon": 36.5,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.8,
+              35.2
+            ],
+            [
+              36.5,
+              35.0
+            ],
+            [
+              37.2,
+              35.6
+            ],
+            [
+              37.0,
+              36.4
+            ],
+            [
+              36.2,
+              36.8
+            ],
+            [
+              35.5,
+              36.3
+            ],
+            [
+              35.8,
+              35.2
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Factions rebelles, Forces démocratiques syriennes (FDS) et restes de l'État syrien",
+      "since": "2011",
+      "status": "Conflit fragmenté post-chute du régime",
+      "summary": "Après la chute du régime de Bachar Al-Assad, le pays connaît des recompositions territoriales et des tensions persistantes, notamment sur la côte alaouite.",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html",
+      "id": 5
+    },
+    {
+      "iso_n3": "566",
+      "country": "Nigeria",
+      "zone_label": "DELTAS ET NORD-EST",
+      "type": "insurrection",
+      "lat": 11.5,
+      "lon": 13.0,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.5,
+              10.5
+            ],
+            [
+              12.5,
+              10.2
+            ],
+            [
+              13.8,
+              11.0
+            ],
+            [
+              14.2,
+              12.0
+            ],
+            [
+              13.5,
+              13.1
+            ],
+            [
+              12.1,
+              12.8
+            ],
+            [
+              11.2,
+              11.6
+            ],
+            [
+              11.5,
+              10.5
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Forces armées nigérianes vs Boko Haram et ISWAP",
+      "since": "2009",
+      "status": "Insurrection jihadiste prolongée",
+      "summary": "Le nord-est du Nigeria demeure le foyer d'une insurrection islamiste violente malgré les opérations militaires continues.",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr",
+      "id": 6
+    },
+    {
+      "iso_n3": "504",
+      "country": "Maroc",
+      "zone_label": "SAHARA OCCIDENTAL",
+      "type": "international",
+      "lat": 24.2,
+      "lon": -13.0,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -15.0,
+              21.3
+            ],
+            [
+              -13.5,
+              20.8
+            ],
+            [
+              -12.0,
+              21.5
+            ],
+            [
+              -11.0,
+              23.0
+            ],
+            [
+              -12.5,
+              25.0
+            ],
+            [
+              -14.0,
+              26.5
+            ],
+            [
+              -15.5,
+              25.2
+            ],
+            [
+              -15.0,
+              21.3
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Forces armées royales marocaines vs Front Polisario",
+      "since": "1975",
+      "status": "Conflit gelé à basse intensité",
+      "summary": "La zone frontalière du Sahara occidental reste sous tension permanente entre le Maroc et le Front Polisario le long du mur de sables.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news",
+      "id": 7
+    },
+    {
+      "iso_n3": "706",
+      "country": "Somalie",
+      "zone_label": "CENTRE ET SUD SOMALIEN",
+      "type": "insurrection",
+      "lat": 3.0,
+      "lon": 44.0,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              41.5,
+              1.5
+            ],
+            [
+              42.8,
+              0.5
+            ],
+            [
+              44.5,
+              1.2
+            ],
+            [
+              45.9,
+              2.5
+            ],
+            [
+              45.0,
+              4.0
+            ],
+            [
+              43.2,
+              4.8
+            ],
+            [
+              42.0,
+              3.2
+            ],
+            [
+              41.5,
+              1.5
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Gouvernement fédéral somalien et forces de l'AMISOM vs Al-Shabaab",
+      "since": "2006",
+      "status": "Insurrection islamiste armée",
+      "summary": "Le groupe terroriste Al-Shabaab mène une insurrection armée persistante contre les institutions étatiques somaliennes.",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr",
+      "id": 8
     }
   ]
 }
