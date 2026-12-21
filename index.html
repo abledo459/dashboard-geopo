@@ -166,6 +166,7 @@
             <span id="detailDomainBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider border"></span>
             <span id="detailRegionBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-slate-800/90 border border-slate-700/80 text-slate-200"></span>
             <span id="detailScoreBadge" class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-slate-800/90 border border-slate-700/80 text-slate-200"></span>
+            <span id="detailNewBadge" class="hidden px-2 py-0.5 rounded-full text-[9px] font-mono font-semibold uppercase tracking-wider bg-emerald-500/15 border border-emerald-500/45 text-emerald-300">Nouveau</span>
           </div>
           <button id="closeDetailBtn" type="button" aria-label="Fermer" class="w-7 h-7 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 flex items-center justify-center text-slate-400 hover:text-white text-xs shrink-0 transition">✕</button>
         </div>
@@ -298,6 +299,8 @@
           lon: 43.33,
           domain: 'Securite',
           score: '5/5',
+          is_new: true,
+          published_at: new Date().toISOString(),
           analysis: 'Les perturbations sur le détroit de Bab-el-Mandeb continuent d\'affecter le trafic commercial mondial. Plusieurs armateurs maintiennent le déroutement par le cap de Bonne-Espérance, rallongeant les délais d\'acheminement entre l\'Asie et l\'Europe.',
           sources: 'BBC World, France 24',
           url: 'https://www.bbc.com/news/world'
@@ -311,6 +314,8 @@
           lon: 4.35,
           domain: 'Diplomatie',
           score: '4/5',
+          is_new: false,
+          published_at: new Date(Date.now() - 86400000).toISOString(),
           analysis: 'Les ministres de la Défense de l\'Union européenne examinent le renforcement des capacités industrielles communes et la coordination des achats d\'équipements critiques sur le continent.',
           sources: 'Le Monde',
           url: 'https://www.lemonde.fr/international/'
@@ -324,6 +329,8 @@
           lon: -77.04,
           domain: 'Commerce/Tech',
           score: '4/5',
+          is_new: false,
+          published_at: '2026-12-20T10:49:36.014101+00:00',
           analysis: 'L\'administration américaine annonce un ajustement ciblé des droits de douane visant certains composants électroniques avancés, dans le but de sécuriser les chaînes d\'approvisionnement nationales.',
           sources: 'The Guardian',
           url: 'https://www.theguardian.com/world'
@@ -340,10 +347,10 @@
       ];
 
       const FRANCE_FACTS = [
-        { id: 1, category: 'importante', title: 'Débat budgétaire à l\'Assemblée nationale sur la transition énergétique', location: 'Paris', lat: 48.8566, lon: 2.3522, is_abroad: false, published_at: '20 déc. 2026 à 18:15', summary: 'Les députés examinent plusieurs amendements concernant le financement des infrastructures électriques et le soutien aux énergies renouvelables pour l\'année à venir.', sources: 'Le Monde', url: 'https://www.lemonde.fr/politique/' },
-        { id: 2, category: 'importante', title: 'Modernisation des liaisons ferroviaires régionales autour de Marseille', location: 'Marseille', lat: 43.2965, lon: 5.3698, is_abroad: false, published_at: '20 déc. 2026 à 17:40', summary: 'Un nouveau plan d\'investissement prévoit l\'augmentation de la fréquence des trains régionaux et la rénovation de plusieurs gares stratégiques en Provence.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' },
-        { id: 3, category: 'importante', title: 'Déplacement diplomatique français à Beyrouth', location: 'Beyrouth', lat: 33.8938, lon: 35.5018, is_abroad: true, published_at: '20 déc. 2026 à 16:50', summary: 'La délégation française mène des entretiens bilatéraux avec les autorités libanaises sur la stabilité régionale et l\'aide humanitaire.', sources: 'Le Monde', url: 'https://www.lemonde.fr/international/' },
-        { id: 4, category: 'fait_divers', title: 'Perturbations temporaires sur le réseau de tramway à Lyon', location: 'Lyon', lat: 45.7640, lon: 4.8357, is_abroad: false, published_at: '20 déc. 2026 à 15:25', summary: 'Un incident technique a brièvement interrompu la circulation sur une ligne majeure du centre-ville avant un retour progressif à la normale.', sources: 'Le Parisien', url: 'https://www.leparisien.fr/' }
+        { id: 1, category: 'importante', title: 'Débat budgétaire à l\'Assemblée nationale sur la transition énergétique', location: 'Paris', lat: 48.8566, lon: 2.3522, is_abroad: false, is_new: true, published_at: new Date().toISOString(), summary: 'Les députés examinent plusieurs amendements concernant le financement des infrastructures électriques et le soutien aux énergies renouvelables pour l\'année à venir.', sources: 'Le Monde', url: 'https://www.lemonde.fr/politique/' },
+        { id: 2, category: 'importante', title: 'Modernisation des liaisons ferroviaires régionales autour de Marseille', location: 'Marseille', lat: 43.2965, lon: 5.3698, is_abroad: false, is_new: false, published_at: '20 déc. 2026 à 17:40', summary: 'Un nouveau plan d\'investissement prévoit l\'augmentation de la fréquence des trains régionaux et la rénovation de plusieurs gares stratégiques en Provence.', sources: 'France 24', url: 'https://www.france24.com/fr/france/' },
+        { id: 3, category: 'importante', title: 'Déplacement diplomatique français à Beyrouth', location: 'Beyrouth', lat: 33.8938, lon: 35.5018, is_abroad: true, is_new: false, published_at: '20 déc. 2026 à 16:50', summary: 'La délégation française mène des entretiens bilatéraux avec les autorités libanaises sur la stabilité régionale et l\'aide humanitaire.', sources: 'Le Monde', url: 'https://www.lemonde.fr/international/' },
+        { id: 4, category: 'fait_divers', title: 'Perturbations temporaires sur le réseau de tramway à Lyon', location: 'Lyon', lat: 45.7640, lon: 4.8357, is_abroad: false, is_new: true, published_at: '2026-12-20T15:25:00+00:00', summary: 'Un incident technique a brièvement interrompu la circulation sur une ligne majeure du centre-ville avant un retour progressif à la normale.', sources: 'Le Parisien', url: 'https://www.leparisien.fr/' }
       ];
 
       const FRANCE_POLYGON = [{
@@ -372,6 +379,33 @@
       let franceEdgeLayer = null;
       let franceProjection = null;
       let franceZoom = null;
+
+      // Formate proprement une date ISO en français (heure de Paris)
+      function formatPublishedAt(raw) {
+        if (!raw) return '';
+        const str = String(raw).trim();
+        // Si ce n'est pas un format ISO, on le renvoie tel quel
+        if (!/^\d{4}-\d{2}-\d{2}T/.test(str)) return str;
+
+        const dt = new Date(str);
+        if (Number.isNaN(dt.getTime())) return str;
+
+        const tz = 'Europe/Paris';
+        const dayKeyFmt = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' });
+        const timeFmt = new Intl.DateTimeFormat('fr-FR', { timeZone: tz, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+        const dateFmt = new Intl.DateTimeFormat('fr-FR', { timeZone: tz, day: 'numeric', month: 'short', year: 'numeric' });
+
+        const now = new Date();
+        const yesterday = new Date(now.getTime() - 86400000);
+        const dtKey = dayKeyFmt.format(dt);
+        const nowKey = dayKeyFmt.format(now);
+        const yestKey = dayKeyFmt.format(yesterday);
+        const timeStr = timeFmt.format(dt);
+
+        if (dtKey === nowKey) return `Aujourd'hui à ${timeStr}`;
+        if (dtKey === yestKey) return `Hier à ${timeStr}`;
+        return `${dateFmt.format(dt)} à ${timeStr}`;
+      }
 
       function getSunLatLng(date = new Date()) {
         const start = new Date(Date.UTC(date.getUTCFullYear(), 0, 0));
@@ -476,10 +510,19 @@
         }
 
         byId('detailScoreBadge').textContent = fact.score ? `Criticité ${fact.score}` : 'Criticité —';
+
+        const newBadge = byId('detailNewBadge');
+        if (fact.is_new === true) {
+          newBadge.classList.remove('hidden');
+        } else {
+          newBadge.classList.add('hidden');
+        }
+
         byId('detailTitle').textContent = fact.title || '';
         const pubEl = byId('detailPublishedAt');
-        if (fact.published_at) {
-          pubEl.textContent = `Publié le ${fact.published_at}`;
+        const formattedDate = formatPublishedAt(fact.published_at);
+        if (formattedDate) {
+          pubEl.textContent = `Publié : ${formattedDate}`;
           pubEl.classList.remove('hidden');
         } else {
           pubEl.textContent = '';
@@ -531,6 +574,9 @@
           items.forEach((f) => {
             const btn = document.createElement('button');
             const isActive = f.id === selectedFactId;
+            const newBadgeHtml = f.is_new === true
+              ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/45 text-[9px] font-mono font-semibold uppercase tracking-wider text-emerald-300 shrink-0">Nouveau</span>'
+              : '';
             btn.type = 'button';
             btn.className = `w-full text-left p-2.5 rounded-xl border transition ${
               isActive
@@ -539,7 +585,10 @@
             }`;
             btn.innerHTML = `
               <div class="flex items-center justify-between gap-2 text-[10px] font-mono mb-1">
-                <span class="text-sky-400 truncate">${f.location || ''}${f.region ? ' • ' + f.region : ''}</span>
+                <div class="flex items-center gap-1.5 min-w-0">
+                  <span class="text-sky-400 truncate">${f.location || ''}${f.region ? ' • ' + f.region : ''}</span>
+                  ${newBadgeHtml}
+                </div>
                 <span class="text-slate-400 shrink-0">${f.score || ''}</span>
               </div>
               <div class="text-xs font-medium text-slate-100 leading-snug">${f.title || ''}</div>
@@ -580,7 +629,6 @@
         if (fact.is_abroad === true) return true;
         const lat = Number(fact.lat);
         const lon = Number(fact.lon);
-        // Boîte englobante approximative de la France métropolitaine + Corse
         return lat < 41.2 || lat > 51.3 || lon < -5.3 || lon > 9.7;
       }
 
@@ -682,7 +730,6 @@
             .attr('transform', `translate(${edgeX}, ${edgeY})`);
           const g = outerG.append('g').attr('class', 'france-svg-pin');
 
-          // Flèche pointant vers l'extérieur (direction exacte du pays)
           const arrowG = g.append('g').attr('transform', `rotate(${angleDeg})`);
           arrowG.append('circle').attr('cx', 0).attr('cy', 0).attr('r', 15).attr('fill', glow);
           arrowG.append('polygon')
@@ -728,7 +775,6 @@
           .attr('transform', `translate(${coords[0]}, ${coords[1]})`);
         const g = outerG.append('g').attr('class', 'france-svg-pin');
 
-        // Triangle plus petit avec effet glow couleur + blanc
         g.append('polygon')
           .attr('points', '0,-5.5 5.2,4.2 -5.2,4.2')
           .attr('fill', color)
@@ -792,15 +838,22 @@
         items.forEach((f) => {
           const isOpen = f.id === selectedFranceFactId;
           const abroad = isFactAbroad(f);
+          const formattedDate = formatPublishedAt(f.published_at_iso || f.published_at);
+          const newBadgeHtml = f.is_new === true
+            ? '<span class="px-1.5 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/45 text-[9px] font-mono font-semibold uppercase tracking-wider text-emerald-300 shrink-0">Nouveau</span>'
+            : '';
           const card = document.createElement('div');
           card.className = `rounded-xl border transition cursor-pointer ${isOpen ? activeBorder : hoverBorder}`;
           card.innerHTML = `
             <div class="p-3">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                <span class="text-[11px] font-mono ${accentText} font-semibold">
-                  ${f.location || ''}${abroad ? ' · Étranger' : ''}
-                </span>
-                ${f.published_at ? `<span class="px-2 py-0.5 rounded bg-slate-800/90 border border-slate-700/80 text-[11px] font-mono font-medium text-slate-100">${f.published_at}</span>` : ''}
+                <div class="flex items-center gap-1.5 min-w-0">
+                  <span class="text-[11px] font-mono ${accentText} font-semibold">
+                    ${f.location || ''}${abroad ? ' · Étranger' : ''}
+                  </span>
+                  ${newBadgeHtml}
+                </div>
+                ${formattedDate ? `<span class="px-2 py-0.5 rounded bg-slate-800/90 border border-slate-700/80 text-[11px] font-mono font-medium text-slate-100">${formattedDate}</span>` : ''}
               </div>
               <div class="text-xs sm:text-[13px] font-medium text-white leading-snug">${f.title || ''}</div>
               ${isOpen ? `
