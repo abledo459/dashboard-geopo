@@ -1,1 +1,1 @@
-# dashboard-geopo
+Cc petit site interactif pour faire une veille géopolitique fait avec gemini (car je n'y connais rien en programmation) voilà si vous avez des conseils/idées envoyez-moi un mess sur Discord : korayy4659
