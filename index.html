@@ -631,6 +631,10 @@
           if (payload.updated_at) {
             byId('lastUpdatedLabel').textContent = `Dernière mise à jour : ${payload.updated_at}`;
           }
+          if (viewMode === 'conflicts') {
+            renderConflictList();
+            renderConflictZonesOverlay();
+          }
         } catch (_) {}
       }
 
@@ -1443,6 +1447,14 @@
                 const dot = document.createElement('span');
                 dot.className = 'geopo-target-dot';
                 el.appendChild(dot);
+                if (d.location) {
+                  const lbl = document.createElement('span');
+                  lbl.className = 'geopo-pin-label';
+                  lbl.style.opacity = '0.95';
+                  lbl.style.borderColor = d.color || '#38bdf8';
+                  lbl.textContent = d.location;
+                  el.appendChild(lbl);
+                }
                 return el;
               }
               const cfg = DOMAIN_CONFIG[d.domain] || DOMAIN_CONFIG.Diplomatie;
