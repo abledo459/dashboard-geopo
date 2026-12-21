@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12/2026 22:17 UTC",
+  "updated_at": "21/12/2026 23:20 UTC",
   "daily_facts": [
     {
       "title": "Intensification des frappes russes et contre-offensives ukrainiennes en profondeur",
@@ -361,115 +361,129 @@
   "france_facts": [
     {
       "category": "importante",
-      "title": "Canal+ menace de remettre en cause ses accords de financement du cinéma après la hausse de la TVA",
+      "title": "Budget 2027 : neuf recours constitutionnels déposés contre le gouvernement",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": false,
-      "published_at": "2026-12-21T22:16:09+01:00",
-      "summary": "Le groupe Canal+ a convoqué les organisations professionnelles du cinéma pour le mois de janvier afin de discuter des accords de financement. Cette décision fait suite à la hausse de la TVA et pourrait mener à une réévaluation des engagements d'investissements prévus entre 2028 et 2032.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Les budgets de l'État et de la Sécurité sociale font l'objet de neuf saisines émanant de l'opposition, des macronistes et du Premier ministre Sébastien Lecornu. Les débats se concentrent notamment sur la rétroactivité jugée litigieuse de plusieurs mesures adoptées.",
+      "sources": "Le Monde Politique, Le Parisien",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html",
       "id": 1
     },
     {
       "category": "importante",
-      "title": "Soutien aux commerçants : le gouvernement prolonge les soldes d'hiver d'une semaine",
+      "title": "Soutien aux commerçants : les soldes d'hiver prolongés d'une semaine",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": false,
-      "published_at": "2026-12-21T22:12:03+01:00",
-      "summary": "Face aux récentes dégradations impactant l'activité économique, le Premier ministre Sébastien Lecornu a annoncé la prolongation d'une semaine des soldes d'hiver. Cette mesure exceptionnelle vise à offrir un répit bienvenu aux commerçants touchés.",
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Le Premier ministre Sébastien Lecornu a annoncé la prolongation des soldes d'hiver d'une semaine supplémentaire afin d'aider les commerçants touchés par de récentes dégradations. Cette mesure décisive vise à relancer l'activité économique en fin de période.",
       "sources": "Le Parisien, Midi Libre, L'Indépendant",
-      "url": "https://www.lindependant.fr/2026/12/21/soutien-aux-commercants-les-soldes-dhiver-seront-prolonges-dune-semaine-annonce-le-premier-ministre-13714957.php",
+      "url": "https://www.midilibre.fr/2026/12/21/les-soldes-dhiver-vont-etre-prolongees-dune-semaine-cette-annee-voici-les-nouvelles-dates-durant-lesquelles-vous-pourrez-faire-de-belles-affaires-13714902.php",
       "id": 2
     },
     {
       "category": "importante",
-      "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer Mgr Laurent Ulrich cardinal",
+      "title": "Des victimes de violences sexuelles demandent au pape de ne pas nommer cardinal l'archevêque de Paris",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": false,
-      "published_at": "2026-12-21T21:51:36+01:00",
-      "summary": "Un collectif de victimes de violences sexuelles a exhorté le souverain pontife à renoncer à l'élévation de l'archevêque de Paris au rang de cardinal. Les contestataires lui reprochent d'avoir maintenu au sein de l'Église des individus mis en cause durant son mandat.",
-      "sources": "L'Indépendant",
-      "url": "https://www.lindependant.fr/2026/12/21/des-victimes-de-violences-sexuelles-demandent-au-pape-de-ne-pas-nommer-cardinal-larcheveque-de-paris-13714948.php",
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Un collectif de victimes de violences sexuelles a publiquement appelé le souverain pontife à renoncer à élever Mgr Laurent Ulrich au rang de cardinal. Les contestataires reprochent à l'archevêque de Paris d'avoir maintenu en fonction des ecclésiastiques mis en cause durant son mandat.",
+      "sources": "L'Indépendant, Le Parisien",
+      "url": "https://www.leparisien.fr/societe/religions/un-collectif-de-victimes-de-violences-sexuelles-demande-au-pape-de-renoncer-a-elever-larcheveque-de-paris-au-rang-de-cardinal-22-12-2026-ZUYCZNMCABGPXLPOE6CECDIEGI.php",
       "id": 3
     },
     {
       "category": "fait_divers",
-      "title": "Placement de l'enfant Denzel : le garçon de 9 ans sera confié à sa famille avant Noël",
+      "title": "Placement de Denzel : le garçon de 9 ans sera confié à sa famille avant Noël",
       "location": "Montpellier",
       "lat": 43.6108,
       "lon": 3.8767,
       "is_abroad": false,
       "is_new": false,
-      "published_at": "2026-12-21T21:36:41+01:00",
-      "summary": "Après plusieurs jours de tensions et des manifestations de la communauté des gens du voyage consécutives au placement du jeune Denzel, une issue favorable a été trouvée. L'enfant sera finalement confié à des membres de sa famille dès avant les fêtes de fin d'année.",
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Après plusieurs jours de tensions et de manifestations de la communauté des gens du voyage consécutives au placement de l'enfant, un accord a été trouvé. Denzel sera rendu à des proches avant les fêtes de fin d'année, selon l'avocat de la famille.",
       "sources": "Midi Libre, L'Indépendant",
-      "url": "https://www.lindependant.fr/2026/12/21/mon-fils-va-nous-etre-rendu-apres-les-violentes-protestations-des-gens-du-voyage-le-garcon-de-9-ans-sera-finalement-confie-a-des-membres-de-sa-famille-13714942.php",
+      "url": "https://www.midilibre.fr/2026/12/21/son-placement-avait-declenche-des-violences-chez-les-gens-du-voyage-denzel-9-ans-sera-finalement-confie-a-sa-famille-avant-noel-13714895.php",
       "id": 4
     },
     {
       "category": "importante",
-      "title": "Deezer lance un bouton pour exclure la musique générée par l'intelligence artificielle",
+      "title": "Deezer lance un bouton pour exclure la musique générée par intelligence artificielle",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": false,
-      "published_at": "2026-12-21T21:06:20+01:00",
-      "summary": "Face à l'afflux massif de titres générés par l'IA au quotidien, la plateforme française Deezer permet désormais à ses abonnés de les masquer. Cette fonctionnalité inédite a pour objectif affiché de privilégier la créativité authentiquement humaine.",
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Face à l'afflux massif quotidien de dizaines de milliers de pistes créées par des algorithmes, la plateforme française Deezer réagit. Elle met en place une fonctionnalité permettant aux abonnés de filtrer ces contenus pour privilégier la créativité humaine.",
       "sources": "Le Monde Politique, Midi Libre",
       "url": "https://www.midilibre.fr/2026/12/21/vous-ne-voulez-plus-ecouter-de-musique-generee-par-ia-deezer-lance-un-bouton-pour-lexclure-et-privilegier-la-creativite-humaine-13714929.php",
       "id": 5
     },
     {
       "category": "importante",
-      "title": "Liban : Emmanuel Macron appelle au déploiement d'une nouvelle mission multinationale",
+      "title": "Emmanuel Macron appelle au déploiement d’une mission multinationale au Liban",
       "location": "Liban",
       "lat": 33.8547,
       "lon": 35.8623,
       "is_abroad": true,
       "is_new": false,
-      "published_at": "2026-12-21T20:47:14+01:00",
-      "summary": "Le chef de l'Etat français a insisté sur l'importance du respect de la souveraineté libanaise et du retrait des troupes israéliennes. Il préconise en outre le désarmement du Hezbollah pour instaurer une paix durable après la Finul.",
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Le chef de l’État français a plaidé pour le respect de la souveraineté libanaise et le retrait des troupes israéliennes du sud du pays. Il a également insisté sur la nécessité d'instaurer une nouvelle mission multinationale après la Finul et d'œuvrer au désarmement du Hezbollah.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
       "id": 6
     },
     {
       "category": "fait_divers",
-      "title": "Agression du maire de Canet-d'Aude : vive émotion et incompréhension dans le village",
+      "title": "Agression du maire de Canet-d'Aude : vive émotion dans les Corbières",
       "location": "Canet-d'Aude",
-      "lat": 43.2503,
+      "lat": 43.2428,
       "lon": 2.7667,
       "is_abroad": false,
       "is_new": false,
-      "published_at": "2026-12-21T19:56:56+01:00",
-      "summary": "Quelques jours après l'agression de Frédéric Hernandez, maire de Canet-d'Aude, les habitants et les élus locaux restent profondément marqués. Cet acte de violence suscite un émoi considérable au sein de cette commune des Corbières.",
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Quelques jours après l'agression subie par l'édile Frédéric Hernandez, les habitants et les élus locaux expriment leur profonde incompréhension. Cet acte de violence suscite une vague de solidarité et de soutien au sein de la commune.",
       "sources": "L'Indépendant",
       "url": "https://www.lindependant.fr/2026/12/21/agression-du-maire-de-canet-daude-tristesse-et-incomprehension-dans-ce-village-des-corbieres-13714062.php",
       "id": 7
     },
     {
       "category": "fait_divers",
-      "title": "Nathan, lycéen de 16 ans porté disparu à Saint-Mathieu-de-Tréviers, a été retrouvé sain et sauf",
-      "location": "Montpellier",
-      "lat": 43.6108,
-      "lon": 3.8767,
+      "title": "Attentat déjoué par la DGSI : des personnalités politiques et des sièges visés",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Une enquête menée par la DGSI a permis de déjouer un projet d'attentat mené par de jeunes individus imprégnés de nihilisme violent, ciblant notamment des figures politiques et le siège de LFI. Deux suspects âgés de 17 et 18 ans ont été mis en examen dans le cadre de ce dossier.",
+      "sources": "Le Monde / France 24, France 24 France, Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/21/attentat-dejoue-par-la-dgsi-personnalites-politiques-visees-enveloppes-a-la-ricine-nihilisme-violent-ce-que-lon-sait-de-lenquete-13714824.php",
+      "id": 8
+    },
+    {
+      "category": "importante",
+      "title": "L'Humanité confrontée à une cyberattaque d'envergure",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-21T19:39:39+01:00",
-      "summary": "Le jeune homme qui n'avait plus donné signe de vie depuis le 16 décembre a été localisé ce lundi en fin d'après-midi près de la gare Saint-Roch. Ses proches ont été prévenus par des connaissances, mettant fin à l'angoisse de sa disparition.",
-      "sources": "Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/21/des-amis-a-lui-nous-ont-appeles-nathan-16-ans-disparu-depuis-le-16-decembre-a-saint-mathieu-de-treviers-a-ete-retrouve-13714901.php",
-      "id": 8
+      "published_at": "2026-12-21T23:19:24.654851+00:00",
+      "summary": "Le journal L'Humanité fait face depuis plusieurs jours à une cyberattaque malveillante perturbant ses services numériques. Les équipes techniques se mobilisent pour rétablir l'intégralité des plateformes dans les plus brefs délais.",
+      "sources": "L'Humanité",
+      "url": "https://www.humanite.fr/medias/cyberattaque/lhumanite-confrontee-a-une-cyberattaque",
+      "id": 9
     },
     {
       "category": "fait_divers",
@@ -483,7 +497,7 @@
       "summary": "La Commission de la carte de presse a été la cible d'une cyberattaque d'envergure menaçant les données personnelles de milliers de journalistes. Une enquête officielle a immédiatement été ouverte pour identifier l'origine de l'intrusion.",
       "sources": "Le Parisien",
       "url": "https://www.leparisien.fr/faits-divers/des-donnees-de-milliers-de-journalistes-compromises-la-commission-de-la-carte-de-presse-visee-par-une-cyberattaque-une-enquete-ouverte-21-12-2026-LXVBQCNH3FGWNKXTILVYE2V6W4.php",
-      "id": 9
+      "id": 10
     },
     {
       "category": "importante",
@@ -497,20 +511,6 @@
       "summary": "L'élu écologiste marseillais Amine Kessaci a annoncé quitter son poste de porte-parole en raison de l'accord conclu entre son parti et La France insoumise. Il choisit ainsi de se rapprocher de Raphaël Glucksmann en vue de la présidentielle.",
       "sources": "Midi Libre",
       "url": "https://www.midilibre.fr/2026/12/21/presidentielle-2027-nouveau-depart-chez-les-ecologistes-amine-kessaci-annonce-quitter-son-poste-de-porte-parole-apres-laccord-avec-lfi-13714879.html",
-      "id": 10
-    },
-    {
-      "category": "importante",
-      "title": "Projet d'attentat terroriste déjoué : deux adolescents mis en examen et tensions politiques",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-21T19:01:03+01:00",
-      "summary": "Deux jeunes hommes radicalisés ont été écroués pour un projet d'attentat visant notamment le siège de La France insoumise et des personnalités politiques. Le parti de Jean-Luc Mélenchon a vertement critiqué le manque de communication du ministère de l'Intérieur face à ces menaces.",
-      "sources": "Le Monde / France 24, France 24 France, Midi Libre",
-      "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
       "id": 11
     },
     {
@@ -520,7 +520,7 @@
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-21T19:00:15+01:00",
       "summary": "Les budgets de l'Etat et de la Sécurité sociale font l'objet de neuf saisines émanant de l'opposition, de la majorité et du Premier ministre Sébastien Lecornu. Le cœur des contestations porte essentiellement sur la rétroactivité de plusieurs dispositions adoptées.",
       "sources": "Le Monde Politique",
@@ -560,7 +560,7 @@
     {
       "iso_n3": "804",
       "country": "Ukraine",
-      "zone_label": "FRONT DU DONBASS ET DE ZAPORIZHZHIA",
+      "zone_label": "DONBASS ET FRONT EST",
       "type": "international",
       "lat": 48.0,
       "lon": 37.8,
@@ -569,61 +569,168 @@
         "coordinates": [
           [
             [
-              35.1,
-              47.5
-            ],
-            [
               36.2,
               47.1
             ],
             [
-              37.9,
-              47.3
-            ],
-            [
-              38.4,
-              48.0
-            ],
-            [
-              39.0,
-              48.5
+              37.0,
+              46.8
             ],
             [
               38.2,
-              49.0
+              47.2
             ],
             [
-              37.5,
+              39.1,
+              48.0
+            ],
+            [
+              38.5,
               48.8
             ],
             [
-              37.0,
-              48.2
+              37.9,
+              49.3
             ],
             [
-              36.0,
-              47.9
+              37.2,
+              49.0
             ],
             [
-              35.1,
-              47.5
+              36.8,
+              48.5
+            ],
+            [
+              36.5,
+              47.8
+            ],
+            [
+              36.2,
+              47.1
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées de la Fédération de Russie vs Forces armées de l'Ukraine",
+      "belligerents": "Forces armées de la Fédération de Russie vs. Forces armées de l'Ukraine",
       "since": "2014",
-      "status": "Actif / Haute intensité",
-      "summary": "La ville de Zaporizhzhia et l'ensemble du front oriental font face à des frappes et des combats terrestres continus, marquant une phase de forte pression militaire russe.",
+      "status": "Guerre de haute intensité",
+      "summary": "Le conflit dans l'est de l'Ukraine, transformé en invasion à grande échelle en février 2022, reste le théâtre d'affrontements conventionnels les plus destructeurs en Europe depuis la Seconde Guerre mondiale. Les frappes russes ciblent inlassablement les infrastructures énergétiques et les centres urbains, tandis que Kyiv intensifie ses opérations en profondeur sur le territoire russe.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "id": 1
+      "id": 1,
+      "intensity_rank": 5,
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Invasion_de_l%27Ukraine_par_la_Russie",
+      "timeline": [
+        {
+          "date": "Fév. 2014",
+          "event": "Annexion de la Crimée et soulèvement pro-russe dans le Donbass."
+        },
+        {
+          "date": "Fév. 2022",
+          "event": "Lancement de l'invasion militaire à grande échelle de l'Ukraine par la Russie."
+        },
+        {
+          "date": "Avr. 2022",
+          "event": "Retrait des forces russes du nord de l'Ukraine et recentrage sur le Donbass."
+        },
+        {
+          "date": "Sep. 2022",
+          "event": "Contre-offensive ukrainienne fulgurante dans la région de Kharkiv."
+        },
+        {
+          "date": "Nov. 2022",
+          "event": "Libération de Kherson et recul russe sur la rive gauche du Dniepr."
+        },
+        {
+          "date": "Juin 2023",
+          "event": "Lancement de la contre-offensive d'été ukrainienne dans le sud et l'est."
+        },
+        {
+          "date": "Fév. 2024",
+          "event": "Chute d'Avdiïvka après des mois de combats acharnés."
+        },
+        {
+          "date": "Août 2024",
+          "event": "Incursion surprise des forces ukrainiennes dans l'oblast russe de Koursk."
+        }
+      ]
+    },
+    {
+      "iso_n3": "729",
+      "country": "Soudan",
+      "zone_label": "KHARTOUM ET DARFOUR",
+      "type": "intra_national",
+      "lat": 15.5,
+      "lon": 32.5,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.8,
+              15.0
+            ],
+            [
+              32.5,
+              14.8
+            ],
+            [
+              33.3,
+              15.2
+            ],
+            [
+              33.8,
+              15.8
+            ],
+            [
+              33.2,
+              16.5
+            ],
+            [
+              32.4,
+              16.2
+            ],
+            [
+              31.9,
+              15.7
+            ],
+            [
+              31.8,
+              15.0
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Forces armées soudanaises (SAF) vs. Forces de soutien rapide (FSR)",
+      "since": "2023",
+      "status": "Guerre civile généralisée et crise humanitaire",
+      "summary": "La guerre civile au Soudan oppose l'armée régulière aux paramilitaires des Forces de soutien rapide, provoquant l'un des déplacements de population les plus massifs au monde et des famines localisées, notamment dans les régions de Khartoum et du Darfour.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "id": 2,
+      "intensity_rank": 5,
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(2023)",
+      "timeline": [
+        {
+          "date": "Avr. 2023",
+          "event": "Éclatement des combats armés à Khartoum entre l'armée et les FSR."
+        },
+        {
+          "date": "Juin 2023",
+          "event": "Extension des violences ethniques et massacres dans la région du Darfour."
+        },
+        {
+          "date": "Déc. 2023",
+          "event": "Prise de Wad Madani par les FSR, élargissant leur emprise territoriale."
+        }
+      ]
     },
     {
       "iso_n3": "376",
-      "country": "Israël",
-      "zone_label": "BANDE DE GAZA ET FRONTIÈRE LIBANAISE",
-      "type": "international",
+      "country": "Israël / Palestine",
+      "zone_label": "BANDE DE GAZA",
+      "type": "intra_national",
+      "intensity_rank": 5,
       "lat": 31.4,
       "lon": 34.4,
       "zone_polygon": {
@@ -635,20 +742,28 @@
               31.2
             ],
             [
+              34.4,
+              31.1
+            ],
+            [
               34.5,
-              31.2
+              31.3
             ],
             [
               34.6,
               31.5
             ],
             [
-              34.4,
+              34.5,
               31.6
             ],
             [
+              34.3,
+              31.5
+            ],
+            [
               34.2,
-              31.4
+              31.3
             ],
             [
               34.2,
@@ -657,67 +772,456 @@
           ]
         ]
       },
-      "belligerents": "Tsahal (Armée israélienne) vs Hamas et factions alliées",
+      "belligerents": "Forces de défense d'Israël vs. Hamas et factions armées palestiniennes",
       "since": "2023",
-      "status": "Actif / Conflit armé",
-      "summary": "Poursuite des frappes israéliennes ciblées dans la bande de Gaza touchant des infrastructures et des zones urbaines denses, sur fond de tensions régionales persistantes.",
+      "status": "Conflit armé actif et crise humanitaire",
+      "summary": "L'enclave palestinienne de Gaza subit des opérations militaires israéliennes continues et dévastatrices suite aux attentats d'octobre 2023. Malgré les changements politiques régionaux et les efforts diplomatiques internationaux, les frappes se poursuivent, provoquant une crise humanitaire sans précédent et une insécurité chronique pour les populations civiles.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_Isra%C3%ABl-Hamas",
+      "timeline": [
+        {
+          "date": "Oct. 2023",
+          "event": "Attaque d'envergure du Hamas en territoire israélien et déclenchement de la guerre."
+        },
+        {
+          "date": "Nov. 2023",
+          "event": "Première trêve humanitaire et échange d'otages contre des prisonniers."
+        },
+        {
+          "date": "Déc. 2023",
+          "event": "Extension des opérations terrestres israéliennes à l'ensemble de la bande de Gaza."
+        },
+        {
+          "date": "Mai 2024",
+          "event": "Offensive sur Rafah et prise du point de passage frontalier avec l'Égypte."
+        }
+      ],
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "id": 2
+      "id": 3
     },
     {
-      "iso_n3": "434",
-      "country": "Libye",
-      "zone_label": "EST DE LA LIBYE ET CYRÉNAÏQUE",
+      "iso_n3": "760",
+      "country": "Syrie",
+      "zone_label": "NORD-OUEST SYRIEN (IDLIB)",
       "type": "intra_national",
-      "lat": 32.1,
-      "lon": 20.0,
+      "intensity_rank": 4,
+      "lat": 35.9,
+      "lon": 36.6,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              19.8,
-              30.5
+              36.2,
+              35.5
             ],
             [
-              21.5,
-              30.8
+              36.8,
+              35.3
             ],
             [
-              23.5,
-              31.2
+              37.2,
+              35.8
             ],
             [
-              24.0,
-              32.0
+              37.0,
+              36.5
             ],
             [
-              22.5,
-              32.8
+              36.4,
+              36.8
             ],
             [
-              20.5,
-              32.5
+              35.9,
+              36.3
             ],
             [
-              19.5,
-              31.5
+              36.0,
+              35.8
             ],
             [
-              19.8,
-              30.5
+              36.2,
+              35.5
             ]
           ]
         ]
       },
-      "belligerents": "Armée nationale libyenne (ANL) vs Factions rivales",
+      "belligerents": "Factions rebelles et islamistes vs. Forces loyalistes syriennes et alliés",
+      "since": "2011",
+      "status": "Conflit gelé mais instable",
+      "summary": "La poche d'Idlib et le nord-ouest de la Syrie demeurent le dernier grand bastion de l'opposition armée au régime de Damas, protégé par des équilibres géopolitiques fragiles entre la Turquie et la Russie malgré des bombardements sporadiques.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_syrienne",
+      "timeline": [
+        {
+          "date": "Mars 2011",
+          "event": "Répression des manifestations pacifiques et militarisation du soulèvement syrien."
+        },
+        {
+          "date": "Sep. 2015",
+          "event": "Intervention militaire directe de la Russie au soutien du régime syrien."
+        },
+        {
+          "date": "Mars 2020",
+          "event": "Conclusion d'un accord de cessez-le-feu russo-turc stabilisant la ligne de front d'Idlib."
+        }
+      ],
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
+      "id": 4
+    },
+    {
+      "iso_n3": "180",
+      "country": "République démocratique du Congo",
+      "zone_label": "EST DE LA RDC (KIVU)",
+      "type": "insurrection",
+      "lat": -1.5,
+      "lon": 29.2,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.5,
+              -2.5
+            ],
+            [
+              29.0,
+              -2.8
+            ],
+            [
+              29.8,
+              -2.0
+            ],
+            [
+              30.2,
+              -1.2
+            ],
+            [
+              29.5,
+              -0.8
+            ],
+            [
+              28.9,
+              -1.2
+            ],
+            [
+              28.5,
+              -1.8
+            ],
+            [
+              28.5,
+              -2.5
+            ]
+          ]
+        ]
+      },
+      "belligerents": "FARDC et forces régionales vs. M23 et groupes armés supplétifs",
+      "since": "2012",
+      "status": "Conflit armé persistant et tensions régionales",
+      "summary": "L'est de la République démocratique du Congo reste déchiré par des décennies de violence insurrectionnelle, exacerbée par la résurgence du mouvement M23 et les rivalités géopolitiques transfrontalières dans la région des Grands Lacs.",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "id": 5,
+      "intensity_rank": 4,
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Mouvement_du_23_mars",
+      "timeline": [
+        {
+          "date": "Avr. 2012",
+          "event": "Mutinerie d'anciens rebelles du CNDP et création du mouvement M23."
+        },
+        {
+          "date": "Nov. 2012",
+          "event": "Prise temporaire de la ville stratégique de Goma par les rebelles."
+        },
+        {
+          "date": "Nov. 2021",
+          "event": "Reprise massive des offensives armées du M23 dans le Nord-Kivu."
+        }
+      ]
+    },
+    {
+      "iso_n3": "104",
+      "country": "Myanmar",
+      "zone_label": "ÉTATS ETHNIQUES DU MYANMAR",
+      "type": "insurrection",
+      "lat": 21.9,
+      "lon": 96.1,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              95.0,
+              20.0
+            ],
+            [
+              96.5,
+              19.8
+            ],
+            [
+              98.0,
+              21.0
+            ],
+            [
+              99.0,
+              22.5
+            ],
+            [
+              97.8,
+              24.0
+            ],
+            [
+              96.0,
+              23.5
+            ],
+            [
+              95.2,
+              21.8
+            ],
+            [
+              95.0,
+              20.0
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Junte militaire (Tatmadaw) vs. Alliance des armées ethniques et Forces de défense du peuple",
+      "since": "2021",
+      "status": "Guerre civile asymétrique et perte de contrôle de la junte",
+      "summary": "Depuis le coup d'État de 2021, le Myanmar est en proie à une insurrection armée généralisée menée par une coalition d'armées ethniques et de milices pro-démocratie qui grignotent progressivement les positions de la junte militaire dans les zones frontalières.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "id": 6,
+      "intensity_rank": 4,
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_depuis_2021_au_Myanmar",
+      "timeline": [
+        {
+          "date": "Fév. 2021",
+          "event": "Coup d'État militaire et arrestation d'Aung San Suu Kyi."
+        },
+        {
+          "date": "Sep. 2021",
+          "event": "Déclaration de guerre populaire et formation du Gouvernement d'unité nationale."
+        },
+        {
+          "date": "Oct. 2023",
+          "event": "Lancement de l'offensive coordonnée 'Opération 1027' par l'Alliance Fraternité."
+        }
+      ]
+    },
+    {
+      "iso_n3": "422",
+      "country": "Liban",
+      "zone_label": "LIBAN SUD",
+      "type": "international",
+      "intensity_rank": 4,
+      "lat": 33.3,
+      "lon": 35.4,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.1,
+              33.1
+            ],
+            [
+              35.4,
+              33.0
+            ],
+            [
+              35.7,
+              33.2
+            ],
+            [
+              35.9,
+              33.4
+            ],
+            [
+              35.6,
+              33.6
+            ],
+            [
+              35.3,
+              33.5
+            ],
+            [
+              35.1,
+              33.3
+            ],
+            [
+              35.1,
+              33.1
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Tsahal vs. Hezbollah",
+      "since": "2023",
+      "status": "Combats frontaliers et intervention multinationale en discussion",
+      "summary": "Le sud du Liban constitue un front majeur d'affrontements entre l'armée israélienne et le mouvement armé Hezbollah. Face à l'effondrement des structures de sécurité traditionnelles et aux destructions massives, la communauté internationale appelle au déploiement de nouvelles missions multinationales pour restaurer la souveraineté libanaise.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Conflit_Isra%C3%ABl-Hezbollah_(depuis_2023)",
+      "timeline": [
+        {
+          "date": "Oct. 2023",
+          "event": "Ouverture d'un front de solidarité par le Hezbollah le lendemain des attaques du Hamas."
+        },
+        {
+          "date": "Juil. 2024",
+          "event": "Escalade majeure suite à l'assassinat de cadres dirigeants du mouvement."
+        },
+        {
+          "date": "Sep. 2024",
+          "event": "Campagne de frappes aériennes massives d'Israël et invasion terrestre du Sud-Liban."
+        },
+        {
+          "date": "Nov. 2024",
+          "event": "Conclusion fragile d'un cessez-le-feu négocié sous égide internationale."
+        }
+      ],
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
+      "id": 7
+    },
+    {
+      "iso_n3": "887",
+      "country": "Yémen",
+      "zone_label": "NORD ET CENTRE DU YÉMEN",
+      "type": "intra_national",
+      "intensity_rank": 3,
+      "lat": 15.3,
+      "lon": 44.2,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.5,
+              14.8
+            ],
+            [
+              44.5,
+              14.5
+            ],
+            [
+              45.8,
+              15.2
+            ],
+            [
+              46.2,
+              16.2
+            ],
+            [
+              45.1,
+              16.8
+            ],
+            [
+              43.9,
+              16.0
+            ],
+            [
+              43.5,
+              15.2
+            ],
+            [
+              43.5,
+              14.8
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Mouvement Houthis (Ansar Allah) vs. Gouvernement reconnu et coalition régionale",
       "since": "2014",
-      "status": "Instabilité politique et militaire",
-      "summary": "Transition au sommet de l'Armée nationale libyenne dans l'est du pays avec la désignation de Saddam Haftar pour succéder à son père.",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
-      "id": 3
+      "status": "Ni guerre ni paix / Confrontation maritime active",
+      "summary": "Le Yémen reste divisé entre le nord contrôlé par les rebelles houthis et le sud aux mains des forces pro-gouvernementales. Si les combats terrestres directs ont diminué, les Houthis maintiennent une posture agressive et des actions de harcèlement en mer Rouge.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_y%C3%A9m%C3%A9nite",
+      "timeline": [
+        {
+          "date": "Sep. 2014",
+          "event": "Prise de la capitale Sanaa par les rebelles houthis."
+        },
+        {
+          "date": "Mars 2015",
+          "event": "Intervention militaire de la coalition menée par l'Arabie saoudite."
+        },
+        {
+          "date": "Avr. 2022",
+          "event": "Mise en place d'une trêve par l'ONU marquant un coup d'arrêt aux offensives majeures."
+        }
+      ],
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "id": 8
+    },
+    {
+      "iso_n3": "566",
+      "country": "Nigeria",
+      "zone_label": "NORD-EST DU NIGÉRIA (BOKO HARAM)",
+      "type": "insurrection",
+      "intensity_rank": 3,
+      "lat": 11.8,
+      "lon": 13.1,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              11.5,
+              11.0
+            ],
+            [
+              12.5,
+              10.5
+            ],
+            [
+              13.8,
+              11.2
+            ],
+            [
+              14.2,
+              12.5
+            ],
+            [
+              13.5,
+              13.5
+            ],
+            [
+              12.2,
+              13.0
+            ],
+            [
+              11.5,
+              12.0
+            ],
+            [
+              11.5,
+              11.0
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Forces armées nigérianes vs. Boko Haram et ISWAP",
+      "since": "2009",
+      "status": "Insurrection jihadiste de basse intensité",
+      "summary": "Le bassin du lac Tchad et le nord-est du Nigeria sont le théâtre d'une insurrection islamiste prolongée menée par Boko Haram et sa faction dissidente l'ISWAP, engendrant une insécurité chronique et des crises humanitaires répétées.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Insurrection_de_Boko_Haram",
+      "timeline": [
+        {
+          "date": "Juil. 2009",
+          "event": "Soulèvement armé initial de Boko Haram sévèrement réprimé à Maiduguri."
+        },
+        {
+          "date": "Avr. 2014",
+          "event": "Enlèvement de lycéennes à Chibok, provoquant une indignation mondiale."
+        },
+        {
+          "date": "Août 2016",
+          "event": "Scission du groupe et création de l'État islamique en province d'Afrique de l'Ouest (ISWAP)."
+        }
+      ],
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "id": 9
     },
     {
       "iso_n3": "466",
@@ -775,165 +1279,177 @@
       "summary": "Le pays fait face à une insurrection persistante au Sahel, doublée d'un durcissement du pouvoir militaire envers la société civile et les ONG locales.",
       "source": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
-      "id": 4
+      "id": 10
     },
     {
-      "iso_n3": "729",
-      "country": "Soudan",
-      "zone_label": "KHARTOUM ET RÉGION DU DARFOUR",
+      "iso_n3": "434",
+      "country": "Libye",
+      "zone_label": "EST DE LA LIBYE ET CYRÉNAÏQUE",
       "type": "intra_national",
-      "lat": 15.5,
-      "lon": 32.5,
+      "lat": 32.1,
+      "lon": 20.0,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              30.0,
-              13.0
+              19.8,
+              30.5
             ],
             [
-              32.0,
-              12.5
+              21.5,
+              30.8
+            ],
+            [
+              23.5,
+              31.2
+            ],
+            [
+              24.0,
+              32.0
+            ],
+            [
+              22.5,
+              32.8
+            ],
+            [
+              20.5,
+              32.5
+            ],
+            [
+              19.5,
+              31.5
+            ],
+            [
+              19.8,
+              30.5
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Armée nationale libyenne (ANL) vs Factions rivales",
+      "since": "2014",
+      "status": "Instabilité politique et militaire",
+      "summary": "Transition au sommet de l'Armée nationale libyenne dans l'est du pays avec la désignation de Saddam Haftar pour succéder à son père.",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
+      "id": 11
+    },
+    {
+      "iso_n3": "376",
+      "country": "Israël",
+      "zone_label": "BANDE DE GAZA ET FRONTIÈRE LIBANAISE",
+      "type": "international",
+      "lat": 31.4,
+      "lon": 34.4,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.2,
+              31.2
             ],
             [
               34.5,
-              14.0
+              31.2
             ],
             [
-              35.0,
-              16.0
+              34.6,
+              31.5
             ],
             [
-              33.5,
-              17.0
+              34.4,
+              31.6
             ],
             [
-              31.0,
-              16.5
+              34.2,
+              31.4
             ],
             [
-              29.5,
-              15.0
-            ],
-            [
-              30.0,
-              13.0
+              34.2,
+              31.2
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées soudanaises (SAF) vs Forces de soutien rapide (RSF)",
+      "belligerents": "Tsahal (Armée israélienne) vs Hamas et factions alliées",
       "since": "2023",
-      "status": "Actif / Guerre civile",
-      "summary": "Conflit armé majeur pour le contrôle de l'État soudanais, provoquant une crise humanitaire dévastatrice dans la capitale et la région du Darfour.",
+      "status": "Actif / Conflit armé",
+      "summary": "Poursuite des frappes israéliennes ciblées dans la bande de Gaza touchant des infrastructures et des zones urbaines denses, sur fond de tensions régionales persistantes.",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news",
-      "id": 5
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "id": 12
     },
     {
-      "iso_n3": "180",
-      "country": "République démocratique du Congo",
-      "zone_label": "EST DE LA RDC (KIVU)",
+      "iso_n3": "504",
+      "country": "Maroc",
+      "zone_label": "SAHARA OCCIDENTAL",
       "type": "insurrection",
-      "lat": -1.5,
-      "lon": 29.2,
+      "intensity_rank": 2,
+      "lat": 24.2,
+      "lon": -13.0,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              28.5,
-              -2.5
+              -16.0,
+              21.3
             ],
             [
-              29.5,
-              -2.8
+              -14.0,
+              20.8
             ],
             [
-              30.0,
-              -1.8
-            ],
-            [
-              29.8,
-              -0.5
-            ],
-            [
-              29.0,
-              -0.8
-            ],
-            [
-              28.2,
-              -1.5
-            ],
-            [
-              28.5,
-              -2.5
-            ]
-          ]
-        ]
-      },
-      "belligerents": "FARDC vs M23 et divers groupes armés rebelles",
-      "since": "1996",
-      "status": "Actif / Conflit chronique",
-      "summary": "Poursuite des affrontements dans l'est congolais entre l'armée régulière et les groupes rebelles, sur fond de rivalités régionales et d'enjeux miniers.",
-      "source": "Le Monde International",
-      "url": "https://www.lemonde.fr",
-      "id": 6
-    },
-    {
-      "iso_n3": "104",
-      "country": "Myanmar",
-      "zone_label": "ÉTATS ETHNIQUES DU MYANMAR",
-      "type": "intra_national",
-      "lat": 21.0,
-      "lon": 97.0,
-      "zone_polygon": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              95.0,
-              19.0
-            ],
-            [
-              97.0,
-              18.5
-            ],
-            [
-              99.0,
-              20.0
-            ],
-            [
-              98.5,
+              -12.0,
               22.5
             ],
             [
-              97.0,
+              -11.5,
+              25.0
+            ],
+            [
+              -13.0,
+              27.2
+            ],
+            [
+              -15.0,
+              26.5
+            ],
+            [
+              -16.5,
               24.0
             ],
             [
-              95.5,
-              23.0
-            ],
-            [
-              94.5,
-              21.0
-            ],
-            [
-              95.0,
-              19.0
+              -16.0,
+              21.3
             ]
           ]
         ]
       },
-      "belligerents": "Junte militaire (Tatmadaw) vs Gouvernement d'unité nationale (NUG) et alliances ethniques",
-      "since": "2021",
-      "status": "Actif / Guerre civile",
-      "summary": "Guerre civile généralisée opposant le régime militaire au pouvoir à une coalition hétéroclite de forces pro-démocratie et d'armées ethniques autonomistes.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news",
-      "id": 7
+      "belligerents": "Forces armées royales marocaines vs. Front Polisario",
+      "since": "1973",
+      "status": "Reprise de la lutte armée à basse intensité",
+      "summary": "Le territoire disputé du Sahara occidental est le théâtre d'un conflit de basse intensité marqué par la rupture du cessez-le-feu de 1991 entre le Maroc et le Front Polisario, le long du mur de défense fortifié.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_du_Sahara_occidental",
+      "timeline": [
+        {
+          "date": "Fév. 1976",
+          "event": "Proclamation de la République arabe sahraouie démocratique (RASD)."
+        },
+        {
+          "date": "Sep. 1991",
+          "event": "Signature d'un accord de cessez-le-feu parrainé par l'ONU et création de la MINURSO."
+        },
+        {
+          "date": "Nov. 2020",
+          "event": "Rupture du cessez-le-feu suite à des incidents au poste-frontière d'El-Guerguerat."
+        }
+      ],
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
+      "id": 13
     }
   ]
 }
