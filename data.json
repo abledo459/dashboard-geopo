@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12/2026 à 14:24",
+  "updated_at": "21 Dec 2026 à 14:45",
   "daily_facts": [
     {
       "id": 1,
@@ -11,6 +11,9 @@
       "domain": "Securite",
       "score": "5/5",
       "is_new": false,
+      "target_location": "Moscou",
+      "target_lat": 55.7558,
+      "target_lon": 37.6173,
       "analysis": "La Roumanie a abattu un drone ayant violé son espace aérien après des attaques de drones contre trois navires marchands en mer Noire attribuées à la Russie. L'Union européenne prépare un protocole d'urgence pour faire face à ces actes hostiles.",
       "sources": "Le Monde, BBC World",
       "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continuent-de-susciter-des-reactions_6823647_3210.html",
@@ -61,7 +64,7 @@
       "lon": 21.0122,
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "target_location": "Moscou",
       "target_lat": 55.7558,
       "target_lon": 37.6173,
@@ -253,7 +256,7 @@
       "lon": 42.5511,
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "target_location": "Sanaâ",
       "target_lat": 15.3694,
       "target_lon": 44.191,
@@ -329,33 +332,33 @@
   "weekly_facts": [
     {
       "id": 1,
-      "title": "Escalade majeure en mer Noire et attaques de drones sur les infrastructures logistiques",
+      "title": "Escalade des tensions en mer Noire et violations de l'espace aérien roumain",
       "tag": "Securite · 5/5",
-      "analysis": "Les tensions en Europe de l'Est ont atteint un nouveau palier avec des attaques de drones contre des navires marchands en mer Noire et une frappe ukrainienne massive visant à neutraliser le pont de Crimée, perturbant durablement les chaînes d'approvisionnement russes."
+      "analysis": "La multiplication des attaques de drones contre des navires marchands en mer Noire et l'interception d'un engin dans l'espace aérien roumain confirment l'extension des risques sécuritaires vers le flanc oriental de l'OTAN, poussant l'Union européenne à concevoir des protocoles d'urgence."
     },
     {
       "id": 2,
-      "title": "Crise humanitaire critique au Darfour et frappes aveugles au Soudan",
-      "tag": "Securite · 5/5",
-      "analysis": "La situation humanitaire au Soudan s'est considérablement détériorée suite à des frappes de drones dévastatrices dans un camp de déplacés au Darfour, faisant de nombreuses victimes civiles et illustrant l'impasse des efforts de pacification dans le pays."
+      "title": "Accélération du réarmement asiatique face au défi chinois",
+      "tag": "Securite · 4/5",
+      "analysis": "Le Japon a validé une augmentation historique de son budget de défense en réaction directe à la montée en puissance de Pékin, illustrant la militarisation croissante de la zone indo-pacifique et la fin des doctrines pacifistes traditionnelles."
     },
     {
       "id": 3,
-      "title": "Le Sénat américain durcit le contrôle des exportations de puces d'IA",
+      "title": "Durcissement technologique et géo-économique entre Washington et Pékin",
       "tag": "Commerce/Tech · 4/5",
-      "analysis": "À la suite de controverses majeures sur le contournement des sanctions, le Sénat américain a voté à l'unanimité de nouvelles restrictions sur l'exportation de processeurs avancés, accentuant la guerre technologique et commerciale avec la Chine."
+      "analysis": "Le Sénat américain a voté de nouveaux contrôles drastiques sur l'exportation de semi-conducteurs avancés pour l'intelligence artificielle, illustrant la volonté de Washington de verrouiller hermétiquement sa supériorité technologique face à la Chine après de récents scandales de contournement."
     },
     {
       "id": 4,
-      "title": "Destitution historique de Sara Duterte aux Philippines",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "Le paysage politique asiatique a été secoué par la destitution et l'inéligibilité à vie prononcée par le Sénat philippin à l'encontre de la vice-présidente Sara Duterte, marquant potentiellement la fin d'une dynastie politique majeure."
+      "title": "Catastrophe humanitaire persistante et frappes aveugles au Soudan",
+      "tag": "Securite · 5/5",
+      "analysis": "La poursuite de frappes de drones meurtrières, notamment dans un camp de déplacés au Darfour touchant des civils et des enfants, met en lumière l'impunité totale des belligérants et l'enlisement tragique d'un conflit ignoré de la scène internationale."
     },
     {
       "id": 5,
-      "title": "Vague d'intempéries dévastatrices en Amérique latine liée à El Niño",
+      "title": "Disparition du cacique Raoni Metuktire, icône de la lutte amazonienne",
       "tag": "Climat · 4/5",
-      "analysis": "Le phénomène climatique El Niño a provoqué des inondations catastrophiques et des glissements de terrain meurtriers dans la région andine, particulièrement au Pérou et en Équateur, détruisant des infrastructures et des communautés entières."
+      "analysis": "La mort de Raoni Metuktire à l'âge de 94 ans prive le mouvement écologique mondial de l'un de ses plus illustres pionniers, qui n'aura de cesse de porter la voix des peuples autochtones et la défense de la forêt amazonienne face aux menaces climatiques et industrielles."
     }
   ],
   "france_facts": [
@@ -399,7 +402,7 @@
       "lat": 31.5,
       "lon": 34.4667,
       "is_abroad": true,
-      "is_new": true,
+      "is_new": false,
       "published_at": "21/12/2026 à 14:24",
       "published_at_iso": "2026-12-21T13:24:59.171303+00:00",
       "score": "4/5",
