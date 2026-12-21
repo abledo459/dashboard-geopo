@@ -217,6 +217,20 @@ def _tokenize_keywords(text: str) -> set[str]:
     return {w for w in words if (len(w) >= 4 or w in {"ia", "ue", "onu", "usa"}) and w not in STOPWORDS_FR}
 
 
+def _are_same_location(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
+    """Retourne True si deux faits ont la même ville ou sont à moins de ~1.2° (~130 km)."""
+    loc_a = str(fact_a.get("location") or "").strip().lower()
+    loc_b = str(fact_b.get("location") or "").strip().lower()
+    if loc_a and loc_b and (loc_a == loc_b or loc_a in loc_b or loc_b in loc_a):
+        return True
+    try:
+        lat_a, lon_a = float(fact_a.get("lat")), float(fact_a.get("lon"))
+        lat_b, lon_b = float(fact_b.get("lat")), float(fact_b.get("lon"))
+        return abs(lat_a - lat_b) <= 1.2 and abs(lon_a - lon_b) <= 1.2
+    except (TypeError, ValueError):
+        return False
+
+
 def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
     """Détecte si deux faits parlent du même événement/sujet (même à deux endroits différents)."""
     title_a = _tokenize_keywords(str(fact_a.get("title") or ""))
@@ -227,13 +241,13 @@ def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
     # Similarité forte sur les titres
     common_title = title_a & title_b
     min_title = min(len(title_a), len(title_b))
+    union_title = title_a | title_b
     if len(common_title) >= 3 and (len(common_title) / max(1, min_title)) >= 0.45:
         return True
-    union_title = title_a | title_b
     if len(union_title) > 0 and (len(common_title) / len(union_title)) >= 0.35:
         return True
 
-    # Similarité combinée titre + analyse/résumé (utile si les titres sont reformulés)
+    # Similarité combinée titre + analyse/résumé
     full_a = _tokenize_keywords(
         f"{fact_a.get('title', '')} {fact_a.get('analysis', fact_a.get('summary', ''))}"
     )
@@ -242,8 +256,16 @@ def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
     )
     common_full = full_a & full_b
     union_full = full_a | full_b
-    if len(common_full) >= 6 and len(union_full) > 0 and (len(common_full) / len(union_full)) >= 0.32:
+    if len(common_full) >= 6 and len(union_full) > 0 and (len(common_full) / len(union_full)) >= 0.30:
         return True
+
+    # Seuil assoupli si même ville/zone géographique et même domaine (ex: La Havane, Benghazi, Kertch)
+    same_domain = str(fact_a.get("domain") or "") == str(fact_b.get("domain") or "")
+    if _are_same_location(fact_a, fact_b) and same_domain:
+        if len(common_title) >= 2 and (len(common_title) / max(1, min_title)) >= 0.30:
+            return True
+        if len(common_full) >= 4:
+            return True
 
     return False
 
@@ -264,13 +286,14 @@ def merge_world_facts_48h(
     new_facts: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     """
-    Conserve les faits Monde < 48h, déduplique par sujet (y compris entre deux villes),
-    met is_new=False sur les actualisations / anciens faits, puis applique les quotas régionaux.
+    Conserve les faits Monde < 48h, déduplique par sujet (y compris les anciens doublons
+    et entre deux villes), met is_new=False sur les actualisations / anciens faits,
+    puis applique les quotas régionaux.
     """
     now = datetime.now(timezone.utc)
     pool: list[dict[str, Any]] = []
 
-    # 1. On charge d'abord les faits existants (< 48h) avec is_new = False
+    # 1. On charge d'abord les faits existants (< 48h) en les dédupliquant entre eux
     for fact in existing_facts:
         if not isinstance(fact, dict):
             continue
@@ -282,7 +305,16 @@ def merge_world_facts_48h(
         copy["is_new"] = False
         copy["_score_num"] = parse_score(copy.get("score"))
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
-        pool.append(copy)
+
+        match = next((p for p in pool if is_same_topic(p, copy)), None)
+        if match is not None:
+            merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
+            if copy["_score_num"] > match["_score_num"] or copy["_ts"] >= match["_ts"]:
+                match.update(copy)
+            match["sources"] = merged_sources
+            match["is_new"] = False
+        else:
+            pool.append(copy)
 
     # 2. On intègre les nouveaux faits : si même sujet -> actualisation (is_new = False)
     for fact in new_facts:
@@ -328,8 +360,8 @@ def merge_france_facts_24h(
     new_facts: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     """
-    Conserve les actualités France < 24h, déduplique par sujet et réserve is_new=True
-    uniquement aux événements réellement inédits.
+    Conserve les actualités France < 24h, déduplique par sujet (anciens et nouveaux)
+    et réserve is_new=True uniquement aux événements réellement inédits.
     """
     now = datetime.now(timezone.utc)
     pool: list[dict[str, Any]] = []
@@ -344,7 +376,16 @@ def merge_france_facts_24h(
         copy = dict(fact)
         copy["is_new"] = False
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
-        pool.append(copy)
+
+        match = next((p for p in pool if is_same_topic(p, copy)), None)
+        if match is not None:
+            merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
+            if copy["_ts"] >= match["_ts"]:
+                match.update(copy)
+            match["sources"] = merged_sources
+            match["is_new"] = False
+        else:
+            pool.append(copy)
 
     for fact in new_facts:
         if not isinstance(fact, dict):
