@@ -69,6 +69,21 @@
       border-color: rgba(255, 255, 255, 0.55);
       background: rgba(15, 23, 42, 0.95);
     }
+    .geopo-target-pin {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .geopo-target-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 9999px;
+      background: transparent;
+      border: 2px solid var(--pin-color, #38bdf8);
+      box-shadow: 0 0 10px var(--pin-color, #38bdf8);
+    }
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); border-radius: 9999px; }
@@ -316,6 +331,12 @@
           score: '4/5',
           is_new: false,
           published_at: new Date(Date.now() - 86400000).toISOString(),
+          targets: [
+            { location: 'Paris', lat: 48.86, lon: 2.35 },
+            { location: 'Berlin', lat: 52.52, lon: 13.40 },
+            { location: 'Rome', lat: 41.90, lon: 12.50 },
+            { location: 'Madrid', lat: 40.42, lon: -3.70 }
+          ],
           analysis: 'Les ministres de la Défense de l\'Union européenne examinent le renforcement des capacités industrielles communes et la coordination des achats d\'équipements critiques sur le continent.',
           sources: 'Le Monde',
           url: 'https://www.lemonde.fr/international/'
@@ -331,6 +352,9 @@
           score: '4/5',
           is_new: false,
           published_at: '2026-12-20T10:49:36.014101+00:00',
+          target_location: 'Pékin',
+          target_lat: 39.90,
+          target_lon: 116.41,
           analysis: 'L\'administration américaine annonce un ajustement ciblé des droits de douane visant certains composants électroniques avancés, dans le but de sécuriser les chaînes d\'approvisionnement nationales.',
           sources: 'The Guardian',
           url: 'https://www.theguardian.com/world'
@@ -369,6 +393,7 @@
       let globeInstance = null;
       let activeDomain = 'ALL';
       let selectedFactId = null;
+      let hoveredFactId = null;
       let hoveredFrancePolygon = null;
       let hoveredFranceFactId = null;
       let selectedFranceFactId = null;
@@ -384,7 +409,6 @@
       function formatPublishedAt(raw) {
         if (!raw) return '';
         const str = String(raw).trim();
-        // Si ce n'est pas un format ISO, on le renvoie tel quel
         if (!/^\d{4}-\d{2}-\d{2}T/.test(str)) return str;
 
         const dt = new Date(str);
@@ -477,6 +501,52 @@
         return [{ lat: active.renderLat, lng: active.renderLon, maxR: 3.1, propagationSpeed: 3.2, repeatPeriod: 2400 }];
       }
 
+      function getArcData(spreadFacts) {
+        const activeId = hoveredFactId !== null ? hoveredFactId : selectedFactId;
+        if (activeId === null) return [];
+        const list = spreadFacts || getSpreadFacts(getFilteredFacts());
+        const active = list.find((f) => f.id === activeId);
+        if (!active) return [];
+
+        const startLat = active.renderLat ?? Number(active.lat);
+        const startLng = active.renderLon ?? Number(active.lon);
+        const cfg = DOMAIN_CONFIG[active.domain] || DOMAIN_CONFIG.Diplomatie;
+        const targets = [];
+
+        if (Array.isArray(active.targets) && active.targets.length > 0) {
+          active.targets.forEach((t) => {
+            if (t && Number.isFinite(Number(t.lat)) && Number.isFinite(Number(t.lon))) {
+              targets.push({ lat: Number(t.lat), lon: Number(t.lon), location: t.location || '' });
+            }
+          });
+        }
+        if (
+          targets.length === 0 &&
+          active.target_lat !== undefined && active.target_lat !== null &&
+          active.target_lon !== undefined && active.target_lon !== null &&
+          Number.isFinite(Number(active.target_lat)) && Number.isFinite(Number(active.target_lon))
+        ) {
+          targets.push({
+            lat: Number(active.target_lat),
+            lon: Number(active.target_lon),
+            location: active.target_location || ''
+          });
+        }
+
+        if (targets.length === 0 || targets.length > 8) return [];
+
+        return targets
+          .filter((t) => Math.hypot(t.lat - startLat, t.lon - startLng) > 0.5)
+          .map((t) => ({
+            startLat,
+            startLng,
+            endLat: t.lat,
+            endLng: t.lon,
+            color: ['rgba(255, 255, 255, 0.92)', cfg.color],
+            label: t.location
+          }));
+      }
+
       function updateFilterCounts() {
         byId('dailyCountBadge').textContent = String(DAILY_FACTS.length);
         byId('weeklyCountBadge').textContent = String(WEEKLY_FACTS.length);
@@ -488,11 +558,25 @@
         });
       }
 
-      function refreshGlobeData() {
+      function refreshGlobeData(onlyArcs = false) {
         if (!globeInstance) return;
         const spread = getSpreadFacts(getFilteredFacts());
-        globeInstance.htmlElementsData(spread);
+        const arcs = getArcData(spread);
+        if (onlyArcs) {
+          globeInstance.arcsData(arcs);
+          return;
+        }
+        const targetPins = arcs.map((a, idx) => ({
+          id: `target-${idx}`,
+          isTarget: true,
+          renderLat: a.endLat,
+          renderLon: a.endLng,
+          location: a.label,
+          color: a.color[1]
+        }));
+        globeInstance.htmlElementsData([...spread, ...targetPins]);
         globeInstance.ringsData(getRingData(spread));
+        globeInstance.arcsData(arcs);
       }
 
       function showDetailCard(fact) {
@@ -547,7 +631,7 @@
         showDetailCard(fact);
         renderDailyList();
         const spread = getSpreadFacts(getFilteredFacts());
-        refreshGlobeData();
+        refreshGlobeData(false);
         const target = spread.find((f) => f.id === fact.id) || fact;
         globeInstance?.pointOfView({ lat: target.renderLat ?? fact.lat, lng: target.renderLon ?? fact.lon, altitude: 1.65 }, 800);
       }
@@ -594,6 +678,14 @@
               <div class="text-xs font-medium text-slate-100 leading-snug">${f.title || ''}</div>
             `;
             btn.addEventListener('click', () => selectFact(f));
+            btn.addEventListener('mouseenter', () => {
+              hoveredFactId = f.id;
+              if (globeInstance) refreshGlobeData(false);
+            });
+            btn.addEventListener('mouseleave', () => {
+              hoveredFactId = null;
+              if (globeInstance) refreshGlobeData(false);
+            });
             group.appendChild(btn);
           });
           panel.appendChild(group);
@@ -702,7 +794,6 @@
         const glow = isFaitDivers ? 'rgba(167, 139, 250, 0.30)' : 'rgba(56, 189, 248, 0.30)';
         const strokeBorder = isFaitDivers ? 'rgba(167, 139, 250, 0.75)' : 'rgba(56, 189, 248, 0.75)';
 
-        // Cas 1 : Événement à l'étranger -> flèche directionnelle collée au bord de la carte
         if (isFactAbroad(fact)) {
           const vb = franceSvg.attr('viewBox').split(' ').map(Number);
           const width = vb[2] || 640;
@@ -767,7 +858,6 @@
           return;
         }
 
-        // Cas 2 : Événement en France -> triangle lumineux bleu (importante) ou violet (fait divers)
         const coords = franceProjection([Number(fact.lon), Number(fact.lat)]);
         if (!coords) return;
 
@@ -930,6 +1020,14 @@
             .htmlLng('renderLon')
             .htmlAltitude(0.01)
             .htmlElement((d) => {
+              if (d.isTarget) {
+                const el = document.createElement('div');
+                el.className = 'geopo-target-pin';
+                el.style.setProperty('--pin-color', d.color || '#38bdf8');
+                el.style.zIndex = '18';
+                el.innerHTML = `<span class="geopo-target-dot"></span>${d.location ? `<span class="geopo-pin-label" style="opacity:0.95;border-color:${d.color};">${d.location}</span>` : ''}`;
+                return el;
+              }
               const cfg = DOMAIN_CONFIG[d.domain] || DOMAIN_CONFIG.Diplomatie;
               const isSelected = d.id === selectedFactId;
               const scoreNum = parseInt(String(d.score || '3'), 10) || 3;
@@ -943,8 +1041,26 @@
                 e.stopPropagation();
                 selectFact(d);
               });
+              el.addEventListener('mouseenter', () => {
+                hoveredFactId = d.id;
+                refreshGlobeData(true);
+              });
+              el.addEventListener('mouseleave', () => {
+                hoveredFactId = null;
+                refreshGlobeData(true);
+              });
               return el;
             })
+            .arcStartLat('startLat')
+            .arcStartLng('startLng')
+            .arcEndLat('endLat')
+            .arcEndLng('endLng')
+            .arcColor('color')
+            .arcStroke(0.55)
+            .arcDashLength(0.45)
+            .arcDashGap(0.25)
+            .arcDashAnimateTime(1800)
+            .arcAltitudeAutoScale(0.35)
             .ringLat('lat')
             .ringLng('lng')
             .ringMaxRadius('maxR')
@@ -1030,7 +1146,7 @@
           };
           setInterval(updateShaderSun, 60000);
 
-          refreshGlobeData();
+          refreshGlobeData(false);
           globeInstance.width(container.clientWidth);
           globeInstance.height(container.clientHeight);
           globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 0);
@@ -1053,7 +1169,7 @@
           selectedFactId = null;
           byId('detailCard').classList.add('hidden');
           renderDailyList();
-          refreshGlobeData();
+          refreshGlobeData(false);
         });
 
         byId('tabDailyBtn').addEventListener('click', () => {
@@ -1081,7 +1197,7 @@
                 : 'filter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-slate-600 transition';
             });
             renderDailyList();
-            refreshGlobeData();
+            refreshGlobeData(false);
           });
         });
 
