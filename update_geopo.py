@@ -67,26 +67,26 @@ def extract_json_payload(text: str) -> Any:
     fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)```", cleaned)
     if fence_match:
         cleaned = fence_match.group(1).strip()
-    return json.loads(cleaned)
+        return json.loads(cleaned)
 
-
-def reindex_ids(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Réindexe proprement les identifiants à partir de 1."""
-    out = []
-    for idx, item in enumerate(items, start=1):
-        copy = dict(item)
-        copy["id"] = idx
-        out.append(copy)
-    return out
-
-
-def sanitize_conflict_zones(
-    items: list[dict[str, Any]],
-    fallback_items: list[dict[str, Any]],
-) -> list[dict[str, Any]]:
-    """Valide et normalise les zones de conflit avec zone_polygon GeoJSON multi-sommets."""
-    valid: list[dict[str, Any]] = []
-    for idx, item in enumerate(items, start=1):
+    try:
+        return json.loads(cleaned)
+    except json.JSONDecodeError:
+        # Repli si Gemini ajoute du texte explicatif autour du JSON (ex. avec google_search)
+        obj_start, obj_end = cleaned.find("{"), cleaned.rfind("}")
+        arr_start, arr_end = cleaned.find("["), cleaned.rfind("]")
+        candidates = []
+        if arr_start != -1 and arr_end > arr_start:
+            candidates.append((arr_start, cleaned[arr_start : arr_end + 1]))
+        if obj_start != -1 and obj_end > obj_start:
+            candidates.append((obj_start, cleaned[obj_start : obj_end + 1]))
+        candidates.sort(key=lambda x: x[0])
+        for _, snippet in candidates:
+            try:
+                return json.loads(snippet)
+            except json.JSONDecodeError:
+                continue
+        raise
         if not isinstance(item, dict):
             continue
         ctype = item.get("type")
