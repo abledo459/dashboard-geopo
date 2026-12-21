@@ -2,12 +2,14 @@ import os
 import json
 import time
 import datetime
+import urllib.request
 import feedparser
 from google import genai
 from google.genai import types
 
 # 1. Connexion à l'API Gemini via le Secret GitHub
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+
 
 def generate_with_retry(prompt_text, temperature=0.2, retries=3):
     models = ["gemini-3.5-flash-lite", "gemini-2.5-flash"]
@@ -26,72 +28,127 @@ def generate_with_retry(prompt_text, temperature=0.2, retries=3):
                 if attempt < retries:
                     time.sleep(5 * attempt)
     raise last_err
-            if pub_str:
-                try:
-                    pub_dt = datetime.datetime.fromisoformat(pub_str)
-                    if pub_dt.tzinfo is None:
-                        pub_dt = pub_dt.replace(tzinfo=datetime.timezone.utc)
-                    age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
-                    if age_hours <= 48:
-                        fact["is_new"] = False
-                        existing_daily.append(fact)
-                    continue
-                except Exception:
-                    pass
-            fact["published_at"] = now_iso
-            fact["is_new"] = False
-            existing_daily.append(fact)
 
-        # --- Filtrage France : 24h max ---
-        for fact in old_data.get("france_facts", []):
-            pub_str = fact.get("published_at_iso") or fact.get("published_at")
-            if pub_str:
-                try:
-                    pub_dt = datetime.datetime.fromisoformat(pub_str)
-                    if pub_dt.tzinfo is None:
-                        pub_dt = pub_dt.replace(tzinfo=datetime.timezone.utc)
-                    age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
-                    if age_hours <= 24:
-                        fact["is_new"] = False
-                        existing_france.append(fact)
-                    continue
-                except Exception:
-                    pass
-            fact["is_new"] = False
-            existing_france.append(fact)
-    except Exception as e:
-        print(f"Avertissement lecture data.json : {e}")
+
+def parse_json_response(raw_text):
+    raw = (raw_text or "").strip()
+    if raw.startswith("```"):
+        raw = raw.split("\n", 1)[1]
+    if raw.endswith("```"):
+        raw = raw.rsplit("```", 1)[0]
+    return json.loads(raw.strip())
+
+
+def fetch_feed(url, timeout=10):
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "BriefingMondialBot/1.0 (+[https://github.com](https://github.com))"},
+        )
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            payload = resp.read()
+        return feedparser.parse(payload)
+    except Exception:
+        return feedparser.parse(url)
+
+
+def reindex_ids(items):
+    for idx, item in enumerate(items, start=1):
+        if isinstance(item, dict):
+            item["id"] = idx
+    return items
+
+
+# 2. Horodatage & purge des news existantes
+paris_tz = datetime.timezone(datetime.timedelta(hours=1))
+now_utc = datetime.datetime.now(datetime.timezone.utc)
+now_iso = now_utc.isoformat()
+updated_at_str = now_utc.astimezone(paris_tz).strftime("%d %b %Y à %H:%M")
+
+existing_daily = []
+existing_france = []
+existing_weekly = []
+
+try:
+    with open("data.json", "r", encoding="utf-8") as f:
+        old_data = json.load(f)
+
+    if isinstance(old_data.get("weekly_facts"), list):
+        existing_weekly = old_data["weekly_facts"]
+
+    # --- Filtrage Monde : 48h max ---
+    for fact in old_data.get("daily_facts", []):
+        if not isinstance(fact, dict):
+            continue
+        pub_str = fact.get("published_at") or fact.get("published_at_iso")
+        if pub_str:
+            try:
+                pub_dt = datetime.datetime.fromisoformat(pub_str)
+                if pub_dt.tzinfo is None:
+                    pub_dt = pub_dt.replace(tzinfo=datetime.timezone.utc)
+                age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
+                if age_hours <= 48:
+                    fact["is_new"] = False
+                    existing_daily.append(fact)
+                continue
+            except Exception:
+                pass
+        fact["published_at"] = now_iso
+        fact["is_new"] = False
+        existing_daily.append(fact)
+
+    # --- Filtrage France : 24h max ---
+    for fact in old_data.get("france_facts", []):
+        if not isinstance(fact, dict):
+            continue
+        pub_str = fact.get("published_at_iso") or fact.get("published_at")
+        if pub_str:
+            try:
+                pub_dt = datetime.datetime.fromisoformat(pub_str)
+                if pub_dt.tzinfo is None:
+                    pub_dt = pub_dt.replace(tzinfo=datetime.timezone.utc)
+                age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
+                if age_hours <= 24:
+                    fact["is_new"] = False
+                    existing_france.append(fact)
+                continue
+            except Exception:
+                pass
+        fact["is_new"] = False
+        existing_france.append(fact)
+except Exception as e:
+    print(f"Avertissement lecture data.json : {e}")
 
 print(f"News Monde valides (< 48h) : {len(existing_daily)}")
 print(f"News France valides (< 24h) : {len(existing_france)}")
 
 # 3. Flux RSS Monde (généralistes + régionaux, sans doublons)
 RSS_FEEDS = [
-    ("Le Monde", "https://www.lemonde.fr/international/rss_full.xml"),
-    ("France 24 Monde", "https://www.france24.com/fr/monde/rss"),
-    ("France 24 Europe", "https://www.france24.com/fr/europe/rss"),
-    ("France 24 Afrique", "https://www.france24.com/fr/afrique/rss"),
-    ("France 24 Amériques", "https://www.france24.com/fr/am%C3%A9riques/rss"),
-    ("France 24 Moyen-Orient", "https://www.france24.com/fr/moyen-orient/rss"),
-    ("France 24 Asie-Pacifique", "https://www.france24.com/fr/asie-pacifique/rss"),
-    ("BBC World", "http://feeds.bbci.co.uk/news/world/rss.xml"),
-    ("The Guardian", "https://www.theguardian.com/world/rss"),
+    ("Le Monde", "[https://www.lemonde.fr/international/rss_full.xml](https://www.lemonde.fr/international/rss_full.xml)"),
+    ("France 24 Monde", "[https://www.france24.com/fr/monde/rss](https://www.france24.com/fr/monde/rss)"),
+    ("France 24 Europe", "[https://www.france24.com/fr/europe/rss](https://www.france24.com/fr/europe/rss)"),
+    ("France 24 Afrique", "[https://www.france24.com/fr/afrique/rss](https://www.france24.com/fr/afrique/rss)"),
+    ("France 24 Amériques", "[https://www.france24.com/fr/am%C3%A9riques/rss](https://www.france24.com/fr/am%C3%A9riques/rss)"),
+    ("France 24 Moyen-Orient", "[https://www.france24.com/fr/moyen-orient/rss](https://www.france24.com/fr/moyen-orient/rss)"),
+    ("France 24 Asie-Pacifique", "[https://www.france24.com/fr/asie-pacifique/rss](https://www.france24.com/fr/asie-pacifique/rss)"),
+    ("BBC World", "[http://feeds.bbci.co.uk/news/world/rss.xml](http://feeds.bbci.co.uk/news/world/rss.xml)"),
+    ("The Guardian", "[https://www.theguardian.com/world/rss](https://www.theguardian.com/world/rss)"),
 
     # Amérique latine
-    ("BBC Latin America", "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"),
-    ("The Guardian Americas", "https://www.theguardian.com/world/americas/rss"),
-    ("MercoPress", "https://en.mercopress.com/rss/"),
+    ("BBC Latin America", "[https://feeds.bbci.co.uk/news/world/latin_america/rss.xml](https://feeds.bbci.co.uk/news/world/latin_america/rss.xml)"),
+    ("The Guardian Americas", "[https://www.theguardian.com/world/americas/rss](https://www.theguardian.com/world/americas/rss)"),
+    ("MercoPress", "[https://en.mercopress.com/rss/](https://en.mercopress.com/rss/)"),
 
     # Asie
-    ("BBC Asia", "https://feeds.bbci.co.uk/news/world/asia/rss.xml"),
-    ("The Guardian Asia Pacific", "https://www.theguardian.com/world/asia-pacific/rss"),
-    ("NHK World", "https://www3.nhk.or.jp/rss/news/cat6.xml"),
+    ("BBC Asia", "[https://feeds.bbci.co.uk/news/world/asia/rss.xml](https://feeds.bbci.co.uk/news/world/asia/rss.xml)"),
+    ("The Guardian Asia Pacific", "[https://www.theguardian.com/world/asia-pacific/rss](https://www.theguardian.com/world/asia-pacific/rss)"),
+    ("NHK World", "[https://www3.nhk.or.jp/rss/news/cat6.xml](https://www3.nhk.or.jp/rss/news/cat6.xml)"),
 ]
 
 articles = []
 seen_links = set()
 for source_name, url in RSS_FEEDS:
-    feed = feedparser.parse(url)
+    feed = fetch_feed(url)
     for entry in feed.entries[:8]:
         title = getattr(entry, "title", "").strip()
         link = getattr(entry, "link", "").strip()
@@ -193,40 +250,44 @@ Règles strictes :
 - Numérote `"id"` de 1 à N sans doublon.
 """
 
-response = client.models.generate_content(
-    model="gemini-3.5-flash-lite",
-    contents=prompt,
-    config=types.GenerateContentConfig(temperature=0.2),
-response = generate_with_retry(prompt, temperature=0.2)
+try:
+    response = generate_with_retry(prompt, temperature=0.2)
+    data = parse_json_response(response.text)
+    if not isinstance(data, dict) or not isinstance(data.get("daily_facts"), list) or not data["daily_facts"]:
+        raise ValueError("Réponse Monde invalide ou daily_facts vide")
+    data["updated_at"] = updated_at_str
+    data["daily_facts"] = reindex_ids(data["daily_facts"])
+    if isinstance(data.get("weekly_facts"), list):
+        data["weekly_facts"] = reindex_ids(data["weekly_facts"])
+    else:
+        data["weekly_facts"] = existing_weekly
+except Exception as e:
+    print(f"Avertissement mise à jour Monde : {e}")
+    data = {
+        "updated_at": updated_at_str,
+        "daily_facts": reindex_ids(existing_daily),
+        "weekly_facts": existing_weekly,
+    }
 
-raw = response.text.strip()
-if raw.startswith("```"):
-    raw = raw.split("\n", 1)[1]
-if raw.endswith("```"):
-    raw = raw.rsplit("```", 1)[0]
-raw = raw.strip()
-
-data = json.loads(raw)
-
-# 5. Flux RSS France (9 médias français)
+# 5. Flux RSS France (médias français)
 FRANCE_RSS_FEEDS = [
-    ("Le Monde", "https://www.lemonde.fr/rss/une.xml"),
-    ("Le Monde France", "https://www.lemonde.fr/france/rss_full.xml"),
-    ("Midi Libre", "https://www.midilibre.fr/rss.xml"),
-    ("Mediapart", "https://www.mediapart.fr/articles/feed"),
-    ("Le Figaro", "https://www.lefigaro.fr/rss/figaro_actualites.xml"),
-    ("Le Figaro France", "https://www.lefigaro.fr/rss/figaro_france.xml"),
-    ("L'Humanité", "https://www.humanite.fr/feed"),
-    ("L'Indépendant", "https://www.lindependant.fr/rss.xml"),
-    ("Sud Ouest", "https://www.sudouest.fr/rss.xml"),
-    ("Le Parisien", "https://feeds.leparisien.fr/leparisien/rss"),
-    ("Libération", "https://www.liberation.fr/arc/outboundfeeds/rss-all/"),
+    ("Le Monde", "[https://www.lemonde.fr/rss/une.xml](https://www.lemonde.fr/rss/une.xml)"),
+    ("Le Monde France", "[https://www.lemonde.fr/france/rss_full.xml](https://www.lemonde.fr/france/rss_full.xml)"),
+    ("Midi Libre", "[https://www.midilibre.fr/rss.xml](https://www.midilibre.fr/rss.xml)"),
+    ("Mediapart", "[https://www.mediapart.fr/articles/feed](https://www.mediapart.fr/articles/feed)"),
+    ("Le Figaro", "[https://www.lefigaro.fr/rss/figaro_actualites.xml](https://www.lefigaro.fr/rss/figaro_actualites.xml)"),
+    ("Le Figaro France", "[https://www.lefigaro.fr/rss/figaro_france.xml](https://www.lefigaro.fr/rss/figaro_france.xml)"),
+    ("L'Humanité", "[https://www.humanite.fr/feed](https://www.humanite.fr/feed)"),
+    ("L'Indépendant", "[https://www.lindependant.fr/rss.xml](https://www.lindependant.fr/rss.xml)"),
+    ("Sud Ouest", "[https://www.sudouest.fr/rss.xml](https://www.sudouest.fr/rss.xml)"),
+    ("Le Parisien", "[https://feeds.leparisien.fr/leparisien/rss](https://feeds.leparisien.fr/leparisien/rss)"),
+    ("Libération", "[https://www.liberation.fr/arc/outboundfeeds/rss-all/](https://www.liberation.fr/arc/outboundfeeds/rss-all/)"),
 ]
 
 france_articles = []
 seen_france_links = set()
 for source_name, url in FRANCE_RSS_FEEDS:
-    feed = feedparser.parse(url)
+    feed = fetch_feed(url)
     for entry in feed.entries[:6]:
         title = getattr(entry, "title", "").strip()
         link = getattr(entry, "link", "").strip()
@@ -296,17 +357,14 @@ Autres règles strictes :
 
 try:
     france_response = generate_with_retry(france_prompt, temperature=0.2)
-    france_raw = france_response.text.strip()
-    if france_raw.startswith("```"):
-        france_raw = france_raw.split("\n", 1)[1]
-    if france_raw.endswith("```"):
-        france_raw = france_raw.rsplit("```", 1)[0]
-    france_raw = france_raw.strip()
-    data["france_facts"] = json.loads(france_raw)
+    france_facts = parse_json_response(france_response.text)
+    if not isinstance(france_facts, list) or not france_facts:
+        raise ValueError("Réponse France invalide ou vide")
+    data["france_facts"] = reindex_ids(france_facts)
     print(f"News France mises à jour : {len(data['france_facts'])} faits.")
 except Exception as e:
     print(f"Avertissement mise à jour France : {e}")
-    data["france_facts"] = existing_france
+    data["france_facts"] = reindex_ids(existing_france)
 
 # 7. Sauvegarde finale dans data.json
 with open("data.json", "w", encoding="utf-8") as f:
