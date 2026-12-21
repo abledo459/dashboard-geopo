@@ -1,5 +1,5 @@
 {
-  "updated_at": "21/12/2026 à 08:05",
+  "updated_at": "21/12/2026 à 13:47",
   "daily_facts": [
     {
       "id": 1,
@@ -278,40 +278,40 @@
       "score": "4/5",
       "analysis": "Le Sénat philippin a prononcé la destitution de la vice-présidente Sara Duterte et l'a déclarée inéligible à vie pour enrichissement inexpliqué, portant un coup potentiellement fatal à la dynastie politique des Duterte en vue de l'élection de 2028.",
       "sources": "France 24, BBC World",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-philippines-vers-la-fin-de-la-dynastie-duterte",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261218-philippines-vers-la-fin-de-la-dynastie-dynastie-duterte",
       "published_at": "2026-12-20T10:49:36.014101+00:00"
     }
   ],
   "weekly_facts": [
     {
       "id": 1,
-      "title": "Intensification des frappes en mer Noire et sur le pont de Crimée",
+      "title": "Escalade des tensions en mer Noire et frappes sur le pont de Crimée",
       "tag": "Securite · 5/5",
-      "analysis": "L'escalade militaire se poursuit en Europe de l'Est avec des attaques ukrainiennes répétées sur le pont de Crimée coupant le trafic ferroviaire, combinées à des frappes sur des navires marchands en mer Noire attribuées à Moscou, illustrant la permanence des tensions régionales."
+      "analysis": "L'intensification des attaques de drones contre des navires marchands et le ciblage répété du pont de Crimée par l'Ukraine marquent une nouvelle phase de durcissement militaire en Europe de l'Est, poussant l'Union européenne à renforcer ses protocoles d'urgence."
     },
     {
       "id": 2,
-      "title": "Démonstration de force du Hezbollah et visites de soutien au Liban",
-      "tag": "Securite · 4/5",
-      "analysis": "Le Hezbollah a rassemblé plus de 150 000 partisans à Beyrouth pour rejeter tout projet de désarmement, dans un climat d'extrême fragilité institutionnelle alors que la communauté internationale s'interroge sur l'avenir de la Finul et de la stabilité locale."
+      "title": "Le Sénat américain adopte de stricts contrôles sur les exportations de puces IA",
+      "tag": "Commerce/Tech · 4/5",
+      "analysis": "À la suite des révélations de transferts illlicites de semi-conducteurs vers la Chine, le Sénat a voté de nouvelles restrictions majeures pour protéger la supériorité technologique américaine, provoquant des menaces de représailles de Pékin."
     },
     {
       "id": 3,
-      "title": "Chute de la dynastie politique des Duterte aux Philippines",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "La destitution et l'inéligibilité à vie prononcées par le Sénat contre la vice-présidente Sara Duterte marquent un tournant politique majeur dans l'archipel, redistribuant les cartes à l'approche de l'élection présidentielle de 2028."
+      "title": "Crise humanitaire et frappes dévastatrices au Soudan et au Darfour",
+      "tag": "Securite · 5/5",
+      "analysis": "Les attaques aériennes aveugles, notamment sur un camp de déplacés au Darfour, continuent de faire de nombreuses victimes civiles, soulignant l'impasse totale des efforts de médiation internationale face à la tragédie humanitaire soudanaise."
     },
     {
       "id": 4,
-      "title": "Catastrophes climatiques et perte d'une grande figure amazonienne",
-      "tag": "Climat · 4/5",
-      "analysis": "L'Amérique latine fait face à des intempéries dévastatrices liées à El Niño, tandis que la région pleure la disparition à 94 ans du chef Raoni Metuktire, symbole historique de la lutte pour la préservation de la forêt amazonienne."
+      "title": "Le Japon valide une hausse historique de son budget de défense",
+      "tag": "Securite · 4/5",
+      "analysis": "Face à la perception de la Chine comme son principal défi stratégique, Tokyo a opéré un tournant sécuritaire majeur en augmentant massivement ses dépenses militaires, illustrant les tensions croissantes dans la zone Indopacifique."
     },
     {
       "id": 5,
-      "title": "Durcissement du contrôle des technologies avancées aux États-Unis",
-      "tag": "Commerce/Tech · 4/5",
-      "analysis": "Le Sénat américain a voté de nouvelles restrictions rigoureuses sur l'exportation de semi-conducteurs d'intelligence artificielle afin de parer aux contournements de sanctions et de limiter l'accès de Pékin à ces technologies stratégiques."
+      "title": "Démonstration de force du Hezbollah et instabilité politique au Liban",
+      "tag": "Securite · 4/5",
+      "analysis": "La mobilisation massive de partisans du Hezbollah à Beyrouth contre les projets de désarmement gouvernemental illustre la fragilité institutionnelle du pays, alors que la pression diplomatique et militaire régionale ne cesse de s'accroître."
     }
   ],
   "france_facts": [
@@ -323,8 +323,8 @@
       "lat": 33.8938,
       "lon": 35.5018,
       "is_abroad": true,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "5/5",
       "summary": "Le chef de l'État se rend au Liban pour assister à des démonstrations militaires et passer du temps avec les quelque 700 soldats français déployés sous mandat de l'ONU au sein de la Finul.",
       "sources": "Le Monde",
@@ -338,8 +338,8 @@
       "lat": 50.2649,
       "lon": 19.0238,
       "is_abroad": true,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "5/5",
       "summary": "Au terme d'une campagne intense, les Bleues ont survolé l'Allemagne en finale (28-18) pour s'adjuger le deuxième titre européen de leur histoire.",
       "sources": "Le Monde",
@@ -348,17 +348,17 @@
     {
       "id": 3,
       "category": "importante",
-      "title": "Agrial et Terrena fusionnent pour donner naissance à Orizera, géant de l'agroalimentaire",
-      "location": "Caen",
-      "lat": 49.1829,
-      "lon": -0.3707,
-      "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "title": "France's foreign minister makes symbolic crossing into Gaza with aid convoy",
+      "location": "Gaza",
+      "lat": 31.5,
+      "lon": 34.4667,
+      "is_abroad": true,
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "4/5",
-      "summary": "Les deux entités ont acté leur rapprochement pour devenir la plus grande coopérative agricole du pays, bousculant profondément les groupements paysans et le modèle traditionnel.",
+      "summary": "Jean-Noël Barrot est le premier ministre des affaires étrangères à entrer dans le territoire palestinien depuis le début du conflit, accompagnant un convoi de sept camions d'aide humanitaire.",
       "sources": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/21/dans-l-agroalimentaire-la-fusion-entre-agrial-et-terrena-donne-naissance-a-une-cooperative-agricole-geante-qui-bouscule-les-groupements-paysans_6823981_3234.html"
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/21/france-s-fm-makes-symbolic-crossing-into-gaza-with-aid-convoy_6809431_4.html"
     },
     {
       "id": 4,
@@ -368,8 +368,8 @@
       "lat": 48.8014,
       "lon": 2.1301,
       "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "4/5",
       "summary": "Originaires des Yvelines, deux jeunes suspects ont été mis en examen pour association de malfaiteurs terroriste criminelle après avoir élaboré un projet d'attaque ciblant le siège de La France insoumise.",
       "sources": "Mediapart",
@@ -378,62 +378,62 @@
     {
       "id": 5,
       "category": "importante",
-      "title": "Élection présidentielle : un réveillon de Noël sous haute tension politique",
+      "title": "Feu vert de l’Europe à un projet d’aide publique à La Poste à hauteur de 3 milliards d’euros",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "3/5",
-      "summary": "À quatre mois du scrutin, la forte polarisation politique s'immisce dans la sphère privée. Les candidats dégainent même des kits de persuasion pour assaisonner les débats lors des repas de famille.",
-      "sources": "Libération",
-      "url": "https://www.liberation.fr/politique/elections/repas-de-noel-quatre-outils-des-candidats-a-la-presidentielle-pour-assaisonner-le-menu-20261221_E2ICQEX4SRHLVOPIM7BWMO3U3U/"
+      "summary": "Bruxelles autorise officiellement la France à verser une compensation financière substantielle à La Poste pour garantir ses missions de service public d'aménagement du territoire jusqu'à l'horizon 2030.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/ile-de-france/paris/feu-vert-de-l-europe-a-un-projet-d-aide-publique-a-la-poste-a-hauteur-de-3-milliards-d-euros-32000111.php"
     },
     {
       "id": 6,
       "category": "importante",
-      "title": "Tunnel Lyon-Turin : une étude alerte sur l'impact du chantier sur les eaux de la Maurienne",
-      "location": "Chambéry",
-      "lat": 45.5646,
-      "lon": 5.9178,
-      "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
-      "score": "3/5",
-      "summary": "Une hydrogéologue mandatée par les opposants au projet ferroviaire a évalué les effets du creusement de la montagne sur les aquifères souterrains, versant de nouvelles données inquiétantes au dossier.",
-      "sources": "Le Monde",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html"
-    },
-    {
-      "id": 7,
-      "category": "importante",
-      "title": "Santé : l'engorgement des services du 15 menace la prise en charge des urgences vitales",
+      "title": "Cybersécurité : le secteur financier français vit sous la menace croissante de cyberattaques",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "3/5",
-      "summary": "Pensés pour soulager la saturation générale, les services d'accès aux soins peinent à absorber les flux de patients, faisant craindre un point de rupture critique pour la gestion des urgences.",
-      "sources": "Libération",
-      "url": "https://www.liberation.fr/societe/sante/on-arrive-a-un-point-de-rupture-lembouteillage-du-15-menace-la-prise-en-charge-des-urgences-vitales-20261221_BPFK5Z2WORCKDHLQRM755VJLCY/"
+      "summary": "Le Haut Conseil de stabilité financière tire la sonnette d'alarme face à la multiplication des assauts informatiques sophistiqués ciblant les banques et institutions de l'Hexagone.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/sciences-et-technologie/cybersecurite-le-secteur-financier-francais-vit-sous-la-menace-croissante-de-cyberattaques-sophistiquees-32000069.php"
+    },
+    {
+      "id": 7,
+      "category": "importante",
+      "title": "PFAS : Arkema rejette encore des polluants dans l’air et dans le Rhône",
+      "location": "Lyon",
+      "lat": 45.764,
+      "lon": 4.8357,
+      "is_abroad": false,
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
+      "score": "3/5",
+      "summary": "Malgré les annonces de réduction des émissions de polluants éternels, des documents internes montrent que l'industriel continue d'alimenter des rejets controversés depuis son site de production.",
+      "sources": "Mediapart",
+      "url": "https://www.mediapart.fr/journal/ecologie/211226/pfas-arkema-rejette-encore-des-polluants-dans-l-air-et-dans-le-rhone"
     },
     {
       "id": 8,
       "category": "importante",
-      "title": "Météo : de nouvelles chutes de neige attendues et un risque de vigilance orange",
-      "location": "Grenoble",
-      "lat": 45.1885,
-      "lon": 5.7245,
+      "title": "Élection présidentielle : un réveillon de Noël sous haute tension politique dans les foyers",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
       "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "3/5",
-      "summary": "Météo-France n'exclut pas de placer plusieurs départements en vigilance orange face à l'arrivée de nouvelles chutes de neige abondantes sur les massifs des Alpes, du Jura et des Pyrénées.",
-      "sources": "L'Indépendant",
-      "url": "https://www.lindependant.fr/2026/12/21/de-nouvelles-chutes-de-neige-attendues-en-ce-debut-de-semaine-la-vigilance-orange-pas-exclue-pas-exclue-sur-les-alpes-le-jura-et-les-pyrenees-13713361.php"
+      "summary": "À quatre mois du scrutin, la polarisation politique s'immisce intensément dans la sphère privée, au point que les candidats distribuent des kits de persuasion pour animer les repas de famille.",
+      "sources": "Libération",
+      "url": "https://www.liberation.fr/politique/elections/repas-de-noel-quatre-outils-des-candidats-a-la-presidentielle-pour-assaisonner-le-menu-20261221_E2ICQEX4SRHLVOPIM7BWMO3U3U/"
     },
     {
       "id": 9,
@@ -443,10 +443,10 @@
       "lat": 42.6986,
       "lon": 2.8956,
       "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "2/5",
-      "summary": "Le véhicule à bord duquel se trouvaient quatre personnes a fait une violente sortie de route de sept mètres de profondeur. Le GRIMP a dû intervenir en pleine nuit pour évacuer les passagers, dont un seul a été légèrement blessé.",
+      "summary": "Le véhicule à bord duquel se trouvaient quatre personnes a fait une violente sortie de route de sept mètres de profondeur, nécessitant l'intervention nocturne du GRIMP pour évacuer les passagers.",
       "sources": "L'Indépendant",
       "url": "https://www.lindependant.fr/2026/12/21/pyrenees-orientales-la-voiture-fait-une-chute-de-7-metres-au-fond-dun-ravin-le-grimp-mobilise-de-nuit-pour-secourir-les-quatre-jeunes-a-bord-13713993.php"
     },
@@ -458,10 +458,10 @@
       "lat": 45.5255,
       "lon": 4.8745,
       "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "2/5",
-      "summary": "Bloqués dans une cabine d'ascenseur avec d'autres mineurs, un jeune garçon a lourdement chuté de plusieurs mètres dans le vide alors qu'il tentait de s'extraire par ses propres moyens.",
+      "summary": "Bloqués dans une cabine avec d'autres mineurs, un jeune garçon a lourdement chuté de plusieurs mètres dans le vide alors qu'il tentait de s'extraire de l'appareil par ses propres moyens.",
       "sources": "Midi Libre",
       "url": "https://www.midilibre.fr/2026/12/20/trois-enfants-se-retrouvent-coinces-dans-un-ascenseur-en-tentant-de-sortir-un-garcon-de-12-ans-chute-de-plusieurs-metres-dans-le-vide-13713445.php"
     },
@@ -473,25 +473,25 @@
       "lat": 4.9167,
       "lon": -52.2667,
       "is_abroad": true,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "2/5",
-      "summary": "Trois détenus ont tenté de s'échapper de l'établissement pénitentiaire ultra-marin. Si l'opération a été en grande partie neutralisée par le personnel, l'un des fuyards demeure activement recherché.",
+      "summary": "Trois détenus ont tenté de s'échapper de l'établissement ultra-marin. Si la mutinerie partielle a été neutralisée, l'un des fuyards demeure activement recherché par les forces de l'ordre.",
       "sources": "Le Parisien",
       "url": "https://www.leparisien.fr/faits-divers/guyane-trois-detenus-tentent-de-sevader-du-centre-penitentiaire-de-remire-montjoly-un-fugitif-reste-activement-recherche-20-12-2026-GNKYH6RKCBESPCTZWJXI4G3GJY.php"
     },
     {
       "id": 12,
       "category": "fait_divers",
-      "title": "Un homme interpellé en flagrant délit pour vol de roues en série",
+      "title": "Un homme interpellé en flagrant délit pour vol de roues en série près de Perpignan",
       "location": "Ortaffa",
       "lat": 42.5833,
       "lon": 2.9333,
       "is_abroad": false,
-      "published_at": "21/12/2026 à 08:05",
-      "published_at_iso": "2026-12-21T07:05:28.237962+00:00",
+      "published_at": "21/12/2026 à 13:47",
+      "published_at_iso": "2026-12-21T12:47:05.250163+00:00",
       "score": "1/5",
-      "summary": "Repéré à proximité immédiate de plusieurs véhicules ciblés dans les Pyrénées-Orientales, un individu a été arrêté par les forces de l'ordre alors qu'il venait de dépouiller des voitures de leurs jantes et pneumatiques.",
+      "summary": "Repéré à proximité immédiate de plusieurs véhicules ciblés dans le département, un individu a été arrêté par les gendarmes alors qu'il venait de dépouiller des voitures de leurs jantes.",
       "sources": "L'Indépendant",
       "url": "https://www.lindependant.fr/2026/12/20/il-avait-ete-repere-pres-des-vehicules-cibles-un-homme-arrete-pour-avoir-vole-les-quatre-roues-de-plusieurs-vehicules-pres-de-perpignan-13712967.php"
     }
