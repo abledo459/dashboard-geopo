@@ -22,6 +22,155 @@ REGION_QUOTAS = {
     "Océanie": 1,  # 0 ou 1 uniquement si score >= 3
 }
 
+WORLD_FEEDS = {
+    "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "France 24": "https://www.france24.com/fr/monde/rss",
+    "Le Monde International": "https://www.lemonde.fr/international/rss_full.xml",
+    "The Guardian World": "https://www.theguardian.com/world/rss",
+    "NY Times": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "Al Jazeera": "https://www.aljazeera.com/xml/rss/all.xml",
+}
+
+FRANCE_FEEDS = {
+    "Le Monde Politique": "https://www.lemonde.fr/politique/rss_full.xml",
+    "France 24 France": "https://www.france24.com/fr/france/rss",
+    "Le Parisien": "https://feeds.leparisien.fr/leparisien/rss",
+    "Midi Libre": "https://www.midilibre.fr/rss.xml",
+    "L'Indépendant": "https://www.lindependant.fr/rss.xml",
+    "L'Humanité": "https://www.humanite.fr/feed",
+    "Le Figaro": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+    "Sud Ouest": "https://www.sudouest.fr/rss.xml",
+}
+
+
+def fetch_rss_items(feeds: dict[str, str], limit_per_feed: int = 8) -> list[dict[str, str]]:
+    """Collecte les dépêches RSS depuis un dictionnaire source -> URL."""
+    items: list[dict[str, str]] = []
+    for source_name, url in feeds.items():
+        try:
+            parsed = feedparser.parse(url)
+            for entry in parsed.entries[:limit_per_feed]:
+                title = str(entry.get("title") or "").strip()
+                link = str(entry.get("link") or "").strip()
+                summary = re.sub(r"<[^>]+>", " ", str(entry.get("summary") or "")).strip()
+                summary = re.sub(r"\s+", " ", summary)[:350]
+                published = str(entry.get("published") or entry.get("updated") or "").strip()
+                if title:
+                    items.append({
+                        "source": source_name,
+                        "title": title,
+                        "summary": summary,
+                        "published": published,
+                        "url": link,
+                    })
+        except Exception as exc:
+            print(f"[RSS] Erreur sur {source_name}: {exc}")
+    return items
+
+
+def extract_json_payload(raw_text: str) -> Any:
+    """Extrait un objet ou tableau JSON depuis une réponse texte Gemini."""
+    text = (raw_text or "").strip()
+    if not text:
+        raise ValueError("Réponse Gemini vide.")
+
+    # Retire d'éventuelles balises markdown ```json ... ```
+    fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)```", text, re.IGNORECASE)
+    if fence_match:
+        text = fence_match.group(1).strip()
+
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        pass
+
+    # Recherche du premier bloc JSON [...] ou {...}
+    for open_ch, close_ch in [("[", "]"), ("{", "}")]:
+        start = text.find(open_ch)
+        end = text.rfind(close_ch)
+        if start != -1 and end != -1 and end > start:
+            try:
+                return json.loads(text[start : end + 1])
+            except json.JSONDecodeError:
+                continue
+
+    raise ValueError(f"Impossible d'extraire du JSON valide : {text[:250]}")
+
+
+def call_gemini_json(
+    client: genai.Client,
+    prompt: str,
+    use_search: bool = False,
+    max_retries: int = 3,
+) -> Any:
+    """Appelle Gemini avec retry sur les erreurs temporaires 503."""
+    config_kwargs: dict[str, Any] = {"temperature": 0.2}
+    if use_search:
+        config_kwargs["tools"] = [{"google_search": {}}]
+    else:
+        config_kwargs["response_mime_type"] = "application/json"
+
+    config = types.GenerateContentConfig(**config_kwargs)
+
+    last_exc: Exception | None = None
+    for attempt in range(max_retries):
+        try:
+            response = client.models.generate_content(
+                model=MODEL_NAME,
+                contents=prompt,
+                config=config,
+            )
+            return extract_json_payload(response.text or "")
+        except Exception as exc:
+            last_exc = exc
+            msg = str(exc)
+            # Pas de retry inutile si quota Google Search (429)
+            if use_search and "429" in msg:
+                raise
+            if ("503" in msg or "UNAVAILABLE" in msg) and attempt < max_retries - 1:
+                wait_s = 5 * (2 ** attempt)
+                print(f"[Gemini] 503 temporaire, nouvelle tentative dans {wait_s}s...")
+                time.sleep(wait_s)
+                continue
+            raise
+    if last_exc:
+        raise last_exc
+
+
+def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
+    """Valide et normalise les zones de conflit retournées par Gemini."""
+    if not isinstance(items, list):
+        return []
+    valid_types = {"international", "intra_national", "insurrection"}
+    cleaned: list[dict[str, Any]] = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        country = str(item.get("country") or "").strip()
+        ctype = str(item.get("type") or "insurrection").strip()
+        if ctype not in valid_types:
+            ctype = "insurrection"
+        poly = item.get("zone_polygon")
+        if not country or not isinstance(poly, dict):
+            continue
+        cleaned.append({
+            "iso_n3": str(item.get("iso_n3") or "").strip(),
+            "country": country,
+            "zone_label": str(item.get("zone_label") or country).strip().upper(),
+            "type": ctype,
+            "lat": float(item.get("lat") or 0.0),
+            "lon": float(item.get("lon") or 0.0),
+            "zone_polygon": poly,
+            "belligerents": str(item.get("belligerents") or "").strip(),
+            "since": str(item.get("since") or "").strip(),
+            "status": str(item.get("status") or "Actif").strip(),
+            "summary": str(item.get("summary") or "").strip(),
+            "source": str(item.get("source") or "").strip(),
+            "url": str(item.get("url") or "").strip(),
+        })
+    return reindex_ids(cleaned)
+
+
 def reindex_ids(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Réattribue des identifiants séquentiels à partir de 1."""
     out: list[dict[str, Any]] = []
