@@ -1,6 +1,21 @@
 {
-  "updated_at": "21/12/2026 16:00 UTC",
+  "updated_at": "21/12/2026 18:38 UTC",
   "daily_facts": [
+    {
+      "title": "Frappes ukrainiennes sur le pont de Crimée",
+      "location": "Kertch",
+      "region": "Europe",
+      "lat": 45.3537,
+      "lon": 36.4674,
+      "domain": "Securite",
+      "score": "5/5",
+      "is_new": true,
+      "published_at": "2026-12-21T09:41:29Z",
+      "analysis": "Des frappes ukrainiennes ont lourdement touché le pont de Crimée, entraînant la suspension immédiate du trafic ferroviaire. Les autorités procèdent actuellement à des inspections techniques pour évaluer l'ampleur des dégâts structurels.",
+      "sources": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "id": 1
+    },
     {
       "title": "Frappes ukrainiennes sur le pont de Crimée et interruption du trafic ferroviaire",
       "location": "Détroit de Kertch",
@@ -17,7 +32,22 @@
       "analysis": "De nouvelles frappes ukrainiennes ont touché le pont de Crimée, suspendant immédiatement le trafic ferroviaire. Les autorités procèdent actuellement à des inspections approfondies pour évaluer l'étendue des dégâts structurels.",
       "sources": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "id": 1
+      "id": 2
+    },
+    {
+      "title": "Enquête d'Eurojust sur l'explosion en Serbie",
+      "location": "Belgrade",
+      "region": "Europe",
+      "lat": 44.8178,
+      "lon": 20.4569,
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "published_at": "2026-12-21T13:08:30Z",
+      "analysis": "Une équipe de l'agence européenne Eurojust collabore avec les procureurs serbes pour déterminer l'origine exacte d'une explosion meurtrière. Les investigations se concentrent notamment sur l'hypothèse d'un sabotage ou d'attaques de drones en provenance d'autres régions d'Europe.",
+      "sources": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "id": 3
     },
     {
       "title": "Enquête européenne sur l'explosion en Serbie",
@@ -35,37 +65,37 @@
       "target_location": "Moscou",
       "target_lat": 55.7558,
       "target_lon": 37.6173,
-      "id": 2
-    },
-    {
-      "title": "Enquêtes européennes en Serbie suite à une explosion meurtrière",
-      "location": "Belgrade",
-      "region": "Europe",
-      "lat": 44.7866,
-      "lon": 20.4489,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": true,
-      "published_at": "2026-12-21T13:08:30+00:00",
-      "analysis": "Une équipe d'Eurojust assiste les procureurs serbes pour déterminer l'origine d'une explosion mortelle. Les investigations cherchent à établir d'éventuels liens avec des actes de sabotage ou des attaques de drones signalés ailleurs sur le continent européen.",
-      "sources": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "id": 3
-    },
-    {
-      "title": "Implication d'un oligarque russe dans les transferts d'armes",
-      "location": "Moscou",
-      "region": "Europe",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": true,
-      "published_at": "2026-12-21T10:01:18Z",
-      "analysis": "Des enquêtes révèlent que le milliardaire Dzhamaldin Pashaev utilise sa flotte maritime pour acheminer des armes et des technologies vers la Russie. Ces flux s'avèrent cruciaux pour l'effort de guerre russe en Ukraine.",
-      "sources": "NY Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
       "id": 4
+    },
+    {
+      "title": "Interdiction de 22 associations et ONG au Mali",
+      "location": "Bamako",
+      "region": "Afrique",
+      "lat": 12.6392,
+      "lon": -8.0029,
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "is_new": true,
+      "published_at": "2026-12-21T17:50:24Z",
+      "analysis": "Les autorités militaires maliennes ont prononcé l'interdiction d'exercer de 22 associations et ONG locales, dont la majorité affichait des positions critiques envers le pouvoir. Cette décision marque une nouvelle étape dans le resserrement de l'étau contre la société civile après les partis et les médias.",
+      "sources": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s",
+      "id": 5
+    },
+    {
+      "title": "Saddam Haftar appelé à succéder à son père à la tête de l'armée libyenne",
+      "location": "Benghazi",
+      "region": "Afrique",
+      "lat": 32.1194,
+      "lon": 20.0667,
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "published_at": "2026-12-21T17:30:51Z",
+      "analysis": "Saddam Haftar s'apprête à prendre la succession de son père, le maréchal Khalifa Haftar, à la tête de l'armée dans l'est et le sud de la Libye. Cette transition dynastique intervient après plusieurs années de montée en puissance diplomatique et militaire du fils.",
+      "sources": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html",
+      "id": 6
     },
     {
       "title": "Attaque de drone meurtrière au Soudan",
@@ -80,7 +110,7 @@
       "analysis": "Médecins Sans Frontières rapporte qu'une attaque de drone au Soudan a causé la mort de plus de 40 civils. Cette frappe accentue la crise humanitaire et sécuritaire persistante dans le pays en proie au conflit armé.",
       "sources": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-      "id": 5
+      "id": 7
     },
     {
       "title": "Saddam Haftar à la tête de l'Armée nationale libyenne",
@@ -95,40 +125,37 @@
       "analysis": "Le Parlement libyen a désigné Saddam Haftar, fils du maréchal Khalifa Haftar, pour succéder à son père à la tête de l'Armée nationale libyenne. Cette nomination consolide le contrôle de la faction de l'Est dans un pays divisé depuis 2011.",
       "sources": "France 24",
       "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam",
-      "id": 6
+      "id": 8
     },
     {
-      "title": "Saddam Haftar prend la tête de l'Armée nationale libyenne",
-      "location": "Benghazi",
-      "region": "Afrique",
-      "lat": 32.1194,
-      "lon": 20.0665,
-      "domain": "Diplomatie",
+      "title": "Crise environnementale suite à un déversement toxique minier au Chili",
+      "location": "Santiago",
+      "region": "Amérique latine",
+      "lat": -33.4489,
+      "lon": -70.6693,
+      "domain": "Climat",
       "score": "4/5",
       "is_new": true,
-      "published_at": "2026-12-21T14:35:20+00:00",
-      "analysis": "Saddam Haftar a été désigné par le Parlement pour succéder à son père à la tête de l'Armée nationale libyenne. Cette transition à la tête de la faction de l'Est consolide le statu quo d'une Libye divisée face au gouvernement de Tripoli reconnu par l'ONU.",
-      "sources": "France 24",
-      "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam",
-      "id": 7
+      "published_at": "2026-12-21T16:32:03Z",
+      "analysis": "Le géant minier Anglo American fait face à une crise environnementale majeure après un déversement toxique dans une rivière chilienne. L'entreprise attribue l'incident à des niveaux exceptionnels de fonte des neiges dans la cordillère des Andes tout en s'efforçant de contenir la pollution.",
+      "sources": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "id": 9
     },
     {
-      "title": "Premier ambassadeur d'Israël nommé au Maroc",
-      "location": "Rabat",
-      "region": "Afrique",
-      "lat": 34.0209,
-      "lon": -6.8416,
-      "domain": "Diplomatie",
-      "score": "3/5",
+      "title": "Montée des tensions et craintes d'une attaque surprise contre Cuba",
+      "location": "La Havane",
+      "region": "Amérique latine",
+      "lat": 23.1136,
+      "lon": -82.3666,
+      "domain": "Securite",
+      "score": "4/5",
       "is_new": true,
-      "published_at": "2026-12-21T15:01:17Z",
-      "analysis": "Israël a officialisé la nomination de Meir Cohen comme son premier ambassadeur résident au Maroc, faisant suite à une démarche similaire de Rabat. Cette décision marque une nouvelle étape dans la normalisation des relations bilatérales.",
-      "sources": "Le Monde International",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html",
-      "target_location": "Tel Aviv",
-      "target_lat": 32.0853,
-      "target_lon": 34.7818,
-      "id": 8
+      "published_at": "2026-12-21T10:00:31Z",
+      "analysis": "Washington renforce sa posture militaire et multiplie les menaces à l'encontre de Cuba, suscitant des inquiétudes internationales quant à une action préventive. Ce déploiement de troupes et de sanctions rappelle la méthode employée au Venezuela.",
+      "sources": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "id": 10
     },
     {
       "title": "Menaces accrues et tensions géopolitiques autour de Cuba",
@@ -146,37 +173,22 @@
       "target_location": "Washington D.C.",
       "target_lat": 38.8951,
       "target_lon": -77.0364,
-      "id": 9
+      "id": 11
     },
     {
-      "title": "Fuite d'eau contaminée d'une mine géante au Chili",
-      "location": "Santiago",
-      "region": "Amérique latine",
-      "lat": -33.4489,
-      "lon": -70.6693,
-      "domain": "Climat",
+      "title": "Inquiétudes au Groenland face aux opérations d'influence américaines",
+      "location": "Nuuk",
+      "region": "Amérique du Nord",
+      "lat": 64.1836,
+      "lon": -51.7216,
+      "domain": "Diplomatie",
       "score": "4/5",
       "is_new": true,
-      "published_at": "2026-12-21T04:51:16Z",
-      "analysis": "Le géant minier Anglo American continue de déverser de l'eau contaminée dans une rivière de la région métropolitaine de Santiago. Les autorités chiliennes ont décrété une alerte sanitaire et suspendu temporairement les opérations du site.",
-      "sources": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "id": 10
-    },
-    {
-      "title": "Tempête Diane et fortes perturbations climatiques en Espagne",
-      "location": "Saint-Jacques-de-Compostelle",
-      "region": "Amérique latine",
-      "lat": 42.8782,
-      "lon": -8.5448,
-      "domain": "Climat",
-      "score": "3/5",
-      "is_new": true,
-      "published_at": "2026-12-21T09:28:17Z",
-      "analysis": "Bien que centrée sur l'Europe occidentale (Galice), la tempête Diane a généré des vagues massives et des vents records, illustrant la recrudescence des phénomènes météorologiques extrêmes ayant des répercussions transatlantiques sur la gestion des risques.",
-      "sources": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-      "id": 11
+      "published_at": "2026-12-21T16:47:35Z",
+      "analysis": "Le Premier ministre du Groenland, Jens-Frederik Nielsen, a révélé qu'un plan d'urgence avait été préparé pour parer à une éventuelle action de force des États-Unis. Cette précaution fait suite à la capture du dirigeant vénézuélien, qui a ravivé les craintes d'opérations unilatérales dans l'Arctique.",
+      "sources": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "id": 12
     },
     {
       "title": "Tensions autour des restrictions sur les puces d'IA aux États-Unis",
@@ -194,43 +206,37 @@
       "target_location": "Pékin",
       "target_lat": 39.9042,
       "target_lon": 116.4074,
-      "id": 12
-    },
-    {
-      "title": "Contestation judiciaire du renommage du lac Ontario par Trump",
-      "location": "Rochester",
-      "region": "Amérique du Nord",
-      "lat": 43.1566,
-      "lon": -77.6088,
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "is_new": true,
-      "published_at": "2026-12-21T15:23:05Z",
-      "analysis": "La ville de Rochester et le comté de Monroe attaquent en justice l'administration Trump suite à la décision unilatérale de renommer le lac Ontario en « lac America ». Cette mesure pèse négativement sur le tourisme canadien local.",
-      "sources": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
-      "target_location": "Ottawa",
-      "target_lat": 45.4215,
-      "target_lon": -75.6972,
       "id": 13
     },
     {
-      "title": "Questionnaire de pression de l'administration américaine sur l'UE",
-      "location": "Bruxelles",
+      "title": "Condamnation sévère au Royaume-Uni pour des faits de violences sexuelles en série",
+      "location": "Londres",
       "region": "Amérique du Nord",
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "domain": "Diplomatie",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "domain": "Securite",
       "score": "3/5",
       "is_new": true,
-      "published_at": "2026-12-21T08:45:38Z",
-      "analysis": "L'ambassade des États-Unis auprès de l'Union européenne a transmis un questionnaire contraignant exigeant des explications détaillées sur les politiques de contrôle et de répression de la migration au sein de l'UE.",
-      "sources": "NY Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
-      "target_location": "Washington D.C.",
-      "target_lat": 38.8951,
-      "target_lon": -77.0364,
+      "published_at": "2026-12-21T18:04:39Z",
+      "analysis": "La condamnation à perpétuité de Philip Young pour avoir drogué et soumis son épouse à des abus commis par des tiers met en lumière une menace criminelle d'envergure globale. L'affaire, comparée au procès de Mazan en France, pousse les autorités britanniques à intensifier la lutte contre ce type de criminalité coordonnée.",
+      "sources": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html",
       "id": 14
+    },
+    {
+      "title": "Financement de l'appareil militaire iranien par les revenus pétroliers",
+      "location": "Téhéran",
+      "region": "Moyen-Orient",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "domain": "Energie",
+      "score": "5/5",
+      "is_new": true,
+      "published_at": "2026-12-21T17:47:53Z",
+      "analysis": "Une analyse approfondie des dépenses publiques iraniennes révèle que les forces armées ont systématiquement détourné la richesse pétrolière du pays pour bâtir un arsenal robuste. Cette stratégie de financement garantit la survie de la machine militaire malgré les sanctions et les conflits en cours.",
+      "sources": "NY Times",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+      "id": 15
     },
     {
       "title": "Procédures judiciaires et arrestations de hauts gradés suite à l'explosion au port de Beyrouth",
@@ -245,40 +251,52 @@
       "analysis": "La justice libanaise a ordonné l'arrestation de plusieurs hauts responsables militaires et de sécurité, tout en engageant des procédures contre l'ancien président Michel Aoun. Ces actions marquent un tournant judiciaire majeur plus de six ans après la catastrophe de 2020.",
       "sources": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-explosion-au-port-de-beyrouth-de-hauts-grad%C3%A9s-de-l-arm%C3%A9e-et-des-services-de-s%C3%A9curit%C3%A9-arr%C3%AAt%C3%A9s",
-      "id": 15
-    },
-    {
-      "title": "Retrait des troupes russes et sentiment d'abandon sur la côte syrienne",
-      "location": "Lattaquié",
-      "region": "Moyen-Orient",
-      "lat": 35.5317,
-      "lon": 35.7911,
-      "target_location": "Moscou",
-      "target_lat": 55.7558,
-      "target_lon": 37.6173,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": true,
-      "published_at": "2026-12-21T16:30:08+01:00",
-      "analysis": "Le départ des soldats russes du littoral alaouite en Syrie, suite à la chute de Bachar Al-Assad, déstabilise l'économie régionale et plonge la population locale dans l'incertitude. Ce désengagement marque un recul significatif de l'influence militaire de Moscou au Proche-Orient.",
-      "sources": "Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html",
       "id": 16
     },
     {
-      "title": "Mandats d'arrêt et procédures judiciaires après l'explosion de Beyrouth",
-      "location": "Beyrouth",
+      "title": "Ultimatum israélien pour le désarmement du Hamas à Gaza",
+      "location": "Tel Aviv",
       "region": "Moyen-Orient",
-      "lat": 33.8938,
-      "lon": 35.5018,
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "domain": "Securite",
+      "score": "5/5",
+      "is_new": true,
+      "published_at": "2026-12-21T13:33:52Z",
+      "analysis": "Le ministre de la Défense israélien a accordé un délai de 90 jours au « Board de la paix » de Donald Trump pour désarmer complètement le Hamas dans la bande de Gaza. Faute de résultats dans ce laps de temps, Israël menace d'intervenir par tous les moyens nécessaires.",
+      "sources": "NY Times",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+      "id": 17
+    },
+    {
+      "title": "Découverte de camps clandestins de migrants en Thaïlande",
+      "location": "Bangkok",
+      "region": "Asie-Pacifique",
+      "lat": 13.7563,
+      "lon": 100.5018,
       "domain": "Securite",
       "score": "4/5",
       "is_new": true,
-      "published_at": "2026-12-21T15:14:52Z",
-      "analysis": "Plus de six ans après la déflagration du port de Beyrouth, la justice libanaise a émis des mandats d'arrêt contre d'anciens ministres, initié une procédure contre l'ex-président Michel Aoun et arrêté de hauts gradés de l'armée.",
+      "published_at": "2026-12-21T16:06:59Z",
+      "analysis": "La police thaïlandaise a libéré 240 migrants retenus de force par des réseaux de passeurs sur des îles inhabitées du pays. Une vaste enquête pour traite d'êtres humains a été ouverte pour démanteler cette filière criminelle touchant des populations vulnérables d'Asie.",
       "sources": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-explosion-au-port-de-beyrouth-de-hauts-grad%C3%A9s-de-l-arm%C3%A9e-et-des-services-de-s%C3%A9curit%C3%A9-arr%C3%AAt%C3%A9s",
-      "id": 17
+      "url": "https://www.france24.com/fr/asie-pacifique/20261221-tha%C3%AFlande-240-migrants-retrouv%C3%A9s-retenus-trafiquants-camps-clandestins-rohingya-birmanie-bangladesh-traite-etres-humains",
+      "id": 18
+    },
+    {
+      "title": "Mesures de rétorsion chinoises contre les restrictions américaines sur les puces",
+      "location": "Pékin",
+      "region": "Asie-Pacifique",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "is_new": true,
+      "published_at": "2026-12-21T15:54:41Z",
+      "analysis": "Pékin a promis de mettre en œuvre des mesures de rétorsion en réponse aux nouvelles lois américaines visant à restreindre l'exportation de puces électroniques liées à l'intelligence artificielle. Cette annonce intervient alors que des soupçons de contrebande de semi-conducteurs vers la Chine secouent le Congrès américain.",
+      "sources": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "id": 19
     },
     {
       "title": "Chine : mesures de rétorsion contre les lois américaines sur les puces d'IA",
@@ -296,7 +314,7 @@
       "analysis": "Pékin a promis de riposter face au durcissement des restrictions américaines sur l'exportation de puces destinées à l'intelligence artificielle. Cette annonce intervient alors que le secteur technologique subit des pressions accrues sur les circuits d'approvisionnement clandestins.",
       "sources": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "id": 18
+      "id": 20
     },
     {
       "title": "Escalade frontalière et tensions diplomatiques entre l'Inde et le Pakistan",
@@ -311,90 +329,147 @@
       "analysis": "La mort d'un citoyen pakistanais abattu par les forces frontalières indiennes ravive les tensions entre les deux puissances nucléaires, des rivalités qui débordent également sur les terrains sportifs et culturels.",
       "sources": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
-      "id": 19
-    },
-    {
-      "title": "Trafic de drogue par drones transfrontaliers entre le Pakistan et l'Inde",
-      "location": "Amritsar",
-      "region": "Asie-Pacifique",
-      "lat": 31.634,
-      "lon": 74.8723,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": true,
-      "published_at": "2026-12-21T00:12:22Z",
-      "analysis": "L'utilisation de drones par des passeurs pakistanais pour acheminer de l'héroïne à travers la frontière vers le Pendjab indien engendre une crise sanitaire et sécuritaire locale marquée par une hausse alarmante des overdoses.",
-      "sources": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-      "target_location": "Islamabad",
-      "target_lat": 33.6844,
-      "target_lon": 73.0479,
-      "id": 20
-    },
-    {
-      "title": "Censure accrue et blocage massif de publications sur les réseaux sociaux en Inde",
-      "location": "New Delhi",
-      "region": "Asie-Pacifique",
-      "lat": 28.6139,
-      "lon": 77.209,
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "is_new": true,
-      "published_at": "2026-12-21T05:01:06Z",
-      "analysis": "De nouvelles régulations strictes en Inde ont poussé la plateforme Meta à supprimer plus de 5,4 millions de publications cette année, provoquant de nombreuses contestations juridiques et plaintes sur la liberté d'expression.",
-      "sources": "NY Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
       "id": 21
     }
   ],
   "weekly_facts": [
     {
-      "title": "Accélération des tensions géopolitiques autour du flanc Est européen et de l'Ukraine",
-      "tag": "Securite · 4/5",
-      "analysis": "La multiplication des incidents frontaliers et des frappes d'infrastructures critiques, combinée aux enquêtes sur les sabotages de type hybride en Serbie et aux pressions en mer Noire, illustre la permanence d'une haute conflictualité aux portes de l'Europe.",
+      "title": "Escalade des tensions géopolitiques autour des routes maritimes et arctiques",
+      "tag": "Diplomatie · 5/5",
+      "analysis": "Les rivalités territoriales s'intensifient, illustrées par les craintes du Groenland face aux interventions américaines et les tensions sur les infrastructures stratégiques comme le pont de Crimée.",
       "id": 1
     },
     {
-      "title": "Restructuration des équilibres sécuritaires au Moyen-Orient et au Liban",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "Entre la pression judiciaire liée aux explosions de Beyrouth, l'activisme diplomatique des pays occidentaux et les ultimatums israéliens concernant Gaza, le Moyen-Orient navigue dans une phase de recomposition politique sous haute tension.",
+      "title": "Guerre des technologies et des semi-conducteurs entre superpuissances",
+      "tag": "Commerce/Tech · 4/5",
+      "analysis": "La confrontation technologique entre Washington et Pékin se cristallise autour des restrictions sur les puces d'intelligence artificielle, entraînant des mesures de rétorsion mutuelles et des pressions sur les chaînes d'approvisionnement.",
       "id": 2
     },
     {
-      "title": "Resserrement des contrôles technologiques et souveraineté numérique",
-      "tag": "Commerce/Tech · 4/5",
-      "analysis": "Les frictions entre Washington et Pékin autour des puces d'intelligence artificielle, couplées aux législations restrictives sur les réseaux sociaux en Inde, confirment la fragmentation rapide du cyberespace et des chaînes d'approvisionnement technologiques mondiales.",
+      "title": "Recomposition sécuritaire au Moyen-Orient et incertitudes au Liban",
+      "tag": "Securite · 5/5",
+      "analysis": "La pression militaire israélienne s'accroit avec des ultimatums stricts sur Gaza, tandis que le Liban navigue entre contestations internes du désarmement du Hezbollah et présence accrue des forces internationales.",
       "id": 3
+    },
+    {
+      "title": "Durcissement des régimes autoritaires et crises des libertés civiles",
+      "tag": "Diplomatie · 4/5",
+      "analysis": "Plusieurs gouvernements, notamment au Mali avec l'interdiction d'ONG ou en Inde avec le contrôle accru des réseaux sociaux, accentuent la répression contre la société civile et les voix dissidentes.",
+      "id": 4
     }
   ],
   "france_facts": [
     {
       "category": "importante",
-      "title": "Projet d'attentat terroriste déjoué : deux adolescents écroués, LFI critique le préfet de police",
+      "title": "Soldes d'hiver prolongés d'une semaine pour soutenir les commerçants",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-21T16:30:00+01:00",
-      "summary": "Deux jeunes hommes de 17 et 18 ans, soupçonnés de velléités terroristes liées au « nihilisme violent », ont été placés en détention provisoire pour avoir visé le siège de La France insoumise. Des figures de LFI reprochent aux autorités de ne pas les avoir informées de la menace en amont.",
-      "sources": "Le Monde / France 24",
-      "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+      "published_at": "2026-12-21T18:37:41+00:00",
+      "summary": "Face aux difficultés économiques et aux récents mouvements sociaux pénalisant l'activité, le Premier ministre a annoncé la prolongation des soldes d'hiver d'une semaine. Cette mesure exceptionnelle vise à prêter main-forte aux commerçants en difficulté.",
+      "sources": "Le Parisien",
+      "url": "https://www.leparisien.fr/economie/consommation/les-soldes-dhiver-seront-prolonges-dune-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre-21-12-2026-JIWAGLFLXRF7JM27DQXS34IURU.php",
       "id": 1
     },
     {
-      "category": "importante",
-      "title": "Mobilisation du 19 décembre : 73 000 manifestants en France et 662 interpellations",
+      "category": "fait_divers",
+      "title": "Cyberattaque contre la Commission de la carte de presse : des données de journalistes compromises",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-19T18:00:00+01:00",
-      "summary": "La journée de mobilisation nationale contre la vie chère a rassemblé 73 000 personnes à travers le pays sous haute surveillance policière. Des tensions ont éclaté en fin de journée dans plusieurs grandes villes, menant à plus de 600 interpellations.",
-      "sources": "France 24",
-      "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+      "is_new": true,
+      "published_at": "2026-12-21T18:37:41+00:00",
+      "summary": "La Commission de la carte de presse a été la cible d'une cyberattaque d'envergure menaçant les données personnelles de milliers de journalistes. Une enquête officielle a immédiatement été ouverte pour identifier l'origine de l'intrusion.",
+      "sources": "Le Parisien",
+      "url": "https://www.leparisien.fr/faits-divers/des-donnees-de-milliers-de-journalistes-compromises-la-commission-de-la-carte-de-presse-visee-par-une-cyberattaque-une-enquete-ouverte-21-12-2026-LXVBQCNH3FGWNKXTILVYE2V6W4.php",
       "id": 2
+    },
+    {
+      "category": "importante",
+      "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et se rapproche de Raphaël Glucksmann",
+      "location": "Marseille",
+      "lat": 43.2965,
+      "lon": 5.3698,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-21T19:19:52+01:00",
+      "summary": "L'élu écologiste marseillais Amine Kessaci a annoncé quitter son poste de porte-parole en raison de l'accord conclu entre son parti et La France insoumise. Il choisit ainsi de se rapprocher de Raphaël Glucksmann en vue de la présidentielle.",
+      "sources": "Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/21/presidentielle-2027-nouveau-depart-chez-les-ecologistes-amine-kessaci-annonce-quitter-son-poste-de-porte-parole-apres-laccord-avec-lfi-13714879.html",
+      "id": 3
+    },
+    {
+      "category": "importante",
+      "title": "Budget 2027 : neuf recours constitutionnels déposés contre le caractère rétroactif",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-21T19:00:15+01:00",
+      "summary": "Les budgets de l'Etat et de la Sécurité sociale font l'objet de neuf saisines émanant de l'opposition, des macronistes et du premier ministre. Au cœur des débats se trouve la contestation du caractère rétroactif de plusieurs mesures.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/21/budget-2027-neuf-recours-constitutionnels-deposes-pour-verifier-que-l-etat-ne-renie-pas-sa-parole_6824124_823448.html",
+      "id": 4
+    },
+    {
+      "category": "importante",
+      "title": "Explosion au port de Beyrouth : mandats d'arrêt émis contre plusieurs hauts responsables libanais",
+      "location": "Beyrouth",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "is_abroad": true,
+      "is_new": true,
+      "published_at": "2026-12-21T18:55:57+01:00",
+      "summary": "Six ans après la catastrophe du 4 août 2020, un juge libanais a rendu son acte d'accusation et ordonné l'arrestation d'au moins dix hauts responsables politiques et militaires. L'enquête affirme que personne ne sera protégé face à la justice.",
+      "sources": "Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/21/explosion-au-port-de-beyrouth-personne-ne-sera-protege-des-responsables-politiques-et-militaires-arretes-six-ans-apres-la-catastrophe-13714851.php",
+      "id": 5
+    },
+    {
+      "category": "importante",
+      "title": "Cumul de l'AAH et de l'ASS prolongé d'une année supplémentaire pour des milliers de bénéficiaires",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-21T18:07:07+01:00",
+      "summary": "Le dispositif autorisant le cumul entre l'Allocation aux adultes handicapés et l'Allocation de solidarité spécifique est reconduit pour une année de plus. Cette prolongation protège des milliers de demandeurs d'emploi en situation de handicap d'une baisse de revenus.",
+      "sources": "L'Indépendant",
+      "url": "https://www.lindependant.fr/2026/12/21/des-milliers-de-personnes-sont-concernees-cumuler-lallocation-aux-adultes-handicapes-et-lallocation-de-solidarite-specifique-sera-possible-pour-une-13714816.php",
+      "id": 6
+    },
+    {
+      "category": "importante",
+      "title": "IA et politique : une étude de Sciences Po révèle les penchants des chatbots",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-21T18:00:16+01:00",
+      "summary": "Une étude menée par le médialab de Sciences Po montre que les intelligences artificielles tendent globalement vers le centre gauche dans leurs réponses politiques. Les chercheurs notent toutefois des nuances significatives selon les éditeurs, les pays et le fil du temps.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/21/ia-et-politique-une-etude-de-sciences-po-leve-le-voile-sur-les-affinités-politiques-des-principaux-chatbots_6824112_4408996.html",
+      "id": 7
+    },
+    {
+      "category": "importante",
+      "title": "Dépenses de la région Auvergne-Rhône-Alpes : la justice ordonne la transparence sous Laurent Wauquiez",
+      "location": "Lyon",
+      "lat": 45.764,
+      "lon": 4.8357,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-21T17:39:25+01:00",
+      "summary": "La justice a exigé la communication des dépenses de communication de la région Auvergne-Rhône-Alpes pendant la présidence de Laurent Wauquiez. Une décision qui fait suite aux signalements d'un rapport de la chambre régionale des comptes pointant un manque de transparence.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/21/la-justice-ordonne-la-communication-des-depenses-de-la-region-auvergne-rhone-alpes-sous-la-presidence-de-laurent-wauquiez_6824107_823448.html",
+      "id": 8
     },
     {
       "category": "importante",
@@ -408,49 +483,35 @@
       "summary": "L'élu écologiste marseillais Amine Kessaci, farouche opposant au trafic de drogue, a entamé un rapprochement politique avec Raphaël Glucksmann. Il s'était auparavant montré très critique vis-à-vis de l'alliance entre Les Ecologistes et La France insoumise.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-      "id": 3
+      "id": 9
     },
     {
       "category": "importante",
-      "title": "Emmanuel Macron au Liban : un bilan assombri par les désillusions diplomatiques",
-      "location": "Beyrouth",
-      "lat": 33.8938,
-      "lon": 35.5018,
-      "is_abroad": true,
-      "is_new": true,
-      "published_at": "2026-12-21T05:30:52+01:00",
-      "summary": "Attendu auprès du contingent français de la FINUL en plein processus de retrait, le président de la République mesure le déclin de l'influence française. Depuis sa visite historique au lendemain de l'explosion de Beyrouth en 2020, les ambitions géopolitiques de Paris dans le pays se sont heurtées à de dures réalités.",
-      "sources": "Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
-      "id": 4
-    },
-    {
-      "category": "importante",
-      "title": "Cyberattaques en série : Fnac Darty et Ikea victimes de fuites de données clients",
+      "title": "Projet d'attentat terroriste déjoué : deux adolescents écroués, LFI critique le préfet de police",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-21T16:06:02+01:00",
-      "summary": "Après d'autres enseignes, Fnac Darty et Ikea ont confirmé avoir subi des cyberattaques ayant compromis les noms et adresses e-mail de nombreux clients. Les données bancaires demeurent toutefois épargnées selon les premiers éléments communiqués.",
-      "sources": "Le Parisien / Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/21/apres-leclerc-et-ikea-cest-au-tour-de-fnac-darty-detre-victime-dune-cyberattaque-noms-e-mails-et-adresses-de-clients-auraient-fuite-13714561.php",
-      "id": 5
+      "published_at": "2026-12-21T16:30:00+01:00",
+      "summary": "Deux jeunes hommes de 17 et 18 ans, soupçonnés de velléités terroristes liées au « nihilisme violent », ont été placés en détention provisoire pour avoir visé le siège de La France insoumise. Des figures de LFI reprochent aux autorités de ne pas les avoir informées de la menace en amont.",
+      "sources": "Le Monde / France 24",
+      "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+      "id": 10
     },
     {
       "category": "fait_divers",
-      "title": "Meurtre de Valentin Rey : l'extrême droite diffuse de faux portraits générés par IA",
-      "location": "Nîmes",
-      "lat": 43.8367,
-      "lon": 4.3601,
+      "title": "Projet d'attentat déjoué : deux adolescents écroués, LFI accuse le gouvernement de minimiser la menace",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
       "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-18T17:16:04+01:00",
-      "summary": "Des visuels fabriqués à l'aide de l'intelligence artificielle circulent massivement sur les réseaux sociaux d'extrême droite depuis le meurtre de Valentin Rey à Nîmes. Hormis les prénoms des suspects, l'ensemble des informations visuelles et textuelles partagées se révèle infondé.",
-      "sources": "France 24",
-      "url": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
-      "id": 6
+      "is_new": true,
+      "published_at": "2026-12-21T16:27:01+01:00",
+      "summary": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen pour un projet d'attentat terroriste visant notamment le siège de La France insoumise. Le parti regrette de ne pas avoir été prévenu directement par les autorités.",
+      "sources": "France 24 France",
+      "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+      "id": 11
     },
     {
       "category": "fait_divers",
@@ -464,7 +525,21 @@
       "summary": "À l'issue de sa garde à vue, l'individu soupçonné d'avoir agressé le maire de Canet-d'Aude en état d'ivresse et avec une arme a reçu une convocation devant le tribunal. Il devra répondre de faits de violences sur un élu public.",
       "sources": "L'Indépendant",
       "url": "https://www.lindependant.fr/2026/12/21/lagresseur-presume-du-maire-de-canet-daude-a-ete-place-sous-controle-judiciaire-et-devra-repondre-devant-la-justice-des-faits-de-violences-sur-un-elu-13714610.php",
-      "id": 7
+      "id": 12
+    },
+    {
+      "category": "importante",
+      "title": "Cyberattaques en série : Fnac Darty et Ikea victimes de fuites de données clients",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-21T16:06:02+01:00",
+      "summary": "Après d'autres enseignes, Fnac Darty et Ikea ont confirmé avoir subi des cyberattaques ayant compromis les noms et adresses e-mail de nombreux clients. Les données bancaires demeurent toutefois épargnées selon les premiers éléments communiqués.",
+      "sources": "Le Parisien / Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/21/apres-leclerc-et-ikea-cest-au-tour-de-fnac-darty-detre-victime-dune-cyberattaque-noms-e-mails-et-adresses-de-clients-auraient-fuite-13714561.php",
+      "id": 13
     },
     {
       "category": "fait_divers",
@@ -478,82 +553,76 @@
       "summary": "Un ancien concierge d'établissement scolaire a fait don de l'intégralité de son patrimoine, estimé à environ deux millions d'euros, à la ville de Martigues. Ce legs inattendu permettra de financer de futurs projets pour la commune des Bouches-du-Rhône.",
       "sources": "Le Parisien",
       "url": "https://www.leparisien.fr/bouches-du-rhone-13/environ-deux-millions-deuros-un-concierge-decole-de-martigues-legue-sa-fortune-a-la-commune-des-bouches-du-rhone-21-12-2026-QZKGSEZ5W5AN5DZQG2GM2TIPR4.php",
-      "id": 8
-    },
-    {
-      "category": "fait_divers",
-      "title": "Le Barcarès : fermeture administrative immédiate pour la discothèque Le Marina",
-      "location": "Le Barcarès",
-      "lat": 42.7886,
-      "lon": 3.0369,
-      "is_abroad": false,
-      "is_new": true,
-      "published_at": "2026-12-21T12:09:12+01:00",
-      "summary": "Coup dur pour les gérants et les fêtards à l'approche des fêtes : la discothèque Le Marina au Barcarès s'est vue signifier une fermeture administrative de 120 jours par le préfet. La mesure est entrée en vigueur dès le week-end du 20 décembre.",
-      "sources": "L'Indépendant",
-      "url": "https://www.lindependant.fr/2026/12/21/un-coup-de-massue-pour-ces-fetes-de-fin-dannee-le-prefet-oblige-la-discotheque-le-marina-du-barcares-a-fermer-immediatement-ses-portes-13714260.php",
-      "id": 9
+      "id": 14
     }
   ],
   "conflict_zones": [
     {
       "iso_n3": "804",
       "country": "Ukraine",
-      "zone_label": "DONBASS ET FRONT SUD",
+      "zone_label": "FRONT DU DONBASS ET CRIMEE",
       "type": "international",
-      "lat": 48.0,
-      "lon": 37.8,
+      "lat": 47.8,
+      "lon": 37.5,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              35.5,
-              47.2
+              34.5,
+              45.2
             ],
             [
-              36.8,
-              46.9
+              36.2,
+              45.4
             ],
             [
-              38.2,
+              38.1,
+              46.8
+            ],
+            [
+              39.5,
               47.5
             ],
             [
-              39.1,
-              48.1
-            ],
-            [
-              38.5,
+              38.8,
               48.9
             ],
             [
               37.9,
-              49.3
+              49.2
             ],
             [
-              37.2,
-              49.0
+              36.8,
+              48.7
             ],
             [
-              36.5,
-              48.5
+              35.9,
+              47.9
             ],
             [
-              35.8,
-              48.1
+              35.1,
+              47.1
             ],
             [
-              35.5,
-              47.2
+              34.2,
+              46.3
+            ],
+            [
+              34.0,
+              45.8
+            ],
+            [
+              34.5,
+              45.2
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées de la Fédération de Russie vs Forces armées de l'Ukraine",
+      "belligerents": "Forces armées de la Fédération de Russie vs. Forces armées ukrainiennes",
       "since": "2014",
-      "status": "Conflit armé interétatique de haute intensité",
-      "summary": "Les combats se poursuivent intensément le long de la ligne de front dans l'est et le sud de l'Ukraine, marqués par des frappes stratégiques régulières.",
+      "status": "Actif / Haute intensité",
+      "summary": "Conflit armé de grande envergure suite à l'invasion russe, marqué par des frappes stratégiques continues, notamment sur les infrastructures de transport et les ponts.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
       "id": 1
@@ -561,7 +630,7 @@
     {
       "iso_n3": "729",
       "country": "Soudan",
-      "zone_label": "KHARTOUM ET DARFOUR",
+      "zone_label": "CONFLIT DE KHARTOUM ET DU DARFOUR",
       "type": "intra_national",
       "lat": 15.5,
       "lon": 32.5,
@@ -570,44 +639,60 @@
         "coordinates": [
           [
             [
-              31.8,
-              15.0
+              23.5,
+              12.1
             ],
             [
-              32.3,
+              25.8,
+              13.5
+            ],
+            [
+              28.2,
               14.8
             ],
             [
-              33.1,
-              15.2
-            ],
-            [
-              33.5,
-              15.9
-            ],
-            [
-              33.0,
-              16.5
-            ],
-            [
-              32.2,
-              16.3
-            ],
-            [
-              31.6,
+              31.0,
               15.8
             ],
             [
-              31.8,
-              15.0
+              33.1,
+              16.2
+            ],
+            [
+              34.0,
+              15.5
+            ],
+            [
+              33.5,
+              14.2
+            ],
+            [
+              32.2,
+              13.1
+            ],
+            [
+              29.5,
+              12.0
+            ],
+            [
+              26.8,
+              11.2
+            ],
+            [
+              24.1,
+              11.5
+            ],
+            [
+              23.5,
+              12.1
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées soudanaises (SAF) vs Forces de soutien rapide (RSF)",
+      "belligerents": "Forces armées soudanaises (SAF) vs. Forces de soutien rapide (RSF)",
       "since": "2023",
-      "status": "Guerre civile majeure",
-      "summary": "Le conflit entre l'armée régulière et les paramilitaires ravage la capitale et plusieurs régions, provoquant une crise humanitaire catastrophique.",
+      "status": "Guerre civile active",
+      "summary": "Affrontements armés majeurs pour le contrôle du pouvoir central et des régions périphériques, entraînant une grave crise humanitaire.",
       "source": "France 24",
       "url": "https://www.france24.com/fr",
       "id": 2
@@ -615,321 +700,349 @@
     {
       "iso_n3": "180",
       "country": "République démocratique du Congo",
-      "zone_label": "EST KIVU",
+      "zone_label": "EST DE LA RDC (KIVU)",
       "type": "insurrection",
-      "lat": -1.6,
+      "lat": -1.5,
       "lon": 29.2,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              28.5,
-              -2.5
-            ],
-            [
-              29.0,
+              28.0,
               -2.8
             ],
             [
-              29.8,
-              -2.2
+              28.5,
+              -2.0
             ],
             [
-              30.2,
-              -1.5
-            ],
-            [
-              29.7,
-              -1.0
-            ],
-            [
-              29.1,
+              29.2,
               -1.2
             ],
             [
-              28.7,
-              -1.8
+              29.8,
+              -0.8
+            ],
+            [
+              30.1,
+              -1.5
+            ],
+            [
+              29.5,
+              -2.2
+            ],
+            [
+              29.0,
+              -3.0
             ],
             [
               28.5,
-              -2.5
+              -3.2
+            ],
+            [
+              28.0,
+              -2.8
             ]
           ]
         ]
       },
-      "belligerents": "FARDC vs M23 et diverses milices armées",
+      "belligerents": "FARDC vs. M23 et divers groupes armés rebelles",
       "since": "1996",
-      "status": "Insurrection armée chronique et violences intercommunautaires",
-      "summary": "L'est de la RDC reste le théâtre d'affrontements constants entre l'armée congolaise et de multiples groupes rebelles, dont le M23.",
+      "status": "Chronique / Instable",
+      "summary": "Poche de violences persistantes dans l'est du pays marquée par des affrontements récurrents entre l'armée régulière et des mouvements rebelles.",
       "source": "Le Monde International",
-      "url": "https://www.lemonde.fr/international/",
+      "url": "https://www.lemonde.fr/international",
       "id": 3
     },
     {
       "iso_n3": "104",
-      "country": "Birmanie",
-      "zone_label": "ETAT SHAN ET FRONTIÈRES",
+      "country": "Myanmar",
+      "zone_label": "THÉÂTRE D'OPÉRATIONS BIRMAN",
       "type": "insurrection",
       "lat": 21.0,
-      "lon": 97.0,
+      "lon": 96.0,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              96.0,
-              19.5
+              94.0,
+              18.5
+            ],
+            [
+              95.5,
+              20.2
             ],
             [
               97.2,
-              19.8
+              22.1
             ],
             [
               98.5,
-              20.8
+              23.8
             ],
             [
-              99.1,
-              22.0
-            ],
-            [
-              98.3,
-              23.1
-            ],
-            [
-              97.0,
-              22.5
+              97.8,
+              25.2
             ],
             [
               96.1,
-              21.0
+              24.0
             ],
             [
-              96.0,
-              19.5
+              94.8,
+              22.1
+            ],
+            [
+              93.9,
+              20.0
+            ],
+            [
+              94.0,
+              18.5
             ]
           ]
         ]
       },
-      "belligerents": "Junte militaire (Tatmadaw) vs Forces de défense du peuple (PDF) et armées ethniques",
+      "belligerents": "Junte militaire (Tatmadaw) vs. Forces de défense du peuple (PDF) et armées ethniques",
       "since": "2021",
-      "status": "Guerre civile généralisée",
-      "summary": "La junte au pouvoir fait face à une offensive coordonnée d'organisations armées ethniques et de mouvements pro-démocratie à travers le pays.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news",
+      "status": "Guerre civile ouverte",
+      "summary": "Conflit généralisé à travers le pays depuis le coup d'État, opposant le régime militaire à une coalition hétéroclite de rebelles et de résistants.",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr",
       "id": 4
     },
     {
-      "iso_n3": "760",
-      "country": "Syrie",
-      "zone_label": "NORD-OUEST ET LITTORAL",
-      "type": "intra_national",
-      "lat": 35.8,
-      "lon": 36.5,
+      "iso_n3": "422",
+      "country": "Liban",
+      "zone_label": "FRONTIÈRE SUD ET BEYROUTH",
+      "type": "international",
+      "lat": 33.5,
+      "lon": 35.5,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
+              35.1,
+              33.1
+            ],
+            [
+              35.4,
+              33.4
+            ],
+            [
               35.8,
-              35.2
-            ],
-            [
-              36.5,
-              35.0
-            ],
-            [
-              37.2,
-              35.6
-            ],
-            [
-              37.0,
-              36.4
+              33.8
             ],
             [
               36.2,
-              36.8
+              34.2
             ],
             [
-              35.5,
-              36.3
+              36.5,
+              33.9
             ],
             [
-              35.8,
-              35.2
+              36.1,
+              33.4
+            ],
+            [
+              35.6,
+              33.0
+            ],
+            [
+              35.2,
+              32.9
+            ],
+            [
+              35.1,
+              33.1
             ]
           ]
         ]
       },
-      "belligerents": "Factions rebelles, Forces démocratiques syriennes (FDS) et restes de l'État syrien",
-      "since": "2011",
-      "status": "Conflit fragmenté post-chute du régime",
-      "summary": "Après la chute du régime de Bachar Al-Assad, le pays connaît des recompositions territoriales et des tensions persistantes, notamment sur la côte alaouite.",
-      "source": "Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html",
+      "belligerents": "Israël vs. Hezbollah et milices alliées",
+      "since": "2023",
+      "status": "Tensions armées / Cessez-le-feu fragile",
+      "summary": "Zone de confrontations transfrontalières intenses et de pressions politiques internes autour du désarmement des milices et de la sécurité des Casques bleus.",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/moyen-orient/20261221-armes-hezbollah-liban-seules-autorites-legitimes-doivent-pouvoir-utiliser-manifestations-beyrouth",
       "id": 5
     },
     {
       "iso_n3": "566",
       "country": "Nigeria",
-      "zone_label": "DELTAS ET NORD-EST",
+      "zone_label": "BASSIN DU LAC TCHAD ET NORD-EST",
       "type": "insurrection",
-      "lat": 11.5,
+      "lat": 12.0,
       "lon": 13.0,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              11.5,
+              11.2,
               10.5
             ],
             [
               12.5,
-              10.2
+              11.2
             ],
             [
-              13.8,
-              11.0
-            ],
-            [
-              14.2,
-              12.0
-            ],
-            [
-              13.5,
-              13.1
-            ],
-            [
-              12.1,
+              14.1,
               12.8
             ],
             [
-              11.2,
-              11.6
+              14.8,
+              13.5
+            ],
+            [
+              13.9,
+              14.2
+            ],
+            [
+              12.8,
+              13.5
             ],
             [
               11.5,
+              12.2
+            ],
+            [
+              10.8,
+              11.1
+            ],
+            [
+              11.2,
               10.5
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées nigérianes vs Boko Haram et ISWAP",
+      "belligerents": "Forces armées nigérianes vs. Boko Haram et ISWAP",
       "since": "2009",
-      "status": "Insurrection jihadiste prolongée",
-      "summary": "Le nord-est du Nigeria demeure le foyer d'une insurrection islamiste violente malgré les opérations militaires continues.",
+      "status": "Insurrection active",
+      "summary": "Lutte armée persistante menée par des groupes djihadistes dans le nord-est du pays et la région frontalière du lac Tchad.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news",
+      "id": 6
+    },
+    {
+      "iso_n3": "760",
+      "country": "Syrie",
+      "zone_label": "NORD-OUEST ET FRONT DE L'EST SYRIEN",
+      "type": "international",
+      "lat": 35.5,
+      "lon": 38.0,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.2,
+              35.1
+            ],
+            [
+              37.1,
+              36.2
+            ],
+            [
+              38.5,
+              36.8
+            ],
+            [
+              40.2,
+              36.5
+            ],
+            [
+              41.1,
+              35.8
+            ],
+            [
+              39.8,
+              34.9
+            ],
+            [
+              38.2,
+              34.5
+            ],
+            [
+              37.0,
+              34.8
+            ],
+            [
+              36.2,
+              35.1
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Forces gouvernementales, FDS, factions rebelles et puissances étrangères",
+      "since": "2011",
+      "status": "Conflit fragmenté",
+      "summary": "Théâtre complexe de violences localisées impliquant de multiples acteurs étatiques et non-étatiques malgré un gel relatif de certaines lignes de front.",
       "source": "France 24",
       "url": "https://www.france24.com/fr",
-      "id": 6
+      "id": 7
     },
     {
       "iso_n3": "504",
       "country": "Maroc",
-      "zone_label": "SAHARA OCCIDENTAL",
-      "type": "international",
-      "lat": 24.2,
+      "zone_label": "BANDE DU SAHARA OCCIDENTAL",
+      "type": "insurrection",
+      "lat": 24.5,
       "lon": -13.0,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -15.0,
+              -15.2,
               21.3
             ],
             [
-              -13.5,
-              20.8
+              -14.1,
+              22.8
             ],
             [
-              -12.0,
-              21.5
+              -12.8,
+              24.5
             ],
             [
-              -11.0,
-              23.0
+              -11.5,
+              26.2
             ],
             [
               -12.5,
-              25.0
+              27.5
             ],
             [
-              -14.0,
-              26.5
+              -13.8,
+              26.1
             ],
             [
-              -15.5,
-              25.2
+              -14.9,
+              24.0
             ],
             [
-              -15.0,
+              -16.0,
+              22.5
+            ],
+            [
+              -15.2,
               21.3
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées royales marocaines vs Front Polisario",
-      "since": "1975",
-      "status": "Conflit gelé à basse intensité",
-      "summary": "La zone frontalière du Sahara occidental reste sous tension permanente entre le Maroc et le Front Polisario le long du mur de sables.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news",
-      "id": 7
-    },
-    {
-      "iso_n3": "706",
-      "country": "Somalie",
-      "zone_label": "CENTRE ET SUD SOMALIEN",
-      "type": "insurrection",
-      "lat": 3.0,
-      "lon": 44.0,
-      "zone_polygon": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              41.5,
-              1.5
-            ],
-            [
-              42.8,
-              0.5
-            ],
-            [
-              44.5,
-              1.2
-            ],
-            [
-              45.9,
-              2.5
-            ],
-            [
-              45.0,
-              4.0
-            ],
-            [
-              43.2,
-              4.8
-            ],
-            [
-              42.0,
-              3.2
-            ],
-            [
-              41.5,
-              1.5
-            ]
-          ]
-        ]
-      },
-      "belligerents": "Gouvernement fédéral somalien et forces de l'AMISOM vs Al-Shabaab",
-      "since": "2006",
-      "status": "Insurrection islamiste armée",
-      "summary": "Le groupe terroriste Al-Shabaab mène une insurrection armée persistante contre les institutions étatiques somaliennes.",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr",
+      "belligerents": "Forces armées royales marocaines vs. Front Polisario",
+      "since": "1973",
+      "status": "Reprise des hostilités",
+      "summary": "Zone de basse intensité marquée par des escarmouches le long du mur de défense et des tensions diplomatiques et militaires régionales durables.",
+      "source": "Le Monde International",
+      "url": "https://www.lemonde.fr/international",
       "id": 8
     }
   ]
