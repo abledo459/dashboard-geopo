@@ -155,6 +155,12 @@ def load_existing_data() -> dict[str, Any]:
             pass
     return {
         "daily_facts": [],
+        "weekly_facts": [],
+        "france_facts": [],
+        "conflict_zones": [],
+    }
+
+
 def call_gemini_json(client: genai.Client, prompt: str, use_search: bool = False) -> Any:
     """Appelle Gemini en demandant une sortie JSON stricte, avec recherche web optionnelle."""
     config = (
@@ -270,6 +276,8 @@ Dépêches :
         if isinstance(fr_data, list) and fr_data:
             france_facts = reindex_ids(fr_data)
     except Exception as exc:
+        print(f"[Gemini France] Erreur : {exc}")
+
     # --- Appel 3 : Zones de conflit 2D (polygones GeoJSON précis multi-sommets + recherche web) ---
     print("3/3 Mise à jour des zones de conflit (dépêches + recherche web active)...")
     conflict_prompt = f"""
