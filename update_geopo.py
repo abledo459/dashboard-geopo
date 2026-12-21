@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import datetime
 import feedparser
 from google import genai
@@ -8,24 +9,23 @@ from google.genai import types
 # 1. Connexion à l'API Gemini via le Secret GitHub
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
-now_utc = datetime.datetime.now(datetime.timezone.utc)
-now_paris = now_utc + datetime.timedelta(hours=1)  # CET (UTC+1) ; +2 en été
-updated_at_str = now_paris.strftime("%d/%m/%Y à %H:%M")
-now_iso = now_utc.isoformat()
-
-# 2. Charger l'existant (data.json) et purger : Monde > 48h, France > 24h
-existing_daily = []
-existing_weekly = []
-existing_france = []
-if os.path.exists("data.json"):
-    try:
-        with open("data.json", "r", encoding="utf-8") as f:
-            old_data = json.load(f)
-        existing_weekly = old_data.get("weekly_facts", [])
-
-        # --- Filtrage Monde : 48h max ---
-        for fact in old_data.get("daily_facts", []):
-            pub_str = fact.get("published_at")
+def generate_with_retry(prompt_text, temperature=0.2, retries=3):
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash"]
+    last_err = None
+    for model_name in models:
+        for attempt in range(1, retries + 1):
+            try:
+                return client.models.generate_content(
+                    model=model_name,
+                    contents=prompt_text,
+                    config=types.GenerateContentConfig(temperature=temperature),
+                )
+            except Exception as e:
+                last_err = e
+                print(f"[{model_name}] Tentative {attempt}/{retries} échouée : {e}")
+                if attempt < retries:
+                    time.sleep(5 * attempt)
+    raise last_err
             if pub_str:
                 try:
                     pub_dt = datetime.datetime.fromisoformat(pub_str)
@@ -197,7 +197,7 @@ response = client.models.generate_content(
     model="gemini-3.5-flash-lite",
     contents=prompt,
     config=types.GenerateContentConfig(temperature=0.2),
-)
+response = generate_with_retry(prompt, temperature=0.2)
 
 raw = response.text.strip()
 if raw.startswith("```"):
@@ -295,11 +295,7 @@ Autres règles strictes :
 """
 
 try:
-    france_response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=france_prompt,
-        config=types.GenerateContentConfig(temperature=0.2),
-    )
+    france_response = generate_with_retry(france_prompt, temperature=0.2)
     france_raw = france_response.text.strip()
     if france_raw.startswith("```"):
         france_raw = france_raw.split("\n", 1)[1]
