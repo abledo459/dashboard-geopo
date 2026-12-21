@@ -33,11 +33,13 @@ if os.path.exists("data.json"):
                         pub_dt = pub_dt.replace(tzinfo=datetime.timezone.utc)
                     age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
                     if age_hours <= 48:
+                        fact["is_new"] = False
                         existing_daily.append(fact)
                     continue
                 except Exception:
                     pass
             fact["published_at"] = now_iso
+            fact["is_new"] = False
             existing_daily.append(fact)
 
         # --- Filtrage France : 24h max ---
@@ -50,10 +52,12 @@ if os.path.exists("data.json"):
                         pub_dt = pub_dt.replace(tzinfo=datetime.timezone.utc)
                     age_hours = (now_utc - pub_dt).total_seconds() / 3600.0
                     if age_hours <= 24:
+                        fact["is_new"] = False
                         existing_france.append(fact)
                     continue
                 except Exception:
                     pass
+            fact["is_new"] = False
             existing_france.append(fact)
     except Exception as e:
         print(f"Avertissement lecture data.json : {e}")
@@ -128,11 +132,11 @@ Construis la nouvelle liste `"daily_facts"` en respectant STRICTEMENT ces quotas
 - 3/5 (Significatif) : tension diplomatique bilatérale, décision commerciale/tech structurante, mouvement social national important.
 - 1/5 à 2/5 (Secondaire) : faits politiques locaux à remplacer dès qu'un sujet >= 3/5 arrive dans la même région.
 
-### RÈGLE DE REMPLACEMENT :
+### RÈGLE DE REMPLACEMENT & BADGE NOUVEAU (`"is_new"`) :
 - Pour chaque région, conserve en priorité les news existantes (< 48h) si elles sont toujours d'actualité.
 - Une nouvelle dépêche RSS ne remplace une news existante de la même région QUE si son score d'importance est **supérieur ou égal** à celle qu'elle remplace (ou pour combler un slot vide suite à une purge de 48h).
-- Si tu **conserves** une news existante, garde EXACTEMENT son champ `"published_at"` d'origine.
-- Si tu **ajoutes** une nouvelle news issue des RSS, mets `"published_at": "{now_iso}"`.
+- Si tu **conserves** une news existante : garde EXACTEMENT son champ `"published_at"` d'origine et mets `"is_new": false`.
+- Si tu **ajoutes** une nouvelle news issue des RSS : mets `"published_at": "{now_iso}"` et `"is_new": true`.
 
 Synthétise aussi 5 faits marquants de la semaine dans `"weekly_facts"`.
 
@@ -149,6 +153,7 @@ Retourne UNIQUEMENT un objet JSON valide (sans texte avant ni après, sans balis
       "lon": 2.35,
       "domain": "Securite",
       "score": "5/5",
+      "is_new": true,
       "analysis": "Analyse concise de 3 à 5 lignes en français.",
       "sources": "Nom(s) du média issu des flux RSS.",
       "url": "COPIE_EXACTE_DU_LIEN_RSS",
@@ -221,7 +226,7 @@ for source_name, url in FRANCE_RSS_FEEDS:
 france_news_block = "\n".join(france_articles)
 existing_france_block = json.dumps(existing_france, ensure_ascii=False, indent=2)
 
-# 6. DEUXIÈME APPEL GEMINI : FRANCE (8 importantes + 4 faits divers, 24h max, anti-bug France)
+# 6. DEUXIÈME APPEL GEMINI : FRANCE (8 importantes + 4 faits divers, 24h max, anti-bug France, is_new)
 france_prompt = f"""
 Tu es un éditeur de veille d'actualité française.
 Date et heure actuelles : {updated_at_str} (ISO: {now_iso}).
@@ -240,6 +245,10 @@ Construis une liste JSON d'EXACTEMENT 12 actualités françaises (< 24h) :
 ### RÈGLE ANTI-BUG ABSOLUE :
 - **Chaque news DOIT obligatoirement concerner directement la France, une ville/région française, une institution/entreprise française, ou des Français / une équipe de France.**
 - **INTERDICTION STRICTE** de sélectionner une news purement étrangère (ex. élection ou fait divers aux États-Unis, conflit sans implication française directe, catastrophe à l'étranger sans Français concernés). Si un article ne mentionne pas clairement la France ou des Français, ignore-le immédiatement.
+
+### RÈGLE BADGE NOUVEAU (`"is_new"`) :
+- Si tu **conserves** une news existante : mets `"is_new": false` et garde son `"published_at_iso"` d'origine.
+- Si tu **ajoutes** une nouvelle news issue des RSS : mets `"is_new": true` et `"published_at_iso": "{now_iso}"`.
 
 ### RÈGLE GÉOGRAPHIQUE (`"is_abroad"`) :
 - Si l'événement se déroule en **France métropolitaine ou Corse** : `"is_abroad": false` et `lat`/`lon` de la VRAIE ville ou commune française concernée.
@@ -260,6 +269,7 @@ Autres règles strictes :
     "lat": 48.8566,
     "lon": 2.3522,
     "is_abroad": false,
+    "is_new": true,
     "published_at": "{updated_at_str}",
     "published_at_iso": "{now_iso}",
     "score": "4/5",
