@@ -53,6 +53,63 @@ STOPWORDS_FR = {
 }
 
 
+def parse_score(raw: Any) -> int:
+    """Convertit un score ('4/5', 4, '3') en entier borné entre 1 et 5."""
+    if isinstance(raw, (int, float)):
+        return max(1, min(5, int(round(raw))))
+    match = re.search(r"([1-5])", str(raw or ""))
+    return int(match.group(1)) if match else 3
+
+
+def reindex_ids(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Réattribue des identifiants séquentiels propres (1, 2, 3...)."""
+    out: list[dict[str, Any]] = []
+    for idx, item in enumerate(items, start=1):
+        if isinstance(item, dict):
+            copy = dict(item)
+            copy["id"] = idx
+            out.append(copy)
+    return out
+
+
+def parse_iso_utc(raw: Any) -> datetime | None:
+    """Parse une date ISO 8601 en datetime UTC."""
+    if not raw:
+        return None
+    text = str(raw).strip()
+    if text.endswith("Z"):
+        text = text[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(text)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except ValueError:
+        return None
+
+
+def _tokenize_keywords(text: str) -> set[str]:
+    """Extrait les mots-clés significatifs (hors stopwords) en minuscules."""
+    tokens = re.findall(r"[a-zà-öø-ÿ0-9]{3,}", str(text or "").lower())
+    return {t for t in tokens if t not in STOPWORDS_FR}
+
+
+def _are_same_location(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
+    """Vérifie si deux faits se situent au même endroit (~120 km max)."""
+    loc_a = str(fact_a.get("location") or "").strip().lower()
+    loc_b = str(fact_b.get("location") or "").strip().lower()
+    if loc_a and loc_b and (loc_a == loc_b or loc_a in loc_b or loc_b in loc_a):
+        return True
+    try:
+        lat_a = float(fact_a.get("lat"))
+        lon_a = float(fact_a.get("lon"))
+        lat_b = float(fact_b.get("lat"))
+        lon_b = float(fact_b.get("lon"))
+        return ((lat_a - lat_b) ** 2 + (lon_a - lon_b) ** 2) ** 0.5 < 1.1
+    except (TypeError, ValueError):
+        return False
+
+
 def fetch_rss_items(feeds: dict[str, str], limit_per_feed: int = 8) -> list[dict[str, str]]:
     """Collecte les dépêches RSS depuis un dictionnaire source -> URL."""
     items: list[dict[str, str]] = []
@@ -160,11 +217,26 @@ def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
         poly = item.get("zone_polygon")
         if not country or not isinstance(poly, dict):
             continue
+
+        # Nettoyage de la timeline (max 10 tournants majeurs)
+        raw_timeline = item.get("timeline")
+        timeline: list[dict[str, str]] = []
+        if isinstance(raw_timeline, list):
+            for step in raw_timeline:
+                if not isinstance(step, dict):
+                    continue
+                date_str = str(step.get("date") or "").strip()
+                event_str = str(step.get("event") or "").strip()
+                if date_str and event_str:
+                    timeline.append({"date": date_str, "event": event_str})
+        timeline = timeline[:10]
+
         cleaned.append({
             "iso_n3": str(item.get("iso_n3") or "").strip(),
             "country": country,
             "zone_label": str(item.get("zone_label") or country).strip().upper(),
             "type": ctype,
+            "intensity_rank": parse_score(item.get("intensity_rank", 3)),
             "lat": float(item.get("lat") or 0.0),
             "lon": float(item.get("lon") or 0.0),
             "zone_polygon": poly,
@@ -172,67 +244,60 @@ def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
             "since": str(item.get("since") or "").strip(),
             "status": str(item.get("status") or "Actif").strip(),
             "summary": str(item.get("summary") or "").strip(),
+            "wikipedia_url": str(item.get("wikipedia_url") or "").strip(),
+            "timeline": timeline,
             "source": str(item.get("source") or "").strip(),
             "url": str(item.get("url") or "").strip(),
         })
     return reindex_ids(cleaned)
 
 
-def reindex_ids(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Réattribue des identifiants séquentiels à partir de 1."""
-    out: list[dict[str, Any]] = []
-    for idx, item in enumerate(items, start=1):
-        if isinstance(item, dict):
-            copy = dict(item)
-            copy["id"] = idx
-            out.append(copy)
-    return out
+def merge_conflict_zones(
+    existing_zones: list[dict[str, Any]],
+    new_zones: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """
+    Fusionne les zones de conflit existantes et nouvelles (C.8) pour ne pas perdre
+    un conflit actif oublié sur un cycle, conserve la timeline la plus complète,
+    et trie du plus intense au moins intense (intensity_rank décroissant).
+    """
+    def zone_key(z: dict[str, Any]) -> str:
+        iso = str(z.get("iso_n3") or "").strip()
+        country = str(z.get("country") or "").strip().lower()
+        return f"{iso}|{country}" if iso else country
 
+    pool: dict[str, dict[str, Any]] = {}
+    for z in existing_zones:
+        if isinstance(z, dict) and z.get("country"):
+            pool[zone_key(z)] = dict(z)
 
-def parse_iso_utc(raw: Any) -> datetime | None:
-    """Parse une date ISO 8601 en datetime UTC."""
-    if not raw:
-        return None
-    s = str(raw).strip()
-    if s.endswith("Z"):
-        s = s[:-1] + "+00:00"
-    try:
-        dt = datetime.fromisoformat(s)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt.astimezone(timezone.utc)
-    except ValueError:
-        return None
+    for z in new_zones:
+        if not isinstance(z, dict) or not z.get("country"):
+            continue
+        k = zone_key(z)
+        if k in pool:
+            old = pool[k]
+            merged = dict(old)
+            merged.update(z)
+            # On privilégie la nouvelle timeline si elle est non vide, sinon on garde l'ancienne
+            if not z.get("timeline") and old.get("timeline"):
+                merged["timeline"] = old["timeline"]
+            if not z.get("wikipedia_url") and old.get("wikipedia_url"):
+                merged["wikipedia_url"] = old["wikipedia_url"]
+            pool[k] = merged
+        else:
+            pool[k] = dict(z)
 
-
-def parse_score(raw: Any) -> int:
-    """Extrait la note numérique d'importance (1 à 5) depuis '4/5' ou 4."""
-    m = re.search(r"([1-5])", str(raw or "3"))
-    return int(m.group(1)) if m else 3
-
-
-def _tokenize_keywords(text: str) -> set[str]:
-    """Extrait les mots-clés significatifs d'un texte (titre ou résumé)."""
-    words = re.findall(r"[a-zàâäéèêëîïôöùûüç0-9]+", (text or "").lower())
-    return {w for w in words if (len(w) >= 4 or w in {"ia", "ue", "onu", "usa"}) and w not in STOPWORDS_FR}
-
-
-def _are_same_location(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
-    """Retourne True si deux faits ont la même ville ou sont à moins de ~1.2° (~130 km)."""
-    loc_a = str(fact_a.get("location") or "").strip().lower()
-    loc_b = str(fact_b.get("location") or "").strip().lower()
-    if loc_a and loc_b and (loc_a == loc_b or loc_a in loc_b or loc_b in loc_a):
-        return True
-    try:
-        lat_a, lon_a = float(fact_a.get("lat")), float(fact_a.get("lon"))
-        lat_b, lon_b = float(fact_b.get("lat")), float(fact_b.get("lon"))
-        return abs(lat_a - lat_b) <= 1.2 and abs(lon_a - lon_b) <= 1.2
-    except (TypeError, ValueError):
-        return False
+    result = list(pool.values())
+    result.sort(
+        key=lambda x: (parse_score(x.get("intensity_rank", 3)), x.get("country", "")),
+        reverse=True,
+    )
+    return reindex_ids(result)
 
 
 def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
-    """Détecte si deux faits parlent du même événement/sujet (même à deux endroits différents)."""
+    """Détermine si deux dépêches traitent du même événement (même à deux endroits différents)."""
     title_a = _tokenize_keywords(str(fact_a.get("title") or ""))
     title_b = _tokenize_keywords(str(fact_b.get("title") or ""))
     if not title_a or not title_b:
@@ -540,17 +605,24 @@ Contraintes strictes :
 - Respecter strictement la géographie réelle (ne pas couvrir tout un pays si le conflit est localisé).
 - Utiliser des coordonnées décimales précises à 1 ou 2 décimales.
 
+Pour chaque zone, fournis aussi une "timeline" :
+- Sélectionne AU MAXIMUM 10 étapes qui sont les TOURNANTS LES PLUS IMPORTANTS de toute l'histoire du conflit (déclenchement, offensives majeures, accords, bascules stratégiques), et PAS simplement les 10 derniers événements récents.
+- Classe-les de la plus ancienne à la plus récente.
+
 Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 - "iso_n3" (string code ISO numérique 3 chiffres du pays principal)
 - "country" (string en français)
 - "zone_label" (string court en MAJUSCULES)
 - "type" : exactement une valeur parmi ["international", "intra_national", "insurrection"]
+- "intensity_rank" : entier interne de 1 à 5 (5 = conflit le plus intense) servant uniquement au tri
 - "lat" (float centre), "lon" (float centre)
 - "zone_polygon" : {{"type": "Polygon", "coordinates": [[[lon1, lat1], ..., [lon1, lat1]]]}}
 - "belligerents" (string)
 - "since" (année string)
 - "status" (string court)
-- "summary" (1-2 phrases en français)
+- "summary" (2 à 4 phrases complètes en français décrivant les enjeux et la situation)
+- "wikipedia_url" (URL de la page Wikipédia en français du conflit, ex: "https://fr.wikipedia.org/wiki/...")
+- "timeline" : tableau de max 10 objets {{"date": "Fév. 2022", "event": "Description courte du tournant majeur"}}
 - "source" (string)
 - "url" (string)
 """
@@ -559,16 +631,16 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
         conf_res = call_gemini_json(client, conflict_prompt, use_search=True)
         sanitized = sanitize_conflict_zones(conf_res)
         if sanitized:
-            conflict_zones = sanitized
-            print(f"[Gemini Conflits] {len(conflict_zones)} zones récupérées en direct (recherche web).")
+            conflict_zones = merge_conflict_zones(conflict_zones, sanitized)
+            print(f"[Gemini Conflits] {len(conflict_zones)} zones actives après fusion (recherche web).")
     except Exception as exc:
         print(f"[Gemini Conflits] Erreur (use_search=True) : {exc}")
         try:
             conf_res = call_gemini_json(client, conflict_prompt, use_search=False)
             sanitized = sanitize_conflict_zones(conf_res)
             if sanitized:
-                conflict_zones = sanitized
-                print(f"[Gemini Conflits] {len(conflict_zones)} zones récupérées en repli.")
+                conflict_zones = merge_conflict_zones(conflict_zones, sanitized)
+                print(f"[Gemini Conflits] {len(conflict_zones)} zones actives après fusion (repli).")
         except Exception as exc2:
             print(f"[Gemini Conflits] Échec repli : {exc2}")
 
