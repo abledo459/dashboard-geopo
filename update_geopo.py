@@ -87,6 +87,20 @@ def extract_json_payload(text: str) -> Any:
             except json.JSONDecodeError:
                 continue
         raise
+
+
+def reindex_ids(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Réindexe proprement les identifiants à partir de 1."""
+    return [{**item, "id": idx} for idx, item in enumerate(items, start=1) if isinstance(item, dict)]
+
+
+def sanitize_conflict_zones(
+    items: list[dict[str, Any]],
+    fallback_items: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Valide et normalise les zones de conflit et leurs polygones GeoJSON."""
+    valid: list[dict[str, Any]] = []
+    for idx, item in enumerate(items, start=1):
         if not isinstance(item, dict):
             continue
         ctype = item.get("type")
