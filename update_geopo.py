@@ -11,7 +11,7 @@ from google import genai
 from google.genai import types
 
 DATA_PATH = Path("data.json")
-MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 WORLD_FEEDS = {
     "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
