@@ -154,6 +154,16 @@ Retourne UNIQUEMENT un objet JSON valide (sans texte avant ni après, sans balis
       "domain": "Securite",
       "score": "5/5",
       "is_new": true,
+      "target_location": "Capitale cible (optionnel, si bilatéral)",
+      "target_lat": 55.75,
+      "target_lon": 37.62,
+      "targets": [
+        {{
+          "location": "Capitale",
+          "lat": 38.90,
+          "lon": -77.04
+        }}
+      ],
       "analysis": "Analyse concise de 3 à 5 lignes en français.",
       "sources": "Nom(s) du média issu des flux RSS.",
       "url": "COPIE_EXACTE_DU_LIEN_RSS",
@@ -174,6 +184,10 @@ Règles strictes :
 - `"region"` doit être UNIQUEMENT l'une de ces valeurs exactes : "Europe", "Afrique", "Amérique du Nord", "Amérique du Sud", "Moyen-Orient", "Asie", "Océanie".
 - Classe chaque news dans sa **vraie région géographique** selon le pays et les coordonnées GPS (`lat`/`lon`), et **JAMAIS** selon la nationalité du média RSS (ex. Iran, Israël, Liban, Syrie, Arabie saoudite, Yémen = toujours `"Moyen-Orient"`).
 - `"domain"` doit être UNIQUEMENT l'une de ces 5 valeurs exactes : "Securite", "Diplomatie", "Commerce/Tech", "Energie", "Climat".
+- **Arcs géopolitiques (`target_*` et `targets`) — optionnels** :
+  - Si la news est clairement **bilatérale** (ex. frappe de drone russe en Ukraine, accord États-Unis / Chine), renseigne `"target_location"`, `"target_lat"`, `"target_lon"` avec la **capitale** du pays lié (ex. Moscou, Pékin).
+  - Si la news implique **plusieurs pays** (ex. sommet du G7, réunion de 4 pays), renseigne `"targets"` avec la liste des **capitales** concernées (`location`, `lat`, `lon`).
+  - **LIMITE STRICTE : 8 liaisons maximum.** Si la news impliquerait plus de 8 pays/liaisons (ex. vote à l'ONU, sommet de l'OTAN ou de l'UE à 27), **ne fais aucune liaison** : omets `target_*` et mets `"targets": []`.
 - Coordonnées lat/lon réelles et précises.
 - Chaque `"url"` doit être copiée EXACTEMENT depuis la liste RSS ou depuis l'existant (aucune URL inventée).
 - Numérote `"id"` de 1 à N sans doublon.
