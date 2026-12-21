@@ -213,6 +213,9 @@ Schéma attendu :
       "is_new": true,
       "published_at": "{now_iso}",
       "analysis": "Analyse factuelle de 2-3 phrases.",
+      "targets": [
+        {{"location": "Capitale ou ville cible liée", "lat": 52.52, "lon": 13.40}}
+      ],
       "sources": "Source(s)",
       "url": "URL d'origine"
     }}
@@ -321,8 +324,18 @@ Renvoie UNIQUEMENT un tableau JSON au format :
         raw_conflicts = call_gemini_json(client, conflict_prompt, use_search=True)
         if isinstance(raw_conflicts, list) and raw_conflicts:
             conflict_zones = sanitize_conflict_zones(raw_conflicts, conflict_zones)
+            print(f"[Gemini Conflits] {len(conflict_zones)} zones récupérées en direct.")
+        else:
+            print("[Gemini Conflits] Réponse vide ou invalide, conservation des anciennes zones.")
     except Exception as exc:
-        print(f"[Gemini Conflits] Erreur : {exc}")
+        print(f"[Gemini Conflits] Erreur (use_search=True) : {exc}")
+        try:
+            raw_conflicts = call_gemini_json(client, conflict_prompt, use_search=False)
+            if isinstance(raw_conflicts, list) and raw_conflicts:
+                conflict_zones = sanitize_conflict_zones(raw_conflicts, conflict_zones)
+                print(f"[Gemini Conflits] {len(conflict_zones)} zones récupérées (repli sans search).")
+        except Exception as exc2:
+            print(f"[Gemini Conflits] Échec repli : {exc2}")
 
     output = {
         "updated_at": now_label,
