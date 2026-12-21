@@ -42,6 +42,16 @@ FRANCE_FEEDS = {
     "Sud Ouest": "https://www.sudouest.fr/rss.xml",
 }
 
+STOPWORDS_FR = {
+    "les", "des", "une", "dans", "pour", "par", "sur", "avec", "sans", "plus",
+    "moins", "entre", "vers", "chez", "sous", "depuis", "avant", "après", "apres",
+    "cette", "cet", "ces", "son", "ses", "leur", "leurs", "nous", "vous", "ils",
+    "elles", "est", "sont", "ont", "fait", "être", "etre", "avoir", "aux", "qui",
+    "que", "quoi", "dont", "mais", "donc", "car", "comme", "aussi", "tout", "tous",
+    "toute", "toutes", "nouveau", "nouvelle", "nouveaux", "nouvelles", "contre",
+    "face", "pays", "gouvernement", "président", "president", "ministre", "selon",
+}
+
 
 def fetch_rss_items(feeds: dict[str, str], limit_per_feed: int = 8) -> list[dict[str, str]]:
     """Collecte les dépêches RSS depuis un dictionnaire source -> URL."""
@@ -74,7 +84,6 @@ def extract_json_payload(raw_text: str) -> Any:
     if not text:
         raise ValueError("Réponse Gemini vide.")
 
-    # Retire d'éventuelles balises markdown ```json ... ```
     fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)```", text, re.IGNORECASE)
     if fence_match:
         text = fence_match.group(1).strip()
@@ -84,7 +93,6 @@ def extract_json_payload(raw_text: str) -> Any:
     except json.JSONDecodeError:
         pass
 
-    # Recherche du premier bloc JSON [...] ou {...}
     for open_ch, close_ch in [("[", "]"), ("{", "}")]:
         start = text.find(open_ch)
         end = text.rfind(close_ch)
@@ -124,7 +132,6 @@ def call_gemini_json(
         except Exception as exc:
             last_exc = exc
             msg = str(exc)
-            # Pas de retry inutile si quota Google Search (429)
             if use_search and "429" in msg:
                 raise
             if ("503" in msg or "UNAVAILABLE" in msg) and attempt < max_retries - 1:
@@ -204,37 +211,110 @@ def parse_score(raw: Any) -> int:
     return int(m.group(1)) if m else 3
 
 
+def _tokenize_keywords(text: str) -> set[str]:
+    """Extrait les mots-clés significatifs d'un texte (titre ou résumé)."""
+    words = re.findall(r"[a-zàâäéèêëîïôöùûüç0-9]+", (text or "").lower())
+    return {w for w in words if (len(w) >= 4 or w in {"ia", "ue", "onu", "usa"}) and w not in STOPWORDS_FR}
+
+
+def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
+    """Détecte si deux faits parlent du même événement/sujet (même à deux endroits différents)."""
+    title_a = _tokenize_keywords(str(fact_a.get("title") or ""))
+    title_b = _tokenize_keywords(str(fact_b.get("title") or ""))
+    if not title_a or not title_b:
+        return False
+
+    # Similarité forte sur les titres
+    common_title = title_a & title_b
+    min_title = min(len(title_a), len(title_b))
+    if len(common_title) >= 3 and (len(common_title) / max(1, min_title)) >= 0.45:
+        return True
+    union_title = title_a | title_b
+    if len(union_title) > 0 and (len(common_title) / len(union_title)) >= 0.35:
+        return True
+
+    # Similarité combinée titre + analyse/résumé (utile si les titres sont reformulés)
+    full_a = _tokenize_keywords(
+        f"{fact_a.get('title', '')} {fact_a.get('analysis', fact_a.get('summary', ''))}"
+    )
+    full_b = _tokenize_keywords(
+        f"{fact_b.get('title', '')} {fact_b.get('analysis', fact_b.get('summary', ''))}"
+    )
+    common_full = full_a & full_b
+    union_full = full_a | full_b
+    if len(common_full) >= 6 and len(union_full) > 0 and (len(common_full) / len(union_full)) >= 0.32:
+        return True
+
+    return False
+
+
+def _merge_sources(src_a: Any, src_b: Any) -> str:
+    """Fusionne proprement les noms de sources sans doublons."""
+    parts: list[str] = []
+    for raw in (src_a, src_b):
+        for p in str(raw or "").split(","):
+            name = p.strip()
+            if name and name.lower() not in {x.lower() for x in parts}:
+                parts.append(name)
+    return ", ".join(parts)
+
+
 def merge_world_facts_48h(
     existing_facts: list[dict[str, Any]],
     new_facts: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    """Conserve les faits Monde < 48h, déduplique, puis applique les quotas régionaux par importance (1-5)."""
+    """
+    Conserve les faits Monde < 48h, déduplique par sujet (y compris entre deux villes),
+    met is_new=False sur les actualisations / anciens faits, puis applique les quotas régionaux.
+    """
     now = datetime.now(timezone.utc)
-    candidates: list[dict[str, Any]] = []
-    seen_titles: set[str] = set()
+    pool: list[dict[str, Any]] = []
 
-    for fact in new_facts + existing_facts:
+    # 1. On charge d'abord les faits existants (< 48h) avec is_new = False
+    for fact in existing_facts:
         if not isinstance(fact, dict):
-            continue
-        title_key = re.sub(r"\W+", " ", str(fact.get("title") or "").lower()).strip()
-        if not title_key or title_key in seen_titles:
             continue
         dt = parse_iso_utc(fact.get("published_at"))
         age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
         if age_hours > 48.0:
             continue
-        seen_titles.add(title_key)
+        copy = dict(fact)
+        copy["is_new"] = False
+        copy["_score_num"] = parse_score(copy.get("score"))
+        copy["_ts"] = dt.timestamp() if dt else now.timestamp()
+        pool.append(copy)
+
+    # 2. On intègre les nouveaux faits : si même sujet -> actualisation (is_new = False)
+    for fact in new_facts:
+        if not isinstance(fact, dict):
+            continue
+        dt = parse_iso_utc(fact.get("published_at"))
+        age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
+        if age_hours > 48.0:
+            continue
         copy = dict(fact)
         copy["_score_num"] = parse_score(copy.get("score"))
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
-        candidates.append(copy)
 
+        match = next((p for p in pool if is_same_topic(p, copy)), None)
+        if match is not None:
+            # Même événement : on actualise la fiche existante sans la marquer "Nouveau"
+            merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
+            if copy["_score_num"] > match["_score_num"] or copy["_ts"] >= match["_ts"]:
+                match.update(copy)
+            match["sources"] = merged_sources
+            match["is_new"] = False
+        else:
+            # Événement réellement inédit
+            copy["is_new"] = True
+            pool.append(copy)
+
+    # 3. Application des quotas régionaux par importance décroissante puis fraîcheur
     selected: list[dict[str, Any]] = []
     for region, quota in REGION_QUOTAS.items():
-        reg_items = [c for c in candidates if str(c.get("region") or "").strip() == region]
+        reg_items = [c for c in pool if str(c.get("region") or "").strip() == region]
         if region == "Océanie":
             reg_items = [c for c in reg_items if c["_score_num"] >= 3]
-        # Tri : importance décroissante (5 -> 1), puis fraîcheur décroissante
         reg_items.sort(key=lambda x: (x["_score_num"], x["_ts"]), reverse=True)
         for item in reg_items[:quota]:
             clean_item = {k: v for k, v in item.items() if not k.startswith("_")}
@@ -247,29 +327,48 @@ def merge_france_facts_24h(
     existing_facts: list[dict[str, Any]],
     new_facts: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    """Conserve les actualités France < 24h en dédupliquant et en priorisant les plus récentes."""
+    """
+    Conserve les actualités France < 24h, déduplique par sujet et réserve is_new=True
+    uniquement aux événements réellement inédits.
+    """
     now = datetime.now(timezone.utc)
-    merged: list[dict[str, Any]] = []
-    seen_titles: set[str] = set()
+    pool: list[dict[str, Any]] = []
 
-    for fact in new_facts + existing_facts:
+    for fact in existing_facts:
         if not isinstance(fact, dict):
-            continue
-        title_key = re.sub(r"\W+", " ", str(fact.get("title") or "").lower()).strip()
-        if not title_key or title_key in seen_titles:
             continue
         dt = parse_iso_utc(fact.get("published_at"))
         age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
         if age_hours > 24.0:
             continue
-        seen_titles.add(title_key)
+        copy = dict(fact)
+        copy["is_new"] = False
+        copy["_ts"] = dt.timestamp() if dt else now.timestamp()
+        pool.append(copy)
+
+    for fact in new_facts:
+        if not isinstance(fact, dict):
+            continue
+        dt = parse_iso_utc(fact.get("published_at"))
+        age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
+        if age_hours > 24.0:
+            continue
         copy = dict(fact)
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
-        merged.append(copy)
 
-    merged.sort(key=lambda x: x["_ts"], reverse=True)
-    return reindex_ids([{k: v for k, v in item.items() if not k.startswith("_")} for item in merged[:14]])
+        match = next((p for p in pool if is_same_topic(p, copy)), None)
+        if match is not None:
+            merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
+            if copy["_ts"] >= match["_ts"]:
+                match.update(copy)
+            match["sources"] = merged_sources
+            match["is_new"] = False
+        else:
+            copy["is_new"] = True
+            pool.append(copy)
 
+    pool.sort(key=lambda x: x["_ts"], reverse=True)
+    return reindex_ids([{k: v for k, v in item.items() if not k.startswith("_")} for item in pool[:14]])
 
 
 def load_existing_data() -> dict[str, Any]:
@@ -317,6 +416,10 @@ Tu es un analyste géopolitique francophone.
 À partir des dépêches suivantes (format JSON) :
 {json.dumps(world_items[:50], ensure_ascii=False)}
 
+RÈGLE ANTI-DOUBLON STRICTE :
+- Ne crée JAMAIS deux faits distincts pour le même événement ou la même annonce (par exemple, un embargo des États-Unis sur les puces IA vers la Chine doit être représenté par UN SEUL point à Washington, avec "target_location": "Pékin" pour l'arc, et PAS un deuxième point à Washington ou en Chine sur le même sujet).
+- Regroupe les dépêches qui parlent du même événement en un seul fait complet et cite les différentes sources dans "sources".
+
 Retourne UNIQUEMENT un objet JSON valide avec deux clés :
 1. "daily_facts" : tableau de faits majeurs en français avec cette RÉPARTITION GÉOGRAPHIQUE STRICTE :
    - Europe : 4 faits
@@ -333,7 +436,7 @@ Retourne UNIQUEMENT un objet JSON valide avec deux clés :
    - "lat" (float), "lon" (float)
    - "domain" : exactement une valeur parmi ["Securite", "Diplomatie", "Commerce/Tech", "Energie", "Climat"]
    - "score" : note d'importance de "1/5" à "5/5"
-   - "is_new" (bool)
+   - "is_new" (bool : true par défaut, le script Python recalculera selon l'historique)
    - "published_at" (string ISO 8601, défaut "{now_iso}")
    - "analysis" (synthèse neutre de 2-3 phrases en français)
    - "sources" (string)
@@ -359,13 +462,15 @@ Tu es un journaliste francophone.
 À partir des dépêches France suivantes (JSON) :
 {json.dumps(france_items[:28], ensure_ascii=False)}
 
+RÈGLE ANTI-DOUBLON : regroupe les dépêches qui parlent du même événement en une seule actualité.
+
 Retourne UNIQUEMENT un tableau JSON de 8 à 12 actualités France pertinentes. Chaque élément doit avoir :
 - "category" : "importante" ou "fait_divers"
 - "title" (string)
 - "location" (ville ou pays si à l'étranger)
 - "lat" (float), "lon" (float)
 - "is_abroad" (bool : true si hors France métropolitaine)
-- "is_new" (bool)
+- "is_new" (bool : le script Python recalculera selon l'historique)
 - "published_at" (string ISO 8601, défaut "{now_iso}")
 - "summary" (2 phrases en français)
 - "sources" (string)
