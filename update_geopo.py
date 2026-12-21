@@ -12,118 +12,15 @@ from google.genai import types
 DATA_PATH = os.environ.get("DATA_PATH", "data.json")
 MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
-WORLD_FEEDS = [
-    ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-    ("France 24", "https://www.france24.com/fr/monde/rss"),
-    ("Le Monde International", "https://www.lemonde.fr/international/rss_full.xml"),
-    ("The Guardian World", "https://www.theguardian.com/world/rss"),
-    ("NY Times World", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
-    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
-]
-
-FRANCE_FEEDS = [
-    ("Le Monde Politique", "https://www.lemonde.fr/politique/rss_full.xml"),
-    ("France 24 France", "https://www.france24.com/fr/france/rss"),
-    ("Le Parisien", "https://feeds.leparisien.fr/leparisien/rss"),
-    ("Midi Libre", "https://www.midilibre.fr/rss.xml"),
-    ("L'Indépendant", "https://www.lindependant.fr/rss.xml"),
-    ("L'Humanité", "https://www.humanite.fr/rss"),
-    ("Le Figaro", "https://www.lefigaro.fr/rss/figaro_actualites.xml"),
-    ("Sud Ouest", "https://www.sudouest.fr/rss.xml"),
-]
-
-
-def fetch_rss_items(feeds: list[tuple[str, str]], limit_per_feed: int = 8) -> list[dict[str, str]]:
-    """Collecte les entrées récentes depuis une liste de flux RSS."""
-    items: list[dict[str, str]] = []
-    for source_name, url in feeds:
-        try:
-            parsed = feedparser.parse(url)
-            for entry in parsed.entries[:limit_per_feed]:
-                title = (getattr(entry, "title", "") or "").strip()
-                link = (getattr(entry, "link", "") or "").strip()
-                summary = re.sub(r"<[^>]+>", " ", (getattr(entry, "summary", "") or "")).strip()
-                summary = re.sub(r"\s+", " ", summary)[:350]
-                published = (getattr(entry, "published", "") or "").strip()
-                if title:
-                    items.append(
-                        {
-                            "source": source_name,
-                            "title": title,
-                            "url": link,
-                            "summary": summary,
-                            "published": published,
-                        }
-                    )
-        except Exception as exc:
-            print(f"[RSS] Erreur sur {source_name}: {exc}")
-    return items
-
-
-def extract_json_payload(text: str) -> Any:
-    """Extrait proprement un JSON (objet ou tableau) même entouré de texte ou de backticks."""
-    cleaned = (text or "").strip()
-    if cleaned.startswith("```"):
-        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
-        cleaned = re.sub(r"\s*```$", "", cleaned)
-        cleaned = cleaned.strip()
-
-    try:
-        return json.loads(cleaned)
-    except json.JSONDecodeError:
-        pass
-
-    # Recherche d'un tableau JSON [...] ou d'un objet {...}
-    for start_char, end_char in (("{", "}"), ("[", "]")):
-        start_idx = cleaned.find(start_char)
-        end_idx = cleaned.rfind(end_char)
-        if start_idx != -1 and end_idx > start_idx:
-            candidate = cleaned[start_idx : end_idx + 1]
-            try:
-                return json.loads(candidate)
-            except json.JSONDecodeError:
-                continue
-
-    raise ValueError(f"Impossible d'extraire un JSON valide de la réponse : {cleaned[:200]}")
-
-
-def call_gemini_json(
-    client: genai.Client,
-    prompt: str,
-    use_search: bool = False,
-    max_retries: int = 3,
-) -> Any:
-    """Appelle Gemini en demandant une sortie JSON stricte, avec retry sur 503 et recherche web optionnelle."""
-    config = (
-        types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())])
-        if use_search
-        else None
-    )
-    last_exc: Exception | None = None
-    for attempt in range(1, max_retries + 1):
-        try:
-            response = client.models.generate_content(
-                model=MODEL_NAME,
-                contents=prompt,
-                config=config,
-            )
-            return extract_json_payload(response.text or "")
-        except Exception as exc:
-            last_exc = exc
-            err_msg = str(exc)
-            # Retry uniquement sur les surcharges temporaires (503 / UNAVAILABLE)
-            if ("503" in err_msg or "UNAVAILABLE" in err_msg) and attempt < max_retries:
-                wait_s = 5 * (2 ** (attempt - 1))
-                print(
-                    f"[Gemini] 503 temporaire (tentative {attempt}/{max_retries}), "
-                    f"nouvelle tentative dans {wait_s}s..."
-                )
-                time.sleep(wait_s)
-                continue
-            raise
-    if last_exc:
-        raise last_exc
-
+REGION_QUOTAS = {
+    "Europe": 4,
+    "Afrique": 4,
+    "Amérique latine": 3,
+    "Amérique du Nord": 3,
+    "Moyen-Orient": 3,
+    "Asie-Pacifique": 4,
+    "Océanie": 1,  # 0 ou 1 uniquement si score >= 3
+}
 
 def reindex_ids(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Réattribue des identifiants séquentiels à partir de 1."""
@@ -136,64 +33,94 @@ def reindex_ids(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return out
 
 
-def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
-    """Valide et nettoie les zones de conflit GeoJSON retournées par Gemini."""
-    if not isinstance(items, list):
-        return []
-    valid_types = {"international", "intra_national", "insurrection"}
-    cleaned: list[dict[str, Any]] = []
-    for idx, item in enumerate(items, start=1):
-        if not isinstance(item, dict):
-            continue
-        country = str(item.get("country") or "").strip()
-        if not country:
-            continue
-        c_type = str(item.get("type") or "insurrection").strip().lower()
-        if c_type not in valid_types:
-            c_type = "insurrection"
+def parse_iso_utc(raw: Any) -> datetime | None:
+    """Parse une date ISO 8601 en datetime UTC."""
+    if not raw:
+        return None
+    s = str(raw).strip()
+    if s.endswith("Z"):
+        s = s[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except ValueError:
+        return None
 
-        lat = item.get("lat")
-        lon = item.get("lon")
-        try:
-            lat_f = float(lat)
-            lon_f = float(lon)
-        except (TypeError, ValueError):
+
+def parse_score(raw: Any) -> int:
+    """Extrait la note numérique d'importance (1 à 5) depuis '4/5' ou 4."""
+    m = re.search(r"([1-5])", str(raw or "3"))
+    return int(m.group(1)) if m else 3
+
+
+def merge_world_facts_48h(
+    existing_facts: list[dict[str, Any]],
+    new_facts: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Conserve les faits Monde < 48h, déduplique, puis applique les quotas régionaux par importance (1-5)."""
+    now = datetime.now(timezone.utc)
+    candidates: list[dict[str, Any]] = []
+    seen_titles: set[str] = set()
+
+    for fact in new_facts + existing_facts:
+        if not isinstance(fact, dict):
             continue
+        title_key = re.sub(r"\W+", " ", str(fact.get("title") or "").lower()).strip()
+        if not title_key or title_key in seen_titles:
+            continue
+        dt = parse_iso_utc(fact.get("published_at"))
+        age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
+        if age_hours > 48.0:
+            continue
+        seen_titles.add(title_key)
+        copy = dict(fact)
+        copy["_score_num"] = parse_score(copy.get("score"))
+        copy["_ts"] = dt.timestamp() if dt else now.timestamp()
+        candidates.append(copy)
 
-        poly = item.get("zone_polygon")
-        valid_poly = None
-        if isinstance(poly, dict) and poly.get("type") == "Polygon":
-            coords = poly.get("coordinates")
-            if (
-                isinstance(coords, list)
-                and len(coords) >= 1
-                and isinstance(coords[0], list)
-                and len(coords[0]) >= 4
-            ):
-                ring = coords[0]
-                if ring[0] != ring[-1]:
-                    ring.append(ring[0])
-                valid_poly = {"type": "Polygon", "coordinates": [ring]}
+    selected: list[dict[str, Any]] = []
+    for region, quota in REGION_QUOTAS.items():
+        reg_items = [c for c in candidates if str(c.get("region") or "").strip() == region]
+        if region == "Océanie":
+            reg_items = [c for c in reg_items if c["_score_num"] >= 3]
+        # Tri : importance décroissante (5 -> 1), puis fraîcheur décroissante
+        reg_items.sort(key=lambda x: (x["_score_num"], x["_ts"]), reverse=True)
+        for item in reg_items[:quota]:
+            clean_item = {k: v for k, v in item.items() if not k.startswith("_")}
+            selected.append(clean_item)
 
-        cleaned.append(
-            {
-                "id": idx,
-                "iso_n3": str(item.get("iso_n3") or ""),
-                "country": country,
-                "zone_label": str(item.get("zone_label") or country).upper(),
-                "type": c_type,
-                "lat": round(lat_f, 3),
-                "lon": round(lon_f, 3),
-                "zone_polygon": valid_poly,
-                "belligerents": str(item.get("belligerents") or ""),
-                "since": str(item.get("since") or ""),
-                "status": str(item.get("status") or "Actif"),
-                "summary": str(item.get("summary") or ""),
-                "source": str(item.get("source") or "Presse internationale"),
-                "url": str(item.get("url") or ""),
-            }
-        )
-    return cleaned
+    return reindex_ids(selected)
+
+
+def merge_france_facts_24h(
+    existing_facts: list[dict[str, Any]],
+    new_facts: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Conserve les actualités France < 24h en dédupliquant et en priorisant les plus récentes."""
+    now = datetime.now(timezone.utc)
+    merged: list[dict[str, Any]] = []
+    seen_titles: set[str] = set()
+
+    for fact in new_facts + existing_facts:
+        if not isinstance(fact, dict):
+            continue
+        title_key = re.sub(r"\W+", " ", str(fact.get("title") or "").lower()).strip()
+        if not title_key or title_key in seen_titles:
+            continue
+        dt = parse_iso_utc(fact.get("published_at"))
+        age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
+        if age_hours > 24.0:
+            continue
+        seen_titles.add(title_key)
+        copy = dict(fact)
+        copy["_ts"] = dt.timestamp() if dt else now.timestamp()
+        merged.append(copy)
+
+    merged.sort(key=lambda x: x["_ts"], reverse=True)
+    return reindex_ids([{k: v for k, v in item.items() if not k.startswith("_")} for item in merged[:14]])
+
 
 
 def load_existing_data() -> dict[str, Any]:
@@ -239,16 +166,24 @@ def main() -> None:
     world_prompt = f"""
 Tu es un analyste géopolitique francophone.
 À partir des dépêches suivantes (format JSON) :
-{json.dumps(world_items[:30], ensure_ascii=False)}
+{json.dumps(world_items[:50], ensure_ascii=False)}
 
 Retourne UNIQUEMENT un objet JSON valide avec deux clés :
-1. "daily_facts" : tableau de 10 à 14 faits majeurs en français. Chaque élément doit avoir :
+1. "daily_facts" : tableau de faits majeurs en français avec cette RÉPARTITION GÉOGRAPHIQUE STRICTE :
+   - Europe : 4 faits
+   - Afrique : 4 faits
+   - Amérique latine : 3 faits
+   - Amérique du Nord : 3 faits
+   - Moyen-Orient : 3 faits
+   - Asie-Pacifique : 4 faits
+   - Océanie : 0 ou 1 fait (UNIQUEMENT si son importance est >= 3/5)
+   Chaque élément doit avoir :
    - "title" (string)
    - "location" (ville ou détroit précis, string)
-   - "region" (ex: Europe, Moyen-Orient, Asie-Pacifique, Afrique, Amériques)
+   - "region" : exactement une valeur parmi ["Europe", "Afrique", "Amérique latine", "Amérique du Nord", "Moyen-Orient", "Asie-Pacifique", "Océanie"]
    - "lat" (float), "lon" (float)
    - "domain" : exactement une valeur parmi ["Securite", "Diplomatie", "Commerce/Tech", "Energie", "Climat"]
-   - "score" (ex: "4/5" ou "5/5")
+   - "score" : note d'importance de "1/5" à "5/5"
    - "is_new" (bool)
    - "published_at" (string ISO 8601, défaut "{now_iso}")
    - "analysis" (synthèse neutre de 2-3 phrases en français)
@@ -262,8 +197,8 @@ Retourne UNIQUEMENT un objet JSON valide avec deux clés :
     try:
         world_res = call_gemini_json(client, world_prompt, use_search=False)
         if isinstance(world_res, dict):
-            if isinstance(world_res.get("daily_facts"), list) and world_res["daily_facts"]:
-                daily_facts = reindex_ids(world_res["daily_facts"])
+            new_daily = world_res.get("daily_facts") if isinstance(world_res.get("daily_facts"), list) else []
+            daily_facts = merge_world_facts_48h(existing.get("daily_facts", []), new_daily)
             if isinstance(world_res.get("weekly_facts"), list) and world_res["weekly_facts"]:
                 weekly_facts = reindex_ids(world_res["weekly_facts"])
     except Exception as exc:
@@ -291,7 +226,7 @@ Retourne UNIQUEMENT un tableau JSON de 8 à 12 actualités France pertinentes. C
     try:
         fr_res = call_gemini_json(client, france_prompt, use_search=False)
         if isinstance(fr_res, list) and fr_res:
-            france_facts = reindex_ids(fr_res)
+            france_facts = merge_france_facts_24h(existing.get("france_facts", []), fr_res)
     except Exception as exc:
         print(f"[Gemini France] Erreur : {exc}")
 
