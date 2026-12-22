@@ -96,21 +96,36 @@
     #franceD3Map:active, #conflictD3Map:active {
       cursor: grabbing;
     }
-    .france-region-path {
+    .france-land-base, .conflict-land-base {
       fill: #0f172a;
-      stroke: #38bdf8;
-      stroke-opacity: 0.45;
-      stroke-width: 0.7;
+      stroke: none;
+      pointer-events: none;
+    }
+    .france-sat-tint {
+      fill: #020617;
+      fill-opacity: 0.22;
+      pointer-events: none;
+    }
+    .conflict-sat-tint {
+      fill: #020617;
+      fill-opacity: 0.30;
+      pointer-events: none;
+    }
+    .france-region-path {
+      fill: transparent;
+      stroke: #7dd3fc;
+      stroke-opacity: 0.48;
+      stroke-width: 0.75;
       transition: fill 0.15s ease;
     }
     .france-region-path:hover {
-      fill: #172554;
+      fill: rgba(56, 189, 248, 0.16);
     }
     .france-outline-path {
       fill: none;
       stroke: #7dd3fc;
-      stroke-opacity: 0.85;
-      stroke-width: 1.25;
+      stroke-opacity: 0.9;
+      stroke-width: 1.3;
       pointer-events: none;
     }
     .france-svg-pin {
@@ -118,13 +133,14 @@
       pointer-events: none;
     }
     .conflict-country-path {
-      fill: #0f172a;
-      stroke: #1e293b;
-      stroke-width: 0.45;
-      transition: fill 0.18s ease, stroke 0.18s ease;
+      fill: transparent;
+      stroke: #cbd5e1;
+      stroke-opacity: 0.30;
+      stroke-width: 0.5;
+      transition: fill 0.18s ease;
     }
     .conflict-country-path:hover {
-      fill: #172554;
+      fill: rgba(56, 189, 248, 0.14);
     }
     .conflict-tactical-zone {
       cursor: pointer;
@@ -206,6 +222,9 @@
         <div id="conflictD3Map" class="w-full h-full"></div>
         <div id="conflictMapLoading" class="absolute inset-0 flex items-center justify-center text-xs font-mono text-slate-400 pointer-events-none">
           Chargement de la carte mondiale des conflits…
+        </div>
+        <div class="hidden sm:block absolute bottom-3 right-3 z-10 px-2 py-0.5 rounded bg-slate-950/75 border border-slate-800/70 text-[9px] font-mono text-slate-400 pointer-events-auto">
+          Imagerie : <a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer" class="underline hover:text-slate-200">Sentinel-2 cloudless</a> by EOX (CC BY 4.0) · Copernicus 2016-2017 · Natural Earth
         </div>
       </div>
 
@@ -345,6 +364,7 @@
         <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera.</p>
         <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest.</p>
         <p><strong class="text-white">Conflits 2D :</strong> synthèse des 20 premières dépêches mondiales complétée par recherche web active et fusion avec l'historique.</p>
+        <p><strong class="text-white">Cartographie libre :</strong> Sentinel-2 cloudless (<a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer" class="text-sky-400 underline">s2maps.eu</a>) by EOX IT Services GmbH (CC BY 4.0, données Copernicus Sentinel 2016-2017) · Natural Earth / world-atlas · Etalab / IGN (france-geojson).</p>
       </div>
     </div>
   </div>
@@ -420,11 +440,14 @@
         <div class="relative flex-1 min-h-[260px] lg:min-h-0 bg-[#020617] border-b lg:border-b-0 lg:border-r border-slate-800/80 overflow-hidden">
           <div id="franceD3Map" class="w-full h-full"></div>
           <div id="franceMapLoading" class="absolute inset-0 flex items-center justify-center text-xs font-mono text-slate-400 pointer-events-none">
-            Chargement des frontières exactes…
+            Chargement de la carte satellite France…
           </div>
           <button id="resetFranceZoomBtn" type="button" class="absolute bottom-3 left-3 z-10 px-2.5 py-1 rounded-lg bg-slate-900/85 hover:bg-slate-800 border border-slate-700/80 text-[10px] font-mono text-slate-300 transition">
             Recentrer
           </button>
+          <div class="hidden sm:block absolute bottom-3 right-3 z-10 px-2 py-0.5 rounded bg-slate-950/75 border border-slate-800/70 text-[9px] font-mono text-slate-400">
+            Imagerie : <a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer" class="underline hover:text-slate-200">Sentinel-2 cloudless</a> by EOX (CC BY 4.0) · Copernicus 2016-2017 · Etalab/IGN
+          </div>
         </div>
 
         <div class="w-full lg:w-[36%] h-[40vh] lg:h-full overflow-y-auto p-3.5 space-y-4 bg-[#040814]" id="franceNewsList"></div>
@@ -435,6 +458,8 @@
   <script>
     (() => {
       const byId = (id) => document.getElementById(id);
+
+      const SATELLITE_TILE_URL = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg';
 
       const DOMAIN_CONFIG = {
         Securite: { label: 'Sécurité', color: '#f43f5e', badgeClass: 'bg-rose-500/15 text-rose-300 border-rose-500/45' },
@@ -631,17 +656,23 @@
       let franceGeoMetropole = null;
       let franceSvg = null;
       let franceMapGroup = null;
+      let franceTileLayer = null;
       let franceEdgeLayer = null;
       let franceProjection = null;
       let franceZoom = null;
+      let franceZoomScale = 1;
 
       let conflictWorldGeo = null;
+      let conflictWorldFeatures = [];
       let conflictSvg = null;
       let conflictMapGroup = null;
+      let conflictTileLayer = null;
       let conflictZoneLayer = null;
       let conflictLabelLayer = null;
       let conflictProjection = null;
       let conflictZoom = null;
+      let currentZoomScale = 1;
+      let resizeTimer = null;
 
       function formatPublishedAt(raw) {
         if (!raw) return '';
@@ -671,6 +702,86 @@
         const utcHours = date.getUTCHours() + date.getUTCMinutes() / 60 + date.getUTCSeconds() / 3600;
         const sunLng = (12 - utcHours) * 15;
         return { lat: sunLat, lng: sunLng };
+      }
+
+      function renderMercatorTiles(tileLayer, projection, width, height, transform, maxZ = 8) {
+        if (!tileLayer || !projection || width <= 0 || height <= 0) return;
+        const s = projection.scale();
+        const [tx, ty] = projection.translate();
+        const k = Math.max(0.5, transform ? transform.k : 1);
+        const ox = transform ? transform.x : 0;
+        const oy = transform ? transform.y : 0;
+
+        const worldSize = 2 * Math.PI * s;
+        const worldOriginX = tx - Math.PI * s;
+        const worldOriginY = ty - Math.PI * s;
+
+        const minX = -ox / k;
+        const minY = -oy / k;
+        const maxX = (width - ox) / k;
+        const maxY = (height - oy) / k;
+
+        const rawZ = Math.log2(Math.max(1, (worldSize * k) / 256));
+        let z = Math.max(0, Math.min(maxZ, Math.ceil(rawZ)));
+        let tileCount = 1;
+        let tileSize = worldSize;
+        let xMin = 0;
+        let xMax = 0;
+        let yMin = 0;
+        let yMax = 0;
+
+        while (z >= 0) {
+          tileCount = Math.pow(2, z);
+          tileSize = worldSize / tileCount;
+          xMin = Math.max(0, Math.floor((minX - worldOriginX) / tileSize));
+          xMax = Math.min(tileCount - 1, Math.floor((maxX - worldOriginX) / tileSize));
+          yMin = Math.max(0, Math.floor((minY - worldOriginY) / tileSize));
+          yMax = Math.min(tileCount - 1, Math.floor((maxY - worldOriginY) / tileSize));
+          const count = Math.max(0, xMax - xMin + 1) * Math.max(0, yMax - yMin + 1);
+          if (count <= 64 || z === 0) break;
+          z--;
+        }
+
+        const tiles = [];
+        for (let y = yMin; y <= yMax; y++) {
+          for (let x = xMin; x <= xMax; x++) {
+            const url = SATELLITE_TILE_URL
+              .replace('{z}', String(z))
+              .replace('{y}', String(y))
+              .replace('{x}', String(x));
+            tiles.push({
+              key: `${z}/${y}/${x}`,
+              x: worldOriginX + x * tileSize,
+              y: worldOriginY + y * tileSize,
+              size: tileSize + 0.6 / k,
+              url
+            });
+          }
+        }
+
+        const sel = tileLayer.selectAll('image.sat-tile').data(tiles, (d) => d.key);
+        sel.exit().remove();
+
+        const entered = sel.enter()
+          .append('image')
+          .attr('class', 'sat-tile')
+          .attr('preserveAspectRatio', 'none')
+          .attr('href', (d) => d.url)
+          .on('error', function () {
+            d3.select(this).remove();
+          });
+
+        entered.merge(sel)
+          .attr('x', (d) => d.x)
+          .attr('y', (d) => d.y)
+          .attr('width', (d) => d.size)
+          .attr('height', (d) => d.size);
+      }
+
+      function getGeoFeatureList(geojson) {
+        if (!geojson) return [];
+        if (geojson.type === 'FeatureCollection' && Array.isArray(geojson.features)) return geojson.features;
+        return [geojson];
       }
 
       async function loadDynamicData() {
@@ -727,8 +838,6 @@
         return { type: 'Polygon', coordinates: [ring] };
       }
 
-      let currentZoomScale = 1;
-
       function renderConflictLabels() {
         if (!conflictLabelLayer || !conflictProjection) return;
         conflictLabelLayer.selectAll('*').remove();
@@ -770,8 +879,8 @@
             .attr('width', bbox.width + padX * 2)
             .attr('height', bbox.height + padY * 2)
             .attr('rx', 4 / k)
-            .attr('fill', 'rgba(2, 6, 23, 0.78)')
-            .attr('stroke', 'rgba(148, 163, 184, 0.25)')
+            .attr('fill', 'rgba(2, 6, 23, 0.85)')
+            .attr('stroke', 'rgba(255, 255, 255, 0.35)')
             .attr('stroke-width', 1 / k)
             .style('pointer-events', 'none');
         });
@@ -809,9 +918,9 @@
             .attr('class', `conflict-tactical-fill${c.type === 'international' ? ' conflict-pulse' : ''}`)
             .attr('d', dPath)
             .attr('fill', cfg.color)
-            .attr('fill-opacity', isSelected || isActive ? 0.34 : 0.24)
+            .attr('fill-opacity', isSelected || isActive ? 0.36 : 0.25)
             .attr('stroke', isSelected ? '#ffffff' : cfg.color)
-            .attr('stroke-width', (isSelected || isActive ? 1.5 : 1.0) / k)
+            .attr('stroke-width', (isSelected || isActive ? 1.5 : 1.05) / k)
             .attr('stroke-opacity', 0.95);
 
           g.append('path')
@@ -825,8 +934,8 @@
             .attr('class', 'conflict-tactical-dash')
             .attr('d', dPath)
             .attr('fill', 'none')
-            .attr('stroke', '#94a3b8')
-            .attr('stroke-opacity', 0.4)
+            .attr('stroke', '#e2e8f0')
+            .attr('stroke-opacity', 0.45)
             .attr('stroke-width', 0.65 / k);
 
           const cx = (x0 + x1) / 2;
@@ -850,12 +959,12 @@
 
           g.on('mouseenter', () => {
             hoveredConflictId = c.id;
-            g.select('.conflict-tactical-fill').attr('fill-opacity', 0.42);
+            g.select('.conflict-tactical-fill').attr('fill-opacity', 0.44);
             renderConflictLabels();
           });
           g.on('mouseleave', () => {
             hoveredConflictId = null;
-            g.select('.conflict-tactical-fill').attr('fill-opacity', isSelected ? 0.34 : 0.24);
+            g.select('.conflict-tactical-fill').attr('fill-opacity', isSelected ? 0.36 : 0.25);
             renderConflictLabels();
           });
           g.on('click', (e) => {
@@ -932,7 +1041,6 @@
         byId('conflictModalBelligerents').textContent = conflict.belligerents ? `Acteurs : ${conflict.belligerents}` : '';
         byId('conflictModalSummary').textContent = conflict.summary || '';
 
-        // Chronologie générale (max 10 tournants majeurs)
         const tlEl = byId('conflictModalTimeline');
         tlEl.innerHTML = '';
         const steps = Array.isArray(conflict.timeline) ? conflict.timeline.slice(0, 10) : [];
@@ -951,7 +1059,6 @@
           });
         }
 
-        // Chronologie des 6 derniers mois (max 5 événements)
         const recentEl = byId('conflictModalRecentTimeline');
         if (recentEl) {
           recentEl.innerHTML = '';
@@ -1039,7 +1146,7 @@
         const dy = Math.max(20, y1 - y0);
         const cx = (x0 + x1) / 2;
         const cy = (y0 + y1) / 2;
-        const scale = Math.max(1.5, Math.min(6, 0.45 / Math.max(dx / width, dy / height)));
+        const scale = Math.max(1.5, Math.min(7, 0.45 / Math.max(dx / width, dy / height)));
         const translate = [width / 2 - scale * cx, height / 2 - scale * cy];
 
         conflictSvg.transition().duration(650).call(
@@ -1092,18 +1199,81 @@
           btn.addEventListener('mouseenter', () => {
             hoveredConflictId = c.id;
             const safeId = String(c.id).replace(/"/g, '');
-            conflictZoneLayer?.select(`g[data-conflict-id="${safeId}"] .conflict-tactical-fill`).attr('fill-opacity', 0.42);
+            conflictZoneLayer?.select(`g[data-conflict-id="${safeId}"] .conflict-tactical-fill`).attr('fill-opacity', 0.44);
             renderConflictLabels();
           });
           btn.addEventListener('mouseleave', () => {
             hoveredConflictId = null;
             const safeId = String(c.id).replace(/"/g, '');
-            const fillOp = c.id === selectedConflictId ? 0.34 : 0.24;
+            const fillOp = c.id === selectedConflictId ? 0.36 : 0.25;
             conflictZoneLayer?.select(`g[data-conflict-id="${safeId}"] .conflict-tactical-fill`).attr('fill-opacity', fillOp);
             renderConflictLabels();
           });
           panel.appendChild(btn);
         });
+      }
+
+      async function loadConflictWorldGeo() {
+        if (conflictWorldGeo) return;
+        const urls = [
+          'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json',
+          'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json'
+        ];
+        for (const url of urls) {
+          try {
+            const res = await fetch(url);
+            if (!res.ok) continue;
+            const topo = await res.json();
+            conflictWorldGeo = topojson.feature(topo, topo.objects.countries);
+            conflictWorldFeatures = conflictWorldGeo.features.filter(
+              (f) => String(f.id) !== '010' && String(f.id) !== '10' && f?.properties?.name !== 'Antarctica'
+            );
+            return;
+          } catch (_) {}
+        }
+        throw new Error('Impossible de charger world-atlas.');
+      }
+
+      function buildConflictFitBounds() {
+        return {
+          type: 'MultiPoint',
+          coordinates: [[-180, -56], [180, 76], [0, -56], [0, 76]]
+        };
+      }
+
+      function resizeConflictMap() {
+        if (!conflictSvg || !conflictWorldGeo || !conflictProjection || !conflictZoom) return;
+        const container = byId('conflictD3Map');
+        const newW = container?.clientWidth || 0;
+        const newH = container?.clientHeight || 0;
+        if (newW < 50 || newH < 50) return;
+
+        const oldTransform = d3.zoomTransform(conflictSvg.node());
+        const oldVb = (conflictSvg.attr('viewBox') || '').split(' ').map(Number);
+        const oldW = oldVb[2] || newW;
+        const oldH = oldVb[3] || newH;
+        const centerBaseX = (oldW / 2 - oldTransform.x) / oldTransform.k;
+        const centerBaseY = (oldH / 2 - oldTransform.y) / oldTransform.k;
+        const centerGeo = conflictProjection.invert([centerBaseX, centerBaseY]);
+
+        conflictSvg.attr('viewBox', `0 0 ${newW} ${newH}`);
+        conflictProjection = d3.geoMercator().fitExtent([[12, 12], [newW - 12, newH - 12]], buildConflictFitBounds());
+        const pathGen = d3.geoPath().projection(conflictProjection);
+
+        conflictMapGroup.select('#conflictSatClip').selectAll('path').attr('d', pathGen);
+        conflictMapGroup.selectAll('path.conflict-land-base').attr('d', pathGen);
+        conflictMapGroup.selectAll('path.conflict-sat-tint').attr('d', pathGen);
+        conflictMapGroup.selectAll('path.conflict-country-path').attr('d', pathGen);
+
+        conflictZoom.translateExtent([[-newW * 0.25, -newH * 0.25], [newW * 1.25, newH * 1.25]]);
+
+        const nextK = oldTransform.k;
+        let nextTransform = d3.zoomIdentity;
+        if (nextK > 1.01 && centerGeo && Number.isFinite(centerGeo[0]) && Number.isFinite(centerGeo[1])) {
+          const [ncx, ncy] = conflictProjection(centerGeo);
+          nextTransform = d3.zoomIdentity.translate(newW / 2 - nextK * ncx, newH / 2 - nextK * ncy).scale(nextK);
+        }
+        conflictSvg.call(conflictZoom.transform, nextTransform);
       }
 
       async function ensureConflictMap() {
@@ -1113,9 +1283,7 @@
 
         if (!conflictWorldGeo) {
           try {
-            const res = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json');
-            const topo = await res.json();
-            conflictWorldGeo = topojson.feature(topo, topo.objects.countries);
+            await loadConflictWorldGeo();
           } catch (_) {
             if (loading) loading.textContent = 'Impossible de charger le fond de carte mondial.';
             return;
@@ -1124,6 +1292,7 @@
         if (loading) loading.classList.add('hidden');
 
         if (conflictSvg) {
+          resizeConflictMap();
           renderConflictZonesOverlay();
           return;
         }
@@ -1139,11 +1308,42 @@
           .attr('height', '100%');
 
         conflictMapGroup = conflictSvg.append('g');
-        conflictProjection = d3.geoNaturalEarth1().fitExtent([[18, 18], [width - 18, height - 18]], conflictWorldGeo);
+        conflictProjection = d3.geoMercator().fitExtent([[12, 12], [width - 12, height - 12]], buildConflictFitBounds());
         const pathGen = d3.geoPath().projection(conflictProjection);
 
+        const defs = conflictMapGroup.append('defs');
+        const clipPath = defs.append('clipPath').attr('id', 'conflictSatClip');
+        clipPath.selectAll('path')
+          .data(conflictWorldFeatures)
+          .enter()
+          .append('path')
+          .attr('d', pathGen);
+
+        conflictMapGroup.append('g')
+          .selectAll('path.conflict-land-base')
+          .data(conflictWorldFeatures)
+          .enter()
+          .append('path')
+          .attr('class', 'conflict-land-base')
+          .attr('d', pathGen);
+
+        conflictTileLayer = conflictMapGroup.append('g')
+          .attr('id', 'conflictTileLayer')
+          .attr('clip-path', 'url(#conflictSatClip)')
+          .style('pointer-events', 'none');
+
+        conflictMapGroup.append('g')
+          .attr('clip-path', 'url(#conflictSatClip)')
+          .style('pointer-events', 'none')
+          .selectAll('path.conflict-sat-tint')
+          .data(conflictWorldFeatures)
+          .enter()
+          .append('path')
+          .attr('class', 'conflict-sat-tint')
+          .attr('d', pathGen);
+
         conflictMapGroup.selectAll('path.conflict-country-path')
-          .data(conflictWorldGeo.features)
+          .data(conflictWorldFeatures)
           .enter()
           .append('path')
           .attr('class', 'conflict-country-path')
@@ -1159,11 +1359,14 @@
             currentZoomScale = event.transform.k;
             conflictMapGroup.attr('transform', event.transform);
             conflictMapGroup.selectAll('path.conflict-country-path')
-              .attr('stroke-width', 0.45 / currentZoomScale);
+              .attr('stroke-width', 0.5 / currentZoomScale);
+            const curVb = (conflictSvg.attr('viewBox') || '').split(' ').map(Number);
+            renderMercatorTiles(conflictTileLayer, conflictProjection, curVb[2] || width, curVb[3] || height, event.transform, 7);
             renderConflictZonesOverlay();
           });
 
         conflictSvg.call(conflictZoom);
+        renderMercatorTiles(conflictTileLayer, conflictProjection, width, height, d3.zoomIdentity, 7);
         renderConflictZonesOverlay();
       }
 
@@ -1401,14 +1604,30 @@
         });
       }
 
+      async function fetchWithFallback(urls) {
+        for (const url of urls) {
+          try {
+            const res = await fetch(url);
+            if (res.ok) return await res.json();
+          } catch (_) {}
+        }
+        throw new Error('Impossible de charger les frontières.');
+      }
+
       async function loadFranceGeoJSON() {
         if (franceGeoRegions && franceGeoMetropole) return;
-        const [regRes, metRes] = await Promise.all([
-          fetch('https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/regions-version-simplifiee.geojson'),
-          fetch('https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/metropole-version-simplifiee.geojson')
+        const [regData, metData] = await Promise.all([
+          fetchWithFallback([
+            'https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/regions.geojson',
+            'https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/regions-version-simplifiee.geojson'
+          ]),
+          fetchWithFallback([
+            'https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/metropole.geojson',
+            'https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/metropole-version-simplifiee.geojson'
+          ])
         ]);
-        franceGeoRegions = await regRes.json();
-        franceGeoMetropole = await metRes.json();
+        franceGeoRegions = regData;
+        franceGeoMetropole = metData;
       }
 
       function isFactAbroad(fact) {
@@ -1416,6 +1635,43 @@
         const lat = Number(fact.lat);
         const lon = Number(fact.lon);
         return lat < 41.2 || lat > 51.3 || lon < -5.3 || lon > 9.7;
+      }
+
+      function resizeFranceMap() {
+        if (!franceSvg || !franceGeoMetropole || !franceProjection || !franceZoom) return;
+        const container = byId('franceD3Map');
+        const newW = container?.clientWidth || 0;
+        const newH = container?.clientHeight || 0;
+        if (newW < 50 || newH < 50) return;
+
+        const oldTransform = d3.zoomTransform(franceSvg.node());
+        const oldVb = (franceSvg.attr('viewBox') || '').split(' ').map(Number);
+        const oldW = oldVb[2] || newW;
+        const oldH = oldVb[3] || newH;
+        const centerBaseX = (oldW / 2 - oldTransform.x) / oldTransform.k;
+        const centerBaseY = (oldH / 2 - oldTransform.y) / oldTransform.k;
+        const centerGeo = franceProjection.invert([centerBaseX, centerBaseY]);
+
+        franceSvg.attr('viewBox', `0 0 ${newW} ${newH}`);
+        franceProjection = d3.geoMercator().fitExtent([[28, 28], [newW - 28, newH - 28]], franceGeoMetropole);
+        const pathGen = d3.geoPath().projection(franceProjection);
+
+        franceMapGroup.select('#franceSatClip').selectAll('path').attr('d', pathGen);
+        franceMapGroup.selectAll('path.france-land-base').attr('d', pathGen);
+        franceMapGroup.selectAll('path.france-sat-tint').attr('d', pathGen);
+        franceMapGroup.selectAll('path.france-region-path').attr('d', pathGen);
+        franceMapGroup.selectAll('path.france-outline-path').attr('d', pathGen);
+
+        franceZoom.translateExtent([[-newW * 0.25, -newH * 0.25], [newW * 1.25, newH * 1.25]]);
+
+        const nextK = oldTransform.k;
+        let nextTransform = d3.zoomIdentity;
+        if (nextK > 1.01 && centerGeo && Number.isFinite(centerGeo[0]) && Number.isFinite(centerGeo[1])) {
+          const [ncx, ncy] = franceProjection(centerGeo);
+          nextTransform = d3.zoomIdentity.translate(newW / 2 - nextK * ncx, newH / 2 - nextK * ncy).scale(nextK);
+        }
+        franceSvg.call(franceZoom.transform, nextTransform);
+        updateFranceMapMarker();
       }
 
       async function ensureFranceMap() {
@@ -1429,19 +1685,91 @@
           return;
         }
         if (loading) loading.classList.add('hidden');
+
+        if (franceSvg) {
+          resizeFranceMap();
+          return;
+        }
+
         const width = container.clientWidth || 640;
         const height = container.clientHeight || 520;
+        const metFeatures = getGeoFeatureList(franceGeoMetropole);
+        const regFeatures = getGeoFeatureList(franceGeoRegions);
+
         container.innerHTML = '';
-        franceSvg = d3.select(container).append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('width', '100%').attr('height', '100%');
+        franceSvg = d3.select(container)
+          .append('svg')
+          .attr('viewBox', `0 0 ${width} ${height}`)
+          .attr('width', '100%')
+          .attr('height', '100%');
+
         franceMapGroup = franceSvg.append('g');
         franceEdgeLayer = franceSvg.append('g').attr('id', 'franceEdgeLayer');
         franceProjection = d3.geoMercator().fitExtent([[28, 28], [width - 28, height - 28]], franceGeoMetropole);
         const pathGen = d3.geoPath().projection(franceProjection);
-        franceMapGroup.selectAll('path.france-region-path').data(franceGeoRegions.features).enter().append('path').attr('class', 'france-region-path').attr('d', pathGen);
-        franceMapGroup.append('path').datum(franceGeoMetropole).attr('class', 'france-outline-path').attr('d', pathGen);
+
+        const defs = franceMapGroup.append('defs');
+        const clipPath = defs.append('clipPath').attr('id', 'franceSatClip');
+        clipPath.selectAll('path')
+          .data(metFeatures)
+          .enter()
+          .append('path')
+          .attr('d', pathGen);
+
+        franceMapGroup.append('g')
+          .selectAll('path.france-land-base')
+          .data(metFeatures)
+          .enter()
+          .append('path')
+          .attr('class', 'france-land-base')
+          .attr('d', pathGen);
+
+        franceTileLayer = franceMapGroup.append('g')
+          .attr('id', 'franceTileLayer')
+          .attr('clip-path', 'url(#franceSatClip)')
+          .style('pointer-events', 'none');
+
+        franceMapGroup.append('g')
+          .attr('clip-path', 'url(#franceSatClip)')
+          .style('pointer-events', 'none')
+          .selectAll('path.france-sat-tint')
+          .data(metFeatures)
+          .enter()
+          .append('path')
+          .attr('class', 'france-sat-tint')
+          .attr('d', pathGen);
+
+        franceMapGroup.selectAll('path.france-region-path')
+          .data(regFeatures)
+          .enter()
+          .append('path')
+          .attr('class', 'france-region-path')
+          .attr('d', pathGen);
+
+        franceMapGroup.selectAll('path.france-outline-path')
+          .data(metFeatures)
+          .enter()
+          .append('path')
+          .attr('class', 'france-outline-path')
+          .attr('d', pathGen);
+
         franceMapGroup.append('g').attr('id', 'francePinLayer');
-        franceZoom = d3.zoom().scaleExtent([1, 6]).translateExtent([[-width * 0.25, -height * 0.25], [width * 1.25, height * 1.25]]).on('zoom', (e) => franceMapGroup.attr('transform', e.transform));
+
+        franceZoom = d3.zoom()
+          .scaleExtent([1, 6])
+          .translateExtent([[-width * 0.25, -height * 0.25], [width * 1.25, height * 1.25]])
+          .on('zoom', (e) => {
+            franceZoomScale = Math.max(1, e.transform.k);
+            franceMapGroup.attr('transform', e.transform);
+            franceMapGroup.selectAll('path.france-region-path').attr('stroke-width', 0.75 / franceZoomScale);
+            franceMapGroup.selectAll('path.france-outline-path').attr('stroke-width', 1.3 / franceZoomScale);
+            const curVb = (franceSvg.attr('viewBox') || '').split(' ').map(Number);
+            renderMercatorTiles(franceTileLayer, franceProjection, curVb[2] || width, curVb[3] || height, e.transform, 9);
+            updateFranceMapMarker();
+          });
+
         franceSvg.call(franceZoom);
+        renderMercatorTiles(franceTileLayer, franceProjection, width, height, d3.zoomIdentity, 9);
       }
 
       function updateFranceMapMarker() {
@@ -1526,15 +1854,16 @@
         const coords = franceProjection([Number(fact.lon), Number(fact.lat)]);
         if (!coords) return;
 
+        const k = Math.max(1, franceZoomScale || 1);
         const outerG = pinLayer.append('g')
-          .attr('transform', `translate(${coords[0]}, ${coords[1]})`);
+          .attr('transform', `translate(${coords[0]}, ${coords[1]}) scale(${1 / k})`);
         const g = outerG.append('g').attr('class', 'france-svg-pin');
 
         g.append('polygon')
-          .attr('points', '0,-5.5 5.2,4.2 -5.2,4.2')
+          .attr('points', '0,-6 5.6,4.6 -5.6,4.6')
           .attr('fill', color)
           .attr('stroke', '#ffffff')
-          .attr('stroke-width', 1.4)
+          .attr('stroke-width', 1.5)
           .attr('stroke-linejoin', 'round')
           .style('filter', `drop-shadow(0 0 4px ${color}) drop-shadow(0 0 2px rgba(255,255,255,0.85))`);
 
@@ -1764,13 +2093,6 @@
           globeInstance.height(container.clientHeight);
           globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 0);
           globeInitialized = true;
-
-          window.addEventListener('resize', () => {
-            if (globeInstance && viewMode === 'globe') {
-              globeInstance.width(container.clientWidth);
-              globeInstance.height(container.clientHeight);
-            }
-          });
         } catch (_) {
           byId('globeError').classList.remove('hidden');
         }
@@ -1802,7 +2124,7 @@
         byId('weeklyPanel').classList.add('hidden');
 
         if (isConflicts) {
-          byId('headerSubtitle').textContent = 'Carte des conflits 2D — Zones tactiques';
+          byId('headerSubtitle').textContent = 'Carte des conflits 2D — Imagerie satellite libre';
           byId('toggleViewModeLabel').textContent = 'Globe 3D';
           byId('detailCard').classList.add('hidden');
           await ensureConflictMap();
@@ -1853,10 +2175,27 @@
               const container = byId('globeViz');
               globeInstance.width(container.clientWidth);
               globeInstance.height(container.clientHeight);
-            } else if (viewMode === 'conflicts' && !conflictSvg) {
-              ensureConflictMap();
+            } else if (viewMode === 'conflicts') {
+              if (conflictSvg) resizeConflictMap();
+              else ensureConflictMap();
             }
-          }, 50);
+          }, 60);
+        });
+
+        window.addEventListener('resize', () => {
+          if (resizeTimer) clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(() => {
+            if (globeInstance && viewMode === 'globe') {
+              const container = byId('globeViz');
+              globeInstance.width(container.clientWidth);
+              globeInstance.height(container.clientHeight);
+            } else if (viewMode === 'conflicts' && conflictSvg) {
+              resizeConflictMap();
+            }
+            if (!byId('franceModal').classList.contains('hidden') && franceSvg) {
+              resizeFranceMap();
+            }
+          }, 120);
         });
 
         byId('closeConflictDetailBtn')?.addEventListener('click', () => {
