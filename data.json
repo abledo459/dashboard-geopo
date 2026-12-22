@@ -1,5 +1,5 @@
 {
-  "updated_at": "22/12/2026 10:42 UTC",
+  "updated_at": "22/12/2026 10:53 UTC",
   "daily_facts": [
     {
       "title": "Intensification des frappes russes et contre-offensives ukrainiennes en profondeur",
@@ -377,20 +377,6 @@
       "id": 1
     },
     {
-      "category": "fait_divers",
-      "title": "Pyrénées : risque fort d'avalanches et accès perturbés vers l'Andorre en raison de la météo hivernale",
-      "location": "Pyrénées",
-      "lat": 42.6977,
-      "lon": 1.7483,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-22T10:40:31.378990+00:00",
-      "summary": "Un risque d'avalanche qualifié de fort a été émis pour les Pyrénées, nécessitant une grande prudence également dans les Alpes et en Corse. Par ailleurs, le froid intense et le gel compliquent fortement la circulation vers l'Andorre avec des restrictions pour les poids lourds.",
-      "sources": "L'Indépendant, Le Parisien",
-      "url": "https://www.lindependant.fr/2026/12/22/jusqua-3-c-au-col-de-la-perche-dans-les-pyrenees-lacces-a-landorre-et-au-col-du-puymorens-complique-ce-mardi-la-rn-20-la-rn-22-et-la-rn-320-fermees-13715501.php",
-      "id": 2
-    },
-    {
       "category": "importante",
       "title": "Soutien au Liban : Emmanuel Macron attendu à Beyrouth face aux tensions",
       "location": "Beyrouth",
@@ -400,9 +386,9 @@
       "is_new": false,
       "published_at": "2026-12-22T10:40:31.378990+00:00",
       "summary": "Le président français est attendu à Beyrouth pour réaffirmer son soutien au chef de l'État libanais soumis à la pression du Hezbollah. Dans le contexte du retrait de la Finul, Paris propose une mission multinationale pour éviter un vide sécuritaire.",
-      "sources": "Le Monde Politique",
+      "sources": "Le Monde Politique, Le Monde Politique / L'Humanité",
       "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
-      "id": 3
+      "id": 2
     },
     {
       "category": "importante",
@@ -416,7 +402,7 @@
       "summary": "Les parlementaires de gauche ont déposé trois recours auprès du Conseil constitutionnel concernant le budget de la Sécurité sociale. Ils contestent l'article restreignant l'accès aux prestations sociales pour les étrangers extracommunautaires, y voyant l'amorce de la préférence nationale.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
-      "id": 4
+      "id": 3
     },
     {
       "category": "importante",
@@ -428,9 +414,37 @@
       "is_new": false,
       "published_at": "2026-12-22T10:40:31.378990+00:00",
       "summary": "Plusieurs grandes enseignes françaises ont été la cible de cyberattaques de fin d'année, entraînant le vol de données personnelles de milliers de citoyens. Face à cette recrudescence, le groupe Leclerc a porté plainte tout en rassurant sur l'absence de vol de données bancaires.",
-      "sources": "France 24 France, Le Parisien",
+      "sources": "France 24 France, Le Parisien, France 24 France / Le Parisien",
       "url": "https://www.leparisien.fr/economie/aucune-donnee-bancaire-na-ete-volee-michel-edouard-leclerc-porte-plainte-apres-la-cyberattaque-visant-ses-magasins-22-12-2026-H6BX6L3XTBEJDO3COF4LXVUQCY.php",
+      "id": 4
+    },
+    {
+      "category": "importante",
+      "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes en raison de l'alliance avec LFI",
+      "location": "Marseille",
+      "lat": 43.2965,
+      "lon": 5.3698,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Le militant antinarcotrafic marseillais a officialisé son départ du parti Les Écologistes pour protester contre l'alliance conclue avec La France insoumise et Jean-Luc Mélenchon. Il a ainsi affirmé qu'il ne pourrait jamais militer pour le mouvement insoumis à l'approche de la présidentielle 2027.",
+      "sources": "Le Monde Politique, Le Monde Politique / L'Humanité",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
       "id": 5
+    },
+    {
+      "category": "fait_divers",
+      "title": "Pyrénées : risque fort d'avalanches et accès perturbés vers l'Andorre en raison de la météo hivernale",
+      "location": "Pyrénées",
+      "lat": 42.6977,
+      "lon": 1.7483,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Un risque d'avalanche qualifié de fort a été émis pour les Pyrénées, nécessitant une grande prudence également dans les Alpes et en Corse. Par ailleurs, le froid intense et le gel compliquent fortement la circulation vers l'Andorre avec des restrictions pour les poids lourds.",
+      "sources": "L'Indépendant, Le Parisien",
+      "url": "https://www.lindependant.fr/2026/12/22/jusqua-3-c-au-col-de-la-perche-dans-les-pyrenees-lacces-a-landorre-et-au-col-du-puymorens-complique-ce-mardi-la-rn-20-la-rn-22-et-la-rn-320-fermees-13715501.php",
+      "id": 6
     },
     {
       "category": "fait_divers",
@@ -442,9 +456,9 @@
       "is_new": false,
       "published_at": "2026-12-22T10:40:31.378990+00:00",
       "summary": "Une trentenaire, déjà mise en cause pour des faits de violences commis cet été, a été interpellée à Bordeaux. Elle est fortement soupçonnée d'avoir poignardé à mort son ancien compagnon.",
-      "sources": "Le Parisien",
+      "sources": "Le Parisien, Le Parisien / Sud Ouest",
       "url": "https://www.leparisien.fr/faits-divers/deja-mise-en-cause-pour-des-violences-cet-ete-une-trentenaire-soupconnee-davoir-poignarde-mortellement-son-ancien-compagnon-a-bordeaux-22-12-2026-4BFYU5BM7BFNFM2XZHQW6C4ILU.php",
-      "id": 6
+      "id": 7
     },
     {
       "category": "fait_divers",
@@ -458,20 +472,6 @@
       "summary": "Une partie d'une falaise s'est détachée dimanche après-midi dans le Cœur d'Hérault, faisant trembler les maisons des environs. Les blocs de pierre sont lourdement retombés dans la Lergue, obstruant le cours d'eau mais sans causer de blessés.",
       "sources": "Midi Libre",
       "url": "https://www.midilibre.fr/2026/12/22/impressionnant-eboulement-les-maisons-ont-tremble-dans-le-coeur-dherault-quand-une-partie-de-la-falaise-sest-detachee-13715675.php",
-      "id": 7
-    },
-    {
-      "category": "importante",
-      "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes en raison de l'alliance avec LFI",
-      "location": "Marseille",
-      "lat": 43.2965,
-      "lon": 5.3698,
-      "is_abroad": false,
-      "is_new": true,
-      "published_at": "2026-12-22T10:40:31.378990+00:00",
-      "summary": "Le militant antinarcotrafic marseillais a officialisé son départ du parti Les Écologistes pour protester contre l'alliance conclue avec La France insoumise et Jean-Luc Mélenchon. Il a ainsi affirmé qu'il ne pourrait jamais militer pour le mouvement insoumis à l'approche de la présidentielle 2027.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
       "id": 8
     },
     {
@@ -504,6 +504,20 @@
     },
     {
       "category": "importante",
+      "title": "Contestation de la nomination de l'archevêque de Paris comme cardinal",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-22T09:40:06+01:00",
+      "summary": "Un collectif de victimes monte au créneau contre la nomination de Mgr Laurent Ulrich au cardinalat. Ils l'accusent d'avoir couvert un prêtre condamné pour agressions sur mineurs.",
+      "sources": "L'Humanité",
+      "url": "https://www.humanite.fr/societe/eglise-catholique/la-compassion-envers-les-victimes-doit-se-traduire-par-des-actes-la-nomination-de-larcheveque-de-paris-comme-cardinal-contestee-pour-sa-gestion-dune-af",
+      "id": 11
+    },
+    {
+      "category": "importante",
       "title": "Prolongation des soldes d'hiver d'une semaine annoncée par le gouvernement",
       "location": "Paris",
       "lat": 48.8566,
@@ -514,49 +528,7 @@
       "summary": "Le Premier ministre Sébastien Lecornu a annoncé la prolongation d'une semaine des soldes d'hiver pour soutenir les commerçants touchés par les dégradations. Cette mesure est saluée par le Conseil du commerce de France.",
       "sources": "Le Parisien, Midi Libre, L'Indépendant, Le Parisien / Midi Libre",
       "url": "https://www.midilibre.fr/2026/12/21/les-soldes-dhiver-vont-etre-prolongees-dune-semaine-cette-annee-voici-les-nouvelles-dates-durant-lesquelles-vous-pourrez-faire-de-belles-affaires-13714902.html",
-      "id": 11
-    },
-    {
-      "category": "fait_divers",
-      "title": "Placement de l'enfant Denzel : tension chez les gens du voyage avant un retour dans sa famille",
-      "location": "Montpellier",
-      "lat": 43.6108,
-      "lon": 3.8767,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-22T06:50:39.436622+00:00",
-      "summary": "Après plusieurs jours de manifestations violentes suite au placement du jeune Denzel, âgé de 9 ans, l'enfant sera finalement confié à des membres de sa famille avant Noël. Cette décision fait suite à des dénonciations de violences familiales et à des mobilisations de la communauté.",
-      "sources": "Midi Libre, L'Indépendant",
-      "url": "https://www.midilibre.fr/2026/12/21/son-placement-avait-declenche-des-violences-chez-les-gens-du-voyage-denzel-9-ans-sera-finalement-confie-a-sa-famille-avant-noel-13714895.html",
       "id": 12
-    },
-    {
-      "category": "importante",
-      "title": "Élection présidentielle de 2027 : Macron et la politique de l'offre, LFI et la police",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-22T06:50:39.436622+00:00",
-      "summary": "Arrivé au pouvoir en 2017 sur une promesse pro-entreprises, Emmanuel Macron n'est pas parvenu à obtenir les résultats économiques espérés selon Le Monde. En parallèle, LFI prépare un programme de réforme de la police de la cave au grenier en vue de la présidentielle de 2027.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html",
-      "id": 13
-    },
-    {
-      "category": "importante",
-      "title": "Polémiques autour des crèches de Noël et des fêtes dans des municipalités dirigées par l'extrême droite",
-      "location": "Perpignan",
-      "lat": 42.6986,
-      "lon": 2.8956,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-22T06:50:39.436622+00:00",
-      "summary": "Plusieurs communes dirigées par des maires du Rassemblement national sont secouées par des polémiques concernant des symboles religieux et des comptines de fin d'année. Ces élus veulent mettre en avant des traditions chrétiennes au nom de l'identité locale.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
-      "id": 14
     }
   ],
   "conflict_zones": [
