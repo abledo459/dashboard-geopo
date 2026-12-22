@@ -22,6 +22,9 @@ REGION_QUOTAS = {
     "Océanie": 1,  # 0 ou 1 uniquement si score >= 3
 }
 
+FRANCE_IMPORTANT_QUOTA = 8
+FRANCE_FAITS_DIVERS_QUOTA = 4
+
 WORLD_FEEDS = {
     "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "France 24": "https://www.france24.com/fr/monde/rss",
@@ -45,12 +48,17 @@ FRANCE_FEEDS = {
 # Sources locales réservées EXCLUSIVEMENT aux faits divers
 FAITS_DIVERS_ONLY_SOURCES = {"midi libre", "l'indépendant", "l'independant"}
 
-# Mots-clés imposant un classement en "importante" (jamais en "fait_divers")
+# Mots-clés de sécurité nationale imposant toujours 'importante' (priorité absolue)
+SECURITY_PRIORITY_KEYWORDS = {
+    "dgsi", "attentat", "terrorisme", "terroriste",
+    "état d'urgence", "etat d'urgence", "sécurité nationale", "securite nationale",
+}
+
+# Autres mots-clés imposant 'importante' (pour les sources nationales)
 IMPORTANT_FRANCE_KEYWORDS = {
-    "dgsi", "attentat", "terrorisme", "terroriste", "état d'urgence", "etat d'urgence",
-    "sécurité nationale", "securite nationale", "elysée", "elysee", "matignon",
-    "assemblée nationale", "assemblee nationale", "sénat", "senat", "défense", "defense",
-    "ministre", "président", "president", "gouvernement", "loi", "réforme", "reforme",
+    "elysée", "elysee", "matignon", "assemblée nationale", "assemblee nationale",
+    "sénat", "senat", "défense", "defense", "ministre", "président", "president",
+    "gouvernement", "loi", "réforme", "reforme",
 }
 
 # URLs Wikipédia FR de référence pour fiabiliser les liens et illustrations
@@ -502,14 +510,133 @@ def _merge_sources(src_a: Any, src_b: Any) -> str:
     return ", ".join(parts)
 
 
+def _normalize_world_region(fact: dict[str, Any]) -> str:
+    """
+    Corrige la région d'un fait Monde à partir de sa localisation d'origine (location, lat, lon),
+    jamais depuis la cible (target_location) ou un pays mentionné dans le titre.
+    """
+    raw_region = str(fact.get("region") or "").strip()
+    loc = str(fact.get("location") or "").strip().lower()
+
+    # 1. Correspondance explicite par nom de lieu d'origine
+    keyword_regions = [
+        ("Amérique du Nord", (
+            "washington", "new york", "ottawa", "montréal", "montreal", "toronto",
+            "vancouver", "los angeles", "san francisco", "chicago", "miami", "houston",
+            "dallas", "boston", "seattle", "atlanta", "denver", "états-unis", "etats-unis",
+            "usa", "canada", "maison-blanche", "maison blanche", "pentagone", "capitol",
+            "hawaï", "hawai", "alaska", "floride", "californie", "texas",
+        )),
+        ("Amérique latine", (
+            "mexico", "mexique", "bogota", "colombie", "caracas", "venezuela", "lima",
+            "pérou", "perou", "brasilia", "rio de janeiro", "são paulo", "sao paulo",
+            "brésil", "bresil", "buenos aires", "argentine", "santiago", "chili",
+            "la havane", "cuba", "panama", "quito", "équateur", "equateur", "montevideo",
+            "uruguay", "paraguay", "bolivie", "haïti", "haiti", "saint-domingue",
+            "guatemala", "honduras", "salvador", "nicaragua", "costa rica",
+        )),
+        ("Océanie", (
+            "sydney", "melbourne", "canberra", "perth", "brisbane", "australie",
+            "wellington", "auckland", "nouvelle-zélande", "nouvelle-zelande",
+            "suva", "fidji", "port moresby", "papouasie", "nouméa", "noumea",
+            "nouvelle-calédonie", "nouvelle-caledonie", "papeete", "tahiti", "polynésie",
+        )),
+        ("Moyen-Orient", (
+            "tel-aviv", "tel aviv", "jérusalem", "jerusalem", "gaza", "cisjordanie",
+            "israël", "israel", "palestine", "beyrouth", "liban", "damas", "syrie",
+            "bagdad", "irak", "téhéran", "teheran", "iran", "riyad", "djeddah",
+            "arabie saoudite", "doha", "qatar", "abou dabi", "abu dhabi", "dubaï",
+            "dubai", "émirats", "emirats", "koweït", "koweit", "mascate", "oman",
+            "sanaa", "aden", "yémen", "yemen", "amman", "jordanie", "ormuz",
+            "bab-el-mandeb", "mer rouge", "bahreïn", "bahrein",
+        )),
+        ("Asie-Pacifique", (
+            "pékin", "pekin", "beijing", "shanghai", "shenzhen", "hong kong", "taipei",
+            "taïwan", "taiwan", "tokyo", "osaka", "japon", "séoul", "seoul", "pyongyang",
+            "corée", "coree", "manille", "philippines", "hanoï", "hanoi", "hô chi minh",
+            "vietnam", "bangkok", "thaïlande", "thailande", "singapour", "jakarta",
+            "indonésie", "indonesie", "kuala lumpur", "malaisie", "new delhi", "mumbai",
+            "inde", "islamabad", "karachi", "pakistan", "kaboul", "afghanistan", "dacca",
+            "bangladesh", "colombo", "sri lanka", "rangoun", "naypyidaw", "birmanie",
+            "myanmar", "phnom penh", "cambodge", "vientiane", "laos", "oulan-bator",
+            "mongolie", "mer de chine", "chine",
+        )),
+        ("Europe", (
+            "paris", "marseille", "lyon", "londres", "bruxelles", "berlin", "munich",
+            "francfort", "madrid", "barcelone", "rome", "milan", "lisbonne", "amsterdam",
+            "la haye", "varsovie", "cracovie", "prague", "vienne", "budapest", "berne",
+            "genève", "geneve", "zurich", "oslo", "stockholm", "helsinki", "copenhague",
+            "dublin", "athènes", "athenes", "bucarest", "sofia", "belgrade", "zagreb",
+            "sarajevo", "kiev", "kyiv", "kharkiv", "odessa", "ukraine", "moscou",
+            "saint-pétersbourg", "minsk", "biélorussie", "chisinau", "moldavie",
+            "tallinn", "riga", "vilnius", "reykjavik", "france", "royaume-uni",
+            "allemagne", "espagne", "italie", "portugal", "pologne", "suède", "norvège",
+            "finlande", "belgique", "pays-bas", "suisse", "autriche", "grèce", "russie",
+        )),
+        ("Afrique", (
+            "dakar", "sénégal", "senegal", "abidjan", "côte d'ivoire", "cote d'ivoire",
+            "bamako", "mali", "niamey", "niger", "ouagadougou", "burkina", "conakry",
+            "guinée", "guinee", "accra", "ghana", "lagos", "abuja", "nigeria", "yaoundé",
+            "douala", "cameroun", "libreville", "gabon", "kinshasa", "goma", "rdc",
+            "brazzaville", "congo", "luanda", "angola", "le cap", "johannesburg",
+            "pretoria", "afrique du sud", "maputo", "mozambique", "harare", "zimbabwe",
+            "nairobi", "kenya", "addis-abeba", "éthiopie", "ethiopie", "mogadiscio",
+            "somalie", "khartoum", "el-facher", "soudan", "juba", "tripoli", "benghazi",
+            "libye", "tunis", "tunisie", "alger", "algérie", "algerie", "rabat",
+            "casablanca", "maroc", "nouakchott", "mauritanie", "n'djamena", "tchad",
+            "bangui", "centrafrique", "antananarivo", "madagascar", "kigali", "rwanda",
+            "sahel",
+        )),
+    ]
+    for region_name, keywords in keyword_regions:
+        if any(re.search(rf"\b{re.escape(kw)}\b", loc) for kw in keywords):
+            if region_name == "Moyen-Orient" and raw_region == "Afrique" and "caire" in loc:
+                return raw_region
+            return region_name
+
+    # 2. Validation / correction par coordonnées géographiques (lat, lon)
+    try:
+        lat = float(fact.get("lat"))
+        lon = float(fact.get("lon"))
+    except (TypeError, ValueError):
+        return raw_region
+
+    if (lat < -10.5 and lon >= 110.0) or (-25.0 <= lat <= 5.0 and lon >= 141.0):
+        return "Océanie"
+    if lon < -25.0:
+        if lat >= 32.5 or (lon < -125.0 and lat >= 18.0):
+            return "Amérique du Nord"
+        if lat < 24.5:
+            return "Amérique latine"
+        return raw_region if raw_region in {"Amérique du Nord", "Amérique latine"} else "Amérique du Nord"
+    if lon >= 62.0 and lat >= -10.5:
+        if lat >= 55.0 and raw_region == "Europe":
+            return "Europe"
+        return "Asie-Pacifique"
+    if lat <= 11.5 and -25.0 <= lon <= 52.0:
+        return "Afrique"
+    if 12.5 <= lat <= 37.5 and 34.0 <= lon <= 60.0:
+        return "Moyen-Orient"
+    if lat >= 41.5 and -25.0 <= lon <= 40.0:
+        return "Europe"
+    if 12.0 <= lat <= 36.0 and -25.0 <= lon <= 34.0:
+        if raw_region == "Moyen-Orient" and lon >= 25.0:
+            return "Moyen-Orient"
+        return "Afrique"
+    if 36.0 <= lat < 41.5 and -10.0 <= lon <= 26.0:
+        return "Europe"
+
+    return raw_region
+
+
 def merge_world_facts_48h(
     existing_facts: list[dict[str, Any]],
     new_facts: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     """
-    Conserve les faits Monde < 48h, déduplique par sujet (y compris les anciens doublons
-    et entre deux villes), met is_new=False sur les actualisations / anciens faits,
-    puis applique les quotas régionaux.
+    Conserve les faits Monde < 48h, corrige la région depuis le point d'origine,
+    déduplique par sujet (y compris les anciens doublons et entre deux villes),
+    met is_new=False sur les actualisations / anciens faits, puis applique les quotas régionaux.
     """
     now = datetime.now(timezone.utc)
     pool: list[dict[str, Any]] = []
@@ -523,6 +650,7 @@ def merge_world_facts_48h(
         if age_hours > 48.0:
             continue
         copy = dict(fact)
+        copy["region"] = _normalize_world_region(copy)
         copy["is_new"] = False
         copy["_score_num"] = parse_score(copy.get("score"))
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
@@ -533,6 +661,7 @@ def merge_world_facts_48h(
             if copy["_score_num"] > match["_score_num"] or copy["_ts"] >= match["_ts"]:
                 match.update(copy)
             match["sources"] = merged_sources
+            match["region"] = _normalize_world_region(match)
             match["is_new"] = False
         else:
             pool.append(copy)
@@ -546,6 +675,7 @@ def merge_world_facts_48h(
         if age_hours > 48.0:
             continue
         copy = dict(fact)
+        copy["region"] = _normalize_world_region(copy)
         copy["_score_num"] = parse_score(copy.get("score"))
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
 
@@ -556,6 +686,7 @@ def merge_world_facts_48h(
             if copy["_score_num"] > match["_score_num"] or copy["_ts"] >= match["_ts"]:
                 match.update(copy)
             match["sources"] = merged_sources
+            match["region"] = _normalize_world_region(match)
             match["is_new"] = False
         else:
             # Événement réellement inédit
@@ -584,17 +715,21 @@ def merge_world_facts_48h(
 def _normalize_france_category(fact: dict[str, Any]) -> str:
     """
     Applique les règles strictes de classement France :
-    - Attentat déjoué / DGSI / sécurité nationale -> toujours 'importante'
+    - Attentat déjoué / DGSI / terrorisme / sécurité nationale -> toujours 'importante'
     - L'Indépendant / Midi Libre -> exclusivement 'fait_divers'
+    - Autres mots-clés politiques/institutionnels -> 'importante'
     """
     text = f"{fact.get('title', '')} {fact.get('summary', '')}".lower()
-    if any(kw in text for kw in IMPORTANT_FRANCE_KEYWORDS):
+    if any(kw in text for kw in SECURITY_PRIORITY_KEYWORDS):
         return "importante"
 
     sources_lower = str(fact.get("sources") or "").lower()
     source_parts = [p.strip() for p in sources_lower.split(",") if p.strip()]
     if source_parts and all(s in FAITS_DIVERS_ONLY_SOURCES for s in source_parts):
         return "fait_divers"
+
+    if any(kw in text for kw in IMPORTANT_FRANCE_KEYWORDS):
+        return "importante"
 
     cat = str(fact.get("category") or "importante").strip()
     return "fait_divers" if cat == "fait_divers" else "importante"
@@ -605,8 +740,9 @@ def merge_france_facts_24h(
     new_facts: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     """
-    Conserve les actualités France < 24h, déduplique par sujet (anciens et nouveaux)
-    et réserve is_new=True uniquement aux événements réellement inédits.
+    Conserve les actualités France < 24h, déduplique par sujet (anciens et nouveaux),
+    réserve is_new=True uniquement aux événements réellement inédits,
+    et applique le quota strict : 8 infos importantes + 4 faits divers.
     """
     now = datetime.now(timezone.utc)
     pool: list[dict[str, Any]] = []
@@ -657,8 +793,17 @@ def merge_france_facts_24h(
             copy["is_new"] = True
             pool.append(copy)
 
-    pool.sort(key=lambda x: x["_ts"], reverse=True)
-    return reindex_ids([{k: v for k, v in item.items() if not k.startswith("_")} for item in pool[:14]])
+    important_items = [x for x in pool if x.get("category") == "importante"]
+    divers_items = [x for x in pool if x.get("category") == "fait_divers"]
+    important_items.sort(key=lambda x: x["_ts"], reverse=True)
+    divers_items.sort(key=lambda x: x["_ts"], reverse=True)
+
+    selected = (
+        important_items[:FRANCE_IMPORTANT_QUOTA]
+        + divers_items[:FRANCE_FAITS_DIVERS_QUOTA]
+    )
+    selected.sort(key=lambda x: x["_ts"], reverse=True)
+    return reindex_ids([{k: v for k, v in item.items() if not k.startswith("_")} for item in selected])
 
 
 def load_existing_data() -> dict[str, Any]:
@@ -696,6 +841,15 @@ def main() -> None:
     world_items = fetch_rss_items(WORLD_FEEDS, limit_per_feed=8)
     france_items = fetch_rss_items(FRANCE_FEEDS, limit_per_feed=6)
 
+    france_national_items = [
+        item for item in france_items
+        if item["source"].strip().lower() not in FAITS_DIVERS_ONLY_SOURCES
+    ]
+    france_local_fd_items = [
+        item for item in france_items
+        if item["source"].strip().lower() in FAITS_DIVERS_ONLY_SOURCES
+    ]
+
     print("2/3 Analyse géopolitique mondiale & France via Gemini...")
     now_dt = datetime.now(timezone.utc)
     now_iso = now_dt.isoformat()
@@ -711,6 +865,10 @@ Tu es un analyste géopolitique francophone.
 RÈGLE ANTI-DOUBLON STRICTE :
 - Ne crée JAMAIS deux faits distincts pour le même événement ou la même annonce (par exemple, un embargo des États-Unis sur les puces IA vers la Chine doit être représenté par UN SEUL point à Washington, avec "target_location": "Pékin" pour l'arc, et PAS un deuxième point à Washington ou en Chine sur le même sujet).
 - Regroupe les dépêches qui parlent du même événement en un seul fait complet et cite les différentes sources dans "sources".
+
+RÈGLE DE RÉGION STRICTE :
+- Le champ "region" DOIT correspondre UNIQUEMENT à la localisation géographique du point d'origine ("location", "lat", "lon"), et JAMAIS à celle de la cible ("target_location") ou d'un autre pays mentionné.
+- Exemple obligatoire : un fait situé à Washington (même s'il concerne la Chine ou l'Indopacifique) doit TOUJOURS avoir "region": "Amérique du Nord" (JAMAIS "Asie-Pacifique").
 
 Retourne UNIQUEMENT un objet JSON valide avec deux clés :
 1. "daily_facts" : tableau de faits majeurs en français avec cette RÉPARTITION GÉOGRAPHIQUE STRICTE :
@@ -751,18 +909,25 @@ Retourne UNIQUEMENT un objet JSON valide avec deux clés :
     # --- Appel 2 : France ---
     france_prompt = f"""
 Tu es un journaliste francophone.
-À partir des dépêches France suivantes (JSON) :
-{json.dumps(france_items[:28], ensure_ascii=False)}
+Voici DEUX listes distinctes de dépêches France (format JSON) :
+
+LISTE A — Sources nationales (à utiliser pour les 8 infos "importante") :
+{json.dumps(france_national_items[:36], ensure_ascii=False)}
+
+LISTE B — Sources locales Midi Libre et L'Indépendant (à utiliser EXCLUSIVEMENT pour les 4 "fait_divers") :
+{json.dumps(france_local_fd_items[:12], ensure_ascii=False)}
 
 RÈGLES STRICTES :
-1. ANTI-DOUBLON : regroupe les dépêches qui parlent du même événement en une seule actualité.
-2. CLASSEMENT "importante" vs "fait_divers" :
-   - Tout événement de sécurité nationale, terrorisme ou attentat déjoué (ex: DGSI), politique nationale, économie nationale ou décision de justice majeure DOIT être classé en "importante", JAMAIS en "fait_divers".
-   - Les dépêches provenant UNIQUEMENT de "L'Indépendant" ou "Midi Libre" servent EXCLUSIVEMENT à alimenter la catégorie "fait_divers", jamais les actualités générales "importante".
-3. FILTRE GÉOGRAPHIQUE ÉTRANGER :
-   - EXCLUE totalement toute actualité internationale qui n'a AUCUN lien direct avec la France ou des ressortissants français (ex: ne mets PAS une info sur Beyrouth ou un autre pays si elle ne concerne pas directement la France).
+1. QUOTAS EXACTS : retourne EXACTEMENT 12 actualités au total :
+   - EXACTEMENT 8 actualités avec "category": "importante" (tirées de la LISTE A uniquement).
+   - EXACTEMENT 4 actualités avec "category": "fait_divers" (tirées en priorité de la LISTE B — Midi Libre et L'Indépendant ; complète avec un fait divers de la LISTE A seulement si la LISTE B n'en fournit pas 4).
+2. RÈGLE DE CLASSEMENT :
+   - "Midi Libre" et "L'Indépendant" servent EXCLUSIVEMENT aux "fait_divers", JAMAIS aux infos "importante".
+   - Ne mets JAMAIS un événement de sécurité nationale, terrorisme ou attentat déjoué (ex: DGSI) dans "fait_divers" : ces sujets doivent venir de la LISTE A et être classés "importante".
+3. ANTI-DOUBLON : regroupe les dépêches qui parlent du même événement en une seule actualité.
+4. FILTRE GÉOGRAPHIQUE ÉTRANGER : EXCLUE totalement toute actualité internationale qui n'a AUCUN lien direct avec la France ou des ressortissants français.
 
-Retourne UNIQUEMENT un tableau JSON de 8 à 12 actualités France pertinentes. Chaque élément doit avoir :
+Retourne UNIQUEMENT un tableau JSON de 12 objets. Chaque objet doit avoir :
 - "category" : "importante" ou "fait_divers"
 - "title" (string)
 - "location" (ville ou pays si à l'étranger)
@@ -850,6 +1015,9 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
     france_facts = france_facts if isinstance(france_facts, list) else []
     conflict_zones = conflict_zones if isinstance(conflict_zones, list) else []
 
+    n_imp = sum(1 for x in france_facts if x.get("category") == "importante")
+    n_fd = sum(1 for x in france_facts if x.get("category") == "fait_divers")
+
     updated_at_str = datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC")
     payload = {
         "updated_at": updated_at_str,
@@ -864,7 +1032,8 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 
     print(
         f"Terminé : {DATA_PATH} mis à jour "
-        f"({len(daily_facts)} faits monde, {len(france_facts)} France, {len(conflict_zones)} conflits)."
+        f"({len(daily_facts)} faits monde, {len(france_facts)} France "
+        f"[{n_imp} importantes / {n_fd} faits divers], {len(conflict_zones)} conflits)."
     )
 
 
