@@ -2,7 +2,7 @@ import json
 import os
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 import feedparser
@@ -81,6 +81,32 @@ STOPWORDS_FR = {
     "toute", "toutes", "nouveau", "nouvelle", "nouveaux", "nouvelles", "contre",
     "face", "pays", "gouvernement", "président", "president", "ministre", "selon",
 }
+
+FR_MONTHS = [
+    "Janv.", "Févr.", "Mars", "Avr.", "Mai", "Juin",
+    "Juil.", "Août", "Sept.", "Oct.", "Nov.", "Déc.",
+]
+
+
+def _format_month_fr(dt: datetime) -> str:
+    """Formate une date en mois abrégé français + année (ex: 'Déc. 2026')."""
+    return f"{FR_MONTHS[dt.month - 1]} {dt.year}"
+
+
+def _clean_timeline(raw_tl: Any, limit: int) -> list[dict[str, str]]:
+    """Normalise une chronologie en liste de {'date', 'event'}."""
+    out_tl: list[dict[str, str]] = []
+    if isinstance(raw_tl, list):
+        for step in raw_tl:
+            if not isinstance(step, dict):
+                continue
+            date_str = str(step.get("date") or "").strip()
+            event_str = str(
+                step.get("event") or step.get("description") or step.get("text") or ""
+            ).strip()
+            if date_str and event_str:
+                out_tl.append({"date": date_str, "event": event_str})
+    return out_tl[:limit]
 
 
 def parse_score(raw: Any) -> int:
@@ -248,26 +274,22 @@ def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
         if not country or not isinstance(poly, dict):
             continue
 
-        def _clean_timeline(raw_tl: Any, limit: int) -> list[dict[str, str]]:
-            out_tl: list[dict[str, str]] = []
-            if isinstance(raw_tl, list):
-                for step in raw_tl:
-                    if not isinstance(step, dict):
-                        continue
-                    date_str = str(step.get("date") or "").strip()
-                    event_str = str(step.get("event") or "").strip()
-                    if date_str and event_str:
-                        out_tl.append({"date": date_str, "event": event_str})
-            return out_tl[:limit]
-
-        # Chronologie générale (max 10 tournants majeurs) + chronologie 6 derniers mois (max 5)
         timeline = _clean_timeline(item.get("timeline"), 10)
-        recent_timeline = _clean_timeline(item.get("recent_timeline"), 5)
+        recent_raw = item.get("recent_timeline")
+        if not recent_raw:
+            recent_raw = item.get("recent_events")
+        recent_timeline = _clean_timeline(recent_raw, 5)
 
         wiki_url = str(item.get("wikipedia_url") or "").strip()
         country_key = country.lower()
         if not wiki_url or "wikipedia.org/wiki/" not in wiki_url or wiki_url.endswith(f"/{country}"):
             wiki_url = CONFLICT_WIKI_FALLBACKS.get(country_key, wiki_url)
+
+        try:
+            lat = float(item.get("lat") or 0.0)
+            lon = float(item.get("lon") or 0.0)
+        except (TypeError, ValueError):
+            lat, lon = 0.0, 0.0
 
         cleaned.append({
             "iso_n3": str(item.get("iso_n3") or "").strip(),
@@ -275,8 +297,8 @@ def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
             "zone_label": str(item.get("zone_label") or country).strip().upper(),
             "type": ctype,
             "intensity_rank": parse_score(item.get("intensity_rank", 3)),
-            "lat": float(item.get("lat") or 0.0),
-            "lon": float(item.get("lon") or 0.0),
+            "lat": lat,
+            "lon": lon,
             "zone_polygon": poly,
             "belligerents": str(item.get("belligerents") or "").strip(),
             "since": str(item.get("since") or "").strip(),
@@ -296,9 +318,8 @@ def merge_conflict_zones(
     new_zones: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     """
-    Fusionne les zones de conflit existantes et nouvelles (C.8) pour ne pas perdre
-    un conflit actif oublié sur un cycle, conserve la timeline la plus complète,
-    et trie du plus intense au moins intense (intensity_rank décroissant).
+    Fusionne les zones de conflit existantes et nouvelles, préserve les descriptions
+    et chronologies les plus complètes, puis trie par intensity_rank décroissant.
     """
     def zone_key(z: dict[str, Any]) -> str:
         iso = str(z.get("iso_n3") or "").strip()
@@ -318,13 +339,20 @@ def merge_conflict_zones(
             old = pool[k]
             merged = dict(old)
             merged.update(z)
-            # On privilégie la nouvelle timeline si elle est plus étoffée, sinon on garde l'ancienne
+
             if len(z.get("timeline") or []) < len(old.get("timeline") or []) and old.get("timeline"):
                 merged["timeline"] = old["timeline"]
-            if not z.get("recent_timeline") and old.get("recent_timeline"):
-                merged["recent_timeline"] = old["recent_timeline"]
-            if len(str(z.get("summary") or "")) < 80 and len(str(old.get("summary") or "")) >= 80:
-                merged["summary"] = old["summary"]
+
+            new_recent = z.get("recent_timeline") or []
+            old_recent = old.get("recent_timeline") or []
+            if len(new_recent) < len(old_recent) and len(new_recent) < 5 and old_recent:
+                merged["recent_timeline"] = old_recent
+
+            new_summary = str(z.get("summary") or "").strip()
+            old_summary = str(old.get("summary") or "").strip()
+            if len(new_summary) < len(old_summary) and len(new_summary) < 350:
+                merged["summary"] = old_summary
+
             if not z.get("wikipedia_url") and old.get("wikipedia_url"):
                 merged["wikipedia_url"] = old["wikipedia_url"]
             pool[k] = merged
@@ -337,6 +365,91 @@ def merge_conflict_zones(
         reverse=True,
     )
     return reindex_ids(result)
+
+
+def enrich_incomplete_conflicts(
+    client: genai.Client,
+    zones: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """
+    Passe dédiée légère (sans polygones GeoJSON) pour compléter les zones dont
+    la description (< 350 car.), timeline (< 6) ou recent_timeline (< 5) est incomplète.
+    """
+    now_dt = datetime.now(timezone.utc)
+    six_months_ago_dt = now_dt - timedelta(days=183)
+    window_start = _format_month_fr(six_months_ago_dt)
+    window_end = _format_month_fr(now_dt)
+
+    incomplete = [
+        z for z in zones
+        if len(str(z.get("summary") or "").strip()) < 350
+        or len(z.get("recent_timeline") or []) < 5
+        or len(z.get("timeline") or []) < 6
+    ]
+    if not incomplete:
+        return zones
+
+    print(f"[Gemini Conflits] Enrichissement ciblé de {len(incomplete)} zone(s)...")
+    by_country = {str(z.get("country") or "").strip().lower(): z for z in zones}
+
+    for i in range(0, len(incomplete), 4):
+        batch = incomplete[i : i + 4]
+        light_batch = [
+            {
+                "country": z.get("country"),
+                "zone_label": z.get("zone_label"),
+                "since": z.get("since"),
+                "belligerents": z.get("belligerents"),
+            }
+            for z in batch
+        ]
+        enrich_prompt = f"""
+Tu es un analyste géopolitique francophone. Nous sommes en {window_end}.
+Pour CHACUN des conflits suivants :
+{json.dumps(light_batch, ensure_ascii=False)}
+
+Retourne UNIQUEMENT un tableau JSON contenant pour chaque conflit :
+- "country" : exactement le même nom que ci-dessus
+- "summary" : 5 à 7 phrases complètes et détaillées en français (minimum 450 caractères) couvrant origines, acteurs, zones de combat, enjeux humanitaires/stratégiques et situation actuelle.
+- "timeline" : entre 6 et 10 tournants historiques majeurs [{{"date": "Fév. 2022", "event": "Description"}}]
+- "recent_timeline" : EXACTEMENT 5 événements marquants sur la période {window_start} à {window_end} (du plus ancien au plus récent) [{{"date": "{window_end}", "event": "Description"}}]
+"""
+        res = None
+        try:
+            res = call_gemini_json(client, enrich_prompt, use_search=True)
+        except Exception as exc:
+            print(f"[Enrich Conflits] Erreur (search=True) : {exc}")
+            try:
+                res = call_gemini_json(client, enrich_prompt, use_search=False)
+            except Exception as exc2:
+                print(f"[Enrich Conflits] Échec repli : {exc2}")
+
+        if not isinstance(res, list):
+            continue
+
+        for item in res:
+            if not isinstance(item, dict):
+                continue
+            key = str(item.get("country") or "").strip().lower()
+            target = by_country.get(key)
+            if not target:
+                continue
+
+            new_sum = str(item.get("summary") or "").strip()
+            if len(new_sum) > len(str(target.get("summary") or "").strip()):
+                target["summary"] = new_sum
+
+            new_tl = _clean_timeline(item.get("timeline"), 10)
+            if len(new_tl) > len(target.get("timeline") or []):
+                target["timeline"] = new_tl
+
+            new_rec = _clean_timeline(
+                item.get("recent_timeline") or item.get("recent_events"), 5
+            )
+            if len(new_rec) >= len(target.get("recent_timeline") or []) and new_rec:
+                target["recent_timeline"] = new_rec
+
+    return reindex_ids(zones)
 
 
 def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
@@ -584,7 +697,10 @@ def main() -> None:
     france_items = fetch_rss_items(FRANCE_FEEDS, limit_per_feed=6)
 
     print("2/3 Analyse géopolitique mondiale & France via Gemini...")
-    now_iso = datetime.now(timezone.utc).isoformat()
+    now_dt = datetime.now(timezone.utc)
+    now_iso = now_dt.isoformat()
+    window_start = _format_month_fr(now_dt - timedelta(days=183))
+    window_end = _format_month_fr(now_dt)
 
     # --- Appel 1 : Monde ---
     world_prompt = f"""
@@ -669,7 +785,7 @@ Retourne UNIQUEMENT un tableau JSON de 8 à 12 actualités France pertinentes. C
     # --- Appel 3 : Conflits armés 2D ---
     print("3/3 Mise à jour des zones de conflit (dépêches + recherche web active)...")
     conflict_prompt = f"""
-Tu es un cartographe géopolitique.
+Tu es un cartographe géopolitique. Nous sommes en {window_end}.
 Voici les 20 premières dépêches mondiales du jour :
 {json.dumps(world_items[:20], ensure_ascii=False)}
 
@@ -682,7 +798,7 @@ Contraintes strictes :
 - Utiliser des coordonnées décimales précises à 1 ou 2 décimales.
 Pour chaque zone, fournis aussi DEUX chronologies distinctes :
 1. "timeline" : les **10 tournants historiques majeurs** de toute l'histoire du conflit (déclenchement, offensives majeures, accords, bascules stratégiques), et PAS simplement les derniers événements récents. Pour tout conflit long (ex: Birmanie/Myanmar depuis 2021, Mali, Libye, Ukraine, Soudan, RDC), fournis OBLIGATOIREMENT entre 6 et 10 points (jamais 0 ou 3).
-2. "recent_timeline" : les **5 événements les plus marquants des 6 derniers mois** (classés du plus ancien au plus récent).
+2. "recent_timeline" : EXACTEMENT 5 événements les plus marquants survenus entre {window_start} et {window_end} (classés du plus ancien au plus récent).
 
 Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 - "iso_n3" (string code ISO numérique 3 chiffres du pays principal)
@@ -695,10 +811,10 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 - "belligerents" (string)
 - "since" (année string)
 - "status" (string court)
-- "summary" (3 à 5 phrases complètes et détaillées en français décrivant les causes, les acteurs et la situation actuelle)
+- "summary" (5 à 7 phrases complètes et détaillées en français, minimum 450 caractères : origines, acteurs, zones clés, bilan et situation actuelle)
 - "wikipedia_url" (URL exacte de la page Wikipédia en français du CONFLIT, et pas simplement du pays, ex: "https://fr.wikipedia.org/wiki/Guerre_civile_en_Birmanie_(depuis_2021)")
 - "timeline" : tableau de max 10 objets {{"date": "Fév. 2022", "event": "Description courte du tournant majeur"}}
-- "recent_timeline" : tableau de max 5 objets {{"date": "Oct. 2026", "event": "Description courte du fait marquant des 6 derniers mois"}}
+- "recent_timeline" : tableau de 5 objets {{"date": "{window_end}", "event": "Description courte du fait marquant entre {window_start} et {window_end}"}}
 - "source" (string)
 - "url" (string)
 """
@@ -719,6 +835,15 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
                 print(f"[Gemini Conflits] {len(conflict_zones)} zones actives après fusion (repli).")
         except Exception as exc2:
             print(f"[Gemini Conflits] Échec repli : {exc2}")
+
+    # Enrichissement ciblé des descriptions courtes ou chronologies incomplètes
+    if conflict_zones:
+        conflict_zones = enrich_incomplete_conflicts(client, conflict_zones)
+        for z in conflict_zones:
+            print(
+                f"  · {z.get('country')}: summary={len(str(z.get('summary') or ''))} car., "
+                f"timeline={len(z.get('timeline') or [])}, recent={len(z.get('recent_timeline') or [])}"
+            )
 
     daily_facts = daily_facts if isinstance(daily_facts, list) else []
     weekly_facts = weekly_facts if isinstance(weekly_facts, list) else []
