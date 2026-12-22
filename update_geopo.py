@@ -1,4 +1,5 @@
 import json
+import math
 import os
 import re
 import time
@@ -61,6 +62,26 @@ IMPORTANT_FRANCE_KEYWORDS = {
     "gouvernement", "loi", "réforme", "reforme",
 }
 
+# Mots-clés attestant d'un lien direct avec la France pour un fait situé à l'étranger
+FRANCE_ABROAD_LINK_KEYWORDS = (
+    "france", "français", "française", "françaises", "francais", "francaise",
+    "francaises", "hexagone", "paris", "élysée", "elysee", "matignon",
+    "quai d'orsay", "quai d’orsay", "macron", "ambassade de france",
+    "ambassadeur de france", "consulat de france", "ressortissant",
+    "ressortissants", "armée française", "armee francaise",
+    "diplomatie française", "diplomatie francaise",
+    "ministère des armées", "ministere des armees",
+    "ministère des affaires étrangères", "ministere des affaires etrangeres",
+    "dgsi", "dgse", "gouvernement français", "gouvernement francais",
+    "sénat", "senat", "assemblée nationale", "assemblee nationale",
+    "guadeloupe", "martinique", "guyane", "la réunion", "la reunion",
+    "île de la réunion", "ile de la reunion", "mayotte",
+    "nouvelle-calédonie", "nouvelle caledonie", "nouméa", "noumea",
+    "polynésie", "polynesie", "tahiti", "papeete", "saint-martin",
+    "saint-barthélemy", "saint-barthelemy", "saint-pierre-et-miquelon",
+    "wallis-et-futuna", "outre-mer", "outremer",
+)
+
 # URLs Wikipédia FR de référence pour fiabiliser les liens et illustrations
 CONFLICT_WIKI_FALLBACKS = {
     "ukraine": "https://fr.wikipedia.org/wiki/Guerre_russo-ukrainienne",
@@ -119,7 +140,7 @@ def _clean_timeline(raw_tl: Any, limit: int) -> list[dict[str, str]]:
 
 def parse_score(raw: Any) -> int:
     """Convertit un score ('4/5', 4, '3') en entier borné entre 1 et 5."""
-    if isinstance(raw, (int, float)):
+    if isinstance(raw, (int, float)) and math.isfinite(raw):
         return max(1, min(5, int(round(raw))))
     match = re.search(r"([1-5])", str(raw or ""))
     return int(match.group(1)) if match else 3
@@ -296,6 +317,8 @@ def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
         try:
             lat = float(item.get("lat") or 0.0)
             lon = float(item.get("lon") or 0.0)
+            if not (math.isfinite(lat) and math.isfinite(lon)):
+                lat, lon = 0.0, 0.0
         except (TypeError, ValueError):
             lat, lon = 0.0, 0.0
 
@@ -467,7 +490,6 @@ def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
     if not title_a or not title_b:
         return False
 
-    # Similarité forte sur les titres
     common_title = title_a & title_b
     min_title = min(len(title_a), len(title_b))
     union_title = title_a | title_b
@@ -476,7 +498,6 @@ def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
     if len(union_title) > 0 and (len(common_title) / len(union_title)) >= 0.35:
         return True
 
-    # Similarité combinée titre + analyse/résumé
     full_a = _tokenize_keywords(
         f"{fact_a.get('title', '')} {fact_a.get('analysis', fact_a.get('summary', ''))}"
     )
@@ -488,7 +509,6 @@ def is_same_topic(fact_a: dict[str, Any], fact_b: dict[str, Any]) -> bool:
     if len(common_full) >= 6 and len(union_full) > 0 and (len(common_full) / len(union_full)) >= 0.30:
         return True
 
-    # Seuil assoupli si même ville/zone géographique et même domaine (ex: La Havane, Benghazi, Kertch)
     same_domain = str(fact_a.get("domain") or "") == str(fact_b.get("domain") or "")
     if _are_same_location(fact_a, fact_b) and same_domain:
         if len(common_title) >= 2 and (len(common_title) / max(1, min_title)) >= 0.30:
@@ -518,7 +538,6 @@ def _normalize_world_region(fact: dict[str, Any]) -> str:
     raw_region = str(fact.get("region") or "").strip()
     loc = str(fact.get("location") or "").strip().lower()
 
-    # 1. Correspondance explicite par nom de lieu d'origine
     keyword_regions = [
         ("Amérique du Nord", (
             "washington", "new york", "ottawa", "montréal", "montreal", "toronto",
@@ -594,7 +613,6 @@ def _normalize_world_region(fact: dict[str, Any]) -> str:
                 return raw_region
             return region_name
 
-    # 2. Validation / correction par coordonnées géographiques (lat, lon)
     try:
         lat = float(fact.get("lat"))
         lon = float(fact.get("lon"))
@@ -635,15 +653,16 @@ def merge_world_facts_48h(
 ) -> list[dict[str, Any]]:
     """
     Conserve les faits Monde < 48h, corrige la région depuis le point d'origine,
-    déduplique par sujet (y compris les anciens doublons et entre deux villes),
-    met is_new=False sur les actualisations / anciens faits, puis applique les quotas régionaux.
+    déduplique par sujet, met is_new=False sur les actualisations / anciens faits,
+    puis applique les quotas régionaux.
     """
     now = datetime.now(timezone.utc)
     pool: list[dict[str, Any]] = []
 
-    # 1. On charge d'abord les faits existants (< 48h) en les dédupliquant entre eux
     for fact in existing_facts:
         if not isinstance(fact, dict):
+            continue
+        if not str(fact.get("title") or "").strip() or not str(fact.get("analysis") or "").strip():
             continue
         dt = parse_iso_utc(fact.get("published_at"))
         age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
@@ -666,9 +685,11 @@ def merge_world_facts_48h(
         else:
             pool.append(copy)
 
-    # 2. On intègre les nouveaux faits : si même sujet -> actualisation (is_new = False)
     for fact in new_facts:
         if not isinstance(fact, dict):
+            continue
+        if not str(fact.get("title") or "").strip() or not str(fact.get("analysis") or "").strip():
+            print(f"[Monde Garde-fou] Ignoré (titre ou analysis vide) : {fact.get('title')!r}")
             continue
         dt = parse_iso_utc(fact.get("published_at"))
         age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
@@ -681,7 +702,6 @@ def merge_world_facts_48h(
 
         match = next((p for p in pool if is_same_topic(p, copy)), None)
         if match is not None:
-            # Même événement : on actualise la fiche existante sans la marquer "Nouveau"
             merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
             if copy["_score_num"] > match["_score_num"] or copy["_ts"] >= match["_ts"]:
                 match.update(copy)
@@ -689,11 +709,9 @@ def merge_world_facts_48h(
             match["region"] = _normalize_world_region(match)
             match["is_new"] = False
         else:
-            # Événement réellement inédit
             copy["is_new"] = True
             pool.append(copy)
 
-    # 3. Tri par score d'importance décroissant puis fraîcheur, et application des quotas régionaux
     pool.sort(key=lambda x: (x["_score_num"], x["_ts"]), reverse=True)
     selected: list[dict[str, Any]] = []
     region_counts: dict[str, int] = {r: 0 for r in REGION_QUOTAS}
@@ -712,6 +730,39 @@ def merge_world_facts_48h(
     return reindex_ids(selected)
 
 
+def _is_france_fact_abroad(fact: dict[str, Any]) -> bool:
+    """Détecte si un fait France se situe hors de France métropolitaine."""
+    if fact.get("is_abroad") is True:
+        return True
+    try:
+        lat = float(fact.get("lat"))
+        lon = float(fact.get("lon"))
+        return lat < 41.2 or lat > 51.3 or lon < -5.3 or lon > 9.7
+    except (TypeError, ValueError):
+        return False
+
+
+def _has_direct_france_link(fact: dict[str, Any]) -> bool:
+    """
+    Vérifie qu'un fait situé à l'étranger mentionne explicitement un lien direct
+    avec la France (france, français, quai d'orsay, paris, outre-mer, etc.).
+    """
+    text = f"{fact.get('title', '')} {fact.get('summary', '')} {fact.get('location', '')}".lower()
+    return any(re.search(rf"\b{re.escape(kw)}\b", text) for kw in FRANCE_ABROAD_LINK_KEYWORDS)
+
+
+def _is_faits_divers_only_source(sources_raw: Any) -> bool:
+    """Retourne True si toutes les sources proviennent uniquement de Midi Libre / L'Indépendant."""
+    source_parts = [p.strip() for p in str(sources_raw or "").lower().split(",") if p.strip()]
+    return bool(source_parts) and all(s in FAITS_DIVERS_ONLY_SOURCES for s in source_parts)
+
+
+def _has_security_priority(fact: dict[str, Any]) -> bool:
+    """Retourne True si le fait relève de la sécurité nationale / terrorisme / DGSI."""
+    text = f"{fact.get('title', '')} {fact.get('summary', '')}".lower()
+    return any(kw in text for kw in SECURITY_PRIORITY_KEYWORDS)
+
+
 def _normalize_france_category(fact: dict[str, Any]) -> str:
     """
     Applique les règles strictes de classement France :
@@ -719,15 +770,13 @@ def _normalize_france_category(fact: dict[str, Any]) -> str:
     - L'Indépendant / Midi Libre -> exclusivement 'fait_divers'
     - Autres mots-clés politiques/institutionnels -> 'importante'
     """
-    text = f"{fact.get('title', '')} {fact.get('summary', '')}".lower()
-    if any(kw in text for kw in SECURITY_PRIORITY_KEYWORDS):
+    if _has_security_priority(fact):
         return "importante"
 
-    sources_lower = str(fact.get("sources") or "").lower()
-    source_parts = [p.strip() for p in sources_lower.split(",") if p.strip()]
-    if source_parts and all(s in FAITS_DIVERS_ONLY_SOURCES for s in source_parts):
+    if _is_faits_divers_only_source(fact.get("sources")):
         return "fait_divers"
 
+    text = f"{fact.get('title', '')} {fact.get('summary', '')}".lower()
     if any(kw in text for kw in IMPORTANT_FRANCE_KEYWORDS):
         return "importante"
 
@@ -740,25 +789,43 @@ def merge_france_facts_24h(
     new_facts: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
     """
-    Conserve les actualités France < 24h, déduplique par sujet (anciens et nouveaux),
-    réserve is_new=True uniquement aux événements réellement inédits,
+    Conserve les actualités France < 24h, filtre les faits étrangers sans lien
+    direct avec la France, déduplique par sujet, réserve is_new=True aux inédits,
     et applique le quota strict : 8 infos importantes + 4 faits divers.
     """
     now = datetime.now(timezone.utc)
     pool: list[dict[str, Any]] = []
 
-    for fact in existing_facts:
+    def _prepare_france_fact(fact: dict[str, Any], force_not_new: bool) -> dict[str, Any] | None:
         if not isinstance(fact, dict):
-            continue
+            return None
+        title = str(fact.get("title") or "").strip()
+        summary = str(fact.get("summary") or "").strip()
+        if not title or not summary:
+            print(f"[France Garde-fou] Ignoré (titre ou summary vide) : {title!r}")
+            return None
         dt = parse_iso_utc(fact.get("published_at"))
         age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
         if age_hours > 24.0:
-            continue
-        copy = dict(fact)
-        copy["category"] = _normalize_france_category(copy)
-        copy["is_new"] = False
-        copy["_ts"] = dt.timestamp() if dt else now.timestamp()
+            return None
 
+        copy = dict(fact)
+        abroad = _is_france_fact_abroad(copy)
+        if abroad and not _has_direct_france_link(copy):
+            print(f"[France Garde-fou] Exclu (étranger sans lien France) : {title}")
+            return None
+
+        copy["is_abroad"] = abroad
+        copy["category"] = _normalize_france_category(copy)
+        if force_not_new:
+            copy["is_new"] = False
+        copy["_ts"] = dt.timestamp() if dt else now.timestamp()
+        return copy
+
+    for fact in existing_facts:
+        copy = _prepare_france_fact(fact, force_not_new=True)
+        if copy is None:
+            continue
         match = next((p for p in pool if is_same_topic(p, copy)), None)
         if match is not None:
             merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
@@ -771,16 +838,9 @@ def merge_france_facts_24h(
             pool.append(copy)
 
     for fact in new_facts:
-        if not isinstance(fact, dict):
+        copy = _prepare_france_fact(fact, force_not_new=False)
+        if copy is None:
             continue
-        dt = parse_iso_utc(fact.get("published_at"))
-        age_hours = (now - dt).total_seconds() / 3600 if dt else 0.0
-        if age_hours > 24.0:
-            continue
-        copy = dict(fact)
-        copy["category"] = _normalize_france_category(copy)
-        copy["_ts"] = dt.timestamp() if dt else now.timestamp()
-
         match = next((p for p in pool if is_same_topic(p, copy)), None)
         if match is not None:
             merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
@@ -804,6 +864,147 @@ def merge_france_facts_24h(
     )
     selected.sort(key=lambda x: x["_ts"], reverse=True)
     return reindex_ids([{k: v for k, v in item.items() if not k.startswith("_")} for item in selected])
+
+
+def validate_payload(payload: dict[str, Any]) -> tuple[list[str], list[str]]:
+    """
+    Exécute les tests qualité rapides avant d'écrire data.json.
+    Retourne (errors, warnings). Une erreur critique empêche d'écraser data.json.
+    """
+    errors: list[str] = []
+    warnings: list[str] = []
+
+    if not isinstance(payload, dict):
+        return (["Le payload final n'est pas un objet JSON."], warnings)
+
+    for key in ("daily_facts", "weekly_facts", "france_facts", "conflict_zones"):
+        if not isinstance(payload.get(key), list):
+            errors.append(f"Clé obligatoire manquante ou invalide : '{key}' doit être un tableau.")
+    if errors:
+        return (errors, warnings)
+
+    daily = payload["daily_facts"]
+    france = payload["france_facts"]
+    conflicts = payload["conflict_zones"]
+
+    # 1. Monde : non vide, quotas régionaux et analysis non vide
+    if len(daily) == 0:
+        errors.append("daily_facts est vide (refus d'écraser data.json).")
+    region_counts: dict[str, int] = {r: 0 for r in REGION_QUOTAS}
+    for idx, f in enumerate(daily, start=1):
+        if not isinstance(f, dict):
+            errors.append(f"daily_facts[{idx}] n'est pas un objet.")
+            continue
+        if not str(f.get("title") or "").strip():
+            errors.append(f"daily_facts[{idx}] : title vide.")
+        if not str(f.get("analysis") or "").strip():
+            errors.append(f"daily_facts[{idx}] : analysis vide.")
+        region = str(f.get("region") or "").strip()
+        if region not in REGION_QUOTAS:
+            errors.append(f"daily_facts[{idx}] : region invalide ({region!r}).")
+        else:
+            region_counts[region] += 1
+        try:
+            lat = float(f.get("lat"))
+            lon = float(f.get("lon"))
+            if not (math.isfinite(lat) and math.isfinite(lon) and -90 <= lat <= 90 and -180 <= lon <= 180):
+                errors.append(f"daily_facts[{idx}] : coordonnées hors limites.")
+        except (TypeError, ValueError):
+            errors.append(f"daily_facts[{idx}] : coordonnées lat/lon invalides.")
+    for region, count in region_counts.items():
+        if count > REGION_QUOTAS[region]:
+            errors.append(f"Quota régional dépassé pour {region} : {count}/{REGION_QUOTAS[region]}.")
+
+    # 2. France : quotas respectés, summary non vide, règles sources & is_abroad
+    n_imp = 0
+    n_fd = 0
+    for idx, f in enumerate(france, start=1):
+        if not isinstance(f, dict):
+            errors.append(f"france_facts[{idx}] n'est pas un objet.")
+            continue
+        cat = str(f.get("category") or "").strip()
+        if cat == "importante":
+            n_imp += 1
+        elif cat == "fait_divers":
+            n_fd += 1
+        else:
+            errors.append(f"france_facts[{idx}] : category invalide ({cat!r}).")
+
+        if not str(f.get("title") or "").strip():
+            errors.append(f"france_facts[{idx}] : title vide.")
+        if not str(f.get("summary") or "").strip():
+            errors.append(f"france_facts[{idx}] : summary vide.")
+
+        if cat == "importante" and _is_faits_divers_only_source(f.get("sources")) and not _has_security_priority(f):
+            errors.append(
+                f"france_facts[{idx}] : source réservée aux faits divers classée en 'importante' ({f.get('sources')})."
+            )
+        if _is_france_fact_abroad(f) and not _has_direct_france_link(f):
+            errors.append(
+                f"france_facts[{idx}] : fait étranger sans lien direct avec la France ({f.get('title')!r})."
+            )
+
+    if n_imp > FRANCE_IMPORTANT_QUOTA:
+        errors.append(f"Quota France 'importante' dépassé : {n_imp}/{FRANCE_IMPORTANT_QUOTA}.")
+    if n_fd > FRANCE_FAITS_DIVERS_QUOTA:
+        errors.append(f"Quota France 'fait_divers' dépassé : {n_fd}/{FRANCE_FAITS_DIVERS_QUOTA}.")
+    if n_imp < FRANCE_IMPORTANT_QUOTA or n_fd < FRANCE_FAITS_DIVERS_QUOTA:
+        warnings.append(
+            f"Quotas France incomplets : {n_imp}/{FRANCE_IMPORTANT_QUOTA} importantes, "
+            f"{n_fd}/{FRANCE_FAITS_DIVERS_QUOTA} faits divers."
+        )
+
+    # 3. Conflits 2D : summary non vide et structure minimale valide
+    if len(conflicts) == 0:
+        warnings.append("conflict_zones est vide.")
+    for idx, z in enumerate(conflicts, start=1):
+        if not isinstance(z, dict):
+            errors.append(f"conflict_zones[{idx}] n'est pas un objet.")
+            continue
+        country = str(z.get("country") or "").strip()
+        summary = str(z.get("summary") or "").strip()
+        if not country:
+            errors.append(f"conflict_zones[{idx}] : country vide.")
+        if not summary:
+            errors.append(f"conflict_zones[{idx}] ({country}) : summary vide.")
+        elif len(summary) < 350:
+            warnings.append(f"conflict_zones[{idx}] ({country}) : summary court ({len(summary)} car.).")
+        if len(z.get("recent_timeline") or []) < 5:
+            warnings.append(
+                f"conflict_zones[{idx}] ({country}) : recent_timeline incomplète "
+                f"({len(z.get('recent_timeline') or [])}/5)."
+            )
+        if not isinstance(z.get("zone_polygon"), dict):
+            errors.append(f"conflict_zones[{idx}] ({country}) : zone_polygon invalide.")
+
+    return (errors, warnings)
+
+
+def write_json_atomically(path: str, payload: dict[str, Any]) -> None:
+    """Valide la sérialisation JSON stricte puis écrit le fichier de façon atomique."""
+    serialized = json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False)
+    reparsed = json.loads(serialized)
+
+    errors, warnings = validate_payload(reparsed)
+    for w in warnings:
+        print(f"[TESTS WARN] {w}")
+    if errors:
+        print("[TESTS ÉCHEC] data.json existant conservé intact. Erreurs détectées :")
+        for e in errors:
+            print(f"  - {e}")
+        raise SystemExit(1)
+
+    tmp_path = f"{path}.tmp"
+    try:
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            f.write(serialized)
+        os.replace(tmp_path, path)
+    except Exception:
+        if os.path.exists(tmp_path):
+            os.remove(tmp_path)
+        raise
+
+    print("[TESTS OK] JSON valide, daily_facts non vide, quotas France/Monde et summaries vérifiés.")
 
 
 def load_existing_data() -> dict[str, Any]:
@@ -925,7 +1126,7 @@ RÈGLES STRICTES :
    - "Midi Libre" et "L'Indépendant" servent EXCLUSIVEMENT aux "fait_divers", JAMAIS aux infos "importante".
    - Ne mets JAMAIS un événement de sécurité nationale, terrorisme ou attentat déjoué (ex: DGSI) dans "fait_divers" : ces sujets doivent venir de la LISTE A et être classés "importante".
 3. ANTI-DOUBLON : regroupe les dépêches qui parlent du même événement en une seule actualité.
-4. FILTRE GÉOGRAPHIQUE ÉTRANGER : EXCLUE totalement toute actualité internationale qui n'a AUCUN lien direct avec la France ou des ressortissants français.
+4. FILTRE GÉOGRAPHIQUE ÉTRANGER : EXCLUE totalement toute actualité internationale qui n'a AUCUN lien direct avec la France ou des ressortissants français. Si un fait est à l'étranger, mentionne explicitement ce lien dans "title" ou "summary".
 
 Retourne UNIQUEMENT un tableau JSON de 12 objets. Chaque objet doit avoir :
 - "category" : "importante" ou "fait_divers"
@@ -935,7 +1136,7 @@ Retourne UNIQUEMENT un tableau JSON de 12 objets. Chaque objet doit avoir :
 - "is_abroad" (bool : true si hors France métropolitaine)
 - "is_new" (bool : le script Python recalculera selon l'historique)
 - "published_at" (string ISO 8601, défaut "{now_iso}")
-- "summary" (2 phrases en français)
+- "summary" (2 phrases en français, jamais vide)
 - "sources" (string)
 - "url" (string)
 """
@@ -1027,8 +1228,7 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
         "conflict_zones": conflict_zones,
     }
 
-    with open(DATA_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+    write_json_atomically(DATA_PATH, payload)
 
     print(
         f"Terminé : {DATA_PATH} mis à jour "
