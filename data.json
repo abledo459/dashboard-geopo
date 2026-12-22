@@ -1,5 +1,5 @@
 {
-  "updated_at": "22/12/2026 10:32 UTC",
+  "updated_at": "22/12/2026 10:42 UTC",
   "daily_facts": [
     {
       "title": "Intensification des frappes russes et contre-offensives ukrainiennes en profondeur",
@@ -364,17 +364,115 @@
   "france_facts": [
     {
       "category": "importante",
-      "title": "Projet d'attentat terroriste déjoué contre le siège de LFI : deux adolescents écroués",
+      "title": "Projet d'attentat déjoué contre LFI : deux adolescents écroués",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": false,
-      "published_at": "2026-12-22T10:30:11.656469+00:00",
-      "summary": "Deux adolescents de 17 et 18 ans soupçonnés d'un projet d'action terroriste visant notamment le siège de La France insoumise ont été écroués. Le parti politique a déploré un manque de communication et accusé le ministre de l'Intérieur de minimiser les menaces.",
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Deux adolescents de 17 et 18 ans ont été écroués dans le cadre d'une enquête antiterroriste après avoir préparé un projet d'attentat visant notamment le siège parisien de La France insoumise. Le parti politique a déploré un manque de communication des autorités, tandis que le ministère de l'Intérieur pointe la piste d'un nihilisme violent.",
       "sources": "Le Monde / France 24, France 24 France, Midi Libre",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-france-deux-adolescents-%C3%A9crou%C3%A9s-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
       "id": 1
+    },
+    {
+      "category": "fait_divers",
+      "title": "Pyrénées : risque fort d'avalanches et accès perturbés vers l'Andorre en raison de la météo hivernale",
+      "location": "Pyrénées",
+      "lat": 42.6977,
+      "lon": 1.7483,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Un risque d'avalanche qualifié de fort a été émis pour les Pyrénées, nécessitant une grande prudence également dans les Alpes et en Corse. Par ailleurs, le froid intense et le gel compliquent fortement la circulation vers l'Andorre avec des restrictions pour les poids lourds.",
+      "sources": "L'Indépendant, Le Parisien",
+      "url": "https://www.lindependant.fr/2026/12/22/jusqua-3-c-au-col-de-la-perche-dans-les-pyrenees-lacces-a-landorre-et-au-col-du-puymorens-complique-ce-mardi-la-rn-20-la-rn-22-et-la-rn-320-fermees-13715501.php",
+      "id": 2
+    },
+    {
+      "category": "importante",
+      "title": "Soutien au Liban : Emmanuel Macron attendu à Beyrouth face aux tensions",
+      "location": "Beyrouth",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "is_abroad": true,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Le président français est attendu à Beyrouth pour réaffirmer son soutien au chef de l'État libanais soumis à la pression du Hezbollah. Dans le contexte du retrait de la Finul, Paris propose une mission multinationale pour éviter un vide sécuritaire.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
+      "id": 3
+    },
+    {
+      "category": "importante",
+      "title": "La gauche saisit le Conseil constitutionnel contre les restrictions des prestations familiales aux étrangers",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Les parlementaires de gauche ont déposé trois recours auprès du Conseil constitutionnel concernant le budget de la Sécurité sociale. Ils contestent l'article restreignant l'accès aux prestations sociales pour les étrangers extracommunautaires, y voyant l'amorce de la préférence nationale.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
+      "id": 4
+    },
+    {
+      "category": "importante",
+      "title": "Multiplication des cyberattaques en France : Leclerc porte plainte et la BCE appelle à la prudence",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Plusieurs grandes enseignes françaises ont été la cible de cyberattaques de fin d'année, entraînant le vol de données personnelles de milliers de citoyens. Face à cette recrudescence, le groupe Leclerc a porté plainte tout en rassurant sur l'absence de vol de données bancaires.",
+      "sources": "France 24 France, Le Parisien",
+      "url": "https://www.leparisien.fr/economie/aucune-donnee-bancaire-na-ete-volee-michel-edouard-leclerc-porte-plainte-apres-la-cyberattaque-visant-ses-magasins-22-12-2026-H6BX6L3XTBEJDO3COF4LXVUQCY.php",
+      "id": 5
+    },
+    {
+      "category": "fait_divers",
+      "title": "Bordeaux : une femme soupçonnée d'avoir poignardé mortellement son ancien compagnon",
+      "location": "Bordeaux",
+      "lat": 44.8378,
+      "lon": 0.5792,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Une trentenaire, déjà mise en cause pour des faits de violences commis cet été, a été interpellée à Bordeaux. Elle est fortement soupçonnée d'avoir poignardé à mort son ancien compagnon.",
+      "sources": "Le Parisien",
+      "url": "https://www.leparisien.fr/faits-divers/deja-mise-en-cause-pour-des-violences-cet-ete-une-trentenaire-soupconnee-davoir-poignarde-mortellement-son-ancien-compagnon-a-bordeaux-22-12-2026-4BFYU5BM7BFNFM2XZHQW6C4ILU.php",
+      "id": 6
+    },
+    {
+      "category": "fait_divers",
+      "title": "Hérault : impressionnant éboulement à Pégairolles-de-l'Escalette sans faire de victime",
+      "location": "Pégairolles-de-l'Escalette",
+      "lat": 43.8333,
+      "lon": 3.3333,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Une partie d'une falaise s'est détachée dimanche après-midi dans le Cœur d'Hérault, faisant trembler les maisons des environs. Les blocs de pierre sont lourdement retombés dans la Lergue, obstruant le cours d'eau mais sans causer de blessés.",
+      "sources": "Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/22/impressionnant-eboulement-les-maisons-ont-tremble-dans-le-coeur-dherault-quand-une-partie-de-la-falaise-sest-detachee-13715675.php",
+      "id": 7
+    },
+    {
+      "category": "importante",
+      "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes en raison de l'alliance avec LFI",
+      "location": "Marseille",
+      "lat": 43.2965,
+      "lon": 5.3698,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-22T10:40:31.378990+00:00",
+      "summary": "Le militant antinarcotrafic marseillais a officialisé son départ du parti Les Écologistes pour protester contre l'alliance conclue avec La France insoumise et Jean-Luc Mélenchon. Il a ainsi affirmé qu'il ne pourrait jamais militer pour le mouvement insoumis à l'approche de la présidentielle 2027.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
+      "id": 8
     },
     {
       "category": "importante",
@@ -388,91 +486,7 @@
       "summary": "Le Parlement a adopté définitivement une loi permettant de récupérer jusqu'à 7 500 euros d'épargne salariale dès 2027. Cette mesure constitue une bouffée d'oxygène attendue pour les salariés face aux dépenses du quotidien.",
       "sources": "L'Indépendant / Le Monde Politique, L'Indépendant",
       "url": "https://www.lindependant.fr/2026/12/22/bonne-nouvelle-pour-les-salaries-le-parlement-valide-un-retrait-exceptionnel-sur-lepargne-salariale-de-plusieurs-milliers-deuros-pour-2027-13714620.php",
-      "id": 2
-    },
-    {
-      "category": "fait_divers",
-      "title": "Pyrénées et Andorre : conditions hivernales difficiles, circulation compliquée et risque fort d'avalanches",
-      "location": "Perpignan",
-      "lat": 42.6986,
-      "lon": 2.8956,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-22T10:30:11.656469+00:00",
-      "summary": "Un épisode de froid intense touche les Pyrénées avec des températures descendant jusqu'à -3 °C au col de la Perche. Les restrictions de circulation s'accumulent pour les poids lourds vers l'Andorre tandis qu'un risque fort d'avalanches est signalé.",
-      "sources": "L'Indépendant, Le Parisien",
-      "url": "https://www.lindependant.fr/2026/12/22/jusqua-3-c-au-col-de-la-perche-dans-les-pyrenees-lacces-a-landorre-et-au-col-du-puymorens-complique-ce-mardi-la-rn-20-la-rn-22-et-la-rn-320-fermees-13715501.php",
-      "id": 3
-    },
-    {
-      "category": "importante",
-      "title": "Soutien au Liban : Emmanuel Macron attendu à Beyrouth face à la pression du Hezbollah",
-      "location": "Beyrouth",
-      "lat": 33.8938,
-      "lon": 35.5018,
-      "is_abroad": true,
-      "is_new": false,
-      "published_at": "2026-12-22T10:30:11.656469+00:00",
-      "summary": "Le président français Emmanuel Macron est attendu à Beyrouth pour apporter son soutien au président libanais face aux pressions du Hezbollah. Il propose une nouvelle mission multinationale pour éviter un vide sécuritaire suite au retrait de la Finul.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
-      "id": 4
-    },
-    {
-      "category": "importante",
-      "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écolos, la gauche saisit le Conseil constitutionnel",
-      "location": "Marseille",
-      "lat": 43.2965,
-      "lon": 5.3698,
-      "is_abroad": false,
-      "is_new": true,
-      "published_at": "2026-12-22T10:30:11.656469+00:00",
-      "summary": "Le militant antinarcotrafic Amine Kessaci a quitté Les Écolos pour refuser l'alliance avec La France insoumise en vue de la présidentielle de 2027. Par ailleurs, la gauche a saisi le Conseil constitutionnel contre les restrictions des prestations familiales aux étrangers.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologiste-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
-      "id": 5
-    },
-    {
-      "category": "importante",
-      "title": "Cyberattaques en série en France : les magasins Leclerc et les banques ciblés en fin d'année",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "is_new": true,
-      "published_at": "2026-12-22T10:30:11.656469+00:00",
-      "summary": "Plusieurs grandes enseignes françaises, dont les magasins de Michel-Édouard Leclerc qui a porté plainte, ont été la cible de cyberattaques massives. Face à la multiplication des piratages, les autorités rappellent la nécessité de la vigilance sur les données personnelles.",
-      "sources": "France 24 France, Le Parisien",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-france-une-multiplication-des-cyberattaques-en-fin-d-ann%C3%A9e",
-      "id": 6
-    },
-    {
-      "category": "fait_divers",
-      "title": "Bordeaux : une femme soupçonnée d'avoir poignardé mortellement son ancien compagnon",
-      "location": "Bordeaux",
-      "lat": 44.8378,
-      "lon": -0.5792,
-      "is_abroad": false,
-      "is_new": true,
-      "published_at": "2026-12-22T10:30:11.656469+00:00",
-      "summary": "Une trentenaire, déjà mise en cause pour des violences au cours de l'été, a été interpellée après avoir mortellement poignardé son ancien compagnon. Une enquête a été ouverte pour faire toute la lumière sur ce drame conjugal.",
-      "sources": "Le Parisien",
-      "url": "https://www.leparisien.fr/faits-divers/deja-mise-en-cause-pour-des-violences-cet-ete-une-trentenaire-soupconnee-davoir-poignarde-mortellement-son-ancien-compagnon-a-bordeaux-22-12-2026-4BFYU5BM7BFNFM2XZHQW6C4ILU.php",
-      "id": 7
-    },
-    {
-      "category": "fait_divers",
-      "title": "Hérault : impressionnant éboulement à Pégairolles-de-l'Escalette, les maisons ont tremblé",
-      "location": "Pégairolles-de-l'Escalette",
-      "lat": 43.8333,
-      "lon": 3.3333,
-      "is_abroad": false,
-      "is_new": true,
-      "published_at": "2026-12-22T10:30:11.656469+00:00",
-      "summary": "Une partie d'une falaise s'est détachée ce week-end, provoquant un éboulement spectaculaire qui a fait trembler les habitations. D'imposants blocs de pierre sont tombés dans la Lergue, obstruant la rivière sans faire de victime.",
-      "sources": "Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/22/impressionnant-eboulement-les-maisons-ont-tremble-dans-le-coeur-dherault-quand-une-partie-de-la-falaise-sest-detachee-13715675.php",
-      "id": 8
+      "id": 9
     },
     {
       "category": "fait_divers",
@@ -481,12 +495,12 @@
       "lat": 43.5387,
       "lon": 4.1287,
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-22T10:30:11.656469+00:00",
       "summary": "Un spécimen de requin-pyjama, espèce originaire des côtes sud-africaines, est né sur le littoral d'Occitanie. Il s'agit d'une première reproduction réussie de cette espèce sur le territoire français.",
       "sources": "L'Indépendant",
       "url": "https://www.lindependant.fr/2026/12/22/cest-une-premiere-en-france-un-bebe-requin-pyjama-est-ne-dans-le-gard-13715640.php",
-      "id": 9
+      "id": 10
     },
     {
       "category": "importante",
@@ -500,7 +514,7 @@
       "summary": "Le Premier ministre Sébastien Lecornu a annoncé la prolongation d'une semaine des soldes d'hiver pour soutenir les commerçants touchés par les dégradations. Cette mesure est saluée par le Conseil du commerce de France.",
       "sources": "Le Parisien, Midi Libre, L'Indépendant, Le Parisien / Midi Libre",
       "url": "https://www.midilibre.fr/2026/12/21/les-soldes-dhiver-vont-etre-prolongees-dune-semaine-cette-annee-voici-les-nouvelles-dates-durant-lesquelles-vous-pourrez-faire-de-belles-affaires-13714902.html",
-      "id": 10
+      "id": 11
     },
     {
       "category": "fait_divers",
@@ -514,7 +528,7 @@
       "summary": "Après plusieurs jours de manifestations violentes suite au placement du jeune Denzel, âgé de 9 ans, l'enfant sera finalement confié à des membres de sa famille avant Noël. Cette décision fait suite à des dénonciations de violences familiales et à des mobilisations de la communauté.",
       "sources": "Midi Libre, L'Indépendant",
       "url": "https://www.midilibre.fr/2026/12/21/son-placement-avait-declenche-des-violences-chez-les-gens-du-voyage-denzel-9-ans-sera-finalement-confie-a-sa-famille-avant-noel-13714895.html",
-      "id": 11
+      "id": 12
     },
     {
       "category": "importante",
@@ -528,7 +542,7 @@
       "summary": "Arrivé au pouvoir en 2017 sur une promesse pro-entreprises, Emmanuel Macron n'est pas parvenu à obtenir les résultats économiques espérés selon Le Monde. En parallèle, LFI prépare un programme de réforme de la police de la cave au grenier en vue de la présidentielle de 2027.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html",
-      "id": 12
+      "id": 13
     },
     {
       "category": "importante",
@@ -542,20 +556,6 @@
       "summary": "Plusieurs communes dirigées par des maires du Rassemblement national sont secouées par des polémiques concernant des symboles religieux et des comptines de fin d'année. Ces élus veulent mettre en avant des traditions chrétiennes au nom de l'identité locale.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
-      "id": 13
-    },
-    {
-      "category": "importante",
-      "title": "Pont de Crimée endommagé : la Russie contrainte d'utiliser des ferries pour les voyageurs",
-      "location": "Moscou",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "is_abroad": true,
-      "is_new": false,
-      "published_at": "2026-12-22T06:50:39.436622+00:00",
-      "summary": "À la suite de puissantes frappes ukrainiennes sur le pont de Crimée, le gouvernement russe a annoncé que les voyageurs en train seraient transportés par ferry. Cette situation complique nettement les liaisons entre la péninsule et le sud de la Russie.",
-      "sources": "L'Indépendant",
-      "url": "https://www.lindependant.fr/2026/12/22/guerre-en-ukraine-moscou-contrainte-dutiliser-des-ferries-pour-le-transport-de-voyageurs-apres-les-puissantes-frappes-de-kyiv-sur-le-pont-de-crimee-13714653.html",
       "id": 14
     }
   ],
@@ -1441,10 +1441,62 @@
       "belligerents": "Armée nationale libyenne (ANL) vs Factions rivales",
       "since": "2014",
       "status": "Instabilité politique et militaire",
-      "summary": "Transition au sommet de l'Armée nationale libyenne dans l'est du pays avec la désignation de Saddam Haftar pour succéder à son père.",
+      "summary": "La Libye demeure profondément fracturée depuis la chute du régime de Mouammar Kadhafi en 2011, s'enfonçant dans une guerre civile structurée en 2014 entre l'Armée nationale libyenne (ANL) dirigée par le maréchal Khalifa Haftar, ancrée à l'Est et soutenue par des puissances étrangères, et les autorités de l'Ouest reconnues par l'ONU. Les zones de combat se sont historiquement concentrées autour de Tripoli, de Syrte et du Croissant pétrolier, pivot économique du pays. Les enjeux stratégiques majeurs incluent le contrôle des vastes ressources hydrocarbures, la gestion des flux migratoires transsahariens vers l'Europe et l'influence géopolitique entre puissances régionales et internationales. Sur le plan humanitaire, la population subit des déplacements chroniques, des violations des droits humains et une instabilité institutionnelle permanente qui paralyse la reconstruction. En cette fin d'année 2026, malgré un cessez-le-feu formel globalement respecté depuis 2020, les pourparlers politiques interlibyens patinent et le pays reste divisé de facto en deux administrations rivales.",
       "source": "France 24",
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
-      "id": 13
+      "id": 13,
+      "timeline": [
+        {
+          "date": "Fév. 2011",
+          "event": "Déclenchement du soulèvement populaire contre le régime de Mouammar Kadhafi, soutenu par une intervention militaire de l'OTAN."
+        },
+        {
+          "date": "Mai 2014",
+          "event": "Lancement de l'Opération Dignité par le maréchal Khalifa Haftar dans l'Est libyen, marquant le début de la seconde guerre civile."
+        },
+        {
+          "date": "Déc. 2015",
+          "event": "Signature de l'Accord politique libyen à Skhirat sous l'égide de l'ONU, visant à instaurer un gouvernement d'union nationale."
+        },
+        {
+          "date": "Avril 2019",
+          "event": "Début de l'offensive de l'ANL pour s'emparer de Tripoli, provoquant des combats majeurs aux portes de la capitale."
+        },
+        {
+          "date": "Juin 2020",
+          "event": "Échec de l'offensive de Haftar sur Tripoli et stabilisation de la ligne de front à Syrte-Jufra."
+        },
+        {
+          "date": "Oct. 2020",
+          "event": "Signature d'un accord de cessez-le-feu permanent à Genève sous l'égide des Nations unies, prévoyant le départ des mercenaires étrangers."
+        },
+        {
+          "date": "Mar. 2022",
+          "event": "Installation du gouvernement de Fathi Bachagha à Syrte, rivalisant avec le gouvernement de Tripoli dirigé par Abdel Hamid Dbeibah."
+        }
+      ],
+      "recent_timeline": [
+        {
+          "date": "Juin 2026",
+          "event": "Reprise des pourparlers parrainés par l'ONU à Tunis pour tenter de débloquer le processus électoral bloqué."
+        },
+        {
+          "date": "Août 2026",
+          "event": "Escarmouches localisées signalées dans le sud-ouest libyen entre milices locales et forces affiliées à l'ANL."
+        },
+        {
+          "date": "Sept. 2026",
+          "event": "Visite conjointe de diplomates internationaux à Benghazi pour négocier la sécurisation des infrastructures pétrolières."
+        },
+        {
+          "date": "Nov. 2026",
+          "event": "Nouvel échec des factions rivales à s'entendre sur un cadre constitutionnel unifié pour l'organisation de scrutins nationaux."
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Maintien d'une partition de fait entre l'Est et l'Ouest, malgré un calme sécuritaire relatif dans les grands centres urbains."
+        }
+      ]
     },
     {
       "iso_n3": "376",
@@ -1487,10 +1539,62 @@
       "belligerents": "Tsahal (Armée israélienne) vs Hamas et factions alliées",
       "since": "2023",
       "status": "Actif / Conflit armé",
-      "summary": "Poursuite des frappes israéliennes ciblées dans la bande de Gaza touchant des infrastructures et des zones urbaines denses, sur fond de tensions régionales persistantes.",
+      "summary": "Le conflit israélo-palestinien a connu sa mutation la plus destructrice le 7 octobre 2023, déclenchant une guerre totale entre Tsahal d'un côté et le Hamas ainsi que ses factions alliées de l'autre, avec des répercussions majeures sur le front libanais face au Hezbollah. Les zones de combat ont principalement englobé l'enclave assiégée de la bande de Gaza, le sud du Liban et les zones frontalières du nord d'Israël, entraînant des destructions massives d'infrastructures urbaines. Les enjeux stratégiques incluent la redéfinition de l'équilibre sécuritaire au Moyen-Orient, le sort des otages israéliens et la dissuasion face à l'axe de la résistance pro-iranien. Sur le plan humanitaire, la population civile gazaouie subit une crise humanitaire catastrophique caractérisée par des déplacements massifs, des pénuries alimentaires aiguës et un effondrement sanitaire total, tandis que des dizaines de milliers de civils libanais et israéliens ont également été déplacés. Fin 2026, la région reste sous haute tension malgré l'instauration de fragiles trêves sectorielles et des accords de cessez-le-feu négociés laboriosement par la communauté internationale.",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "id": 14
+      "id": 14,
+      "timeline": [
+        {
+          "date": "Oct. 2023",
+          "event": "Attaque d'envergure menée par le Hamas contre Israël, provoquant une riposte militaire israélienne massive et le début de la guerre à Gaza."
+        },
+        {
+          "date": "Nov. 2023",
+          "event": "Mise en place d'une première trêve temporaire permettant la libération de dizaines d'otages en échange de prisonniers palestiniens."
+        },
+        {
+          "date": "Jan. 2024",
+          "event": "Saisine de la Cour internationale de justice par l'Afrique du Sud accusant Israël de génocide à Gaza."
+        },
+        {
+          "date": "Avril 2024",
+          "event": "Première confrontation directe interétatique entre l'Iran et Israël avec des tirs croisés de drones et de missiles balistiques."
+        },
+        {
+          "date": "Sept. 2024",
+          "event": "Intensification majeure des frappes israéliennes au Liban et élimination de la direction du Hezbollah, menant à une invasion terrestre limitée."
+        },
+        {
+          "date": "Nov. 2024",
+          "event": "Émission de mandats d'arrêt par la Cour pénale internationale contre des dirigeants israéliens et du Hamas."
+        },
+        {
+          "date": "Juin 2025",
+          "event": "Mise en place d'un mécanisme de stabilisation international pour superviser l'aide humanitaire dans le nord de la bande de Gaza."
+        }
+      ],
+      "recent_timeline": [
+        {
+          "date": "Juin 2026",
+          "event": "Signature d'un cessez-le-feu intérimaire au Liban-Sud sous l'égide des Nations unies et des États-Unis."
+        },
+        {
+          "date": "Août 2026",
+          "event": "Reprise de pourparlers indirects au Qatar pour négocier la libération des derniers otages retenus à Gaza."
+        },
+        {
+          "date": "Sept. 2026",
+          "event": "Début du retrait progressif de certaines unités de combat de Tsahal de secteurs urbanisés à Gaza."
+        },
+        {
+          "date": "Nov. 2026",
+          "event": "Déploiement accru de la force intérimaire des Nations unies et de l'armée libanaise le long de la frontière sud."
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Maintien d'un cessez-le-feu précaire à Gaza et au Liban, tandis que les efforts de reconstruction internationale peinent à démarrer."
+        }
+      ]
     },
     {
       "iso_n3": "504",
@@ -1542,25 +1646,63 @@
       "belligerents": "Forces armées royales marocaines vs. Front Polisario",
       "since": "1973",
       "status": "Reprise de la lutte armée à basse intensité",
-      "summary": "Le territoire disputé du Sahara occidental est le théâtre d'un conflit de basse intensité marqué par la rupture du cessez-le-feu de 1991 entre le Maroc et le Front Polisario, le long du mur de défense fortifié.",
+      "summary": "Le conflit du Sahara occidental oppose le Maroc, qui administre la majeure partie du territoire qu'il considère comme faisant partie intégrante de son royaume, au Front Polisario, mouvement indépendantiste sahraoui soutenant l'autodétermination et appuyé par l'Algérie. Les combats se déroulent principalement le long du mur de défense marocain (le berm) et dans les zones tampons de la zone militaire sous surveillance de la MINURSO. Les enjeux géostratégiques majeurs concernent la reconnaissance internationale de la souveraineté marocaine sur la région, l'accès aux riches ressources halieutiques et phosphatières locales, ainsi que la rivalité géopolitique persistante entre Rabat et Alger. Sur le plan humanitaire, la situation des réfugiés sahraouis dans les camps de Tindouf en Algérie demeure précaire et dépendante de l'aide internationale, tandis que le statut politique du territoire reste enlisé dans l'impasse diplomatique onusienne. En cette fin d'année 2026, la rupture du cessez-le-feu de 1991 intervenue fin 2020 continue de caractériser la situation par une guerre d'usure de basse intensité sans percée politique décisive.",
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_du_Sahara_occidental",
       "timeline": [
         {
           "date": "Fév. 1976",
-          "event": "Proclamation de la République arabe sahraouie démocratique (RASD)."
+          "event": "Proclamation de la République arabe sahraouie démocratique (RASD) par le Front Polisario après le départ de l'administration espagnole."
         },
         {
-          "date": "Sep. 1991",
-          "event": "Signature d'un accord de cessez-le-feu parrainé par l'ONU et création de la MINURSO."
+          "date": "Nov. 1975",
+          "event": "Organisation de la Marche verte par le roi Hassan II pour affirmer la souveraineté marocaine sur le Sahara occidental."
+        },
+        {
+          "date": "Sept. 1991",
+          "event": "Entrée en vigueur d'un cessez-le-feu parrainé par l'ONU et création de la MINURSO pour organiser un référendum d'autodétermination."
         },
         {
           "date": "Nov. 2020",
-          "event": "Rupture du cessez-le-feu suite à des incidents au poste-frontière d'El-Guerguerat."
+          "event": "Incident militaire au poste-frontière d'El Guergarat, entraînant la rupture du cessez-le-feu de 1991 par le Front Polisario."
+        },
+        {
+          "date": "Déc. 2020",
+          "event": "Reconnaissance par les États-Unis de la souveraineté marocaine sur le Sahara occidental en contrepartie de la normalisation des relations avec Israël."
+        },
+        {
+          "date": "Juillet 2023",
+          "event": "La France et plusieurs pays européens intensifient leur soutien diplomatique au plan d'autonomie marocain."
+        },
+        {
+          "date": "Mars 2025",
+          "event": "Nouvelle tournée infructueuse de l'envoyé personnel du secrétaire général de l'ONU, Staffan de Mistura, auprès des parties prenantes."
         }
       ],
       "source": "Le Monde International",
       "url": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
-      "id": 15
+      "id": 15,
+      "recent_timeline": [
+        {
+          "date": "Juin 2026",
+          "event": "Le Conseil de sécurité de l'ONU réaffirme la nécessité d'une solution politique mutuellement acceptable."
+        },
+        {
+          "date": "Août 2026",
+          "event": "Échanges de tirs d'artillerie sporadiques signalés par la MINURSO le long du mur de défense."
+        },
+        {
+          "date": "Sept. 2026",
+          "event": "Rabat inaugure de nouveaux projets d'infrastructure portuaire et routière dans les provinces du Sud."
+        },
+        {
+          "date": "Nov. 2026",
+          "event": "Le Front Polisario réitère son rejet de toute formule d'autonomie et exige la tenue d'un référendum."
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Poursuite du statu quo militaire et diplomatique, marqué par une absence de dialogue direct entre le Maroc et le Front Polisario."
+        }
+      ]
     }
   ]
 }
