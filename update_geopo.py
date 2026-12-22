@@ -440,6 +440,34 @@ def merge_world_facts_48h(
         if match is not None:
             # Même événement : on actualise la fiche existante sans la marquer "Nouveau"
             merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
+            if copy["_score_num"] > match["_score_num"] or copy["_ts"] >= match["_ts"]:
+                match.update(copy)
+            match["sources"] = merged_sources
+            match["is_new"] = False
+        else:
+            # Événement réellement inédit
+            copy["is_new"] = True
+            pool.append(copy)
+
+    # 3. Tri par score d'importance décroissant puis fraîcheur, et application des quotas régionaux
+    pool.sort(key=lambda x: (x["_score_num"], x["_ts"]), reverse=True)
+    selected: list[dict[str, Any]] = []
+    region_counts: dict[str, int] = {r: 0 for r in REGION_QUOTAS}
+
+    for item in pool:
+        region = str(item.get("region") or "").strip()
+        if region not in REGION_QUOTAS:
+            continue
+        if region == "Océanie" and item["_score_num"] < 3:
+            continue
+        if region_counts[region] >= REGION_QUOTAS[region]:
+            continue
+        region_counts[region] += 1
+        selected.append({k: v for k, v in item.items() if not k.startswith("_")})
+
+    return reindex_ids(selected)
+
+
 def _normalize_france_category(fact: dict[str, Any]) -> str:
     """
     Applique les règles strictes de classement France :
@@ -522,26 +550,25 @@ def merge_france_facts_24h(
 
 def load_existing_data() -> dict[str, Any]:
     """Charge l'ancien data.json s'il existe afin de servir de repli en cas d'erreur."""
-    if not os.path.exists(DATA_PATH):
-        return {
-            "daily_facts": [],
-            "weekly_facts": [],
-            "france_facts": [],
-            "conflict_zones": [],
-        }
-    try:
-        with open(DATA_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            if isinstance(data, dict):
-                return data
-    except Exception:
-        pass
-    return {
+    default_data: dict[str, Any] = {
         "daily_facts": [],
         "weekly_facts": [],
         "france_facts": [],
         "conflict_zones": [],
     }
+    if not os.path.exists(DATA_PATH):
+        return default_data
+    try:
+        with open(DATA_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                for key in ("daily_facts", "weekly_facts", "france_facts", "conflict_zones"):
+                    if not isinstance(data.get(key), list):
+                        data[key] = []
+                return data
+    except Exception:
+        pass
+    return default_data
 
 
 def main() -> None:
@@ -692,6 +719,11 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
                 print(f"[Gemini Conflits] {len(conflict_zones)} zones actives après fusion (repli).")
         except Exception as exc2:
             print(f"[Gemini Conflits] Échec repli : {exc2}")
+
+    daily_facts = daily_facts if isinstance(daily_facts, list) else []
+    weekly_facts = weekly_facts if isinstance(weekly_facts, list) else []
+    france_facts = france_facts if isinstance(france_facts, list) else []
+    conflict_zones = conflict_zones if isinstance(conflict_zones, list) else []
 
     updated_at_str = datetime.now(timezone.utc).strftime("%d/%m/%Y %H:%M UTC")
     payload = {
