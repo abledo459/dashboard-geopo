@@ -363,7 +363,7 @@
 
       <div class="flex-1 flex flex-col min-h-0 overflow-y-auto p-5 gap-5">
         <!-- Partie haute : Image Wikipédia (35%) + Double Chronologie (65%) -->
-        <div class="flex flex-col lg:flex-row gap-5 min-h-[260px]">
+        <div class="flex flex-col lg:flex-row gap-5 min-h-[260px] shrink-0">
           <div class="w-full lg:w-[35%] shrink-0 rounded-xl border border-slate-800/90 bg-slate-900/60 overflow-hidden flex items-center justify-center relative min-h-[210px]">
             <img id="conflictModalImage" src="" alt="Illustration Wikipédia du conflit" class="hidden w-full h-full object-cover max-h-[340px]" />
             <div id="conflictModalImagePlaceholder" class="text-xs font-mono text-slate-500 text-center p-4">
@@ -384,7 +384,7 @@
         </div>
 
         <!-- Partie basse : Description + boutons -->
-        <div class="flex-1 rounded-xl border border-slate-800/90 bg-slate-900/40 p-4 flex flex-col justify-between gap-4">
+        <div class="rounded-xl border border-slate-800/90 bg-slate-900/40 p-4 flex flex-col justify-between gap-4 shrink-0">
           <div class="space-y-2">
             <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-400">
               <span id="conflictModalStatus"></span>
@@ -623,6 +623,7 @@
       let hoveredFactId = null;
       let selectedConflictId = null;
       let hoveredConflictId = null;
+      let conflictModalRequestId = 0;
       let hoveredFrancePolygon = null;
       let hoveredFranceFactId = null;
       let selectedFranceFactId = null;
@@ -638,6 +639,7 @@
       let conflictSvg = null;
       let conflictMapGroup = null;
       let conflictZoneLayer = null;
+      let conflictLabelLayer = null;
       let conflictProjection = null;
       let conflictZoom = null;
 
@@ -727,6 +729,54 @@
 
       let currentZoomScale = 1;
 
+      function renderConflictLabels() {
+        if (!conflictLabelLayer || !conflictProjection) return;
+        conflictLabelLayer.selectAll('*').remove();
+
+        const pathGen = d3.geoPath().projection(conflictProjection);
+        const activeId = hoveredConflictId !== null ? hoveredConflictId : selectedConflictId;
+        const list = getFilteredConflicts();
+        const k = Math.max(1, currentZoomScale || 1);
+
+        list.forEach((c) => {
+          const isSelected = c.id === selectedConflictId;
+          const isActive = c.id === activeId;
+          const labelText = (c.zone_label || c.country || '').toUpperCase();
+          if (!labelText || !(k >= 2.6 || isActive || isSelected)) return;
+
+          const geom = normalizeConflictPolygon(c);
+          if (!geom) return;
+
+          const bounds = pathGen.bounds({ type: 'Feature', geometry: geom });
+          const [x0, y0] = bounds[0];
+          const [x1] = bounds[1];
+          const labelX = (x0 + x1) / 2;
+          const labelY = y0 - 8 / k;
+
+          const textEl = conflictLabelLayer.append('text')
+            .attr('class', 'conflict-tactical-label')
+            .attr('x', labelX)
+            .attr('y', labelY)
+            .attr('text-anchor', 'middle')
+            .style('font-size', `${9 / k}px`)
+            .text(labelText);
+
+          const bbox = textEl.node().getBBox();
+          const padX = 5 / k;
+          const padY = 2 / k;
+          conflictLabelLayer.insert('rect', () => textEl.node())
+            .attr('x', bbox.x - padX)
+            .attr('y', bbox.y - padY)
+            .attr('width', bbox.width + padX * 2)
+            .attr('height', bbox.height + padY * 2)
+            .attr('rx', 4 / k)
+            .attr('fill', 'rgba(2, 6, 23, 0.78)')
+            .attr('stroke', 'rgba(148, 163, 184, 0.25)')
+            .attr('stroke-width', 1 / k)
+            .style('pointer-events', 'none');
+        });
+      }
+
       function renderConflictZonesOverlay() {
         if (!conflictZoneLayer || !conflictProjection) return;
         conflictZoneLayer.selectAll('*').remove();
@@ -752,6 +802,7 @@
           const isActive = c.id === activeId;
 
           const g = conflictZoneLayer.append('g')
+            .attr('data-conflict-id', String(c.id))
             .attr('class', `conflict-tactical-zone${isSelected ? ' is-selected' : ''}${isActive ? ' is-active' : ''}`);
 
           g.append('path')
@@ -797,46 +848,23 @@
             .attr('stroke', '#ffffff')
             .attr('stroke-width', 0.9 / k);
 
-          const labelText = (c.zone_label || c.country || '').toUpperCase();
-          if (labelText && (k >= 2.6 || isActive || isSelected)) {
-            const labelX = (x0 + x1) / 2;
-            const labelY = y0 - 8 / k;
-            const textEl = g.append('text')
-              .attr('class', 'conflict-tactical-label')
-              .attr('x', labelX)
-              .attr('y', labelY)
-              .attr('text-anchor', 'middle')
-              .style('font-size', `${9 / k}px`)
-              .text(labelText);
-
-            const bbox = textEl.node().getBBox();
-            const padX = 5 / k;
-            const padY = 2 / k;
-            g.insert('rect', 'text')
-              .attr('x', bbox.x - padX)
-              .attr('y', bbox.y - padY)
-              .attr('width', bbox.width + padX * 2)
-              .attr('height', bbox.height + padY * 2)
-              .attr('rx', 4 / k)
-              .attr('fill', 'rgba(2, 6, 23, 0.78)')
-              .attr('stroke', 'rgba(148, 163, 184, 0.25)')
-              .attr('stroke-width', 1 / k)
-              .style('pointer-events', 'none');
-          }
-
           g.on('mouseenter', () => {
             hoveredConflictId = c.id;
             g.select('.conflict-tactical-fill').attr('fill-opacity', 0.42);
+            renderConflictLabels();
           });
           g.on('mouseleave', () => {
             hoveredConflictId = null;
             g.select('.conflict-tactical-fill').attr('fill-opacity', isSelected ? 0.34 : 0.24);
+            renderConflictLabels();
           });
           g.on('click', (e) => {
             e.stopPropagation();
             selectConflict(c);
           });
         });
+
+        renderConflictLabels();
       }
 
       async function fetchWikipediaThumbnail(wikiUrl, fallbackTitle) {
@@ -878,8 +906,14 @@
         return img || '';
       }
 
+      function closeConflictModal() {
+        conflictModalRequestId++;
+        byId('conflictModal').classList.add('hidden');
+      }
+
       async function showConflictDetail(conflict) {
         if (!conflict) return;
+        const requestId = ++conflictModalRequestId;
         const cfg = CONFLICT_TYPE_CONFIG[conflict.type] || CONFLICT_TYPE_CONFIG.insurrection;
         const badge = byId('conflictModalTypeBadge');
         badge.textContent = cfg.label.toUpperCase();
@@ -949,7 +983,7 @@
 
         const relatedBtn = byId('conflictRelatedNewsBtn');
         relatedBtn.onclick = async () => {
-          byId('conflictModal').classList.add('hidden');
+          closeConflictModal();
           await setViewMode('globe');
           const keyword = (conflict.country || '').toLowerCase();
           const match = DAILY_FACTS.find((f) =>
@@ -964,6 +998,9 @@
 
         const imgEl = byId('conflictModalImage');
         const phEl = byId('conflictModalImagePlaceholder');
+        imgEl.onload = null;
+        imgEl.onerror = null;
+        imgEl.removeAttribute('src');
         imgEl.classList.add('hidden');
         phEl.classList.remove('hidden');
         phEl.textContent = 'Chargement de l\'illustration Wikipédia…';
@@ -971,15 +1008,19 @@
         byId('conflictModal').classList.remove('hidden');
 
         const thumb = await fetchWikipediaThumbnail(conflict.wikipedia_url, conflict.country);
+        if (requestId !== conflictModalRequestId) return;
+
         if (thumb) {
-          imgEl.src = thumb;
           imgEl.onload = () => {
+            if (requestId !== conflictModalRequestId) return;
             imgEl.classList.remove('hidden');
             phEl.classList.add('hidden');
           };
           imgEl.onerror = () => {
+            if (requestId !== conflictModalRequestId) return;
             phEl.textContent = 'Illustration Wikipédia indisponible';
           };
+          imgEl.src = thumb;
         } else {
           phEl.textContent = 'Illustration Wikipédia indisponible';
         }
@@ -1050,11 +1091,16 @@
           btn.addEventListener('click', () => selectConflict(c));
           btn.addEventListener('mouseenter', () => {
             hoveredConflictId = c.id;
-            renderConflictZonesOverlay();
+            const safeId = String(c.id).replace(/"/g, '');
+            conflictZoneLayer?.select(`g[data-conflict-id="${safeId}"] .conflict-tactical-fill`).attr('fill-opacity', 0.42);
+            renderConflictLabels();
           });
           btn.addEventListener('mouseleave', () => {
             hoveredConflictId = null;
-            renderConflictZonesOverlay();
+            const safeId = String(c.id).replace(/"/g, '');
+            const fillOp = c.id === selectedConflictId ? 0.34 : 0.24;
+            conflictZoneLayer?.select(`g[data-conflict-id="${safeId}"] .conflict-tactical-fill`).attr('fill-opacity', fillOp);
+            renderConflictLabels();
           });
           panel.appendChild(btn);
         });
@@ -1076,6 +1122,11 @@
           }
         }
         if (loading) loading.classList.add('hidden');
+
+        if (conflictSvg) {
+          renderConflictZonesOverlay();
+          return;
+        }
 
         const width = container.clientWidth || 900;
         const height = container.clientHeight || 540;
@@ -1099,6 +1150,7 @@
           .attr('d', pathGen);
 
         conflictZoneLayer = conflictMapGroup.append('g').attr('id', 'conflictZoneLayer');
+        conflictLabelLayer = conflictMapGroup.append('g').attr('id', 'conflictLabelLayer').style('pointer-events', 'none');
 
         conflictZoom = d3.zoom()
           .scaleExtent([1, 8])
@@ -1732,7 +1784,15 @@
         byId('globeViz').classList.toggle('hidden', isConflicts);
         byId('conflictLegend').classList.toggle('hidden', !isConflicts);
         byId('conflictLegend').classList.toggle('flex', isConflicts);
-        byId('globeLegend').classList.toggle('hidden', isConflicts);
+
+        const globeLegend = byId('globeLegend');
+        if (isConflicts) {
+          globeLegend.classList.add('hidden');
+          globeLegend.classList.remove('sm:flex');
+        } else {
+          globeLegend.classList.add('hidden', 'sm:flex');
+        }
+
         byId('openFranceBtn').classList.toggle('hidden', isConflicts);
         byId('conflictHeaderBar').classList.toggle('hidden', !isConflicts);
         byId('conflictPanel').classList.toggle('hidden', !isConflicts);
@@ -1793,7 +1853,7 @@
               const container = byId('globeViz');
               globeInstance.width(container.clientWidth);
               globeInstance.height(container.clientHeight);
-            } else if (viewMode === 'conflicts') {
+            } else if (viewMode === 'conflicts' && !conflictSvg) {
               ensureConflictMap();
             }
           }, 50);
@@ -1806,11 +1866,9 @@
           renderConflictZonesOverlay();
         });
 
-        byId('closeConflictModalBtn')?.addEventListener('click', () => {
-          byId('conflictModal').classList.add('hidden');
-        });
+        byId('closeConflictModalBtn')?.addEventListener('click', closeConflictModal);
         byId('conflictModal')?.addEventListener('click', (e) => {
-          if (e.target === byId('conflictModal')) byId('conflictModal').classList.add('hidden');
+          if (e.target === byId('conflictModal')) closeConflictModal();
         });
 
         document.querySelectorAll('.cfilter-chip').forEach((chip) => {
@@ -1872,7 +1930,7 @@
 
         document.addEventListener('keydown', (e) => {
           if (e.key !== 'Escape') return;
-          if (!byId('conflictModal').classList.contains('hidden')) byId('conflictModal').classList.add('hidden');
+          if (!byId('conflictModal').classList.contains('hidden')) closeConflictModal();
           else if (!byId('franceModal').classList.contains('hidden')) closeFranceModal();
           else if (!byId('methodModal').classList.contains('hidden')) closeModal();
           else if (!byId('detailCard').classList.contains('hidden')) byId('closeDetailBtn').click();
