@@ -42,6 +42,36 @@ FRANCE_FEEDS = {
     "Sud Ouest": "https://www.sudouest.fr/rss.xml",
 }
 
+# Sources locales réservées EXCLUSIVEMENT aux faits divers
+FAITS_DIVERS_ONLY_SOURCES = {"midi libre", "l'indépendant", "l'independant"}
+
+# Mots-clés imposant un classement en "importante" (jamais en "fait_divers")
+IMPORTANT_FRANCE_KEYWORDS = {
+    "dgsi", "attentat", "terrorisme", "terroriste", "état d'urgence", "etat d'urgence",
+    "sécurité nationale", "securite nationale", "elysée", "elysee", "matignon",
+    "assemblée nationale", "assemblee nationale", "sénat", "senat", "défense", "defense",
+    "ministre", "président", "president", "gouvernement", "loi", "réforme", "reforme",
+}
+
+# URLs Wikipédia FR de référence pour fiabiliser les liens et illustrations
+CONFLICT_WIKI_FALLBACKS = {
+    "ukraine": "https://fr.wikipedia.org/wiki/Guerre_russo-ukrainienne",
+    "soudan": "https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(depuis_2023)",
+    "rd congo": "https://fr.wikipedia.org/wiki/Guerre_du_Kivu",
+    "république démocratique du congo": "https://fr.wikipedia.org/wiki/Guerre_du_Kivu",
+    "birmanie": "https://fr.wikipedia.org/wiki/Guerre_civile_en_Birmanie_(depuis_2021)",
+    "myanmar": "https://fr.wikipedia.org/wiki/Guerre_civile_en_Birmanie_(depuis_2021)",
+    "mali": "https://fr.wikipedia.org/wiki/Guerre_du_Mali",
+    "libye": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_guerre_civile_libyenne",
+    "yémen": "https://fr.wikipedia.org/wiki/Guerre_civile_y%C3%A9m%C3%A9nite",
+    "yemen": "https://fr.wikipedia.org/wiki/Guerre_civile_y%C3%A9m%C3%A9nite",
+    "syrie": "https://fr.wikipedia.org/wiki/Guerre_civile_syrienne",
+    "palestine": "https://fr.wikipedia.org/wiki/Conflit_isra%C3%A9lo-palestinien",
+    "gaza": "https://fr.wikipedia.org/wiki/Guerre_entre_Isra%C3%ABl_et_le_Hamas_(depuis_2023)",
+    "israël": "https://fr.wikipedia.org/wiki/Conflit_isra%C3%A9lo-palestinien",
+    "liban": "https://fr.wikipedia.org/wiki/Conflit_entre_Isra%C3%ABl_et_le_Liban",
+}
+
 STOPWORDS_FR = {
     "les", "des", "une", "dans", "pour", "par", "sur", "avec", "sans", "plus",
     "moins", "entre", "vers", "chez", "sous", "depuis", "avant", "après", "apres",
@@ -218,18 +248,26 @@ def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
         if not country or not isinstance(poly, dict):
             continue
 
-        # Nettoyage de la timeline (max 10 tournants majeurs)
-        raw_timeline = item.get("timeline")
-        timeline: list[dict[str, str]] = []
-        if isinstance(raw_timeline, list):
-            for step in raw_timeline:
-                if not isinstance(step, dict):
-                    continue
-                date_str = str(step.get("date") or "").strip()
-                event_str = str(step.get("event") or "").strip()
-                if date_str and event_str:
-                    timeline.append({"date": date_str, "event": event_str})
-        timeline = timeline[:10]
+        def _clean_timeline(raw_tl: Any, limit: int) -> list[dict[str, str]]:
+            out_tl: list[dict[str, str]] = []
+            if isinstance(raw_tl, list):
+                for step in raw_tl:
+                    if not isinstance(step, dict):
+                        continue
+                    date_str = str(step.get("date") or "").strip()
+                    event_str = str(step.get("event") or "").strip()
+                    if date_str and event_str:
+                        out_tl.append({"date": date_str, "event": event_str})
+            return out_tl[:limit]
+
+        # Chronologie générale (max 10 tournants majeurs) + chronologie 6 derniers mois (max 5)
+        timeline = _clean_timeline(item.get("timeline"), 10)
+        recent_timeline = _clean_timeline(item.get("recent_timeline"), 5)
+
+        wiki_url = str(item.get("wikipedia_url") or "").strip()
+        country_key = country.lower()
+        if not wiki_url or "wikipedia.org/wiki/" not in wiki_url or wiki_url.endswith(f"/{country}"):
+            wiki_url = CONFLICT_WIKI_FALLBACKS.get(country_key, wiki_url)
 
         cleaned.append({
             "iso_n3": str(item.get("iso_n3") or "").strip(),
@@ -244,8 +282,9 @@ def sanitize_conflict_zones(items: Any) -> list[dict[str, Any]]:
             "since": str(item.get("since") or "").strip(),
             "status": str(item.get("status") or "Actif").strip(),
             "summary": str(item.get("summary") or "").strip(),
-            "wikipedia_url": str(item.get("wikipedia_url") or "").strip(),
+            "wikipedia_url": wiki_url,
             "timeline": timeline,
+            "recent_timeline": recent_timeline,
             "source": str(item.get("source") or "").strip(),
             "url": str(item.get("url") or "").strip(),
         })
@@ -279,9 +318,13 @@ def merge_conflict_zones(
             old = pool[k]
             merged = dict(old)
             merged.update(z)
-            # On privilégie la nouvelle timeline si elle est non vide, sinon on garde l'ancienne
-            if not z.get("timeline") and old.get("timeline"):
+            # On privilégie la nouvelle timeline si elle est plus étoffée, sinon on garde l'ancienne
+            if len(z.get("timeline") or []) < len(old.get("timeline") or []) and old.get("timeline"):
                 merged["timeline"] = old["timeline"]
+            if not z.get("recent_timeline") and old.get("recent_timeline"):
+                merged["recent_timeline"] = old["recent_timeline"]
+            if len(str(z.get("summary") or "")) < 80 and len(str(old.get("summary") or "")) >= 80:
+                merged["summary"] = old["summary"]
             if not z.get("wikipedia_url") and old.get("wikipedia_url"):
                 merged["wikipedia_url"] = old["wikipedia_url"]
             pool[k] = merged
@@ -397,27 +440,23 @@ def merge_world_facts_48h(
         if match is not None:
             # Même événement : on actualise la fiche existante sans la marquer "Nouveau"
             merged_sources = _merge_sources(match.get("sources"), copy.get("sources"))
-            if copy["_score_num"] > match["_score_num"] or copy["_ts"] >= match["_ts"]:
-                match.update(copy)
-            match["sources"] = merged_sources
-            match["is_new"] = False
-        else:
-            # Événement réellement inédit
-            copy["is_new"] = True
-            pool.append(copy)
+def _normalize_france_category(fact: dict[str, Any]) -> str:
+    """
+    Applique les règles strictes de classement France :
+    - Attentat déjoué / DGSI / sécurité nationale -> toujours 'importante'
+    - L'Indépendant / Midi Libre -> exclusivement 'fait_divers'
+    """
+    text = f"{fact.get('title', '')} {fact.get('summary', '')}".lower()
+    if any(kw in text for kw in IMPORTANT_FRANCE_KEYWORDS):
+        return "importante"
 
-    # 3. Application des quotas régionaux par importance décroissante puis fraîcheur
-    selected: list[dict[str, Any]] = []
-    for region, quota in REGION_QUOTAS.items():
-        reg_items = [c for c in pool if str(c.get("region") or "").strip() == region]
-        if region == "Océanie":
-            reg_items = [c for c in reg_items if c["_score_num"] >= 3]
-        reg_items.sort(key=lambda x: (x["_score_num"], x["_ts"]), reverse=True)
-        for item in reg_items[:quota]:
-            clean_item = {k: v for k, v in item.items() if not k.startswith("_")}
-            selected.append(clean_item)
+    sources_lower = str(fact.get("sources") or "").lower()
+    source_parts = [p.strip() for p in sources_lower.split(",") if p.strip()]
+    if source_parts and all(s in FAITS_DIVERS_ONLY_SOURCES for s in source_parts):
+        return "fait_divers"
 
-    return reindex_ids(selected)
+    cat = str(fact.get("category") or "importante").strip()
+    return "fait_divers" if cat == "fait_divers" else "importante"
 
 
 def merge_france_facts_24h(
@@ -439,6 +478,7 @@ def merge_france_facts_24h(
         if age_hours > 24.0:
             continue
         copy = dict(fact)
+        copy["category"] = _normalize_france_category(copy)
         copy["is_new"] = False
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
 
@@ -448,6 +488,7 @@ def merge_france_facts_24h(
             if copy["_ts"] >= match["_ts"]:
                 match.update(copy)
             match["sources"] = merged_sources
+            match["category"] = _normalize_france_category(match)
             match["is_new"] = False
         else:
             pool.append(copy)
@@ -460,6 +501,7 @@ def merge_france_facts_24h(
         if age_hours > 24.0:
             continue
         copy = dict(fact)
+        copy["category"] = _normalize_france_category(copy)
         copy["_ts"] = dt.timestamp() if dt else now.timestamp()
 
         match = next((p for p in pool if is_same_topic(p, copy)), None)
@@ -468,6 +510,7 @@ def merge_france_facts_24h(
             if copy["_ts"] >= match["_ts"]:
                 match.update(copy)
             match["sources"] = merged_sources
+            match["category"] = _normalize_france_category(match)
             match["is_new"] = False
         else:
             copy["is_new"] = True
@@ -568,7 +611,13 @@ Tu es un journaliste francophone.
 À partir des dépêches France suivantes (JSON) :
 {json.dumps(france_items[:28], ensure_ascii=False)}
 
-RÈGLE ANTI-DOUBLON : regroupe les dépêches qui parlent du même événement en une seule actualité.
+RÈGLES STRICTES :
+1. ANTI-DOUBLON : regroupe les dépêches qui parlent du même événement en une seule actualité.
+2. CLASSEMENT "importante" vs "fait_divers" :
+   - Tout événement de sécurité nationale, terrorisme ou attentat déjoué (ex: DGSI), politique nationale, économie nationale ou décision de justice majeure DOIT être classé en "importante", JAMAIS en "fait_divers".
+   - Les dépêches provenant UNIQUEMENT de "L'Indépendant" ou "Midi Libre" servent EXCLUSIVEMENT à alimenter la catégorie "fait_divers", jamais les actualités générales "importante".
+3. FILTRE GÉOGRAPHIQUE ÉTRANGER :
+   - EXCLUE totalement toute actualité internationale qui n'a AUCUN lien direct avec la France ou des ressortissants français (ex: ne mets PAS une info sur Beyrouth ou un autre pays si elle ne concerne pas directement la France).
 
 Retourne UNIQUEMENT un tableau JSON de 8 à 12 actualités France pertinentes. Chaque élément doit avoir :
 - "category" : "importante" ou "fait_divers"
@@ -604,10 +653,9 @@ Contraintes strictes :
 - Entre 8 et 16 sommets [longitude, latitude] formant une boucle fermée (premier point == dernier point).
 - Respecter strictement la géographie réelle (ne pas couvrir tout un pays si le conflit est localisé).
 - Utiliser des coordonnées décimales précises à 1 ou 2 décimales.
-
-Pour chaque zone, fournis aussi une "timeline" :
-- Sélectionne AU MAXIMUM 10 étapes qui sont les TOURNANTS LES PLUS IMPORTANTS de toute l'histoire du conflit (déclenchement, offensives majeures, accords, bascules stratégiques), et PAS simplement les 10 derniers événements récents.
-- Classe-les de la plus ancienne à la plus récente.
+Pour chaque zone, fournis aussi DEUX chronologies distinctes :
+1. "timeline" : les **10 tournants historiques majeurs** de toute l'histoire du conflit (déclenchement, offensives majeures, accords, bascules stratégiques), et PAS simplement les derniers événements récents. Pour tout conflit long (ex: Birmanie/Myanmar depuis 2021, Mali, Libye, Ukraine, Soudan, RDC), fournis OBLIGATOIREMENT entre 6 et 10 points (jamais 0 ou 3).
+2. "recent_timeline" : les **5 événements les plus marquants des 6 derniers mois** (classés du plus ancien au plus récent).
 
 Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 - "iso_n3" (string code ISO numérique 3 chiffres du pays principal)
@@ -620,9 +668,10 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 - "belligerents" (string)
 - "since" (année string)
 - "status" (string court)
-- "summary" (2 à 4 phrases complètes en français décrivant les enjeux et la situation)
-- "wikipedia_url" (URL de la page Wikipédia en français du conflit, ex: "https://fr.wikipedia.org/wiki/...")
+- "summary" (3 à 5 phrases complètes et détaillées en français décrivant les causes, les acteurs et la situation actuelle)
+- "wikipedia_url" (URL exacte de la page Wikipédia en français du CONFLIT, et pas simplement du pays, ex: "https://fr.wikipedia.org/wiki/Guerre_civile_en_Birmanie_(depuis_2021)")
 - "timeline" : tableau de max 10 objets {{"date": "Fév. 2022", "event": "Description courte du tournant majeur"}}
+- "recent_timeline" : tableau de max 5 objets {{"date": "Oct. 2026", "event": "Description courte du fait marquant des 6 derniers mois"}}
 - "source" (string)
 - "url" (string)
 """
