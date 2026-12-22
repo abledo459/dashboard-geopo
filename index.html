@@ -233,10 +233,15 @@
         <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#eab308]"></span>Insurrection / Régional</span>
       </div>
 
-      <!-- Bouton d'accès rapide Zoom France -->
-      <button id="openFranceBtn" type="button" class="absolute top-3 right-3 z-20 px-3 py-1.5 rounded-full bg-slate-950/85 hover:bg-sky-500/20 border border-slate-700/80 hover:border-sky-400/70 text-[11px] font-mono text-slate-200 hover:text-sky-300 backdrop-blur flex items-center gap-1.5 transition shadow-lg">
-        <span>Zoom France</span>
-      </button>
+      <!-- Boutons d'accès rapide (en haut à droite de la carte) -->
+      <div class="absolute top-3 right-3 z-20 flex items-center gap-2">
+        <button id="toggleSidebarBtn" type="button" title="Masquer / afficher la liste" class="hidden lg:flex px-3 py-1.5 rounded-full bg-slate-950/85 hover:bg-slate-800 border border-slate-700/80 text-[11px] font-mono text-slate-200 backdrop-blur items-center gap-1.5 transition shadow-lg">
+          <span id="toggleSidebarLabel">Masquer la liste</span>
+        </button>
+        <button id="openFranceBtn" type="button" class="px-3 py-1.5 rounded-full bg-slate-950/85 hover:bg-sky-500/20 border border-slate-700/80 hover:border-sky-400/70 text-[11px] font-mono text-slate-200 hover:text-sky-300 backdrop-blur flex items-center gap-1.5 transition shadow-lg">
+          <span>Zoom France</span>
+        </button>
+      </div>
 
       <!-- Carte de détail flottante (Globe 3D) -->
       <div id="detailCard" class="hidden fixed inset-x-0 bottom-0 max-h-[52vh] rounded-t-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:top-4 sm:left-4 sm:w-[400px] sm:max-h-[82%] sm:rounded-2xl overflow-y-auto z-[60] bg-[#060b18]/95 border border-slate-800/90 shadow-2xl backdrop-blur-md p-5">
@@ -269,7 +274,7 @@
     </section>
 
     <!-- PANNEAU LATÉRAL -->
-    <aside class="w-full lg:w-[400px] h-[44vh] lg:h-full border-t lg:border-t-0 lg:border-l border-slate-800/80 bg-slate-950 flex flex-col shrink-0 z-10">
+    <aside id="sidebarPanel" class="w-full lg:w-[400px] h-[44vh] lg:h-full border-t lg:border-t-0 lg:border-l border-slate-800/80 bg-slate-950 flex flex-col shrink-0 z-10 transition-all duration-200">
       <!-- En-tête & Filtres Conflits 2D -->
       <div id="conflictHeaderBar" class="hidden p-3 border-b border-slate-800/80 space-y-2 shrink-0">
         <div class="flex items-center justify-between">
@@ -357,7 +362,7 @@
       </div>
 
       <div class="flex-1 flex flex-col min-h-0 overflow-y-auto p-5 gap-5">
-        <!-- Partie haute : Image Wikipédia (35%) + Chronologie (65%) -->
+        <!-- Partie haute : Image Wikipédia (35%) + Double Chronologie (65%) -->
         <div class="flex flex-col lg:flex-row gap-5 min-h-[260px]">
           <div class="w-full lg:w-[35%] shrink-0 rounded-xl border border-slate-800/90 bg-slate-900/60 overflow-hidden flex items-center justify-center relative min-h-[210px]">
             <img id="conflictModalImage" src="" alt="Illustration Wikipédia du conflit" class="hidden w-full h-full object-cover max-h-[340px]" />
@@ -366,9 +371,15 @@
             </div>
           </div>
 
-          <div class="flex-1 min-w-0 rounded-xl border border-slate-800/90 bg-slate-900/40 p-4 overflow-y-auto max-h-[340px]">
-            <h3 class="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-semibold mb-3">Chronologie des tournants majeurs</h3>
-            <ol id="conflictModalTimeline" class="relative border-l border-slate-700/80 ml-2 space-y-3 pl-4"></ol>
+          <div class="flex-1 min-w-0 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-slate-800/90 bg-slate-900/40 p-4 overflow-y-auto max-h-[340px]">
+              <h3 class="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-semibold mb-3">Tournants majeurs (10 max)</h3>
+              <ol id="conflictModalTimeline" class="relative border-l border-slate-700/80 ml-2 space-y-3 pl-4"></ol>
+            </div>
+            <div class="rounded-xl border border-slate-800/90 bg-slate-900/40 p-4 overflow-y-auto max-h-[340px]">
+              <h3 class="text-[11px] font-mono uppercase tracking-wider text-sky-300 font-semibold mb-3">6 derniers mois (5 max)</h3>
+              <ol id="conflictModalRecentTimeline" class="relative border-l border-slate-700/80 ml-2 space-y-3 pl-4"></ol>
+            </div>
           </div>
         </div>
 
@@ -504,7 +515,6 @@
         }
       ];
 
-      // Polygones GeoJSON multi-sommets (sens horaire CW pour D3 v7) suivant la forme réelle des théâtres
       const CONFLICT_ZONES = [
         {
           id: 1,
@@ -512,6 +522,7 @@
           country: 'Ukraine',
           zone_label: 'EST & SUD UKRAINE',
           type: 'international',
+          intensity_rank: 5,
           lat: 48.1,
           lon: 36.8,
           zone_polygon: {
@@ -528,7 +539,10 @@
           status: 'Actif — haute intensité',
           summary: 'Guerre interétatique majeure le long de la ligne de front orientale et méridionale.',
           source: 'Presse internationale',
-          url: 'https://www.bbc.com/news/world-europe'
+          url: 'https://www.bbc.com/news/world-europe',
+          wikipedia_url: 'https://fr.wikipedia.org/wiki/Guerre_russo-ukrainienne',
+          timeline: [],
+          recent_timeline: []
         },
         {
           id: 2,
@@ -536,6 +550,7 @@
           country: 'Soudan',
           zone_label: 'KHARTOUM & DARFOUR',
           type: 'intra_national',
+          intensity_rank: 4,
           lat: 14.5,
           lon: 28.0,
           zone_polygon: {
@@ -552,7 +567,10 @@
           status: 'Actif — guerre civile',
           summary: 'Affrontements armés majeurs entre Khartoum, le Kordofan et le Darfour.',
           source: 'ReliefWeb',
-          url: 'https://reliefweb.int/'
+          url: 'https://reliefweb.int/',
+          wikipedia_url: 'https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(depuis_2023)',
+          timeline: [],
+          recent_timeline: []
         },
         {
           id: 3,
@@ -560,6 +578,7 @@
           country: 'RD Congo',
           zone_label: 'EST RDC (KIVU / ITURI)',
           type: 'insurrection',
+          intensity_rank: 4,
           lat: -1.4,
           lon: 29.0,
           zone_polygon: {
@@ -575,7 +594,10 @@
           status: 'Actif — foyer oriental',
           summary: 'Affrontements concentrés dans le couloir oriental (Ituri, Nord-Kivu et Sud-Kivu).',
           source: 'ReliefWeb',
-          url: 'https://reliefweb.int/'
+          url: 'https://reliefweb.int/',
+          wikipedia_url: 'https://fr.wikipedia.org/wiki/Guerre_du_Kivu',
+          timeline: [],
+          recent_timeline: []
         }
       ];
 
@@ -697,7 +719,6 @@
         if (first[0] !== last[0] || first[1] !== last[1]) {
           ring.push([first[0], first[1]]);
         }
-        // D3 v7 attend un sens horaire (CW) pour les polygones sphériques < hémisphère
         if (typeof d3 !== 'undefined' && d3.geoArea({ type: 'Polygon', coordinates: [ring] }) > 2 * Math.PI) {
           ring.reverse();
         }
@@ -729,12 +750,10 @@
           const [x1, y1] = bounds[1];
           const isSelected = c.id === selectedConflictId;
           const isActive = c.id === activeId;
-          const isLarge = (x1 - x0) > 18;
 
           const g = conflictZoneLayer.append('g')
             .attr('class', `conflict-tactical-zone${isSelected ? ' is-selected' : ''}${isActive ? ' is-active' : ''}`);
 
-          // Polygone tactique semi-transparent + bordure fine adaptée au zoom (A.2 & A.4)
           g.append('path')
             .attr('class', `conflict-tactical-fill${c.type === 'international' ? ' conflict-pulse' : ''}`)
             .attr('d', dPath)
@@ -744,7 +763,6 @@
             .attr('stroke-width', (isSelected || isActive ? 1.5 : 1.0) / k)
             .attr('stroke-opacity', 0.95);
 
-          // Zone de clic élargie invisible pour faciliter le clic sur les petits foyers
           g.append('path')
             .attr('d', dPath)
             .attr('fill', 'transparent')
@@ -752,7 +770,6 @@
             .attr('stroke-width', 14 / k)
             .style('pointer-events', 'all');
 
-          // Tirets de démarcation internes discrets (A.2 : pas de croix centrale)
           g.append('path')
             .attr('class', 'conflict-tactical-dash')
             .attr('d', dPath)
@@ -761,7 +778,6 @@
             .attr('stroke-opacity', 0.4)
             .attr('stroke-width', 0.65 / k);
 
-          // Repère visuel (halo radar animé + point) visible à tous les niveaux de zoom
           const cx = (x0 + x1) / 2;
           const cy = (y0 + y1) / 2;
           const markerG = g.append('g')
@@ -781,7 +797,6 @@
             .attr('stroke', '#ffffff')
             .attr('stroke-width', 0.9 / k);
 
-          // Label intelligent en pastille blanche centrée au-dessus de la zone (visible à partir de k >= 2.6)
           const labelText = (c.zone_label || c.country || '').toUpperCase();
           if (labelText && (k >= 2.6 || isActive || isSelected)) {
             const labelX = (x0 + x1) / 2;
@@ -825,22 +840,42 @@
       }
 
       async function fetchWikipediaThumbnail(wikiUrl, fallbackTitle) {
-        try {
-          let title = '';
-          if (wikiUrl && wikiUrl.includes('/wiki/')) {
-            title = decodeURIComponent(wikiUrl.split('/wiki/')[1].split('#')[0]);
-          } else if (fallbackTitle) {
-            title = fallbackTitle;
-          }
+        const trySummary = async (lang, title) => {
           if (!title) return '';
-          const apiUrl = `https://fr.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`;
-          const res = await fetch(apiUrl);
-          if (!res.ok) return '';
-          const data = await res.json();
-          return (data.thumbnail && data.thumbnail.source) || (data.originalimage && data.originalimage.source) || '';
-        } catch (_) {
-          return '';
+          try {
+            const res = await fetch(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`);
+            if (!res.ok) return '';
+            const data = await res.json();
+            return (data.thumbnail && data.thumbnail.source) || (data.originalimage && data.originalimage.source) || '';
+          } catch (_) {
+            return '';
+          }
+        };
+
+        const trySearch = async (lang, query) => {
+          if (!query) return '';
+          try {
+            const res = await fetch(`https://${lang}.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(query)}&format=json&origin=*&srlimit=1`);
+            if (!res.ok) return '';
+            const data = await res.json();
+            const first = data?.query?.search?.[0]?.title;
+            return first ? await trySummary(lang, first) : '';
+          } catch (_) {
+            return '';
+          }
+        };
+
+        let title = '';
+        if (wikiUrl && wikiUrl.includes('/wiki/')) {
+          title = decodeURIComponent(wikiUrl.split('/wiki/')[1].split('#')[0]);
+        } else if (fallbackTitle) {
+          title = fallbackTitle;
         }
+
+        let img = await trySummary('fr', title);
+        if (!img) img = await trySearch('fr', fallbackTitle ? `Guerre ${fallbackTitle}` : title);
+        if (!img) img = await trySearch('en', fallbackTitle ? `${fallbackTitle} conflict war` : title);
+        return img || '';
       }
 
       async function showConflictDetail(conflict) {
@@ -863,7 +898,7 @@
         byId('conflictModalBelligerents').textContent = conflict.belligerents ? `Acteurs : ${conflict.belligerents}` : '';
         byId('conflictModalSummary').textContent = conflict.summary || '';
 
-        // Chronologie (max 10 tournants majeurs)
+        // Chronologie générale (max 10 tournants majeurs)
         const tlEl = byId('conflictModalTimeline');
         tlEl.innerHTML = '';
         const steps = Array.isArray(conflict.timeline) ? conflict.timeline.slice(0, 10) : [];
@@ -875,14 +910,34 @@
             li.className = 'relative';
             li.innerHTML = `
               <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full border border-slate-950" style="background:${escapeHtml(cfg.color)}"></span>
-              <div class="text-[11px] font-mono font-semibold text-sky-300">${escapeHtml(step.date || '')}</div>
+              <div class="text-[11px] font-mono font-semibold text-rose-300">${escapeHtml(step.date || '')}</div>
               <div class="text-xs text-slate-200 leading-snug">${escapeHtml(step.event || '')}</div>
             `;
             tlEl.appendChild(li);
           });
         }
 
-        // Bouton Wikipédia FR
+        // Chronologie des 6 derniers mois (max 5 événements)
+        const recentEl = byId('conflictModalRecentTimeline');
+        if (recentEl) {
+          recentEl.innerHTML = '';
+          const recentSteps = Array.isArray(conflict.recent_timeline) ? conflict.recent_timeline.slice(0, 5) : [];
+          if (recentSteps.length === 0) {
+            recentEl.innerHTML = '<li class="text-xs text-slate-500">Aucun événement récent enregistré.</li>';
+          } else {
+            recentSteps.forEach((step) => {
+              const li = document.createElement('li');
+              li.className = 'relative';
+              li.innerHTML = `
+                <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full border border-slate-950 bg-sky-400"></span>
+                <div class="text-[11px] font-mono font-semibold text-sky-300">${escapeHtml(step.date || '')}</div>
+                <div class="text-xs text-slate-200 leading-snug">${escapeHtml(step.event || '')}</div>
+              `;
+              recentEl.appendChild(li);
+            });
+          }
+        }
+
         const wikiBtn = byId('conflictWikiBtn');
         const wikiHref = safeUrl(conflict.wikipedia_url || `https://fr.wikipedia.org/wiki/${encodeURIComponent(conflict.country || '')}`);
         if (wikiHref) {
@@ -892,7 +947,6 @@
           wikiBtn.classList.add('hidden');
         }
 
-        // Bouton "Voir les actualités liées" -> bascule vers le Globe 3D sur la zone
         const relatedBtn = byId('conflictRelatedNewsBtn');
         relatedBtn.onclick = async () => {
           byId('conflictModal').classList.add('hidden');
@@ -908,7 +962,6 @@
           }
         };
 
-        // Photo Wikipédia
         const imgEl = byId('conflictModalImage');
         const phEl = byId('conflictModalImagePlaceholder');
         imgEl.classList.add('hidden');
@@ -1721,6 +1774,29 @@
           } else {
             globeInstance?.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 800);
           }
+        });
+
+        byId('closeDetailBtn')?.addEventListener('click', () => {
+          selectedFactId = null;
+          byId('detailCard').classList.add('hidden');
+          renderDailyList();
+          refreshGlobeData(false);
+        });
+
+        byId('toggleSidebarBtn')?.addEventListener('click', () => {
+          const sidebar = byId('sidebarPanel');
+          const lbl = byId('toggleSidebarLabel');
+          const isHidden = sidebar.classList.toggle('lg:hidden');
+          if (lbl) lbl.textContent = isHidden ? 'Afficher la liste' : 'Masquer la liste';
+          setTimeout(() => {
+            if (globeInstance && viewMode === 'globe') {
+              const container = byId('globeViz');
+              globeInstance.width(container.clientWidth);
+              globeInstance.height(container.clientHeight);
+            } else if (viewMode === 'conflicts') {
+              ensureConflictMap();
+            }
+          }, 50);
         });
 
         byId('closeConflictDetailBtn')?.addEventListener('click', () => {
