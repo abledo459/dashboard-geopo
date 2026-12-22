@@ -102,7 +102,7 @@
       pointer-events: none;
     }
     .conflict-land-base {
-      fill: #090f1d;
+      fill: #0b1222;
       stroke: none;
       pointer-events: none;
     }
@@ -129,17 +129,11 @@
     }
     .conflict-border-path {
       fill: none;
+      stroke: #7dd3fc;
+      stroke-opacity: 0.55;
       stroke-linejoin: round;
       stroke-linecap: round;
       pointer-events: none;
-    }
-    .conflict-internal-borders {
-      stroke: #e2e8f0;
-      stroke-opacity: 0.65;
-    }
-    .conflict-coast-borders {
-      stroke: #7dd3fc;
-      stroke-opacity: 0.48;
     }
     .conflict-tactical-zone {
       cursor: pointer;
@@ -884,10 +878,10 @@
       function updateConflictScaleStyles(kRaw) {
         const k = Math.max(1, kRaw || 1);
         if (conflictInternalBorderEl) {
-          conflictInternalBorderEl.attr('stroke-width', 0.85 / k);
+          conflictInternalBorderEl.attr('stroke-width', 0.8 / k);
         }
         if (conflictCoastBorderEl) {
-          conflictCoastBorderEl.attr('stroke-width', 0.75 / k);
+          conflictCoastBorderEl.attr('stroke-width', 0.8 / k);
         }
         const activeId = hoveredConflictId !== null ? hoveredConflictId : selectedConflictId;
         const dashStr = `${5 / k} ${5 / k}`;
@@ -1282,8 +1276,8 @@
           String(g.id) === '010' || String(g.id) === '10' || g?.properties?.name === 'Antarctica';
 
         const urls = [
-          'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json',
-          'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json'
+          'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json',
+          'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json'
         ];
         for (const url of urls) {
           try {
@@ -1382,7 +1376,7 @@
         conflictProjection = d3.geoMercator().fitExtent([[12, 12], [width - 12, height - 12]], buildConflictFitBounds());
         const pathGen = d3.geoPath().projection(conflictProjection);
 
-        // 1 seul tracé 50m fusionné pour le masque satellite et le fond terrestre sombre
+        // 1 seul tracé 110m fusionné pour le masque satellite et le fond terrestre sombre
         const defs = conflictMapGroup.append('defs');
         defs.append('clipPath')
           .attr('id', 'conflictSatClip')
@@ -1395,14 +1389,14 @@
           .attr('class', 'conflict-land-base')
           .attr('d', pathGen);
 
-        // Opacité 0.48 sur #090f1d : assombrit nettement le Sahara sans coût GPU de filtre CSS
+        // Opacité 0.58 sur #0b1222 : équilibre luminosité des pays / lisibilité sur le Sahara
         conflictTileLayer = conflictMapGroup.append('g')
           .attr('id', 'conflictTileLayer')
           .attr('clip-path', 'url(#conflictSatClip)')
-          .style('opacity', '0.48')
+          .style('opacity', '0.58')
           .style('pointer-events', 'none');
 
-        // 1 seul tracé frontières internes + 1 seul tracé côtes
+        // Frontières internes et côtes toutes en bleu #7dd3fc (2 tracés uniques)
         const bordersGroup = conflictMapGroup.append('g')
           .attr('id', 'conflictBordersGroup')
           .style('pointer-events', 'none');
@@ -1410,13 +1404,13 @@
         conflictInternalBorderEl = bordersGroup.append('path')
           .datum(conflictWorldBorders)
           .attr('class', 'conflict-border-path conflict-internal-borders')
-          .attr('stroke-width', 0.85)
+          .attr('stroke-width', 0.8)
           .attr('d', pathGen);
 
         conflictCoastBorderEl = bordersGroup.append('path')
           .datum(conflictWorldLand)
           .attr('class', 'conflict-border-path conflict-coast-borders')
-          .attr('stroke-width', 0.75)
+          .attr('stroke-width', 0.8)
           .attr('d', pathGen);
 
         conflictZoneLayer = conflictMapGroup.append('g').attr('id', 'conflictZoneLayer');
