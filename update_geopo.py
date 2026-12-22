@@ -12,6 +12,7 @@ from google.genai import types
 
 DATA_PATH = os.environ.get("DATA_PATH", "data.json")
 MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+CONFLICT_MODEL_NAME = os.environ.get("CONFLICT_GEMINI_MODEL", "gemini-4-hydrogen")
 
 REGION_QUOTAS = {
     "Europe": 4,
@@ -252,9 +253,14 @@ def call_gemini_json(
     prompt: str,
     use_search: bool = False,
     max_retries: int = 3,
+    model_name: str | None = None,
 ) -> Any:
     """Appelle Gemini avec retry sur les erreurs temporaires 503."""
-    config_kwargs: dict[str, Any] = {"temperature": 0.2}
+    target_model = model_name or MODEL_NAME
+    config_kwargs: dict[str, Any] = {}
+    # Gemini 4 Hydrogen ignore les paramètres d'échantillonnage personnalisés (temperature)
+    if "hydrogen" not in target_model.lower():
+        config_kwargs["temperature"] = 0.2
     if use_search:
         config_kwargs["tools"] = [{"google_search": {}}]
     else:
@@ -266,7 +272,7 @@ def call_gemini_json(
     for attempt in range(max_retries):
         try:
             response = client.models.generate_content(
-                model=MODEL_NAME,
+                model=target_model,
                 contents=prompt,
                 config=config,
             )
@@ -278,10 +284,40 @@ def call_gemini_json(
                 raise
             if ("503" in msg or "UNAVAILABLE" in msg) and attempt < max_retries - 1:
                 wait_s = 5 * (2 ** attempt)
-                print(f"[Gemini] 503 temporaire, nouvelle tentative dans {wait_s}s...")
+                print(f"[Gemini:{target_model}] 503 temporaire, nouvelle tentative dans {wait_s}s...")
                 time.sleep(wait_s)
                 continue
             raise
+    if last_exc:
+        raise last_exc
+
+
+def call_conflict_model_with_fallback(client: genai.Client, prompt: str, label: str) -> Any:
+    """
+    Appelle d'abord CONFLICT_MODEL_NAME (gemini-4-hydrogen) avec recherche web,
+    puis sans recherche web, puis se replie sur MODEL_NAME (gemini-3.5-flash-lite) si besoin.
+    """
+    attempts = [
+        (CONFLICT_MODEL_NAME, True),
+        (CONFLICT_MODEL_NAME, False),
+    ]
+    if MODEL_NAME != CONFLICT_MODEL_NAME:
+        attempts.append((MODEL_NAME, False))
+
+    last_exc: Exception | None = None
+    for model_id, use_search in attempts:
+        try:
+            res = call_gemini_json(
+                client,
+                prompt,
+                use_search=use_search,
+                model_name=model_id,
+            )
+            print(f"[{label}] OK via {model_id} (use_search={use_search}).")
+            return res
+        except Exception as exc:
+            last_exc = exc
+            print(f"[{label}] Échec via {model_id} (use_search={use_search}) : {exc}")
     if last_exc:
         raise last_exc
 
@@ -447,13 +483,9 @@ Retourne UNIQUEMENT un tableau JSON contenant pour chaque conflit :
 """
         res = None
         try:
-            res = call_gemini_json(client, enrich_prompt, use_search=True)
+            res = call_conflict_model_with_fallback(client, enrich_prompt, "Enrich Conflits")
         except Exception as exc:
-            print(f"[Enrich Conflits] Erreur (search=True) : {exc}")
-            try:
-                res = call_gemini_json(client, enrich_prompt, use_search=False)
-            except Exception as exc2:
-                print(f"[Enrich Conflits] Échec repli : {exc2}")
+            print(f"[Enrich Conflits] Échec complet du lot : {exc}")
 
         if not isinstance(res, list):
             continue
@@ -1051,7 +1083,7 @@ def main() -> None:
         if item["source"].strip().lower() in FAITS_DIVERS_ONLY_SOURCES
     ]
 
-    print("2/3 Analyse géopolitique mondiale & France via Gemini...")
+    print(f"2/3 Analyse géopolitique mondiale & France via {MODEL_NAME}...")
     now_dt = datetime.now(timezone.utc)
     now_iso = now_dt.isoformat()
     window_start = _format_month_fr(now_dt - timedelta(days=183))
@@ -1148,8 +1180,8 @@ Retourne UNIQUEMENT un tableau JSON de 12 objets. Chaque objet doit avoir :
     except Exception as exc:
         print(f"[Gemini France] Erreur : {exc}")
 
-    # --- Appel 3 : Conflits armés 2D ---
-    print("3/3 Mise à jour des zones de conflit (dépêches + recherche web active)...")
+    # --- Appel 3 : Conflits armés 2D (gemini-4-hydrogen avec repli automatique) ---
+    print(f"3/3 Mise à jour des zones de conflit via {CONFLICT_MODEL_NAME} (repli {MODEL_NAME})...")
     conflict_prompt = f"""
 Tu es un cartographe géopolitique. Nous sommes en {window_end}.
 Voici les 20 premières dépêches mondiales du jour :
@@ -1186,21 +1218,13 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 """
     conflict_zones = existing.get("conflict_zones", [])
     try:
-        conf_res = call_gemini_json(client, conflict_prompt, use_search=True)
+        conf_res = call_conflict_model_with_fallback(client, conflict_prompt, "Gemini Conflits")
         sanitized = sanitize_conflict_zones(conf_res)
         if sanitized:
             conflict_zones = merge_conflict_zones(conflict_zones, sanitized)
-            print(f"[Gemini Conflits] {len(conflict_zones)} zones actives après fusion (recherche web).")
+            print(f"[Gemini Conflits] {len(conflict_zones)} zones actives après fusion.")
     except Exception as exc:
-        print(f"[Gemini Conflits] Erreur (use_search=True) : {exc}")
-        try:
-            conf_res = call_gemini_json(client, conflict_prompt, use_search=False)
-            sanitized = sanitize_conflict_zones(conf_res)
-            if sanitized:
-                conflict_zones = merge_conflict_zones(conflict_zones, sanitized)
-                print(f"[Gemini Conflits] {len(conflict_zones)} zones actives après fusion (repli).")
-        except Exception as exc2:
-            print(f"[Gemini Conflits] Échec repli : {exc2}")
+        print(f"[Gemini Conflits] Échec complet : {exc}")
 
     # Enrichissement ciblé des descriptions courtes ou chronologies incomplètes
     if conflict_zones:
