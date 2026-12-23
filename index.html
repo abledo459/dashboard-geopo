@@ -1,13 +1,3 @@
-Bien vu, c'est une erreur classique de sens de rotation des polygones en `globe.gl` / `d3-geo` :
-
-- Les rectangles étaient générés dans le sens **anti-horaire**, donc `globe.gl` dessinait **l'extérieur de chaque rectangle** (= **~250 sphères jaunes recouvrant tout le globe** empilées les unes sur les autres → globe tout jaune + énorme lag).
-- **Correction appliquée** :
-  1. Inversion des sommets en **sens horaire** (`[c0, c3, c2, c1, c0]`) + garde-fou mathématique `d3.geoArea(...) > 2 * Math.PI` pour garantir qu'aucun rectangle ne pourra jamais s'inverser.
-  2. Espacement légèrement affiné (`dashLen: 2.0`, `gapLen: 2.2`, `halfWid: 0.28`) pour un rendu pointillé encore plus net et fluide (~30 % de polygones en moins).
-
-Remplace tout le contenu de `index.html` par le code ci-dessous :
-
-```html
 <!DOCTYPE html>
 <html lang="fr" class="dark">
 <head>
