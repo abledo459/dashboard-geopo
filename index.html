@@ -189,6 +189,13 @@
     </div>
 
     <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+      <!-- Bouton Routes maritimes à gauche du switch Globe 3D / Conflits 2D -->
+      <button id="toggleRoutesBtn" type="button" aria-pressed="false" title="Afficher / masquer les routes commerciales et énergétiques maritimes" class="px-2 sm:px-2.5 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-[11px] sm:text-xs font-medium text-slate-300 transition inline-flex items-center gap-1.5">
+        <span id="toggleRoutesSwatch" class="w-2.5 h-1 rounded-[1px] bg-amber-400/60 shrink-0"></span>
+        <span class="hidden md:inline">Routes maritimes</span>
+        <span class="md:hidden">Routes</span>
+      </button>
+
       <!-- Switch à 2 options surlignant le mode actif -->
       <div id="viewModeSwitch" class="inline-flex items-center p-0.5 rounded-lg bg-slate-900/90 border border-slate-700/80" role="group" aria-label="Mode d'affichage">
         <button id="modeGlobeBtn" type="button" aria-pressed="true" class="px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-medium transition border bg-sky-500/20 text-sky-200 border-sky-400/60 shadow-sm">
@@ -198,13 +205,6 @@
           Conflits 2D
         </button>
       </div>
-
-      <!-- Bouton Routes maritimes (uniquement sur le Globe 3D) -->
-      <button id="toggleRoutesBtn" type="button" aria-pressed="false" title="Afficher / masquer les routes commerciales et énergétiques maritimes" class="px-2 sm:px-2.5 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-[11px] sm:text-xs font-medium text-slate-300 transition inline-flex items-center gap-1.5">
-        <span id="toggleRoutesSwatch" class="w-2.5 h-1 rounded-[1px] bg-amber-400/60 shrink-0"></span>
-        <span class="hidden md:inline">Routes maritimes</span>
-        <span class="md:hidden">Routes</span>
-      </button>
 
       <button id="openMethodBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 transition hidden lg:inline-flex items-center gap-1.5">
         Sources &amp; méthode
@@ -2384,7 +2384,7 @@
             .ringColor(() => (t) => `rgba(255, 255, 255, ${Math.max(0, 0.72 * (1 - t))})`)
             .polygonsData(getActiveGlobePolygons())
             .polygonGeoJsonGeometry('geometry')
-            .polygonTransitionDuration(0)
+            .polygonsTransitionDuration(0)
             .polygonLabel((d) => {
               if (!d || !d.isRoute) return '';
               return `<div style="background:rgba(2,6,23,0.92);border:1px solid rgba(250,204,21,0.55);border-radius:8px;padding:5px 9px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#fef08a;box-shadow:0 4px 16px rgba(0,0,0,0.5);">
@@ -2426,7 +2426,8 @@
           globeInstance.height(container.clientHeight);
           globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 0);
           globeInitialized = true;
-        } catch (_) {
+        } catch (err) {
+          console.error('[Globe] Erreur d\'initialisation :', err);
           byId('globeError').classList.remove('hidden');
         }
       }
