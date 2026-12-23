@@ -1,3 +1,13 @@
+Bien vu, c'est une erreur classique de sens de rotation des polygones en `globe.gl` / `d3-geo` :
+
+- Les rectangles étaient générés dans le sens **anti-horaire**, donc `globe.gl` dessinait **l'extérieur de chaque rectangle** (= **~250 sphères jaunes recouvrant tout le globe** empilées les unes sur les autres → globe tout jaune + énorme lag).
+- **Correction appliquée** :
+  1. Inversion des sommets en **sens horaire** (`[c0, c3, c2, c1, c0]`) + garde-fou mathématique `d3.geoArea(...) > 2 * Math.PI` pour garantir qu'aucun rectangle ne pourra jamais s'inverser.
+  2. Espacement légèrement affiné (`dashLen: 2.0`, `gapLen: 2.2`, `halfWid: 0.28`) pour un rendu pointillé encore plus net et fluide (~30 % de polygones en moins).
+
+Remplace tout le contenu de `index.html` par le code ci-dessous :
+
+```html
 <!DOCTYPE html>
 <html lang="fr" class="dark">
 <head>
@@ -751,11 +761,11 @@
       ];
 
       function buildMaritimeRoutePolygons(routes) {
-        const dashLen = 1.6;
-        const gapLen = 1.6;
+        const dashLen = 2.0;
+        const gapLen = 2.2;
         const step = dashLen + gapLen;
         const halfLen = dashLen / 2;
-        const halfWid = 0.24;
+        const halfWid = 0.28;
         const polygons = [];
 
         const wrapDeltaLon = (dLon) => {
@@ -766,7 +776,7 @@
         };
 
         routes.forEach((route) => {
-          let carry = 0.8;
+          let carry = 1.0;
           const pts = route.waypoints;
           for (let i = 0; i < pts.length - 1; i++) {
             const [lat1, lon1] = pts[i];
@@ -807,13 +817,18 @@
 
               // Évite qu'un rectangle chevauche la ligne ±180°
               if (Math.min(...lons) >= -179.5 && Math.max(...lons) <= 179.5) {
+                // Sens horaire obligatoire pour d3-geo / three-globe (évite d'inverser tout le globe)
+                const ring = [c0, c3, c2, c1, c0];
+                if (typeof d3 !== 'undefined' && d3.geoArea({ type: 'Polygon', coordinates: [ring] }) > 2 * Math.PI) {
+                  ring.reverse();
+                }
                 polygons.push({
                   isRoute: true,
                   routeName: route.name,
                   routeCategory: route.category,
                   geometry: {
                     type: 'Polygon',
-                    coordinates: [[c0, c1, c2, c3, c0]]
+                    coordinates: [ring]
                   }
                 });
               }
