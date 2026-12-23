@@ -179,24 +179,39 @@
 <body class="flex flex-col h-screen w-screen bg-slate-950 text-slate-100 select-none">
 
   <!-- EN-TÊTE -->
-  <header class="h-14 px-4 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur flex items-center justify-between shrink-0 z-20">
-    <div class="flex items-center gap-3 min-w-0">
+  <header class="h-14 px-3 sm:px-4 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur flex items-center justify-between gap-2 shrink-0 z-20">
+    <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
       <div class="w-8 h-8 rounded-lg bg-sky-500/15 border border-sky-500/40 flex items-center justify-center text-sky-400 font-bold text-sm shrink-0">G</div>
       <div class="min-w-0">
         <h1 class="text-sm sm:text-base font-semibold tracking-tight text-white truncate">Briefing mondial</h1>
-        <p id="headerSubtitle" class="text-[11px] text-slate-400 font-mono truncate">Veille géopolitique interactive</p>
+        <p id="headerSubtitle" class="text-[11px] text-slate-400 font-mono truncate hidden sm:block">Veille géopolitique interactive</p>
       </div>
     </div>
 
-    <div class="flex items-center gap-2 shrink-0">
-      <button id="toggleViewModeBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/50 text-xs font-medium text-rose-200 transition inline-flex items-center gap-1.5">
-        <span id="toggleViewModeLabel">Carte Conflits 2D</span>
+    <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+      <!-- Switch à 2 options surlignant le mode actif -->
+      <div id="viewModeSwitch" class="inline-flex items-center p-0.5 rounded-lg bg-slate-900/90 border border-slate-700/80" role="group" aria-label="Mode d'affichage">
+        <button id="modeGlobeBtn" type="button" aria-pressed="true" class="px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-medium transition border bg-sky-500/20 text-sky-200 border-sky-400/60 shadow-sm">
+          Globe 3D
+        </button>
+        <button id="modeConflictsBtn" type="button" aria-pressed="false" class="px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-medium transition border text-slate-400 hover:text-slate-200 border-transparent">
+          Conflits 2D
+        </button>
+      </div>
+
+      <!-- Bouton Routes maritimes (uniquement sur le Globe 3D) -->
+      <button id="toggleRoutesBtn" type="button" aria-pressed="false" title="Afficher / masquer les routes commerciales et énergétiques maritimes" class="px-2 sm:px-2.5 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-[11px] sm:text-xs font-medium text-slate-300 transition inline-flex items-center gap-1.5">
+        <span id="toggleRoutesSwatch" class="w-2.5 h-1 rounded-[1px] bg-amber-400/60 shrink-0"></span>
+        <span class="hidden md:inline">Routes maritimes</span>
+        <span class="md:hidden">Routes</span>
       </button>
-      <button id="openMethodBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 transition hidden sm:inline-flex items-center gap-1.5">
+
+      <button id="openMethodBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-300 transition hidden lg:inline-flex items-center gap-1.5">
         Sources &amp; méthode
       </button>
-      <button id="resetViewBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs text-slate-200 transition">
-        Réinitialiser la vue
+      <button id="resetViewBtn" type="button" class="px-2 sm:px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-[11px] sm:text-xs text-slate-200 transition">
+        <span class="hidden sm:inline">Réinitialiser la vue</span>
+        <span class="sm:hidden">Reset</span>
       </button>
     </div>
   </header>
@@ -235,6 +250,9 @@
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-400"></span>Commerce/Tech</span>
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-violet-400"></span>Énergie</span>
         <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>Climat</span>
+        <span id="routesLegendItem" class="hidden items-center gap-1.5 pl-1 border-l border-slate-700/80 text-amber-200">
+          <span class="w-3 h-1 rounded-[1px] bg-amber-400"></span>Routes maritimes / énergie
+        </span>
       </div>
 
       <!-- Légende Carte Conflits 2D -->
@@ -246,11 +264,11 @@
 
       <!-- Boutons d'accès rapide (en haut à droite de la carte) -->
       <div class="absolute top-3 right-3 z-20 flex items-center gap-2">
-        <button id="toggleSidebarBtn" type="button" title="Masquer / afficher la liste" class="hidden lg:flex px-3 py-1.5 rounded-full bg-slate-950/85 hover:bg-slate-800 border border-slate-700/80 text-[11px] font-mono text-slate-200 backdrop-blur items-center gap-1.5 transition shadow-lg">
-          <span id="toggleSidebarLabel">Masquer la liste</span>
-        </button>
         <button id="openFranceBtn" type="button" class="px-3 py-1.5 rounded-full bg-slate-950/85 hover:bg-sky-500/20 border border-slate-700/80 hover:border-sky-400/70 text-[11px] font-mono text-slate-200 hover:text-sky-300 backdrop-blur flex items-center gap-1.5 transition shadow-lg">
           <span>Zoom France</span>
+        </button>
+        <button id="toggleSidebarBtn" type="button" title="Masquer la liste" aria-label="Masquer la liste" class="hidden lg:flex w-8 h-8 rounded-full bg-slate-950/85 hover:bg-slate-800 border border-slate-700/80 text-sm font-mono font-semibold text-slate-200 backdrop-blur items-center justify-center transition shadow-lg">
+          <span id="toggleSidebarLabel">&gt;</span>
         </button>
       </div>
 
@@ -355,7 +373,8 @@
       <div class="p-5 space-y-3 text-xs text-slate-300 leading-relaxed">
         <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera.</p>
         <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest.</p>
-        <p><strong class="text-white">Conflits 2D :</strong> synthèse des 20 premières dépêches mondiales complétée par recherche web active et fusion avec l'historique.</p>
+        <p><strong class="text-white">Conflits 2D :</strong> synthèse des dépêches mondiales fusionnée avec l'historique actif.</p>
+        <p><strong class="text-white">Routes maritimes :</strong> tracés schématiques statiques des principaux corridors mondiaux de commerce et d'énergie (Suez, Ormuz, Malacca, Le Cap, Panama, Atlantique, Pacifique, Mer Noire, Golfe de Guinée).</p>
         <p><strong class="text-white">Cartographie libre :</strong> Sentinel-2 cloudless (<a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer" class="text-sky-400 underline">s2maps.eu</a>) by EOX IT Services GmbH (CC BY 4.0, données Copernicus Sentinel 2016-2017) · Natural Earth / world-atlas · Etalab / IGN (france-geojson).</p>
       </div>
     </div>
@@ -620,6 +639,7 @@
 
       const FRANCE_POLYGON = [{
         name: 'France',
+        isFrance: true,
         geometry: {
           type: 'Polygon',
           coordinates: [[
@@ -631,7 +651,185 @@
         }
       }];
 
+      // Principales routes maritimes commerciales & énergétiques mondiales ([lat, lon])
+      const MARITIME_ROUTES = [
+        {
+          name: 'Asie ↔ Europe (Suez / Bab-el-Mandeb / Malacca)',
+          category: 'Commerce & Énergie',
+          waypoints: [
+            [51.9, 3.0], [50.0, -1.8], [48.6, -6.2], [43.5, -10.0], [36.8, -9.8],
+            [35.9, -5.6], [36.8, 1.5], [37.3, 11.5], [34.5, 19.0], [32.8, 28.0],
+            [31.6, 32.3], [29.5, 32.6], [24.5, 36.2], [18.5, 39.8], [12.7, 43.3],
+            [12.2, 47.0], [12.5, 53.5], [10.5, 62.0], [7.2, 72.5], [5.4, 80.2],
+            [5.6, 90.0], [5.3, 98.2], [2.5, 101.3], [1.5, 103.0], [1.2, 104.0],
+            [4.8, 107.5], [12.0, 112.5], [18.8, 116.0], [23.2, 118.6], [26.8, 121.6],
+            [31.0, 123.0], [31.8, 127.5], [33.2, 136.0], [35.0, 140.5]
+          ]
+        },
+        {
+          name: 'Golfe Persique / Détroit d\'Ormuz',
+          category: 'Pétrole & GNL',
+          waypoints: [
+            [29.2, 49.0], [27.5, 51.2], [26.3, 54.0], [26.6, 56.4],
+            [25.0, 57.8], [22.8, 60.5], [17.5, 62.5], [10.5, 62.0]
+          ]
+        },
+        {
+          name: 'Route du Cap de Bonne-Espérance',
+          category: 'Énergie & Contournement',
+          waypoints: [
+            [48.6, -6.2], [37.0, -13.0], [25.0, -17.5], [14.5, -18.5],
+            [5.0, -15.5], [-4.0, -6.5], [-18.0, 4.0], [-31.0, 14.5],
+            [-35.6, 18.8], [-34.8, 25.5], [-29.5, 33.5], [-19.5, 38.5],
+            [-9.5, 43.0], [2.0, 49.0], [12.5, 53.5]
+          ]
+        },
+        {
+          name: 'Trans-Atlantique Nord & Golfe du Mexique',
+          category: 'Commerce & GNL',
+          waypoints: [
+            [50.0, -1.8], [49.6, -8.0], [48.8, -22.0], [46.5, -38.0],
+            [42.5, -55.0], [40.4, -71.5], [36.0, -73.0], [29.0, -78.5],
+            [24.8, -81.0], [25.5, -86.5], [27.2, -93.0]
+          ]
+        },
+        {
+          name: 'Atlantique ↔ Canal de Panama ↔ Californie',
+          category: 'Commerce mondial',
+          waypoints: [
+            [43.5, -10.0], [36.5, -24.0], [28.0, -45.0], [20.0, -61.5],
+            [17.2, -68.5], [14.5, -75.0], [10.5, -79.2], [8.2, -79.6],
+            [6.5, -84.0], [14.0, -96.0], [21.5, -109.5], [31.5, -118.5]
+          ]
+        },
+        {
+          name: 'Trans-Pacifique (Japon ↔ Californie)',
+          category: 'Commerce mondial',
+          waypoints: [
+            [35.0, 140.5], [39.5, 152.0], [43.5, 168.0], [45.0, 178.0],
+            [45.0, -164.0], [43.0, -146.0], [38.5, -130.0], [33.8, -119.5]
+          ]
+        },
+        {
+          name: 'Atlantique Sud (Brésil / Argentine)',
+          category: 'Énergie & Matières premières',
+          waypoints: [
+            [14.5, -18.5], [4.0, -25.0], [-6.5, -33.2],
+            [-16.0, -37.2], [-24.2, -42.5], [-31.5, -49.5], [-36.5, -54.0]
+          ]
+        },
+        {
+          name: 'Singapour ↔ Australie (Lombok / Pilbara)',
+          category: 'GNL & Minerais',
+          waypoints: [
+            [1.2, 104.0], [-2.5, 108.5], [-5.5, 113.5],
+            [-8.8, 115.7], [-11.5, 116.5], [-20.0, 114.0], [-31.8, 114.0]
+          ]
+        },
+        {
+          name: 'Mer du Nord / Norvège / Mer de Barents',
+          category: 'Pétrole & Gaz',
+          waypoints: [
+            [51.9, 3.0], [55.5, 5.2], [59.5, 4.0], [65.0, 8.5], [70.5, 18.0], [71.2, 29.0]
+          ]
+        },
+        {
+          name: 'Golfe de Guinée',
+          category: 'Pétrole & GNL',
+          waypoints: [
+            [-4.0, -6.5], [2.5, -1.5], [3.8, 4.5], [0.5, 6.8], [-6.0, 10.5], [-18.0, 4.0]
+          ]
+        },
+        {
+          name: 'Méditerranée ↔ Détroits turcs ↔ Mer Noire',
+          category: 'Céréales & Énergie',
+          waypoints: [
+            [34.5, 19.0], [36.0, 23.0], [38.5, 25.0], [40.3, 26.7],
+            [41.3, 29.2], [43.2, 31.5], [45.2, 31.0]
+          ]
+        }
+      ];
+
+      function buildMaritimeRoutePolygons(routes) {
+        const dashLen = 1.6;
+        const gapLen = 1.6;
+        const step = dashLen + gapLen;
+        const halfLen = dashLen / 2;
+        const halfWid = 0.24;
+        const polygons = [];
+
+        const wrapDeltaLon = (dLon) => {
+          let d = dLon;
+          while (d > 180) d -= 360;
+          while (d < -180) d += 360;
+          return d;
+        };
+
+        routes.forEach((route) => {
+          let carry = 0.8;
+          const pts = route.waypoints;
+          for (let i = 0; i < pts.length - 1; i++) {
+            const [lat1, lon1] = pts[i];
+            const [lat2, lon2] = pts[i + 1];
+            const dLat = lat2 - lat1;
+            const dLon = wrapDeltaLon(lon2 - lon1);
+            const midLat = (lat1 + lat2) / 2;
+            const cosMid = Math.max(0.22, Math.cos((midLat * Math.PI) / 180));
+            const eastDeg = dLon * cosMid;
+            const segLen = Math.hypot(dLat, eastDeg);
+            if (segLen < 0.05) continue;
+
+            const ux = eastDeg / segLen;
+            const uy = dLat / segLen;
+            const px = -uy;
+            const py = ux;
+
+            let d = carry;
+            while (d <= segLen) {
+              const frac = d / segLen;
+              const cLat = lat1 + dLat * frac;
+              let cLon = lon1 + dLon * frac;
+              if (cLon > 180) cLon -= 360;
+              if (cLon < -180) cLon += 360;
+
+              const cosC = Math.max(0.22, Math.cos((cLat * Math.PI) / 180));
+              const corner = (along, across) => {
+                const lat = cLat + (uy * along + py * across);
+                const lon = cLon + (ux * along + px * across) / cosC;
+                return [lon, lat];
+              };
+
+              const c0 = corner(-halfLen, -halfWid);
+              const c1 = corner(halfLen, -halfWid);
+              const c2 = corner(halfLen, halfWid);
+              const c3 = corner(-halfLen, halfWid);
+              const lons = [c0[0], c1[0], c2[0], c3[0]];
+
+              // Évite qu'un rectangle chevauche la ligne ±180°
+              if (Math.min(...lons) >= -179.5 && Math.max(...lons) <= 179.5) {
+                polygons.push({
+                  isRoute: true,
+                  routeName: route.name,
+                  routeCategory: route.category,
+                  geometry: {
+                    type: 'Polygon',
+                    coordinates: [[c0, c1, c2, c3, c0]]
+                  }
+                });
+              }
+              d += step;
+            }
+            carry = d - segLen;
+          }
+        });
+
+        return polygons;
+      }
+
+      const MARITIME_ROUTE_POLYGONS = buildMaritimeRoutePolygons(MARITIME_ROUTES);
+
       let viewMode = 'globe';
+      let showMaritimeRoutes = false;
       let globeInstance = null;
       let globeInitialized = false;
       let activeDomain = 'ALL';
@@ -642,6 +840,7 @@
       let hoveredConflictId = null;
       let conflictModalRequestId = 0;
       let hoveredFrancePolygon = null;
+      let hoveredRouteName = null;
       let hoveredFranceFactId = null;
       let selectedFranceFactId = null;
       let franceGeoRegions = null;
@@ -1376,7 +1575,6 @@
         conflictProjection = d3.geoMercator().fitExtent([[12, 12], [width - 12, height - 12]], buildConflictFitBounds());
         const pathGen = d3.geoPath().projection(conflictProjection);
 
-        // 1 seul tracé 110m fusionné pour le masque satellite et le fond terrestre sombre
         const defs = conflictMapGroup.append('defs');
         defs.append('clipPath')
           .attr('id', 'conflictSatClip')
@@ -1389,14 +1587,12 @@
           .attr('class', 'conflict-land-base')
           .attr('d', pathGen);
 
-        // Opacité 0.58 sur #0b1222 : équilibre luminosité des pays / lisibilité sur le Sahara
         conflictTileLayer = conflictMapGroup.append('g')
           .attr('id', 'conflictTileLayer')
           .attr('clip-path', 'url(#conflictSatClip)')
           .style('opacity', '0.58')
           .style('pointer-events', 'none');
 
-        // Frontières internes et côtes toutes en bleu #7dd3fc (2 tracés uniques)
         const bordersGroup = conflictMapGroup.append('g')
           .attr('id', 'conflictBordersGroup')
           .style('pointer-events', 'none');
@@ -1512,6 +1708,73 @@
             color: ['rgba(255, 255, 255, 0.92)', cfg.color],
             label: t.location
           }));
+      }
+
+      function getActiveGlobePolygons() {
+        return showMaritimeRoutes
+          ? [...FRANCE_POLYGON, ...MARITIME_ROUTE_POLYGONS]
+          : FRANCE_POLYGON;
+      }
+
+      function updateGlobePolygonStyles() {
+        if (!globeInstance) return;
+        globeInstance
+          .polygonAltitude((d) => {
+            if (d.isFrance) return d === hoveredFrancePolygon ? 0.012 : 0.004;
+            return d.routeName && d.routeName === hoveredRouteName ? 0.014 : 0.008;
+          })
+          .polygonCapColor((d) => {
+            if (d.isFrance) return d === hoveredFrancePolygon ? 'rgba(56, 189, 248, 0.35)' : 'rgba(56, 189, 248, 0.06)';
+            return d.routeName && d.routeName === hoveredRouteName ? 'rgba(253, 224, 71, 0.94)' : 'rgba(250, 204, 21, 0.70)';
+          })
+          .polygonSideColor((d) => {
+            if (d.isFrance) return 'rgba(56, 189, 248, 0.15)';
+            return d.routeName && d.routeName === hoveredRouteName ? 'rgba(250, 204, 21, 0.55)' : 'rgba(250, 204, 21, 0.28)';
+          })
+          .polygonStrokeColor((d) => {
+            if (d.isFrance) return d === hoveredFrancePolygon ? 'rgba(125, 211, 252, 0.9)' : 'rgba(56, 189, 248, 0.25)';
+            return d.routeName && d.routeName === hoveredRouteName ? 'rgba(255, 255, 255, 0.95)' : 'rgba(254, 240, 138, 0.92)';
+          });
+      }
+
+      function updateRoutesToggleUI() {
+        const btn = byId('toggleRoutesBtn');
+        const swatch = byId('toggleRoutesSwatch');
+        const legendItem = byId('routesLegendItem');
+        if (!btn) return;
+        btn.setAttribute('aria-pressed', String(showMaritimeRoutes));
+        if (showMaritimeRoutes) {
+          btn.className = 'px-2 sm:px-2.5 py-1.5 rounded-lg bg-amber-400/20 hover:bg-amber-400/30 border border-amber-400/70 text-[11px] sm:text-xs font-medium text-amber-200 transition inline-flex items-center gap-1.5 shadow-sm';
+          if (swatch) swatch.className = 'w-2.5 h-1 rounded-[1px] bg-amber-300 shadow-[0_0_6px_rgba(250,204,21,0.9)] shrink-0';
+          if (legendItem) {
+            legendItem.classList.remove('hidden');
+            legendItem.classList.add('flex');
+          }
+        } else {
+          btn.className = 'px-2 sm:px-2.5 py-1.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 text-[11px] sm:text-xs font-medium text-slate-300 transition inline-flex items-center gap-1.5';
+          if (swatch) swatch.className = 'w-2.5 h-1 rounded-[1px] bg-amber-400/60 shrink-0';
+          if (legendItem) {
+            legendItem.classList.add('hidden');
+            legendItem.classList.remove('flex');
+          }
+        }
+      }
+
+      function updateViewModeSwitchUI(isConflicts) {
+        const globeBtn = byId('modeGlobeBtn');
+        const conflictsBtn = byId('modeConflictsBtn');
+        if (!globeBtn || !conflictsBtn) return;
+
+        globeBtn.setAttribute('aria-pressed', String(!isConflicts));
+        conflictsBtn.setAttribute('aria-pressed', String(isConflicts));
+
+        globeBtn.className = !isConflicts
+          ? 'px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-medium transition border bg-sky-500/20 text-sky-200 border-sky-400/60 shadow-sm'
+          : 'px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-medium transition border text-slate-400 hover:text-slate-200 border-transparent';
+
+        conflictsBtn.className = isConflicts
+          ? 'px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-medium transition border bg-rose-500/20 text-rose-200 border-rose-400/60 shadow-sm'
+          : 'px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-medium transition border text-slate-400 hover:text-slate-200 border-transparent';
       }
 
       function updateFilterCounts() {
@@ -2119,20 +2382,30 @@
             .arcColor('color').arcStroke(0.55).arcDashLength(0.45).arcDashGap(0.25).arcDashAnimateTime(1800).arcAltitudeAutoScale(0.35)
             .ringLat('lat').ringLng('lng').ringMaxRadius('maxR').ringPropagationSpeed('propagationSpeed').ringRepeatPeriod('repeatPeriod')
             .ringColor(() => (t) => `rgba(255, 255, 255, ${Math.max(0, 0.72 * (1 - t))})`)
-            .polygonsData(FRANCE_POLYGON).polygonGeoJsonGeometry('geometry')
-            .polygonAltitude((d) => (d === hoveredFrancePolygon ? 0.012 : 0.004))
-            .polygonCapColor((d) => (d === hoveredFrancePolygon ? 'rgba(56, 189, 248, 0.35)' : 'rgba(56, 189, 248, 0.06)'))
-            .polygonSideColor(() => 'rgba(56, 189, 248, 0.15)')
-            .polygonStrokeColor((d) => (d === hoveredFrancePolygon ? 'rgba(125, 211, 252, 0.9)' : 'rgba(56, 189, 248, 0.25)'))
-            .onPolygonHover((p) => {
-              hoveredFrancePolygon = p || null;
-              container.style.cursor = p ? 'pointer' : 'grab';
-              globeInstance
-                .polygonAltitude((d) => (d === hoveredFrancePolygon ? 0.012 : 0.004))
-                .polygonCapColor((d) => (d === hoveredFrancePolygon ? 'rgba(56, 189, 248, 0.35)' : 'rgba(56, 189, 248, 0.06)'))
-                .polygonStrokeColor((d) => (d === hoveredFrancePolygon ? 'rgba(125, 211, 252, 0.9)' : 'rgba(56, 189, 248, 0.25)'));
+            .polygonsData(getActiveGlobePolygons())
+            .polygonGeoJsonGeometry('geometry')
+            .polygonTransitionDuration(0)
+            .polygonLabel((d) => {
+              if (!d || !d.isRoute) return '';
+              return `<div style="background:rgba(2,6,23,0.92);border:1px solid rgba(250,204,21,0.55);border-radius:8px;padding:5px 9px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#fef08a;box-shadow:0 4px 16px rgba(0,0,0,0.5);">
+                <div style="font-weight:700;color:#ffffff;">${escapeHtml(d.routeName || '')}</div>
+                <div style="font-size:10px;color:#facc15;margin-top:2px;">${escapeHtml(d.routeCategory || '')}</div>
+              </div>`;
             })
-            .onPolygonClick(() => openFranceModal());
+            .onPolygonHover((p) => {
+              const nextFrance = p && p.isFrance ? p : null;
+              const nextRoute = p && p.isRoute ? p.routeName : null;
+              if (nextFrance === hoveredFrancePolygon && nextRoute === hoveredRouteName) return;
+              hoveredFrancePolygon = nextFrance;
+              hoveredRouteName = nextRoute;
+              container.style.cursor = p ? 'pointer' : 'grab';
+              updateGlobePolygonStyles();
+            })
+            .onPolygonClick((p) => {
+              if (p && p.isFrance) openFranceModal();
+            });
+
+          updateGlobePolygonStyles();
 
           const loader = new THREE.TextureLoader();
           const dayTexture = loader.load('https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg');
@@ -2162,6 +2435,9 @@
         viewMode = mode;
         const isConflicts = mode === 'conflicts';
 
+        updateViewModeSwitchUI(isConflicts);
+        byId('toggleRoutesBtn').classList.toggle('hidden', isConflicts);
+
         byId('conflictMapSection').classList.toggle('hidden', !isConflicts);
         byId('globeViz').classList.toggle('hidden', isConflicts);
         byId('conflictLegend').classList.toggle('hidden', !isConflicts);
@@ -2185,13 +2461,11 @@
 
         if (isConflicts) {
           byId('headerSubtitle').textContent = 'Carte des conflits 2D — Imagerie satellite libre';
-          byId('toggleViewModeLabel').textContent = 'Globe 3D';
           byId('detailCard').classList.add('hidden');
           await ensureConflictMap();
           renderConflictList();
         } else {
           byId('headerSubtitle').textContent = 'Veille géopolitique interactive';
-          byId('toggleViewModeLabel').textContent = 'Carte Conflits 2D';
           byId('conflictDetailCard').classList.add('hidden');
           initGlobe();
           if (globeInstance) {
@@ -2204,8 +2478,21 @@
       }
 
       function bindUI() {
-        byId('toggleViewModeBtn').addEventListener('click', () => {
-          setViewMode(viewMode === 'globe' ? 'conflicts' : 'globe');
+        byId('modeGlobeBtn').addEventListener('click', () => {
+          if (viewMode !== 'globe') setViewMode('globe');
+        });
+        byId('modeConflictsBtn').addEventListener('click', () => {
+          if (viewMode !== 'conflicts') setViewMode('conflicts');
+        });
+
+        byId('toggleRoutesBtn').addEventListener('click', () => {
+          showMaritimeRoutes = !showMaritimeRoutes;
+          hoveredRouteName = null;
+          updateRoutesToggleUI();
+          if (globeInstance) {
+            globeInstance.polygonsData(getActiveGlobePolygons());
+            updateGlobePolygonStyles();
+          }
         });
 
         byId('resetViewBtn').addEventListener('click', () => {
@@ -2228,8 +2515,13 @@
         byId('toggleSidebarBtn')?.addEventListener('click', () => {
           const sidebar = byId('sidebarPanel');
           const lbl = byId('toggleSidebarLabel');
+          const btn = byId('toggleSidebarBtn');
           const isHidden = sidebar.classList.toggle('lg:hidden');
-          if (lbl) lbl.textContent = isHidden ? 'Afficher la liste' : 'Masquer la liste';
+          if (lbl) lbl.textContent = isHidden ? '<' : '>';
+          if (btn) {
+            btn.title = isHidden ? 'Afficher la liste' : 'Masquer la liste';
+            btn.setAttribute('aria-label', btn.title);
+          }
           setTimeout(() => {
             if (globeInstance && viewMode === 'globe') {
               const container = byId('globeViz');
@@ -2338,6 +2630,7 @@
 
       window.addEventListener('load', async () => {
         bindUI();
+        updateRoutesToggleUI();
         await loadDynamicData();
         updateFilterCounts();
         renderDailyList();
