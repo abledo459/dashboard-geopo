@@ -14,6 +14,10 @@ DATA_PATH = os.environ.get("DATA_PATH", "data.json")
 MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 CONFLICT_MODEL_NAME = os.environ.get("CONFLICT_GEMINI_MODEL", "gemini-4-hydrogen")
 
+# Intervalle minimal entre 2 appels vers gemini-4-hydrogen (palier gratuit ~5 req/min)
+MIN_HYDROGEN_INTERVAL_S = 13.0
+_last_hydrogen_call_ts = 0.0
+
 REGION_QUOTAS = {
     "Europe": 4,
     "Afrique": 4,
@@ -251,20 +255,18 @@ def extract_json_payload(raw_text: str) -> Any:
 def call_gemini_json(
     client: genai.Client,
     prompt: str,
-    use_search: bool = False,
     max_retries: int = 3,
     model_name: str | None = None,
 ) -> Any:
-    """Appelle Gemini avec retry sur les erreurs temporaires 503."""
+    """
+    Appelle Gemini en mode JSON strict (sans google_search pour éviter les erreurs 429
+    sur le palier gratuit) avec retry sur les erreurs temporaires 503.
+    """
     target_model = model_name or MODEL_NAME
-    config_kwargs: dict[str, Any] = {}
+    config_kwargs: dict[str, Any] = {"response_mime_type": "application/json"}
     # Gemini 4 Hydrogen ignore les paramètres d'échantillonnage personnalisés (temperature)
     if "hydrogen" not in target_model.lower():
         config_kwargs["temperature"] = 0.2
-    if use_search:
-        config_kwargs["tools"] = [{"google_search": {}}]
-    else:
-        config_kwargs["response_mime_type"] = "application/json"
 
     config = types.GenerateContentConfig(**config_kwargs)
 
@@ -280,8 +282,6 @@ def call_gemini_json(
         except Exception as exc:
             last_exc = exc
             msg = str(exc)
-            if use_search and "429" in msg:
-                raise
             if ("503" in msg or "UNAVAILABLE" in msg) and attempt < max_retries - 1:
                 wait_s = 5 * (2 ** attempt)
                 print(f"[Gemini:{target_model}] 503 temporaire, nouvelle tentative dans {wait_s}s...")
@@ -294,30 +294,32 @@ def call_gemini_json(
 
 def call_conflict_model_with_fallback(client: genai.Client, prompt: str, label: str) -> Any:
     """
-    Appelle d'abord CONFLICT_MODEL_NAME (gemini-4-hydrogen) avec recherche web,
-    puis sans recherche web, puis se replie sur MODEL_NAME (gemini-3.5-flash-lite) si besoin.
+    Appelle CONFLICT_MODEL_NAME (gemini-4-hydrogen) en respectant le délai anti-429,
+    sans outil google_search, avec repli automatique sur MODEL_NAME (gemini-3.5-flash-lite).
     """
-    attempts = [
-        (CONFLICT_MODEL_NAME, True),
-        (CONFLICT_MODEL_NAME, False),
-    ]
+    global _last_hydrogen_call_ts
+
+    attempts = [CONFLICT_MODEL_NAME]
     if MODEL_NAME != CONFLICT_MODEL_NAME:
-        attempts.append((MODEL_NAME, False))
+        attempts.append(MODEL_NAME)
 
     last_exc: Exception | None = None
-    for model_id, use_search in attempts:
+    for model_id in attempts:
+        if "hydrogen" in model_id.lower():
+            elapsed = time.monotonic() - _last_hydrogen_call_ts
+            if _last_hydrogen_call_ts > 0.0 and elapsed < MIN_HYDROGEN_INTERVAL_S:
+                wait_s = round(MIN_HYDROGEN_INTERVAL_S - elapsed, 1)
+                print(f"[{label}] Pause anti-429 de {wait_s}s avant appel {model_id}...")
+                time.sleep(wait_s)
+            _last_hydrogen_call_ts = time.monotonic()
+
         try:
-            res = call_gemini_json(
-                client,
-                prompt,
-                use_search=use_search,
-                model_name=model_id,
-            )
-            print(f"[{label}] OK via {model_id} (use_search={use_search}).")
+            res = call_gemini_json(client, prompt, model_name=model_id)
+            print(f"[{label}] OK via {model_id}.")
             return res
         except Exception as exc:
             last_exc = exc
-            print(f"[{label}] Échec via {model_id} (use_search={use_search}) : {exc}")
+            print(f"[{label}] Échec via {model_id} : {exc}")
     if last_exc:
         raise last_exc
 
@@ -437,10 +439,12 @@ def merge_conflict_zones(
 def enrich_incomplete_conflicts(
     client: genai.Client,
     zones: list[dict[str, Any]],
+    world_items: list[dict[str, str]] | None = None,
 ) -> list[dict[str, Any]]:
     """
-    Passe dédiée légère (sans polygones GeoJSON) pour compléter les zones dont
-    la description (< 350 car.), timeline (< 6) ou recent_timeline (< 5) est incomplète.
+    Passe dédiée légère (sans polygones GeoJSON ni google_search) pour compléter
+    les zones dont la description (< 350 car.), timeline (< 6) ou recent_timeline (< 5)
+    est incomplète. Lots de 5 pour limiter le nombre de requêtes.
     """
     now_dt = datetime.now(timezone.utc)
     six_months_ago_dt = now_dt - timedelta(days=183)
@@ -459,20 +463,35 @@ def enrich_incomplete_conflicts(
     print(f"[Gemini Conflits] Enrichissement ciblé de {len(incomplete)} zone(s)...")
     by_country = {str(z.get("country") or "").strip().lower(): z for z in zones}
 
-    for i in range(0, len(incomplete), 4):
-        batch = incomplete[i : i + 4]
-        light_batch = [
-            {
-                "country": z.get("country"),
+    for i in range(0, len(incomplete), 5):
+        batch = incomplete[i : i + 5]
+        light_batch = []
+        for z in batch:
+            country_name = str(z.get("country") or "").strip()
+            country_low = country_name.lower()
+            related_rss: list[dict[str, str]] = []
+            if world_items and country_low:
+                for rss in world_items:
+                    hay = f"{rss.get('title', '')} {rss.get('summary', '')}".lower()
+                    if country_low in hay:
+                        related_rss.append({
+                            "title": rss.get("title", ""),
+                            "published": rss.get("published", ""),
+                            "source": rss.get("source", ""),
+                        })
+                        if len(related_rss) >= 5:
+                            break
+            light_batch.append({
+                "country": country_name,
                 "zone_label": z.get("zone_label"),
                 "since": z.get("since"),
                 "belligerents": z.get("belligerents"),
-            }
-            for z in batch
-        ]
+                "recent_rss": related_rss,
+            })
+
         enrich_prompt = f"""
 Tu es un analyste géopolitique francophone. Nous sommes en {window_end}.
-Pour CHACUN des conflits suivants :
+Pour CHACUN des conflits suivants (utilise aussi les titres "recent_rss" s'ils sont présents) :
 {json.dumps(light_batch, ensure_ascii=False)}
 
 Retourne UNIQUEMENT un tableau JSON contenant pour chaque conflit :
@@ -1130,7 +1149,7 @@ Retourne UNIQUEMENT un objet JSON valide avec deux clés :
     daily_facts = existing.get("daily_facts", [])
     weekly_facts = existing.get("weekly_facts", [])
     try:
-        world_res = call_gemini_json(client, world_prompt, use_search=False)
+        world_res = call_gemini_json(client, world_prompt)
         if isinstance(world_res, dict):
             new_daily = world_res.get("daily_facts") if isinstance(world_res.get("daily_facts"), list) else []
             daily_facts = merge_world_facts_48h(existing.get("daily_facts", []), new_daily)
@@ -1174,18 +1193,18 @@ Retourne UNIQUEMENT un tableau JSON de 12 objets. Chaque objet doit avoir :
 """
     france_facts = existing.get("france_facts", [])
     try:
-        fr_res = call_gemini_json(client, france_prompt, use_search=False)
+        fr_res = call_gemini_json(client, france_prompt)
         if isinstance(fr_res, list) and fr_res:
             france_facts = merge_france_facts_24h(existing.get("france_facts", []), fr_res)
     except Exception as exc:
         print(f"[Gemini France] Erreur : {exc}")
 
-    # --- Appel 3 : Conflits armés 2D (gemini-4-hydrogen avec repli automatique) ---
-    print(f"3/3 Mise à jour des zones de conflit via {CONFLICT_MODEL_NAME} (repli {MODEL_NAME})...")
+    # --- Appel 3 : Conflits armés 2D (JSON direct sans google_search pour éviter les 429) ---
+    print(f"3/3 Mise à jour des zones de conflit via {CONFLICT_MODEL_NAME} (sans google_search, repli {MODEL_NAME})...")
     conflict_prompt = f"""
 Tu es un cartographe géopolitique. Nous sommes en {window_end}.
-Voici les 20 premières dépêches mondiales du jour :
-{json.dumps(world_items[:20], ensure_ascii=False)}
+Voici les 48 dépêches mondiales du jour :
+{json.dumps(world_items[:48], ensure_ascii=False)}
 
 Identifie entre 6 et 10 zones de conflits armés MAJEURS actuellement ACTIFS dans le monde (incluant à la fois ceux présents dans l'actualité récente ET les conflits de longue durée toujours en cours comme l'Ukraine, le Soudan, l'Est de la RDC, la Birmanie/Myanmar, etc.).
 
@@ -1196,7 +1215,7 @@ Contraintes strictes :
 - Utiliser des coordonnées décimales précises à 1 ou 2 décimales.
 Pour chaque zone, fournis aussi DEUX chronologies distinctes :
 1. "timeline" : les **10 tournants historiques majeurs** de toute l'histoire du conflit (déclenchement, offensives majeures, accords, bascules stratégiques), et PAS simplement les derniers événements récents. Pour tout conflit long (ex: Birmanie/Myanmar depuis 2021, Mali, Libye, Ukraine, Soudan, RDC), fournis OBLIGATOIREMENT entre 6 et 10 points (jamais 0 ou 3).
-2. "recent_timeline" : EXACTEMENT 5 événements les plus marquants survenus entre {window_start} et {window_end} (classés du plus ancien au plus récent).
+2. "recent_timeline" : EXACTEMENT 5 événements les plus marquants survenus entre {window_start} et {window_end} (classés du plus ancien au plus récent), en t'appuyant sur les dépêches RSS ci-dessus pour les faits les plus récents.
 
 Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 - "iso_n3" (string code ISO numérique 3 chiffres du pays principal)
@@ -1228,7 +1247,7 @@ Retourne UNIQUEMENT un tableau JSON. Chaque objet doit contenir :
 
     # Enrichissement ciblé des descriptions courtes ou chronologies incomplètes
     if conflict_zones:
-        conflict_zones = enrich_incomplete_conflicts(client, conflict_zones)
+        conflict_zones = enrich_incomplete_conflicts(client, conflict_zones, world_items)
         for z in conflict_zones:
             print(
                 f"  · {z.get('country')}: summary={len(str(z.get('summary') or ''))} car., "
