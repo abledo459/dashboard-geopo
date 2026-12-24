@@ -1,8 +1,8 @@
 {
-  "updated_at": "23/12/2026 18:41 UTC",
+  "updated_at": "24/12/2026 06:54 UTC",
   "daily_facts": [
     {
-      "title": "Frappes russes massives en Ukraine à l'approche de Noël",
+      "title": "Entrée en vigueur d'une trêve de Noël en Ukraine",
       "location": "Kiev",
       "region": "Europe",
       "lat": 50.4501,
@@ -10,50 +10,62 @@
       "domain": "Securite",
       "score": "5/5",
       "is_new": false,
-      "published_at": "2026-12-23T18:21:04+00:00",
-      "analysis": "Des frappes aériennes russes ont causé la mort de civils dans plusieurs régions ukrainiennes, notamment à Zaporijjia, tout en privant d'électricité des milliers de foyers à Kiev. Cette offensive survient malgré les discussions autour d'un éventuel cessez-le-feu pour les fêtes de fin d'année.",
+      "published_at": "2026-12-24T06:51:35.265964+00:00",
+      "analysis": "Un cessez-le-feu de deux jours a débuté entre l'Ukraine et la Russie après des frappes massives ayant lourdement touché les infrastructures énergétiques. Cette trêve rare est saluée internationalement comme un premier pas vers la désescalade, bien que des tensions persistent sur le terrain.",
       "sources": "BBC World, France 24, Le Monde International, NY Times, Al Jazeera",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "target_location": "Zaporijjia",
-      "target_lat": 47.8388,
-      "target_lon": 35.1396,
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "target_location": "Moscou",
+      "target_lat": 55.7558,
+      "target_lon": 37.6173,
       "id": 1
     },
     {
-      "title": "Durcissement des restrictions américaines sur l'exportation des puces d'IA",
+      "title": "Prolongation de la trêve commerciale entre les États-Unis et la Chine",
       "location": "Washington",
       "region": "Amérique du Nord",
       "lat": 38.9072,
       "lon": -77.0369,
       "domain": "Commerce/Tech",
-      "score": "5/5",
+      "score": "4/5",
       "is_new": false,
-      "published_at": "2026-12-22T14:38:28+00:00",
-      "analysis": "Le Congrès américain a adopté de nouvelles lois pour renforcer le contrôle des exportations de semi-conducteurs avancés et d'équipements de fabrication vers la Chine. Cette mesure vise à freiner les ambitions technologiques de Pékin dans le domaine de l'intelligence artificielle, s'attirant de vives menaces de représailles de la part du gouvernement chinois et des critiques de l'Union européenne.",
+      "published_at": "2026-12-24T06:51:35.265964+00:00",
+      "analysis": "Les gouvernements américain et chinois ont convenu de repousser l'échéance de leur trêve douanière jusqu'en juillet 2026. Cette décision vise à stabiliser les échanges bilatéraux malgré des tensions persistantes sur les restrictions technologiques des semi-conducteurs.",
       "sources": "BBC World, Le Monde International, France 24",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "target_location": "Pékin",
       "target_lat": 39.9042,
       "target_lon": 116.4074,
       "id": 2
     },
     {
-      "title": "Tensions accrues et craintes d'intervention militaire à Cuba",
-      "location": "La Havane",
-      "region": "Amérique latine",
-      "lat": 23.1136,
-      "lon": -82.3666,
+      "title": "Intensification des manifestations de partisans du Hezbollah à Beyrouth",
+      "location": "Beyrouth",
+      "region": "Moyen-Orient",
+      "lat": 33.8938,
+      "lon": 35.5018,
       "domain": "Securite",
-      "score": "5/5",
+      "score": "4/5",
       "is_new": false,
-      "published_at": "2026-12-22T06:00:09Z",
-      "analysis": "Plongée dans une grave crise économique, énergétique et alimentaire sous l'effet du blocus américain, Cuba fait face à une recrudescence des menaces militaires de Washington. Le renforcement des troupes américaines dans la région ranime les craintes d'une opération surprise similaire à celle menée au Venezuela.",
-      "sources": "The Guardian World, Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine-6824405_3210.html",
-      "id": 3,
-      "target_location": "Washington",
-      "target_lat": 38.8951,
-      "target_lon": -77.0364
+      "published_at": "2026-12-24T06:51:35.265964+00:00",
+      "analysis": "Les rassemblements et blocages routiers organisés par des sympathisants du Hezbollah paralysent l'accès à l'aéroport de Beyrouth. Ce mouvement proteste contre les pressions gouvernementales en faveur du désarmement du groupe armé.",
+      "sources": "France 24, BBC World, NY Times, Al Jazeera",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "id": 3
+    },
+    {
+      "title": "Lourdes pertes humaines suite à des coulées de boue et des inondations au Pérou",
+      "location": "Lima",
+      "region": "Amérique latine",
+      "lat": -12.0464,
+      "lon": -77.0428,
+      "domain": "Climat",
+      "score": "4/5",
+      "is_new": false,
+      "published_at": "2026-12-24T06:51:35.265964+00:00",
+      "analysis": "Les intempéries exacerbées par le phénomène El Niño ont provoqué d'importantes coulées de boue et des destructions de routes dans les Andes péruviennes, alourdissant considérablement le bilan humain et perturbant les secours.",
+      "sources": "BBC World, France 24",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "id": 4
     },
     {
       "title": "Tensions au Bangladesh avant le retour programmé de l'ex-Première ministre Sheikh Hasina",
@@ -71,7 +83,7 @@
       "target_location": "Dacca",
       "target_lat": 23.8103,
       "target_lon": 90.4125,
-      "id": 4
+      "id": 5
     },
     {
       "title": "Catastrophe climatique au Paraguay et inondations dévastatrices liées à El Niño en Amérique latine",
@@ -81,12 +93,12 @@
       "lon": -57.5759,
       "domain": "Climat",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-23T17:54:37+00:00",
       "analysis": "Face aux intempéries extrêmes provoquées par le phénomène El Niño, le président paraguayen Pedro Alliana a déclaré l'état de catastrophe climatique pour mobiliser l'armée dans les opérations de sauvetage. Des dizaines de milliers de familles sont déplacées à travers le pays et dans la région andine.",
       "sources": "Le Monde International, The Guardian World",
       "url": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
-      "id": 5
+      "id": 6
     },
     {
       "title": "La RDC touchée par une contamination radioactive aux abords de ses mines d'uranium",
@@ -96,12 +108,12 @@
       "lon": 15.2663,
       "domain": "Climat",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-23T17:39:55+00:00",
       "analysis": "Une enquête internationale révèle que des centaines de riverains vivant près des sites miniers en République démocratique du Congo sont exposés à leur insu à la radioactivité de l'uranium. Cette situation met en lumière les défaillances graves en matière de régulation environnementale et sanitaire dans l'industrie extractive locale.",
       "sources": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
-      "id": 6
+      "id": 7
     },
     {
       "title": "Élection de la conservatrice Cayetana Alvarez de Toledo à la tête du Congrès en Espagne",
@@ -111,45 +123,12 @@
       "lon": -3.7038,
       "domain": "Diplomatie",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-23T16:59:54+00:00",
       "analysis": "Cayetana Alvarez de Toledo, membre du Parti populaire (PP), a pris la présidence du Congrès des députés espagnol grâce au soutien tacite du parti d'extrême droite Vox. Cette alliance de circonstance illustre la complexité des tractations politiques pour former un gouvernement stable.",
       "sources": "France 24, Le Monde International",
       "url": "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
-      "id": 7
-    },
-    {
-      "title": "Tensions accrues et blocages à Beyrouth face au projet de désarmement du Hezbollah",
-      "location": "Beyrouth",
-      "region": "Moyen-Orient",
-      "lat": 33.8938,
-      "lon": 35.5018,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T16:56:28+00:00",
-      "analysis": "Les partisans du Hezbollah paralysent l'accès à l'aéroport international de Beyrouth pour la troisième semaine consécutive, protestant contre les velléités gouvernementales de désarmer le mouvement chiite. Cette épreuve de force met le gouvernement libanais sous une forte pression sécuritaire et politique.",
-      "sources": "France 24, BBC World, NY Times, Al Jazeera",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
       "id": 8
-    },
-    {
-      "title": "Première rencontre cordiale entre le Premier ministre israélien Gadi Eisenkot et Donald Trump",
-      "location": "Palm Beach",
-      "region": "Amérique du Nord",
-      "lat": 26.7056,
-      "lon": -80.0364,
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T15:26:37+00:00",
-      "analysis": "Moins de deux semaines après son investiture, le nouveau Premier ministre israélien Gadi Eisenkot s'est entretenu en Floride avec le président américain Donald Trump, adoptant un ton plus consensuel que son prédécesseur. Les discussions ont notamment porté sur la stratégie à adopter vis-à-vis de l'Iran, sans annonce immédiate de nouvelles actions militaires.",
-      "sources": "BBC World, France 24, Le Monde International, NY Times, Al Jazeera",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-      "target_location": "Jérusalem",
-      "target_lat": 31.7683,
-      "target_lon": 35.2137,
-      "id": 9
     },
     {
       "title": "Hausse spectaculaire des cyberattaques dopées à l'intelligence artificielle",
@@ -164,7 +143,7 @@
       "analysis": "La prolifération d'outils de piratage sophistiqués basés sur l'intelligence artificielle explique l'explosion récente des fuites de données à l'échelle mondiale. Cette automatisation redéfinit les menaces pesant sur la cybersécurité des États et des entreprises.",
       "sources": "Le Monde International",
       "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-      "id": 10
+      "id": 9
     },
     {
       "title": "Affrontements intercommunautaires meurtriers liés au bétail au Sud-Soudan",
@@ -179,7 +158,7 @@
       "analysis": "Un vol de bétail a dégénéré en violents affrontements au Sud-Soudan, causant la mort de 115 personnes. Ce drame met en lumière l'instabilité chronique et les tensions ethniques persistantes dans le plus jeune État du monde.",
       "sources": "Le Monde International",
       "url": "https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html",
-      "id": 11
+      "id": 10
     },
     {
       "title": "Tensions au Sénégal autour de l'accord de financement avec le FMI",
@@ -194,7 +173,7 @@
       "analysis": "L'approbation par le FMI d'une aide de 2 milliards de dollars au Sénégal divise la classe politique. Si le président Bassirou Diomaye Faye salue l'accord, son allié de la majorité Ousmane Sonko critique vivement le contournement de l'Assemblée nationale.",
       "sources": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-critiqu%C3%A9-par-l-opposant-sonko",
-      "id": 12
+      "id": 11
     },
     {
       "title": "Nouvelles frappes israéliennes et poursuite du conflit à Gaza",
@@ -209,7 +188,7 @@
       "analysis": "Des frappes israéliennes ont coûté la vie à plusieurs personnes dans l'enclave palestinienne. Alors que la communauté internationale s'interroge sur l'application du plan de paix américain de 2025, la situation humanitaire et sécuritaire reste critique.",
       "sources": "Le Monde International, Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-gaza?traffic_source=rss",
-      "id": 13
+      "id": 12
     },
     {
       "title": "Incursions et attaques frontalières meurtrières entre le Pakistan et l'Afghanistan",
@@ -227,40 +206,7 @@
       "target_location": "Islamabad",
       "target_lat": 33.6844,
       "target_lon": 73.0479,
-      "id": 14
-    },
-    {
-      "title": "Inondations et glissements de terrain dévastateurs au Pérou liés à El Niño",
-      "location": "Lima",
-      "region": "Amérique latine",
-      "lat": -12.0464,
-      "lon": -77.0428,
-      "domain": "Climat",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T10:18:51Z",
-      "analysis": "De nouvelles coulées de boue meurtrières ont frappé le Pérou en l'espace d'une semaine, exacerbées par des pluies torrentielles. Ces intempéries extrêmes sont directement connectées aux effets dévastateurs du phénomène climatique El Niño.",
-      "sources": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
-      "id": 15
-    },
-    {
-      "title": "Le département de la Sécurité intérieure des États-Unis ordonne l'expulsion de réfugiés somaliens",
-      "location": "Washington",
-      "region": "Amérique du Nord",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": true,
-      "published_at": "2026-12-23T00:55:17+00:00",
-      "analysis": "Sous la direction de Markwayne Mullin, le Département de la Sécurité intérieure a sommé les ressortissants somaliens bénéficiant du statut de réfugié de quitter le territoire américain d'ici le 15 février sous peine d'expulsion. Cette mesure stricte s'inscrit dans la continuité des durcissements de la politique migrigatoire fédérale.",
-      "sources": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "target_location": "Mogadiscio",
-      "target_lat": 2.0469,
-      "target_lon": 45.3182,
-      "id": 16
+      "id": 13
     },
     {
       "title": "Explosion meurtrière dans une usine en Serbie liée à des soupçons de sabotage",
@@ -275,7 +221,7 @@
       "analysis": "Le bilan d'une explosion survenue dans une usine d'explosifs près de Belgrade s'alourdit à 20 morts. Des responsables des services de renseignement occidentaux pointent du doigt une opération de sabotage russe via des drones, ce que le Kremlin rejette catégoriquement.",
       "sources": "BBC World, France 24, NY Times",
       "url": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
-      "id": 17,
+      "id": 14,
       "target_location": "Moscou",
       "target_lat": 55.7558,
       "target_lon": 37.6173
@@ -293,7 +239,7 @@
       "analysis": "La capitale namibienne fait face à une grave menace de pénurie d'eau, ses trois principaux barrages n'étant remplis qu'à 40 %. Les autorités locales peinent à contenir la situation, aggravée par les répercussions du phénomène climatique El Niño.",
       "sources": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
-      "id": 18
+      "id": 15
     },
     {
       "title": "Vague de cyberattaques d'une ampleur inédite contre l'Australie",
@@ -308,7 +254,7 @@
       "analysis": "L'Australie subit depuis le début du mois une série de plus de 90 cyberincidents d'une ampleur sans précédent. Des institutions publiques, des banques et des géants de la grande distribution ont été pris pour cible par des groupes criminels, mettant à l'épreuve la cybersécurité nationale.",
       "sources": "Le Monde International",
       "url": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html",
-      "id": 19
+      "id": 16
     },
     {
       "title": "Échanges de tirs meurtriers et crise humanitaire persistante au Yémen",
@@ -326,7 +272,7 @@
       "target_location": "Riyad",
       "target_lat": 24.7136,
       "target_lon": 46.6753,
-      "id": 20
+      "id": 17
     },
     {
       "title": "Catastrophe dans une mine de charbon en Inde sur fond de colère des familles",
@@ -341,7 +287,7 @@
       "analysis": "Suite à une violente explosion dans une mine de charbon en Inde ayant fait au moins 36 morts et 58 disparus, des heurts ont éclaté entre des familles endeuillées et la police. Ce drame relance le débat sur la sécurité et la fin de l'implication du secteur privé dans l'exploitation minière.",
       "sources": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-      "id": 21
+      "id": 18
     },
     {
       "title": "Hospitalisation de l'opposant prodémocratie Jimmy Lai à Hongkong",
@@ -356,119 +302,212 @@
       "analysis": "L'opposant historique Jimmy Lai, incarcéré dans des conditions rigoureuses, a été hospitalisé, attirant de nouveau l'attention internationale sur le recul des libertés politiques dans le territoire.",
       "sources": "Le Monde International",
       "url": "https://www.lemonde.fr/international/article/2026/12/22/hongkong-le-celebre-opposant-prodemocratie-jimmy-lai-est-hospitalise_6824503_3210.html",
+      "id": 19
+    },
+    {
+      "title": "Redéfinition du dialogue diplomatique entre Israël et les États-Unis",
+      "location": "Mar-a-Lago",
+      "region": "Amérique du Nord",
+      "lat": 26.7056,
+      "lon": -80.0364,
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": false,
+      "published_at": "2026-12-24T06:51:35.265964+00:00",
+      "analysis": "Les premiers entretiens en face-à-face entre le Premier ministre israélien Gadi Eisenkot et le président américain Donald Trump marquent une inflexion notable dans la méthode de communication et la coordination stratégique bilatérale.",
+      "sources": "BBC World, France 24, Le Monde International, NY Times, Al Jazeera",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "target_location": "Washington",
+      "target_lat": 38.9072,
+      "target_lon": -77.0369,
+      "id": 20
+    },
+    {
+      "title": "Suspension temporaire de l'expulsion de réfugiés somaliens aux États-Unis",
+      "location": "Boston",
+      "region": "Amérique du Nord",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": false,
+      "published_at": "2026-12-24T06:51:35.265964+00:00",
+      "analysis": "Un juge fédéral américain a suspendu à titre conservatoire l'ordre d'expulsion émis par l'administration Trump à l'encontre de milliers d'immigrés somaliens bénéficiant du statut de réfugié, offrant un répit juridique temporaire.",
+      "sources": "The Guardian World, Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+      "target_location": "Mogadiscio",
+      "target_lat": 2.0469,
+      "target_lon": 45.3182,
+      "id": 21
+    },
+    {
+      "title": "Crise humanitaire et minière liée à El Niño en Bolivie",
+      "location": "La Paz",
+      "region": "Amérique latine",
+      "lat": -16.5,
+      "lon": -68.15,
+      "domain": "Climat",
+      "score": "3/5",
+      "is_new": true,
+      "published_at": "2026-12-24T06:51:35.265964+00:00",
+      "analysis": "Des crues subites ont piégé des dizaines de mineurs dans une exploitation aurifère du nord du pays et détruit de nombreuses habitations, illustrant la violence des impacts climatiques régionaux.",
+      "sources": "The Guardian World, Al Jazeera",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
       "id": 22
     }
   ],
   "weekly_facts": [
     {
-      "title": "L'escalade des conflits ukrainien et moyen-oriental à l'épreuve des trêves de fin d'année",
-      "tag": "Securite · 5/5",
-      "analysis": "La persistance des frappes russes en Ukraine malgré l'approche des fêtes et l'intensification de la crise autour du désarmement du Hezbollah au Liban soulignent l'impasse des efforts diplomatiques pour pacifier ces théories de crise.",
+      "title": "La diplomatie des trêves de fin d'année en Ukraine",
+      "tag": "Diplomatie · 5/5",
+      "analysis": "L'instauration d'un cessez-le-feu temporaire pour les fêtes de Noël, négocié entre Moscou, Kiev et Washington, offre un répit symbolique aux populations ukrainiennes tout en soulignant l'implication diplomatique accrue des États-Unis dans la recherche d'une issue au conflit.",
       "id": 1
     },
     {
-      "title": "Conséquences dramatiques des aléas climatiques extrêmes liés à El Niño dans l'hémisphère sud",
-      "tag": "Climat · 4/5",
-      "analysis": "Le Paraguay, le Pérou et plusieurs pays de la région font face à des inondations et catastrophes climatiques majeures qui pèsent lourdement sur les infrastructures et nécessitent la mobilisation des forces armées.",
+      "title": "L'apaisement temporaire des tensions commerciales sino-américaines",
+      "tag": "Commerce/Tech · 4/5",
+      "analysis": "La décision de Washington et Pékin de prolonger leur trêve sur les droits de douane jusqu'en juillet 2026 témoigne d'une volonté pragmatique d'éviter les chocs économiques majeurs, malgré des frictions persistantes sur les technologies critiques et les semi-conducteurs.",
       "id": 2
     },
     {
-      "title": "Recomposition politique en Europe de l'Ouest entre alliances controversées et calendrier électoral",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "L'élection de la droite nationaliste en Espagne avec l'appui de l'extrême droite et l'anticipation de l'élection présidentielle française en avril 2027 illustrent la polarisation et la recomposition rapide du paysage politique européen.",
+      "title": "L'aggravation des crises humanitaires climatiques liées à El Niño",
+      "tag": "Climat · 4/5",
+      "analysis": "Les événements climatiques extrêmes, des coulées de boue meurtrières dans les Andes péruviennes aux inondations dévastatrices en Bolivie, mettent en lumière la vulnérabilité croissante des infrastructures sud-américaines face aux récurrences d'El Niño.",
       "id": 3
     },
     {
-      "title": "Défis de l'industrie minière et de la transition énergétique en Afrique et en Amérique latine",
-      "tag": "Commerce/Tech · 3/5",
-      "analysis": "Entre la catastrophe toxique au Chili, l'exposition radioactive en RDC et les accidents tragiques dans les mines de charbon en Inde, les dérives de l'extractivisme mondial continuent de susciter de vives tensions sociales et environnementales.",
+      "title": "La recomposition sécuritaire et politique au Proche-Orient",
+      "tag": "Securite · 4/5",
+      "analysis": "La persistance des contestations liées au désarmement du Hezbollah au Liban et l'interception de vecteurs aériens en Arabie saoudite rappellent la fragilité persistante des équilibres régionaux face aux ambitions des groupes armés non étatiques.",
       "id": 4
     }
   ],
   "france_facts": [
     {
-      "category": "importante",
-      "title": "Présidentielle 2027 : l'Élysée avance le premier tour au 11 avril et le second au 25 avril",
+      "category": "fait_divers",
+      "title": "Marché de Noël des Champs-Élysées : une commerçante grièvement blessée par une machine à churros",
       "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
+      "lat": 48.8698,
+      "lon": 2.3078,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-23T18:39:18+00:00",
-      "summary": "À quatre mois du scrutin, le gouvernement a décidé d'avancer les deux tours de l'élection présidentielle aux 11 et 25 avril. Cette décision prise sans large consensus vise à éviter que le second tour ne se tienne au lendemain des défilés du 1er mai.",
-      "sources": "Le Monde Politique, France 24 France, L'Humanité",
-      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
+      "published_at": "2026-12-24T07:41:02+01:00",
+      "summary": "Une commerçante a eu huit doigts sectionnés à la suite d'une défaillance technique en nettoyant une machine professionnelle sur le marché de Noël. Seuls ses pouces ont pu être épargnés par l'accident.",
+      "sources": "Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/24/seuls-ses-pouces-ont-ete-epargnes-une-commercante-a-huit-doigts-sectionnes-en-nettoyant-une-machine-a-churros-sur-le-marche-de-noel-des-champs-elysees-13718504.php",
       "id": 1
     },
     {
       "category": "fait_divers",
-      "title": "Hérault : un troupeau décimé au nord de Montpellier, le loup soupçonné",
-      "location": "Montpellier",
-      "lat": 43.6108,
-      "lon": 3.8767,
+      "title": "Montagne catalane : circulation délicate et verglas signalés sur plusieurs axes routiers",
+      "location": "Perpignan",
+      "lat": 42.6986,
+      "lon": 2.8956,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-23T19:35:20+0100",
-      "summary": "Cinq brebis et une chèvre ont été retrouvées mortes et mutilées sur le causse du Mas Neuf. Un éleveur local privilégie la piste d'une attaque de loup face à la violence des carnages constatés sur ses bêtes.",
-      "sources": "Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/23/un-troupeau-attaque-et-six-betes-tuees-au-nord-de-montpellier-pour-leleveur-le-loup-est-le-premier-suspect-13717924.php",
+      "published_at": "2026-12-24T07:38:25+01:00",
+      "summary": "Des congères et d'importantes plaques de verglas perturbent la circulation automobile dans plusieurs secteurs de la montagne catalane. Les services d'entretien sont mobilisés pour traiter d'urgence le réseau routier.",
+      "sources": "L'Indépendant",
+      "url": "https://www.lindependant.fr/2026/12/24/montagne-catalane-circulation-delicate-sur-plusieurs-secteurs-ce-jeudi-en-raison-de-congeres-et-de-plaques-de-verglas-13718509.php",
       "id": 2
     },
     {
-      "category": "fait_divers",
-      "title": "Pantin : deux nourrissons jetés du troisième étage, le suspect lynché par la foule",
-      "location": "Pantin",
-      "lat": 48.8929,
-      "lon": 2.4049,
-      "is_abroad": false,
+      "category": "importante",
+      "title": "Polynésie française : les habitants de plusieurs atolls confinés face à la menace de la dépression Zita",
+      "location": "Papeete",
+      "lat": -17.5515,
+      "lon": -149.5585,
+      "is_abroad": true,
       "is_new": true,
-      "published_at": "2026-12-23T19:32:25+0100",
-      "summary": "Deux jumeaux de trois mois ont été gravement blessés après avoir été jetés du troisième étage d'un immeuble en Seine-Saint-Denis. L'agresseur présumé a été immédiatement maîtrisé et lynché par des riverains témoins de la scène.",
-      "sources": "Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/23/deux-bebes-de-trois-mois-entre-la-vie-et-la-mort-ils-ont-ete-jetes-du-troisieme-etage-le-suspect-lynche-par-des-temoins-13717947.php",
+      "published_at": "2026-12-24T07:33:05+01:00",
+      "summary": "Météo-France a placé plusieurs atolls en vigilance rouge en raison de vents violents et de risques de vagues-submersion liés à la dépression Zita. Les autorités locales appellent la population à rester strictement confinée.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/polynesie-francaise-des-habitants-confines-face-a-la-depression-zita-l-atoll-de-mataiva-craint-d-etre-submerge-32022084.php",
       "id": 3
     },
     {
-      "category": "fait_divers",
-      "title": "A709 : spectaculaire accident avec une voiture sur le toit près de Montpellier",
-      "location": "Montpellier",
-      "lat": 43.6108,
-      "lon": 3.8767,
+      "category": "importante",
+      "title": "Panne prolongée sur le RER B : le trafic reste interrompu à la suite d'un incendie",
+      "location": "Massy",
+      "lat": 48.7261,
+      "lon": 2.2718,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-23T19:28:29+0100",
-      "summary": "Un accident impliquant plusieurs véhicules s'est produit en fin de journée sur l'autoroute A709 en direction de Nîmes. La présence d'une voiture immobilisée sur le toit a entraîné d'importants ralentissements et une coupure temporaire des voies.",
-      "sources": "Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/23/accident-sur-la709-a-montpellier-une-voiture-sur-le-toit-lautoroute-coupee-en-direction-de-nimes-apres-la-sortie-montpellier-sud-13717931.php",
+      "published_at": "2026-12-24T07:01:32+01:00",
+      "summary": "Un incendie survenu en gare de Massy-Palaiseau paralyse l'une des lignes de transports les plus fréquentées d'Île-de-France depuis plusieurs jours. La situation ne devrait pas revenir à la normale avant la fin de la semaine.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/economie/transports/paris-le-rer-b-en-panne-depuis-cinq-jours-le-trafic-en-partie-interrompu-jusqu-a-la-fin-de-la-semaine-32022053.php",
       "id": 4
     },
     {
       "category": "fait_divers",
-      "title": "Occitanie : trafic de drogue en milieu carcéral et résurgence d'une guerre des drones",
-      "location": "Toulouse",
-      "lat": 43.6047,
-      "lon": 1.4442,
+      "title": "Alerte aux cyberattaques bancaires : la BCE conseille de conserver du liquide chez soi",
+      "location": "Montpellier",
+      "lat": 43.6108,
+      "lon": 3.8767,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-23T19:01:04+0100",
-      "summary": "Un meurtre par arme à feu lié au milieu carcéral met en lumière de lucratives filières d'approvisionnement illicite par drones autour des prisons d'Occitanie. Les autorités enquêtent sur un vaste réseau piloté depuis les cellules.",
+      "published_at": "2026-12-24T07:01:05+01:00",
+      "summary": "Face au risque potentiel de cyberattaques paralysant les paiements électroniques, la Banque centrale européenne recommande de garder une réserve de cash. Cette directive suscite des réactions partagées parmi les habitants en Occitanie.",
       "sources": "Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/23/pilote-tue-par-balle-explosion-des-profits-autour-des-prisons-doccitanie-une-nouvelle-guerre-des-drones-13716056.php",
+      "url": "https://www.midilibre.fr/2026/12/24/il-faut-sattendre-a-tout-face-aux-cyberattaques-bancaires-la-bce-recommande-de-garder-du-cash-chez-soi-quen-pensent-les-habitants-doccitanie-13715753.php",
       "id": 5
     },
     {
       "category": "importante",
-      "title": "Élections dans la fonction publique : la CGT conserve sa première place malgré la colère",
+      "title": "Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel pour la VIᵉ République",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
       "is_new": true,
-      "published_at": "2026-12-23T19:00:04+0100",
-      "summary": "Les résultats du scrutin de la fonction publique qui s'est tenu début décembre confirment la suprématie de la CGT. Derrière ce regain de participation se cache cependant une très forte grogne sociale au sein des administrations.",
+      "published_at": "2026-12-24T06:30:08+01:00",
+      "summary": "Le projet présidentiel de Jean-Luc Mélenchon prévoit un passage en force institutionnel via l'article 11 de la Constitution. Cette démarche implique d'ignorer l'avis du Conseil constitutionnel, suscitant de vives interrogations juridiques.",
       "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
       "id": 6
+    },
+    {
+      "category": "fait_divers",
+      "title": "Conflit de copropriété : la justice contraint des récalcitrants à financer un ascenseur pour seniors",
+      "location": "France",
+      "lat": 46.6034,
+      "lon": 1.8883,
+      "is_abroad": false,
+      "is_new": true,
+      "published_at": "2026-12-24T06:04:02+01:00",
+      "summary": "Saisie par des résidents âgés en difficulté de mobilité, la justice a ordonné l'installation d'un ascenseur de plus de 150 000 euros dans un immeuble. Des copropriétaires opposés au projet devront finalement s'acquitter des frais.",
+      "sources": "L'Indépendant",
+      "url": "https://www.lindependant.fr/2026/12/24/les-seniors-de-limmeuble-imposent-linstallation-dun-ascenseur-a-plus-de-150-000-euros-des-co-proprietaires-sopposent-mais-la-justice-les-oblige-a-13717555.php",
+      "id": 7
+    },
+    {
+      "category": "importante",
+      "title": "Présidentielle 2027 : la quête incertaine d'un candidat pour le camp des modérés",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-24T05:30:17+01:00",
+      "summary": "À l'approche du scrutin présidentiel, de nombreux macronistes et membres du MoDem estiment que l'élection se jouera auprès de l'électorat centriste. Les ténors modérés peinent toutefois encore à s'accorder sur une candidature unique.",
+      "sources": "Le Monde Politique, France 24 France, L'Humanité, Midi Libre",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat-6825038_6205049.html",
+      "id": 8
+    },
+    {
+      "category": "importante",
+      "title": "Élections dans la fonction publique : la CGT conserve sa première place malgré la colère des agents",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "is_new": false,
+      "published_at": "2026-12-23T19:00:04+01:00",
+      "summary": "Les résultats du scrutin de la fonction publique révèlent un regain de participation motivé par un fort mécontentement social au sein des administrations. La hiérarchie syndicale demeure globalement inchangée avec le maintien de la CGT en tête.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere-6824911_823448.html",
+      "id": 9
     },
     {
       "category": "importante",
@@ -477,12 +516,12 @@
       "lat": 33.2733,
       "lon": 35.3614,
       "is_abroad": true,
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-23T18:05:23+0100",
       "summary": "Emmanuel Macron a choisi le sud du Liban pour partager son dernier repas de Noël avec les soldats français déployés. Ce déplacement hautement symbolique intervient alors que la force intérimaire des Nations unies doit amorcer son retrait.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html",
-      "id": 7
+      "id": 10
     },
     {
       "category": "importante",
@@ -491,12 +530,12 @@
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-23T17:30:08+0100",
       "summary": "La proposition de David Lisnard d'instaurer un chèque éducation suscite de vives réactions parmi les spécialistes. Certains experts craignent que ce dispositif ne conduise à un libre choix des élèves par les établissements plutôt que l'inverse.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/idees/article/2026/12/23/avec-le-cheque-education-le-risque-est-de-passer-du-libre-choix-de-l-etablissement-par-les-parents-au-libre-choix-des-eleves-par-l-etablissement_6824899_3232.html",
-      "id": 8
+      "id": 11
     },
     {
       "category": "importante",
@@ -505,53 +544,11 @@
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "published_at": "2026-12-23T15:51:27+0100",
       "summary": "Le décret d'application encadrant la garantie émeutes a été publié au Journal officiel. Financé par une contribution sur les contrats d'assurance de dommages, il permettra d'indemniser plus rapidement les victimes de destructions.",
       "sources": "Le Monde Politique",
       "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
-      "id": 9
-    },
-    {
-      "category": "importante",
-      "title": "Paris : mise à l'abri d'urgence pour près de 200 jeunes migrants",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "is_new": true,
-      "published_at": "2026-12-23T15:08:29+0100",
-      "summary": "La municipalité parisienne a procédé à l'hébergement d'environ 200 jeunes migrants. Ces personnes vivaient depuis plusieurs semaines dans des conditions précaires devant une résidence d'artistes proche de l'Hôtel de Ville.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/23/la-ville-de-paris-met-a-l-abri-pres-de-200-jeunes-personnes-migrantes_6824880_3224.html",
-      "id": 10
-    },
-    {
-      "category": "importante",
-      "title": "Budgets 2027 : les députés du Rassemblement national saisissent le Conseil constitutionnel",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-23T13:35:20+01:00",
-      "summary": "Le groupe RN à l'Assemblée nationale a décidé de déférer le texte budgétaire devant les sages de la rue de Montpensier. Les députés espèrent obtenir la censure de plusieurs mesures qu'ils jugent contraires à la Constitution.",
-      "sources": "Le Monde Politique, L'Humanité, Le Parisien / Sud Ouest",
-      "url": "https://www.sudouest.fr/france/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-32016654.php",
-      "id": 11
-    },
-    {
-      "category": "importante",
-      "title": "Emmanuel Macron et les Français : dix ans d’incompréhension réciproque",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "is_new": false,
-      "published_at": "2026-12-23T12:45:02+01:00",
-      "summary": "Plébiscité en 2017, le chef de l’Etat s’est peu à peu détaché du peuple malgré sa volonté initiale de nouer une relation directe. Sa politique et son style jupitérien lui ont finalement valu la détestation d'une grande partie des Français.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/23/emmanuel-macron-et-les-francais-dix-ans-d-incomprehension-reciproque_6824867_823448.html",
       "id": 12
     }
   ],
@@ -1114,7 +1111,7 @@
       "belligerents": "Israël contre Hamas et factions palestiniennes",
       "since": "2023",
       "status": "Conflit armé majeur",
-      "summary": "Selon les rapports des Nations Unies (OCHA), du Comité international de la Croix-Rouge (CICR) et les communiqués des parties, le conflit actuel dans la bande de Gaza a débuté le 7 octobre 2023 à la suite d'attaques menées par le Hamas et d'autres factions armées palestiniennes dans le sud d'Israël, suivies d'une vaste campagne de bombardements et d'opérations terrestres des Forces de défense d'Israël (FDI). Les autorités israéliennes affirment poursuivre l'objectif de démanteler les capacités militaires et de gouvernance du Hamas et d'obtenir la libération de tous les otages, tandis que les factions palestiniennes et de nombreux observateurs internationaux lient les racines de l'escalade au blocus imposé à Gaza depuis 2007 et au conflit israélo-palestinien non résolu. Les combats se sont concentrés dans les zones urbaines de l'enclave — notamment Gaza-Ville, Khan Younès et Rafah — entraînant des destructions étendues d'infrastructures civiles. D'après les agences onusiennes, la crise humanitaire se caractérise par le déplacement de la quasi-totalité des quelque 2,3 millions d'habitants, une insécurité alimentaire aiguë et l'effondrement progressif du système de santé, alors que le bilan humain recensé par le ministère de la Santé de Gaza dépasse plusieurs dizaines de milliers de morts, des chiffres dont la répartition entre civils et combattants fait l'objet de divergences avec l'armée israélienne. Sur le plan stratégique, le conflit a provoqué des tensions régionales impliquant le Hezbollah au Liban, les Houthis au Yémen et l'Iran, ainsi que des procédures judiciaires devant la Cour internationale de Justice et la Cour pénale internationale. Concernant la situation en décembre 2026, aucune source postérieure à mars 2026 n'étant disponible dans mes données, il est impossible d'établir de manière vérifiée l'état actuel des combats ou des négociations sur la période récente.",
+      "summary": "Selon les Nations unies (ONU) et les médias internationaux, le conflit actuel dans la bande de Gaza s'inscrit dans la longue confrontation israélo-palestinienne et a été déclenché à grande échelle le 7 octobre 2023 par une attaque sans précédent du Hamas et d'autres factions armées palestiniennes contre le sud d'Israël. D'après les autorités israéliennes, cette attaque a coûté la vie à environ 1 200 personnes, majoritairement des civils, et entraîné la capture de plus de 250 otages, conduisant Israël à lancer une vaste offensive aérienne et terrestre visant à démanteler les capacités militaires et gouvernementales du Hamas. Selon le ministère de la Santé à Gaza, dont les bilans sont régulièrement cités par les agences onusiennes, les opérations militaires israéliennes ont fait des dizaines de milliers de morts parmi les Palestiniens et provoqué la destruction massive des infrastructures civiles dans l'ensemble de l'enclave, de Gaza-Ville à Khan Younès et Rafah. Sur le plan humanitaire, le Bureau de la coordination des affaires humanitaires de l'ONU (OCHA) et le Comité international de la Croix-Rouge (CICR) ont alerté à de multiples reprises sur le déplacement de la quasi-totalité de la population, l'insécurité alimentaire aiguë et les difficultés d'acheminement de l'aide dans un territoire soumis à un blocus strict. Sur le plan diplomatique et stratégique, les efforts de médiation menés par les États-Unis, le Qatar et l'Égypte ont abouti à des trêves temporaires et à des accords de cessez-le-feu fragiles en 2023 et 2025, sans toutefois régler les questions de fond liées à la gouvernance de Gaza, à la sécurité d'Israël et au statut d'un futur État palestinien. Aucune source récente (recent_rss) n'ayant été fournie pour la période de juin à décembre 2026, l'évaluation de l'évolution exacte sur le terrain à cette date ne peut être établie au-delà des données documentées jusqu'au début de 2026.",
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_Isra%C3%ABl-Hamas",
       "timeline": [
         {
@@ -1156,7 +1153,7 @@
       "recent_timeline": [
         {
           "date": "Juin - Déc. 2026",
-          "event": "Données indisponibles : mes connaissances étant arrêtées à mars 2026 et aucune source externe d'actualité n'ayant été fournie, il n'est pas possible de rapporter des événements vérifiés sur la période juin à décembre 2026 sans risquer de fabriquer des informations."
+          "event": "Aucune donnée vérifiée ou source RSS fournie pour la période de juin à décembre 2026."
         }
       ]
     },
@@ -1210,7 +1207,7 @@
       "belligerents": "Forces de défense d'Israël vs. Hamas et factions armées palestiniennes",
       "since": "2023",
       "status": "Conflit armé actif et crise humanitaire",
-      "summary": "D'après les analyses des Nations Unies, d'organisations humanitaires internationales et des déclarations officielles des belligérants, la confrontation armée opposant les Forces de défense d'Israël au Hamas et aux factions armées palestiniennes depuis octobre 2023 s'inscrit dans la continuité d'un différend territorial, sécuritaire et politique vieux de plusieurs décennies. À la suite de l'attaque du 7 octobre 2023 menée depuis Gaza, le gouvernement israélien a déclaré l'état de guerre avec pour objectifs affichés l'élimination de la menace militaire du Hamas et le retour des otages, tandis que les mouvements palestiniens invoquent la fin de l'occupation et la libération des prisonniers palestiniens. Bien que l'épicentre des combats reste la bande de Gaza, l'OCHA fait également état d'une intensification des opérations militaires israéliennes, des violences de colons et des attaques palestiniennes en Cisjordanie occupée et à Jérusalem-Est. Sur le plan humanitaire et stratégique, les agences onusiennes soulignent l'ampleur des déplacements de population, la destruction des moyens de subsistance à Gaza et l'impasse diplomatique persistante concernant la gouvernance d'après-guerre et la solution à deux États. Plusieurs initiatives de médiation portées par les États-Unis, l'Égypte et le Qatar ont alterné entre cessez-le-feu temporaires et reprises des affrontements. S'agissant de l'évolution jusqu'en décembre 2026, l'absence de sources postérieures à mars 2026 empêche de décrire de façon factuelle la situation militaire et diplomatique actuelle.",
+      "summary": "D'après les rapports de l'ONU et de l'International Crisis Group, l'affrontement entre les Forces de défense d'Israël et le Hamas ainsi que d'autres groupes armés palestiniens dans la bande de Gaza constitue l'épisode le plus meurtrier du conflit israélo-palestinien depuis 1948. Selon les déclarations officielles du gouvernement israélien, l'intervention militaire lancée en octobre 2023 répond à l'attaque meurtrière du 7 octobre sur son territoire et vise à empêcher toute menace future émanant de Gaza tout en obtenant le retour de l'ensemble des otages. Parallèlement, les représentants palestiniens, les agences onusiennes telles que l'UNRWA et l'OMS, ainsi que plusieurs organisations de défense des droits humains soulignent l'ampleur des pertes civiles palestiniennes, la crise sanitaire et l'effondrement des services essentiels dans l'enclave. Les combats se sont étendus de manière récurrente au nord de Gaza, au centre autour de Deir al-Balah et au sud vers Khan Younès et Rafah, tandis que des tensions sécuritaires et des opérations militaires ont également persisté en Cisjordanie et aux frontières régionales. Sur le plan stratégique, le conflit a ravivé les débats internationaux sur la solution à deux États, le rôle de l'Autorité palestinienne, la reconstruction de Gaza et les procédures engagées devant les juridictions internationales telles que la CIJ et la CPI. En l'absence de flux d'actualité (recent_rss) pour l'intervalle juin-décembre 2026, l'analyse de la situation s'arrête aux développements diplomatiques et sécuritaires documentés jusqu'au début de l'année 2026.",
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_Isra%C3%ABl-Hamas",
       "timeline": [
         {
@@ -1252,7 +1249,7 @@
       "recent_timeline": [
         {
           "date": "Juin - Déc. 2026",
-          "event": "Données indisponibles : mes connaissances étant limitées à mars 2026 et aucune source documentaire récente n'étant accessible, les événements survenus entre juin et décembre 2026 ne peuvent être rapportés de manière fiable."
+          "event": "Aucune donnée vérifiée ou source RSS fournie pour la période de juin à décembre 2026."
         }
       ]
     },
@@ -1670,7 +1667,7 @@
       "belligerents": "Factions rebelles et islamistes vs. Forces loyalistes syriennes et alliés",
       "since": "2011",
       "status": "Conflit gelé mais instable",
-      "summary": "Selon les rapports des Nations Unies, de l'Observatoire syrien des droits de l'homme (OSDH) et de médias internationaux, le conflit syrien a éclaté en mars 2011 à la suite de la répression par le gouvernement de Bachar al-Assad de manifestations pacifiques inspirées du Printemps arabe, dégénérant rapidement en guerre civile internationalisée. Pendant plus d'une décennie, les combats ont opposé les forces loyalistes syriennes — soutenues par la Russie, l'Iran et le Hezbollah — à une mosaïque de factions rebelles et islamistes retranchées notamment dans le nord-ouest (province d'Idlib), ainsi qu'aux Forces démocratiques syriennes (FDS) à majorité kurde dans le nord-est et aux cellules de l'État islamique. En décembre 2024, une offensive éclair lancée depuis le nord-ouest par une coalition menée par Hayat Tahrir al-Cham (HTS) a toutefois provoqué l'effondrement du gouvernement de Bachar al-Assad et l'instauration d'autorités de transition à Damas, modifiant profondément l'équilibre évoqué dans le cadrage historique entre rebelles et forces loyalistes. Sur le plan humanitaire, les agences de l'ONU soulignent que plus de la moitié de la population d'avant-guerre reste déplacée à l'intérieur du pays ou réfugiée à l'étranger, dans un contexte d'effondrement économique et de destruction des services essentiels. Stratégiquement, la période post-Assad demeure marquée par les défis de l'unification sécuritaire, de l'intégration des régions kurdes, des violences localisées signalées par les observateurs ainsi que de l'influence persistante de puissances régionales comme la Turquie et Israël. S'agissant de l'état exact du pays en décembre 2026, l'absence de sources postérieures à mars 2026 ne permet pas de documenter les développements récents.",
+      "summary": "Selon les commissions d'enquête de l'ONU et les sources diplomatiques internationales, le conflit syrien a débuté en mars 2011 avec la répression violente de manifestations pacifiques par le gouvernement de Bachar al-Assad, avant de se transformer en guerre civile impliquant des acteurs locaux et des puissances étrangères. Pendant plusieurs années, le nord-ouest syrien, et en particulier la province d'Idlib, a constitué le principal bastion des factions rebelles et islamistes, notamment Hay'at Tahrir al-Sham (HTS) et des groupes soutenus par la Turquie, face aux forces loyalistes appuyées par la Russie et l'Iran. D'après les rapports de l'OCHA et du Haut-Commissariat des Nations unies pour les réfugiés (HCR), ce conflit prolongé a causé plusieurs centaines de milliers de morts, déplacé plus de la moitié de la population syrienne d'avant-guerre et généré une crise humanitaire aiguë dans les camps du nord-ouest. Un tournant historique majeur s'est produit fin novembre et début décembre 2024 lorsqu'une offensive éclair lancée depuis Idlib par la coalition menée par HTS a entraîné la prise d'Alep, de Hama, de Homs et de Damas, mettant fin au pouvoir de Bachar al-Assad. Selon les médias internationaux et les observateurs onusiens, la période qui a suivi en 2025 et début 2026 a été marquée par la mise en place d'autorités de transition dirigées par Ahmed al-Sharaa, mais aussi par des défis sécuritaires persistants, des violences confessionnelles locales, des tensions avec les Forces démocratiques syriennes (FDS) et des frappes israéliennes sur des sites militaires. Faute de sources récentes (recent_rss) couvrant la période de juin à décembre 2026, aucune donnée vérifiée ne permet de détailler les développements intervenus durant le second semestre 2026.",
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_syrienne",
       "timeline": [
         {
@@ -1712,7 +1709,7 @@
       "recent_timeline": [
         {
           "date": "Juin - Déc. 2026",
-          "event": "Données indisponibles : mes connaissances étant arrêtées à mars 2026 et aucune source externe n'ayant été fournie, il est impossible de vérifier et de rapporter des événements survenus entre juin et décembre 2026."
+          "event": "Aucune donnée vérifiée ou source RSS fournie pour la période de juin à décembre 2026."
         }
       ]
     },
