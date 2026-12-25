@@ -1,6 +1,21 @@
 {
-  "updated_at": "25/12/2026 07:00 UTC",
+  "updated_at": "25/12/2026 12:51 UTC",
   "daily_facts": [
+    {
+      "title": "Aggravation de la crise sécuritaire et humanitaire dans l'est de la République démocratique du Congo",
+      "location": "Goma",
+      "region": "Afrique",
+      "lat": -1.6585,
+      "lon": 29.2205,
+      "domain": "Securite",
+      "score": "5/5",
+      "analysis": "Alors que des rebelles mènent une nouvelle offensive d'envergure vers Uvira et contrôlent des localités stratégiques, Kinshasa fait face simultanément à des inondations meurtrières et à une situation humanitaire alarmante.",
+      "sources": "France 24, Le Monde International",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+      "published_at": "2026-12-25T11:23:54+00:00",
+      "is_new": true,
+      "id": 1
+    },
     {
       "title": "Trêve de Noël en Ukraine",
       "location": "Kiev",
@@ -17,7 +32,136 @@
       "target_location": "Moscou",
       "target_lat": 55.7558,
       "target_lon": 37.6173,
-      "id": 1
+      "id": 2
+    },
+    {
+      "title": "Bataille juridique aux États-Unis contre l'expulsion de réfugiés somaliens",
+      "location": "Boston",
+      "region": "Amérique du Nord",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "analysis": "Un juge fédéral américain a suspendu temporairement les ordres d'expulsion visant des milliers de réfugiés somaliens, ordonnés par le département de la Sécurité intérieure. Cette décision offre un répit juridique aux populations concernées en attendant une audience définitive.",
+      "sources": "The Guardian World, Al Jazeera",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "published_at": "2026-12-25T12:20:19+00:00",
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "title": "Trêve de Noël précaire en Ukraine malgré les accusations mutuelles de violations",
+      "location": "Kiev",
+      "region": "Europe",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "Une trêve de courte durée a été globalement respectée pour Noël malgré des accusations réciproques de violations sur le front. Les forces armées restent en état d'alerte constante tandis que les appels humanitaires se multiplient pour protéger les populations civiles.",
+      "target_location": "Moscou",
+      "target_lat": 55.7558,
+      "target_lon": 37.6173,
+      "sources": "BBC World, Le Monde International",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T12:09:52+00:00",
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "title": "Détresse humanitaire et célébrations de Noël assombries à Gaza",
+      "location": "Gaza",
+      "region": "Moyen-Orient",
+      "lat": 31.5,
+      "lon": 34.4667,
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "analysis": "La communauté chrétienne restreinte de Gaza a célébré Noël dans l'incertitude et la prière au milieu des ruines. Les civils survivants, en particulier les veufs et mères de famille, font face à des traumatismes immenses et à des difficultés matérielles extrêmes.",
+      "sources": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+      "published_at": "2026-12-25T12:05:58+00:00",
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "title": "Tensions accrues entre le Soudan et l'Éthiopie suite à des attaques de drones frontalières",
+      "location": "Khartoum",
+      "region": "Afrique",
+      "lat": 15.5007,
+      "lon": 32.5599,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "L'armée soudanaise a accusé l'Éthiopie d'avoir servi de base arrière pour des attaques de drones menées par les Forces de soutien rapide (FSR) dans l'est du Soudan. Cet incident risque d'envenimer durablement les relations diplomatiques régionales.",
+      "target_location": "Addis-Abeba",
+      "target_lat": 9.03,
+      "target_lon": 38.74,
+      "sources": "France 24, Al Jazeera",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+      "published_at": "2026-12-25T12:05:27+00:00",
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "title": "Violation de l'espace aérien finlandais par un engin militaire probablement russe",
+      "location": "Helsinki",
+      "region": "Europe",
+      "lat": 60.1699,
+      "lon": 24.9384,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "Un engin volant abattu en Finlande a été identifié comme un missile transportant des explosifs, vraisemblablement d'origine russe. L'OTAN et les dirigeants nordiques et baltes ont réagi en promettant de renforcer la défense du flanc est.",
+      "target_location": "Moscou",
+      "target_lat": 55.7558,
+      "target_lon": 37.6173,
+      "sources": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+      "published_at": "2026-12-25T12:04:39+00:00",
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "title": "Tensions politiques et attentat sanglant au Pakistan sur fond de crise au Bangladesh",
+      "location": "Islamabad",
+      "region": "Asie-Pacifique",
+      "lat": 33.6844,
+      "lon": 73.0479,
+      "domain": "Securite",
+      "score": "4/5",
+      "analysis": "Un attentat-suicide perpétré lors d'un enterrement a fait de nombreuses victimes au Pakistan, tandis que l'Asie du Sud retient son souffle face au retour annoncé et contesté de l'ex-Première ministre bangladaise Sheikh Hasina, provoquant de violents affrontements.",
+      "sources": "BBC World, France 24, Al Jazeera",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T11:04:48+00:00",
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "title": "Tempêtes hivernales majeures et perturbations de transport en Amérique du Nord",
+      "location": "Washington",
+      "region": "Amérique du Nord",
+      "lat": 38.8951,
+      "lon": -77.0364,
+      "domain": "Climat",
+      "score": "4/5",
+      "analysis": "Une violente tempête hivernale accompagnée de blizzards et de fortes pluies a provoqué d'importants dégâts et des annulations massives de vols aux États-Unis et au Canada, perturbant les déplacements de millions de citoyens pendant les fêtes.",
+      "sources": "BBC World, France 24",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-25T11:01:03+00:00",
+      "is_new": true,
+      "id": 9
+    },
+    {
+      "title": "Hausse record de la contribution financière du Japon pour le stationnement des troupes américaines",
+      "location": "Tokyo",
+      "region": "Asie-Pacifique",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "analysis": "Sous la pression de l'administration américaine, le Japon a accepté d'augmenter de 50 % sa contribution financière pour le maintien des forces militaires des États-Unis sur son territoire, malgré une lourde dette publique.",
+      "sources": "NY Times",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+      "published_at": "2026-12-25T06:48:42+00:00",
+      "is_new": true,
+      "id": 10
     },
     {
       "title": "Avancées des houthistes dans le sud du Yémen",
@@ -32,7 +176,7 @@
       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
       "published_at": "2026-12-24T17:29:44+00:00",
       "is_new": false,
-      "id": 2
+      "id": 11
     },
     {
       "title": "Tensions financières autour du Nil entre l'Éthiopie et l'Égypte",
@@ -47,7 +191,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
       "published_at": "2026-12-24T16:57:21+00:00",
       "is_new": false,
-      "id": 3
+      "id": 12
     },
     {
       "title": "Attentat suicide meurtrier au Pakistan",
@@ -62,7 +206,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T15:31:12+00:00",
       "is_new": false,
-      "id": 4
+      "id": 13
     },
     {
       "title": "Catastrophe climatique et minière en Bolivie",
@@ -77,7 +221,22 @@
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-61-morts",
       "published_at": "2026-12-24T15:23:55+00:00",
       "is_new": false,
-      "id": 5
+      "id": 14
+    },
+    {
+      "title": "Catastrophe climatique liée à El Niño et sauvetage de mineurs en Bolivie",
+      "location": "La Paz",
+      "region": "Amérique latine",
+      "lat": -16.5,
+      "lon": -68.15,
+      "domain": "Climat",
+      "score": "4/5",
+      "analysis": "Des crues subites provoquées par le phénomène climatique El Niño ont piégé des dizaines de mineurs dans une mine d'or bolivienne, entraînant la mort d'une personne malgré l'intervention des secours. En parallèle, le Paraguay voisin a déclaré un état de catastrophe climatique.",
+      "sources": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "published_at": "2026-12-24T15:23:55+00:00",
+      "is_new": true,
+      "id": 15
     },
     {
       "title": "Renforcement sécuritaire au Bangladesh après l'annonce du retour de Sheikh Hasina",
@@ -92,7 +251,7 @@
       "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
       "published_at": "2026-12-24T13:11:49+00:00",
       "is_new": false,
-      "id": 6
+      "id": 16
     },
     {
       "title": "Restrictions migratoires et politiques technologiques aux États-Unis",
@@ -107,25 +266,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T12:52:12+00:00",
       "is_new": false,
-      "id": 7
-    },
-    {
-      "title": "Prolongation de la trêve commerciale entre les États-Unis et la Chine",
-      "location": "Washington",
-      "region": "Amérique du Nord",
-      "lat": 38.9072,
-      "lon": -77.0369,
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-24T06:51:35.265964+00:00",
-      "analysis": "Les gouvernements américain et chinois ont convenu de repousser l'échéance de leur trêve douanière jusqu'en juillet 2026. Cette décision vise à stabiliser les échanges bilatéraux malgré des tensions persistantes sur les restrictions technologiques des semi-conducteurs.",
-      "sources": "BBC World, Le Monde International, France 24",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "target_location": "Pékin",
-      "target_lat": 39.9042,
-      "target_lon": 116.4074,
-      "id": 8
+      "id": 17
     },
     {
       "title": "Intensification des manifestations de partisans du Hezbollah à Beyrouth",
@@ -140,7 +281,7 @@
       "analysis": "Les rassemblements et blocages routiers organisés par des sympathisants du Hezbollah paralysent l'accès à l'aéroport de Beyrouth. Ce mouvement proteste contre les pressions gouvernementales en faveur du désarmement du groupe armé.",
       "sources": "France 24, BBC World, NY Times, Al Jazeera",
       "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "id": 9
+      "id": 18
     },
     {
       "title": "Lourdes pertes humaines suite à des coulées de boue et des inondations au Pérou",
@@ -155,40 +296,7 @@
       "analysis": "Les intempéries exacerbées par le phénomène El Niño ont provoqué d'importantes coulées de boue et des destructions de routes dans les Andes péruviennes, alourdissant considérablement le bilan humain et perturbant les secours.",
       "sources": "BBC World, France 24",
       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "id": 10
-    },
-    {
-      "title": "Tensions au Bangladesh avant le retour programmé de l'ex-Première ministre Sheikh Hasina",
-      "location": "Dhaka",
-      "region": "Asie-Pacifique",
-      "lat": 23.8103,
-      "lon": 90.4125,
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T19:09:44+00:00",
-      "analysis": "Condamnée à mort par contumace pour crimes contre l'humanité et réfugiée en Inde, l'ancienne cheffe du gouvernement bangladais Sheikh Hasina prévoit son retour dans le pays. Cette annonce attise des violences meurtrières et polarise profondément la scène politique locale.",
-      "sources": "BBC World, Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/bangladesh-sheikh-hasina-ex-premiere-ministre-condamnee-a-mort-par-contumace-prevoit-de-faire-son-retour-samedi-dans-le-pays-en-proie-a-des-violentes-tensions_6824913_3210.html",
-      "target_location": "Dacca",
-      "target_lat": 23.8103,
-      "target_lon": 90.4125,
-      "id": 11
-    },
-    {
-      "title": "Catastrophe climatique au Paraguay et inondations dévastatrices liées à El Niño en Amérique latine",
-      "location": "Asuncion",
-      "region": "Amérique latine",
-      "lat": -25.2637,
-      "lon": -57.5759,
-      "domain": "Climat",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T17:54:37+00:00",
-      "analysis": "Face aux intempéries extrêmes provoquées par le phénomène El Niño, le président paraguayen Pedro Alliana a déclaré l'état de catastrophe climatique pour mobiliser l'armée dans les opérations de sauvetage. Des dizaines de milliers de familles sont déplacées à travers le pays et dans la région andine.",
-      "sources": "Le Monde International, The Guardian World",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
-      "id": 12
+      "id": 19
     },
     {
       "title": "La RDC touchée par une contamination radioactive aux abords de ses mines d'uranium",
@@ -203,7 +311,7 @@
       "analysis": "Une enquête internationale révèle que des centaines de riverains vivant près des sites miniers en République démocratique du Congo sont exposés à leur insu à la radioactivité de l'uranium. Cette situation met en lumière les défaillances graves en matière de régulation environnementale et sanitaire dans l'industrie extractive locale.",
       "sources": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
-      "id": 13
+      "id": 20
     },
     {
       "title": "Élection de la conservatrice Cayetana Alvarez de Toledo à la tête du Congrès en Espagne",
@@ -218,184 +326,161 @@
       "analysis": "Cayetana Alvarez de Toledo, membre du Parti populaire (PP), a pris la présidence du Congrès des députés espagnol grâce au soutien tacite du parti d'extrême droite Vox. Cette alliance de circonstance illustre la complexité des tractations politiques pour former un gouvernement stable.",
       "sources": "France 24, Le Monde International",
       "url": "https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite",
-      "id": 14
-    },
-    {
-      "title": "Hausse spectaculaire des cyberattaques dopées à l'intelligence artificielle",
-      "location": "Paris",
-      "region": "Europe",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T13:30:11+00:00",
-      "analysis": "La prolifération d'outils de piratage sophistiqués basés sur l'intelligence artificielle explique l'explosion récente des fuites de données à l'échelle mondiale. Cette automatisation redéfinit les menaces pesant sur la cybersécurité des États et des entreprises.",
-      "sources": "Le Monde International",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-      "id": 15
-    },
-    {
-      "title": "Affrontements intercommunautaires meurtriers liés au bétail au Sud-Soudan",
-      "location": "Juba",
-      "region": "Afrique",
-      "lat": 4.8594,
-      "lon": 31.5713,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T12:22:59+00:00",
-      "analysis": "Un vol de bétail a dégénéré en violents affrontements au Sud-Soudan, causant la mort de 115 personnes. Ce drame met en lumière l'instabilité chronique et les tensions ethniques persistantes dans le plus jeune État du monde.",
-      "sources": "Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html",
-      "id": 16
-    },
-    {
-      "title": "Tensions au Sénégal autour de l'accord de financement avec le FMI",
-      "location": "Dakar",
-      "region": "Afrique",
-      "lat": 14.6928,
-      "lon": -17.4467,
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T12:05:26+00:00",
-      "analysis": "L'approbation par le FMI d'une aide de 2 milliards de dollars au Sénégal divise la classe politique. Si le président Bassirou Diomaye Faye salue l'accord, son allié de la majorité Ousmane Sonko critique vivement le contournement de l'Assemblée nationale.",
-      "sources": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-s%C3%A9n%C3%A9gal-l-accord-avec-le-fmi-salu%C3%A9-par-le-pr%C3%A9sident-faye-critiqu%C3%A9-par-l-opposant-sonko",
-      "id": 17
-    },
-    {
-      "title": "Nouvelles frappes israéliennes et poursuite du conflit à Gaza",
-      "location": "Gaza",
-      "region": "Moyen-Orient",
-      "lat": 31.5017,
-      "lon": 34.4668,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T10:39:05+00:00",
-      "analysis": "Des frappes israéliennes ont coûté la vie à plusieurs personnes dans l'enclave palestinienne. Alors que la communauté internationale s'interroge sur l'application du plan de paix américain de 2025, la situation humanitaire et sécuritaire reste critique.",
-      "sources": "Le Monde International, Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-gaza?traffic_source=rss",
-      "id": 18
-    },
-    {
-      "title": "Incursions et attaques frontalières meurtrières entre le Pakistan et l'Afghanistan",
-      "location": "Kaboul",
-      "region": "Asie-Pacifique",
-      "lat": 34.5553,
-      "lon": 69.2075,
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "published_at": "2026-12-23T10:27:45+00:00",
-      "analysis": "Un raid attribué au Pakistan en territoire afghan a fait une douzaine de morts, principalement des femmes et des enfants, selon le gouvernement taliban. Ces violences transfrontalières aggravent les tensions sécuritaires régionales.",
-      "sources": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-      "target_location": "Islamabad",
-      "target_lat": 33.6844,
-      "target_lon": 73.0479,
-      "id": 19
-    },
-    {
-      "title": "Tempêtes hivernales majeures aux États-Unis",
-      "location": "Chicago",
-      "region": "Amérique du Nord",
-      "lat": 41.8781,
-      "lon": -87.6298,
-      "domain": "Climat",
-      "score": "3/5",
-      "analysis": "Une vague de intempéries combinant blizzards, fortes chutes de neige et pluies intenses a coupé le territoire américain en deux à la veille de Noël. Des centaines de milliers de foyers se sont retrouvés privés d'électricité, perturbant gravement les déplacements.",
-      "sources": "Le Monde International",
-      "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
-      "published_at": "2026-12-24T15:50:09+00:00",
-      "is_new": false,
-      "id": 20
+      "id": 21
     }
   ],
   "weekly_facts": [
     {
-      "title": "Fragilité des trêves et persistance des conflits conventionnels",
+      "title": "Fragilité des cessez-le-feu hivernaux et militarisation du flanc est européen",
       "tag": "Securite · 4/5",
-      "analysis": "Malgré l'instauration de cessez-le-feu temporaires, notamment en Ukraine sous l'égide américaine, les violations récurrentes et l'enlisement de foyers de tension au Yémen et au Pakistan montrent que les solutions diplomatiques de court terme peinent à enrayer les dynamiques de guerre.",
+      "analysis": "Les trêves temporaires observées sur le front ukrainien n'ont pas masqué la persistance des tensions, illustrée par la violation de l'espace aérien finlandais par un missile. L'OTAN et les pays baltes et nordiques accélèrent la sanctuarisation de leurs frontières orientales.",
       "id": 1
     },
     {
-      "title": "Durcissement des politiques migratoires et crispations nationales",
-      "tag": "Diplomatie · 4/5",
-      "analysis": "Les récentes décisions d'expulsion de réfugiés aux États-Unis et la gestion stricte des camps de déplacés en Afrique de l'Est témoignent d'un durcissement généralisé des politiques d'asile face aux pressions politiques internes et sécuritaires.",
+      "title": "Instabilité chronique et dynamiques insurrectionnelles en Afrique subsaharienne",
+      "tag": "Securite · 4/5",
+      "analysis": "L'escalade des affrontements menés par les rebelles dans l'est de la RDC et les accusations croisées de déstabilisation entre le Soudan et l'Éthiopie soulignent la porosité des frontières et l'inefficacité persistante des dispositifs de sécurité régionaux.",
       "id": 2
     },
     {
-      "title": "Vulnérabilité des infrastructures technologiques et spatiales",
-      "tag": "Commerce/Tech · 3/5",
-      "analysis": "L'intervention en urgence sur l'ISS, les restrictions d'accès aux constellations de satellites pour un usage militaire et les interdictions de commercialisation de technologies grand public (comme les lunettes Meta aux Pays-Bas) soulignent les nouveaux fronts de régulation et de fragilité numérique.",
+      "title": "Impacts dévastateurs des extrêmes climatiques et réponses humanitaires en urgence",
+      "tag": "Climat · 4/5",
+      "analysis": "Des tempêtes hivernales massives en Amérique du Nord aux inondations meurtrières liées à El Niño en Amérique latine et aux cataclysmes urbains à Kinshasa, la fin d'année met en lumière la vulnérabilité accrue des infrastructures face aux chocs climatiques.",
       "id": 3
     },
     {
-      "title": "Chocs climatiques et impacts humanitaires en Amérique latine",
-      "tag": "Climat · 4/5",
-      "analysis": "Les inondations dévastatrices et les coulées de boue amplifiées par El Niño en Bolivie et au Pérou mettent en lumière la vulnérabilité accrue des infrastructures minières et des populations face aux extrêmes climatiques, accentuant la nécessité d'une adaptation structurelle.",
+      "title": "Tensions migratoires et durcissement des politiques d'expulsion en Occident",
+      "tag": "Diplomatie · 3/5",
+      "analysis": "Les mesures drastiques prises par les États-Unis concernant les réfugiés somaliens, contestées par la justice fédérale, reflètent une tendance globale au durcissement des politiques migratoires et d'asile face aux pressions politiques intérieures.",
       "id": 4
     }
   ],
   "france_facts": [
     {
       "category": "fait_divers",
-      "title": "Sécheresse et réhydratation des sols : 41 communes de l'Essonne en état de catastrophe naturelle",
-      "location": "Évry-Courcouronnes",
-      "lat": 48.6291,
-      "lon": 2.4422,
+      "title": "Drame de Noël en Bretagne : une promeneuse et son sauveteur emportés par les vagues",
+      "location": "Ploemeur",
+      "lat": 47.738,
+      "lon": 3.425,
       "is_abroad": false,
-      "summary": "Un arrêté officiel publié récemment confirme la reconnaissance de l'état de catastrophe naturelle pour 41 communes du département de l'Essonne. Cette décision fait suite aux dommages causés par les phénomènes répétés de sécheresse et de réhydratation des sols.",
-      "sources": "Le Parisien",
-      "url": "https://www.leparisien.fr/essonne-91/secheresse-et-rehydratation-des-sols-41-communes-de-lessonne-reconnues-en-etat-catastrophe-naturelle-25-12-2026-VLG5L5K3DRB3TL2NQVUPT25J34.php",
-      "published_at": "2026-12-25T06:53:23.391554+00:00",
+      "summary": "Une femme d'une quarantaine d'années a été happée par une puissante vague alors qu'elle promenait son chien en Bretagne. Témoin du drame, un jeune homme de 25 ans s'est jeté à l'eau pour tenter de la sauver, trouvant également la mort dans l'accident.",
+      "sources": "Midi Libre, L'Indépendant, Sud Ouest",
+      "url": "https://www.midilibre.fr/2026/12/25/drame-dans-le-morbihan-la-veille-de-noel-une-femme-et-un-homme-meurent-noyes-happes-par-les-vagues-13719586.php",
+      "published_at": "2026-12-25T11:56:53+00:00",
       "is_new": true,
       "id": 1
     },
     {
-      "category": "fait_divers",
-      "title": "Licenciée après l'annonce de sa grossesse, une salariée héraultaise obtient 100 000 euros",
-      "location": "Hérault",
-      "lat": 43.6108,
-      "lon": 3.8767,
-      "is_abroad": false,
-      "summary": "Une cadre d'une entreprise de transport de l'Hérault, injustement congédiée à son retour de congé maternité suite au revirement de son supérieur, a obtenu gain de cause. L'entreprise devra lui verser 100 000 euros de dédommagement pour ce licenciement abusif.",
-      "sources": "Midi Libre",
-      "url": "https://www.midilibre.fr/2026/12/25/elle-avait-amene-des-viennoiseries-le-matin-meme-viree-a-son-retour-de-grossesse-cette-salariee-heraultaise-va-toucher-100-000-euros-13717191.php",
-      "published_at": "2026-12-25T05:31:07+00:00",
+      "category": "importante",
+      "title": "Objet volant abattu en Finlande : il s'agit probablement d'un missile russe",
+      "location": "Helsinki",
+      "lat": 60.1699,
+      "lon": 24.9384,
+      "is_abroad": true,
+      "summary": "Le président finlandais a confirmé que l'engin abattu dans l'espace aérien du pays était très probablement un missile de croisière russe transportant des explosifs. Cet incident frontalier européen est suivi de près par les partenaires occidentaux de la France.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/international/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-32030240.php",
+      "published_at": "2026-12-25T11:30:22+00:00",
       "is_new": true,
       "id": 2
     },
     {
       "category": "fait_divers",
-      "title": "Drame près de Lorient : deux personnes meurent noyées après avoir été emportées par une vague",
-      "location": "Ploemeur",
-      "lat": 47.7397,
-      "lon": -3.4356,
+      "title": "Un incendie se déclare le jour de Noël dans un commerce à Sète",
+      "location": "Sète",
+      "lat": 43.4028,
+      "lon": 3.6923,
       "is_abroad": false,
-      "summary": "Une femme d'une quarantaine d'années et un homme de 25 ans sont décédés noyés sur la commune de Ploemeur. Le jeune homme avait tenté de porter secours à la quadragénaire après qu'ils ont tous deux été happés par une violente vague.",
-      "sources": "Sud Ouest",
-      "url": "https://www.sudouest.fr/faits-divers/deux-personnes-meurent-noyees-apres-avoir-ete-emportees-par-une-vague-pres-de-lorient-32027748.php",
-      "published_at": "2026-12-24T21:31:35+00:00",
+      "summary": "Un incendie s'est déclaré le 25 décembre à la mi-journée dans un établissement commercial du boulevard Casanova à Sète. L'immeuble a dû être rapidement évacué tandis que les pompiers intervenaient sur place.",
+      "sources": "Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/25/un-incendie-se-declare-le-jour-de-noel-dans-un-commerce-de-sete-immeuble-evacue-les-pompiers-sont-sur-place-13719711.php",
+      "published_at": "2026-12-25T11:04:49+00:00",
       "is_new": true,
       "id": 3
     },
     {
-      "category": "fait_divers",
-      "title": "Coupure d'eau potable à Port-Vendres : les robinets à sec pour les fêtes de fin d'année",
-      "location": "Port-Vendres",
-      "lat": 42.5186,
-      "lon": 3.1042,
+      "category": "importante",
+      "title": "Cancer du pancréas : accord pour un accès accéléré au Rasonque en France dès janvier",
+      "location": "France",
+      "lat": 46.603354,
+      "lon": 1.888334,
       "is_abroad": false,
-      "summary": "Les derniers préparatifs de Noël ont été lourdement perturbés pour une partie des habitants de cette commune des Pyrénées-Orientales. Près de la moitié de la ville s'est retrouvée privée d'eau potable en pleine période de fêtes en raison d'une importante avarie.",
-      "sources": "L'Indépendant",
-      "url": "https://www.lindependant.fr/2026/12/24/noel-approche-mais-leau-ne-coule-plus-au-robinet-dans-une-partie-de-cette-commune-des-pyrenees-orientales-13719063.php",
-      "published_at": "2026-12-24T21:13:40+00:00",
+      "summary": "Emmanuel Macron a annoncé un accord avec le laboratoire américain pour un accès accéléré en France au Rasonque, un traitement innovant contre le cancer du pancréas. Cette décision intervient après une forte mobilisation de patientes et fait suite à l'autorisation européenne du médicament.",
+      "sources": "Le Monde Politique, France 24 France, Le Parisien, Midi Libre",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+      "published_at": "2026-12-25T10:33:58+00:00",
       "is_new": false,
       "id": 4
+    },
+    {
+      "category": "importante",
+      "title": "Conflit fromager transatlantique : la France demande des sanctions contre les États-Unis",
+      "location": "Bruxelles",
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "is_abroad": true,
+      "summary": "Le président de la Fédération française des producteurs de lait exhorte la Commission européenne à surtaxer les produits américains. Cette réaction fait suite à la promulgation d'une loi aux États-Unis permettant l'utilisation d'appellations fromagères traditionnelles françaises.",
+      "sources": "Sud Ouest",
+      "url": "https://www.sudouest.fr/economie/appellations-d-origine-protegee-bientot-du-camembert-ou-du-brie-americains-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-32029521.php",
+      "published_at": "2026-12-25T10:23:04+00:00",
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "category": "importante",
+      "title": "Cyberattaque en France : Macron presse l'Iran de cesser ses actions hostiles",
+      "location": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "is_abroad": false,
+      "summary": "Emmanuel Macron a demandé au président iranien Massoud Pezeshkian de mettre fin aux actions hostiles envers la France. Paris impute à l'Iran une cyberattaque d'ampleur ayant visé en octobre des contrôleurs de réfrigération de supermarchés.",
+      "sources": "Le Monde Politique, France 24 France",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
+      "published_at": "2026-12-25T10:17:27+00:00",
+      "is_new": false,
+      "id": 6
+    },
+    {
+      "category": "fait_divers",
+      "title": "Retour progressif de l'eau potable dans une commune du littoral des Pyrénées-Orientales",
+      "location": "Port-Vendres",
+      "lat": 42.5189,
+      "lon": 3.1064,
+      "is_abroad": false,
+      "summary": "La municipalité de Port-Vendres a exprimé son soulagement après le rétablissement de l'eau aux robinets. Une coupure de réseau avait affecté la commune côtière des Pyrénées-Orientales pendant plusieurs heures.",
+      "sources": "L'Indépendant",
+      "url": "https://www.lindependant.fr/2026/12/25/un-soulagement-collectif-leau-est-revenue-aux-robinets-de-cette-commune-du-littoral-des-pyrenees-orientales-apres-une-coupure-de-plusieurs-heures-13719668.php",
+      "published_at": "2026-12-25T10:14:31+00:00",
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "category": "importante",
+      "title": "Réchauffement climatique : les produits AOC français face au défi de l'adaptation",
+      "location": "France",
+      "lat": 46.603354,
+      "lon": 1.888334,
+      "is_abroad": false,
+      "summary": "Les produits agricoles et viticoles bénéficiant d'une appellation d'origine doivent s'adapter aux bouleversements climatiques actuels. Une adaptation complexe pour préserver l'authenticité et le cahier des charges de ces spécialités du terroir.",
+      "sources": "L'Humanité",
+      "url": "https://www.humanite.fr/environnement/agriculture/saint-nectaire-champagne-poulets-du-perigord-les-aoc-vont-elles-survivre-au-rechauffement-climatique",
+      "published_at": "2026-12-25T10:00:00+00:00",
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "category": "fait_divers",
+      "title": "Déploiement massif des forces de l'ordre et des démineurs le soir du réveillon à Laroque",
+      "location": "Laroque",
+      "lat": 43.9167,
+      "lon": 3.75,
+      "is_abroad": false,
+      "summary": "Un important dispositif de sécurité comprenant gendarmes, pompiers et démineurs a été déployé à Laroque près de Ganges. Cette intervention faisait suite à un signalement concernant l'achat de produits potentiellement explosifs.",
+      "sources": "Midi Libre",
+      "url": "https://www.midilibre.fr/2026/12/25/gendarmes-pompiers-demineurs-pourquoi-un-tel-deploiement-le-soir-du-reveillon-a-laroque-pres-de-ganges-13719657.php",
+      "published_at": "2026-12-25T09:46:10+00:00",
+      "is_new": true,
+      "id": 9
     },
     {
       "category": "importante",
@@ -408,22 +493,8 @@
       "sources": "L'Humanité, Sud Ouest",
       "url": "https://www.humanite.fr/societe/cnrs/cyberattaques-le-ministere-de-linterieur-victime-dactivites-malveillantes-le-cnrs-ferme-ses-applis",
       "published_at": "2026-12-24T20:55:03+00:00",
-      "is_new": true,
-      "id": 5
-    },
-    {
-      "category": "importante",
-      "title": "Cancer du pancréas : accord obtenu pour un accès accéléré au Rasonque en France",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "summary": "Le gouvernement français a obtenu du laboratoire américain Revolution Medicines un engagement pour un accès accéléré au Rasonque. Cette avancée apporte un immense soulagement aux patients atteints d'un cancer du pancréas.",
-      "sources": "Le Monde Politique, France 24 France, Le Parisien, Midi Libre",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
-      "published_at": "2026-12-24T18:34:52.566317+00:00",
       "is_new": false,
-      "id": 6
+      "id": 10
     },
     {
       "category": "importante",
@@ -437,75 +508,19 @@
       "url": "https://www.humanite.fr/societe/cnrs/cyberattaques-le-ministere-de-linterieur-victime-dactivites-malveillantes-le-cnrs-ferme-ses-applis",
       "published_at": "2026-12-24T17:30:44+00:00",
       "is_new": false,
-      "id": 7
-    },
-    {
-      "category": "importante",
-      "title": "Violences sexuelles dans le périscolaire à Paris : un animateur poursuivi pour viol remis en liberté",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "summary": "L’avocat de plusieurs familles parties civiles a qualifié jeudi la décision de la cour d’appel de remettre en liberté sous bracelet électronique l’animateur poursuivi pour viol sur mineur de « gifle au pied du sapin ». Cette décision concerne les deux écoles où travaillait le mis en cause dans la capitale.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html",
-      "published_at": "2026-12-24T17:26:52+00:00",
-      "is_new": false,
-      "id": 8
-    },
-    {
-      "category": "importante",
-      "title": "La dette publique française désormais détenue à 60 % par des investisseurs étrangers",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "summary": "La part de la dette publique aux mains de détenteurs non résidents ne cesse de progresser depuis cinq ans pour atteindre 60 %. Elle retrouve ainsi au troisième trimestre son niveau de 2016, se rapprochant de son sommet historique de 2010 selon l'Agence France Trésor.",
-      "sources": "Le Monde Politique",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
-      "published_at": "2026-12-24T15:14:50+00:00",
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "category": "importante",
-      "title": "Cyberattaques : Emmanuel Macron somme le président iranien de cesser les actions hostiles",
-      "location": "Téhéran",
-      "lat": 35.6892,
-      "lon": 51.389,
-      "is_abroad": true,
-      "summary": "Le président français s'est entretenu par téléphone avec son homologue iranien Massoud Pezeshkian pour exiger l'arrêt des actions hostiles contre la France. Paris attribue à une unité des gardiens de la révolution une cyberattaque ayant ciblé des contrôleurs de réfrigération de supermarchés en octobre.",
-      "sources": "Le Monde Politique, France 24 France",
-      "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
-      "published_at": "2026-12-24T14:45:55+00:00",
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "category": "importante",
-      "title": "Cyberharcèlement : l'enseignant derrière le compte militant « Marcel » porte plainte",
-      "location": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "is_abroad": false,
-      "summary": "L'identité de cet enseignant, connu pour animer un compte de gauche influent sur le réseau social X, avait été dévoilée en ligne par un profil pro-israélien. Son avocate a annoncé le dépôt d'une plainte pour cyberharcèlement et menaces de mort face à la gravité de la situation.",
-      "sources": "L'Humanité",
-      "url": "https://www.humanite.fr/medias/cyberharcelement/cyberharcelement-lenseignant-derriere-le-compte-militant-sur-x-marcel-porte-plainte-pour-menaces-de-mort",
-      "published_at": "2026-12-24T14:30:00+00:00",
-      "is_new": true,
       "id": 11
     },
     {
       "category": "importante",
-      "title": "Élection présidentielle de 2027 : le scrutin avancé d'une semaine par l'Élysée",
+      "title": "Animateur poursuivi pour viol sur mineur à Paris : remise en liberté sous bracelet électronique",
       "location": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
       "is_abroad": false,
-      "summary": "L'élection présidentielle française de 2027 a été avancée aux 11 et 25 avril par l'Elysée afin d'éviter que le second tour ne coïncide avec les traditionnels défilés du 1er-Mai. Ce changement de calendrier suscite toutefois des réactions mitigées et des critiques marquées au sein de l'opposition, notamment de la part de La France insoumise.",
-      "sources": "France 24 France",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-pr%C3%A9sidentielle-fran%C3%A7aise-avanc%C3%A9e-d-une-semaine-des-r%C3%A9actions-mitig%C3%A9es",
-      "published_at": "2026-12-24T14:10:16+00:00",
+      "summary": "Un animateur poursuivi pour des faits de viol sur mineur dans des écoles de Paris a été remis en liberté sous bracelet électronique par la cour d'appel. Cette décision a vivement fait réagir l'avocat des familles parties civiles, qui a qualifié la mesure de véritable gifle.",
+      "sources": "Le Monde Politique",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/24/violences-sexuelles-dans-le-periscolaire-a-paris-un-animateur-poursuivi-pour-viol-sur-mineur-remis-en-liberte-sous-bracelet-electronique_6825117_3224.html",
+      "published_at": "2026-12-24T17:26:52+00:00",
       "is_new": false,
       "id": 12
     }
@@ -514,62 +529,62 @@
     {
       "iso_n3": "804",
       "country": "Ukraine",
-      "zone_label": "FRONT DU DONBASS ET SUD UKRAINIEN",
+      "zone_label": "UKRAINE",
       "type": "international",
-      "lat": 48.3,
+      "lat": 48.5,
       "lon": 37.8,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              34.5,
-              46.8
-            ],
-            [
               36.2,
               47.1
             ],
             [
-              38.1,
+              37.0,
+              47.0
+            ],
+            [
+              38.2,
+              47.5
+            ],
+            [
+              39.0,
               48.0
             ],
             [
-              39.2,
-              48.5
-            ],
-            [
               38.5,
-              49.2
-            ],
-            [
-              37.4,
               49.0
             ],
             [
+              37.8,
+              49.5
+            ],
+            [
+              37.0,
+              49.2
+            ],
+            [
+              36.5,
+              48.5
+            ],
+            [
               36.0,
-              48.3
+              47.8
             ],
             [
-              35.1,
-              47.9
-            ],
-            [
-              34.2,
-              47.2
-            ],
-            [
-              34.5,
-              46.8
+              36.2,
+              47.1
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées de la Fédération de Russie contre Forces armées de l'Ukraine",
+      "belligerents": "Forces armées de la Fédération de Russie contre Forces armées ukrainiennes",
       "since": "2014",
-      "status": "Trêve temporaire de Noël globalement respectée malgré des violations locales",
-      "summary": "Le conflit russo-ukrainien trouve ses origines en 2014, après la révolution de Maïdan, avec l'annexion de la Crimée par la Russie et le déclenchement d'une guerre séparatiste dans le Donbass, avant de basculer dans une invasion totale en février 2022. Il oppose principalement les Forces armées de la Fédération de Russie aux Forces armées de l'Ukraine, soutenues financièrement et militairement par les pays occidentaux. Les combats se concentrent le long d'une vaste ligne de front s'étendant du Donbass, dans l'Est, jusqu'aux régions méridionales de Zaporijjia et de Kherson, accompagnés de frappes aériennes régulières sur les infrastructures énergétiques et urbaines. Sur le plan humanitaire, la guerre a provoqué des centaines de milliers de victimes militaires et civiles, des déplacements massifs de population et la destruction de nombreuses localités. Stratégiquement, l'enjeu porte sur la souveraineté territoriale de l'Ukraine, l'architecture de sécurité européenne et le contrôle de la mer Noire. Fin décembre 2026, une trêve temporaire de Noël est globalement respectée sur le terrain malgré des violations locales, notamment à Zaporijjia, tandis que Moscou exclut d'étendre le cessez-le-feu au-delà des courtes trêves festives.",
-      "source": "BBC World, France 24, Le Monde International, NY Times, Al Jazeera",
+      "status": "Guerre de haute intensité, cessez-le-feu de Noël partiel",
+      "summary": "Le conflit en Ukraine trouve son origine en 2014 avec la révolution de Maïdan, l'annexion de la Crimée par la Russie et le déclenchement d'une guerre séparatiste dans le Donbass, avant de basculer dans une invasion de grande ampleur en février 2022. Il oppose les Forces armées de la Fédération de Russie aux Forces armées ukrainiennes, ces dernières bénéficiant d'un soutien financier, militaire et en renseignement des pays occidentaux et de l'OTAN. Les principaux affrontements se concentrent sur un front s'étendant de l'est et du sud de l'Ukraine, notamment dans les régions de Donetsk, Louhansk, Zaporijjia et Kherson, accompagnés de frappes aériennes et de drones en profondeur. Sur le plan humanitaire, la guerre a provoqué des dizaines de milliers de morts militaires et civils, des déplacements massifs de population ainsi que la destruction d'infrastructures énergétiques critiques. Stratégiquement, le conflit redessine l'architecture de sécurité européenne et pèse sur les équilibres énergétiques et alimentaires mondiaux. Fin décembre 2026, une trêve de Noël fragile est observée sur le terrain malgré une vigilance constante des troupes et le refus du Kremlin de la prolonger. Parallèlement, Kiev doit composer avec des restrictions reconnues par SpaceX sur l'usage de Starlink, tandis que l'OTAN réaffirme le renforcement de ses défenses sur son flanc est.",
+      "source": "BBC World, Le Monde International",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "id": 1,
       "intensity_rank": 5,
@@ -619,41 +634,41 @@
       "recent_timeline": [
         {
           "date": "Déc. 2026",
-          "event": "Vladimir Poutine confirme le respect général de la trêve tout en signalant des violations mineures.",
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
-          "published_at": "2026-12-24T19:34:27+00:00"
-        },
-        {
-          "date": "Déc. 2026",
-          "event": "Entrée en vigueur du cessez-le-feu de Noël sur la ligne de front dans un climat de vigilance constante.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T20:56:02+00:00"
-        },
-        {
-          "date": "Déc. 2026",
-          "event": "Poutine n'envisage pas de prolonger le cessez-le-feu au-delà des trois trêves négociées pour les fêtes.",
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html",
-          "published_at": "2026-12-25T05:54:49+00:00"
-        },
-        {
-          "date": "Déc. 2026",
-          "event": "Mise en place d'une trêve temporaire de 48 heures pour les fêtes de Noël entre la Russie et l'Ukraine.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-25T05:56:40+00:00"
-        },
-        {
-          "date": "Déc. 2026",
           "event": "Quatre blessés signalés à Zaporijjia malgré le respect global du cessez-le-feu de Noël.",
           "source": "France 24",
           "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
           "published_at": "2026-12-25T06:17:11+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "L'OTAN promet de renforcer ses dispositifs de défense sur son flanc est face à la poursuite du conflit.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-la-russie-accuse-l-ukraine-d-avoir-viole-la-treve-de-noel-plus-de-3-000-fois-des-frappes-russes-visent-plusieurs-regions-ukrainiennes_6823647_3210.html",
+          "published_at": "2026-12-25T10:09:34+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "SpaceX reconnaît avoir bridé Starlink, privant Kiev d'une partie de ses capacités.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+          "published_at": "2026-12-25T10:35:43+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Le pape prie pour les victimes civiles de plus en plus nombreuses en Ukraine.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+          "published_at": "2026-12-25T11:20:55+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Un engin volant abattu en Finlande identifié comme un missile russe.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+          "published_at": "2026-12-25T12:04:39+00:00"
         }
       ],
-      "last_seen_at": "2026-12-25T06:53:28.095303+00:00"
+      "last_seen_at": "2026-12-25T12:40:33.562790+00:00"
     },
     {
       "iso_n3": "729",
@@ -700,7 +715,7 @@
       "belligerents": "Forces armées soudanaises (SAF) contre Forces de soutien rapide (FSR)",
       "since": "2023",
       "status": "Poursuite des combats intenses et crise humanitaire majeure",
-      "summary": "La guerre civile soudanaise a éclaté en avril 2023 à la suite d'une lutte de pouvoir entre deux anciens alliés issus de la transition post-Béchir, les Forces armées soudanaises (SAF) dirigées par Abdel Fattah al-Burhan et les Forces de soutien rapide (FSR) paramilitaires de Mohamed Hamdan Daglo. Les affrontements, amorcés à Khartoum, se sont rapidement étendus au Darfour, au Kordofan et aux États agricoles du centre du pays, détruisant une grande partie des infrastructures nationales. L'enjeu stratégique réside dans le contrôle de l'État soudanais, des ressources aurifères et des corridors commerciaux reliant le Sahel à la mer Rouge, sur fond d'ingérences régionales multiples. Sur le plan humanitaire, le conflit a engendré l'une des pires crises de déplacement au monde, accompagnée d'une insécurité alimentaire aiguë, d'un effondrement du système de santé et d'exactions ciblées contre les civils. Malgré l'évolution des rapports de force sur le terrain, notamment dans la capitale, aucune solution politique durable n'a encore permis de restaurer la paix. Fin décembre 2026, après des années de guerre dévastatrice, les communautés locales de Khartoum continuent de faire face aux conséquences durables du conflit.",
+      "summary": "La guerre civile au Soudan a éclaté en avril 2023 à la suite d'une lutte de pouvoir ouverte entre les Forces armées soudanaises (SAF), dirigées par le général Abdel Fattah al-Burhan, et les Forces de soutien rapide (FSR) paramilitaires de Mohamed Hamdan Dagalo, dit Hemedti. Après le renversement d'Omar el-Béchir en 2019 puis le coup d'État militaire conjoint de 2021, l'échec de l'intégration des FSR dans l'armée régulière a précipité le pays dans un conflit généralisé. Les combats, initialement concentrés à Khartoum, Omdourman et Bahri, se sont rapidement étendus au Darfour, au Kordofan, à l'État d'Al-Jazirah et le long des zones frontalières orientales. Le conflit a engendré l'une des pires crises humanitaires au monde, marquée par des millions de déplacés internes et de réfugiés, l'effondrement du système de santé, des exactions ethniques et une insécurité alimentaire aiguë frappant particulièrement les enfants. Sur le plan géopolitique, la guerre menace la stabilité de la Corne de l'Afrique, du Sahel et des rives de la mer Rouge en raison des ingérences et flux transfrontaliers. En décembre 2026, les tensions régionales s'aggravent alors que Khartoum accuse les FSR de mener des attaques depuis le territoire éthiopien et fait état d'affrontements à la frontière.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
       "id": 2,
@@ -751,20 +766,264 @@
       "recent_timeline": [
         {
           "date": "Déc. 2026",
-          "event": "Le Premier ministre éthiopien met en garde les FSR contre toute approche de sa frontière, alors que l'armée soudanaise dénonce des attaques de drones depuis l'Éthiopie.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-          "published_at": "2026-12-24T18:01:52+00:00"
-        },
-        {
-          "date": "Déc. 2026",
           "event": "Les chrétiens de Khartoum se tournent vers les églises pour trouver de l'espoir après des années de guerre.",
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
           "published_at": "2026-12-25T05:28:55+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "L'armée soudanaise rapporte des affrontements avec des combattants des FSR ayant franchi la frontière depuis l'Éthiopie.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+          "published_at": "2026-12-25T10:04:12+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Interrogations diplomatiques et médiatiques sur le rôle joué par l'Éthiopie dans le conflit soudanais.",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+          "published_at": "2026-12-25T11:09:09+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Le pape adresse une prière spéciale pour les enfants victimes de la guerre au Soudan.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+          "published_at": "2026-12-25T11:20:55+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Le Soudan accuse les Forces de soutien rapide (FSR) de lancer des attaques depuis le territoire éthiopien.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+          "published_at": "2026-12-25T12:05:27+00:00"
         }
       ],
       "last_seen_at": "2026-12-25T06:53:28.095303+00:00"
+    },
+    {
+      "iso_n3": "736",
+      "country": "Soudan",
+      "zone_label": "SOUDAN",
+      "type": "intra_national",
+      "intensity_rank": 5,
+      "lat": 15.5,
+      "lon": 32.5,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.0,
+              13.0
+            ],
+            [
+              32.0,
+              12.5
+            ],
+            [
+              34.0,
+              13.5
+            ],
+            [
+              35.5,
+              14.8
+            ],
+            [
+              34.5,
+              16.0
+            ],
+            [
+              33.0,
+              16.5
+            ],
+            [
+              31.0,
+              15.8
+            ],
+            [
+              29.5,
+              14.5
+            ],
+            [
+              30.0,
+              13.0
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Forces armées soudanaises (SAF) contre Forces de soutien rapide (RSF)",
+      "since": "2023",
+      "status": "Guerre civile généralisée et crise humanitaire majeure",
+      "summary": "Déclenché en avril 2023, le conflit armé au Soudan oppose les Forces armées soudanaises (SAF) aux Forces de soutien rapide (RSF) à la suite de l'échec de la transition politique post-2019 et des désaccords sur le partage du pouvoir militaire. Les hostilités ont ravagé la capitale Khartoum avant de s'étendre à l'ensemble du territoire, notamment au Darfour, au Kordofan, au centre du pays et aux régions frontalières de l'est. Cette guerre provoque une catastrophe humanitaire majeure caractérisée par des déplacements massifs de populations civiles, la destruction des infrastructures essentielles et une grave crise nutritionnelle touchant durement les enfants. Stratégiquement, l'instabilité soudanaise fragilise l'équilibre sécuritaire de la Corne de l'Afrique et du bassin de la mer Rouge, alimentant les craintes d'une régionalisation du conflit avec les pays voisins. Fin décembre 2026, le rôle potentiel de l'Éthiopie dans la dynamique de la guerre suscite de vives préoccupations internationales, tandis que la situation des enfants soudanais demeure au cœur des appels humanitaires.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(2023)",
+      "timeline": [
+        {
+          "date": "Avr. 2019",
+          "event": "Destitution d'Omar el-Béchir et mise en place d'une transition civilo-militaire fragile."
+        },
+        {
+          "date": "Oct. 2021",
+          "event": "Prise de pouvoir par l'armée et les RSF mettant fin à l'accord de transition."
+        },
+        {
+          "date": "Avr. 2023",
+          "event": "Début de la guerre ouverte entre les SAF et les RSF à Khartoum et dans les provinces."
+        },
+        {
+          "date": "Fin 2023",
+          "event": "Expansion territoriale des RSF au Darfour et dans l'État d'Al-Jazirah."
+        },
+        {
+          "date": "2024",
+          "event": "Aggravation de la crise humanitaire avec des millions de déplacés et une menace de famine généralisée."
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Montée des interrogations sur l'implication régionale de l'Éthiopie dans la guerre au Soudan."
+        }
+      ],
+      "recent_timeline": [
+        {
+          "date": "Déc. 2026",
+          "event": "L'armée soudanaise accuse l'Éthiopie d'avoir servi de point de départ à des attaques de drones dans l'État de Gedaref.",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+          "published_at": "2026-12-25T11:09:09+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Le pape exprime sa solidarité et prie pour les enfants touchés par la guerre au Soudan.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+          "published_at": "2026-12-25T11:20:55+00:00"
+        }
+      ],
+      "source": "France 24, Le Monde International, Al Jazeera",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+      "last_seen_at": "2026-12-25T12:40:33.562790+00:00",
+      "id": 3
+    },
+    {
+      "iso_n3": "275",
+      "country": "Palestine",
+      "zone_label": "PALESTINE",
+      "type": "international",
+      "intensity_rank": 5,
+      "lat": 31.4,
+      "lon": 34.4,
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.2,
+              31.2
+            ],
+            [
+              34.5,
+              31.2
+            ],
+            [
+              34.6,
+              31.5
+            ],
+            [
+              34.4,
+              31.6
+            ],
+            [
+              34.2,
+              31.4
+            ],
+            [
+              34.2,
+              31.2
+            ]
+          ]
+        ]
+      },
+      "belligerents": "Forces de défense d'Israël (FAL) contre Hamas et factions palestiniennes de Gaza",
+      "since": "2023",
+      "status": "Conflit armé de haute intensité et crise humanitaire cataclysmique",
+      "summary": "La phase actuelle du conflit israélo-palestinien s'est ouverte le 7 octobre 2023 avec l'attaque menée dans le sud d'Israël par le Hamas et d'autres factions armées palestiniennes, déclenchant une offensive militaire israélienne massive sur la bande de Gaza. Inscrit dans un différend territorial et politique vieux de plusieurs décennies, l'affrontement met aux prises les Forces de défense d'Israël et le Hamas ainsi que ses alliés palestiniens à Gaza, dans un contexte de tensions également vives en Cisjordanie occupée. Les opérations militaires se sont concentrées dans les principales zones urbaines de la bande de Gaza, entraînant des destructions massives d'habitations, d'hôpitaux et d'infrastructures civiles. Sur le plan humanitaire, le bilan humain est extrêmement lourd, avec des dizaines de milliers de morts, une crise profonde pour les veuves et les orphelins, ainsi qu'une précarité alimentaire et sanitaire chronique pour la population déplacée. Stratégiquement, le conflit bloque toute perspective immédiate de règlement politique et polarise durablement la diplomatie au Moyen-Orient. Fin décembre 2026, la communauté chrétienne de Gaza célèbre Noël dans l'incertitude en appelant à l'arrêt de la guerre, tandis que la détresse des familles endeuillées et les incidents impliquant des soldats israéliens alimentent l'indignation internationale.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_Isra%C3%ebl-Hamas",
+      "timeline": [
+        {
+          "date": "Juin 2007",
+          "event": "Prise de contrôle de la bande de Gaza par le Hamas et mise en place du blocus"
+        },
+        {
+          "date": "Oct. 2023",
+          "event": "Attaque du Hamas en Israël et lancement des opérations militaires israéliennes sur Gaza"
+        },
+        {
+          "date": "Nov. 2023",
+          "event": "Première trêve humanitaire d'une semaine permettant la libération de 105 otages"
+        },
+        {
+          "date": "Mai 2024",
+          "event": "Offensive terrestre israélienne à Rafah et fermeture du point de passage avec l'Égypte"
+        },
+        {
+          "date": "Juil. 2024",
+          "event": "Assassinat du chef politique du Hamas Ismaïl Haniyeh à Téhéran"
+        },
+        {
+          "date": "Oct. 2024",
+          "event": "Élimination du dirigeant du Hamas Yahya Sinouar dans le sud de Gaza"
+        },
+        {
+          "date": "2025",
+          "event": "Maintien d'une présence militaire israélienne dans les corridors stratégiques de l'enclave"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Entrée en fonctions du Premier ministre israélien Gadi Eisenkot et rencontre avec Donald Trump"
+        }
+      ],
+      "recent_timeline": [
+        {
+          "date": "Déc. 2026",
+          "event": "Poursuite des frappes israéliennes mortelles à Gaza et panne critique du générateur de l'hôpital pour enfants.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+          "published_at": "2026-12-24T10:46:42+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Vague d'indignation après la diffusion de photos montrant des officiers israéliens posant avec une Palestinienne inconsciente.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+          "published_at": "2026-12-25T10:37:24+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Le pape prie pour les enfants et les civils à Gaza lors de sa bénédiction de Noël.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+          "published_at": "2026-12-25T11:20:55+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Les chrétiens de Gaza marquent Noël dans l'incertitude et la prière à l'église de la Sainte-Famille.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+          "published_at": "2026-12-25T11:32:57+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Mise en lumière de la situation critique des veuves à Gaza, confrontées au deuil et à de lourdes responsabilités familiales.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+          "published_at": "2026-12-25T12:05:58+00:00"
+        }
+      ],
+      "source": "Le Monde International, Al Jazeera",
+      "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+      "id": 4,
+      "last_seen_at": "2026-12-25T12:40:33.562790+00:00"
     },
     {
       "iso_n3": "376",
@@ -862,35 +1121,42 @@
       ],
       "source": "France 24, Le Monde International, Al Jazeera",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-bethl%C3%A9em-la-ville-sainte-de-cisjordanie-d%C3%A9sert%C3%A9e-par-les-p%C3%A8lerins",
-      "id": 3,
+      "id": 5,
       "recent_timeline": [
-        {
-          "date": "Déc. 2026",
-          "event": "Le mouvement libanais Hezbollah annonce la suspension temporaire de ses manifestations de rue pour les fêtes de Noël, tout en promettant de reprendre la mobilisation.",
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html",
-          "published_at": "2026-12-24T10:03:43+00:00"
-        },
-        {
-          "date": "Déc. 2026",
-          "event": "Annonce du déploiement prochain d'une Force internationale de stabilisation dans la bande de Gaza d'ici février.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-          "published_at": "2026-12-24T10:44:22+00:00"
-        },
-        {
-          "date": "Déc. 2026",
-          "event": "Une frappe israélienne tue deux personnes à Gaza au moment où le générateur d'un hôpital pour enfants tombe en panne, tandis qu'une force internationale de stabilisation est annoncée pour février.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-          "published_at": "2026-12-24T10:46:42+00:00"
-        },
         {
           "date": "Déc. 2026",
           "event": "Dans le sud du Liban, les casques bleus célèbrent leur dernier Noël dans un village chrétien.",
           "source": "Le Monde International",
           "url": "https://www.lemonde.fr/international/article/2026/12/24/au-liban-sud-le-dernier-noel-des-casques-bleus-dans-un-village-chretien_6825100_3210.html",
           "published_at": "2026-12-24T15:01:13+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Polémique internationale après la publication d'un selfie d'officiers israéliens aux côtés d'une femme palestinienne inconsciente.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+          "published_at": "2026-12-25T10:37:24+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Dans son message de Noël, le pape prie pour les enfants de Gaza face aux violences persistantes.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+          "published_at": "2026-12-25T11:20:55+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "À Gaza, la communauté chrétienne célèbre Noël dans l'incertitude en priant pour la fin de la guerre.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+          "published_at": "2026-12-25T11:32:57+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Témoignages sur le traumatisme et le fardeau quotidien supportés par les veuves de Gaza.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+          "published_at": "2026-12-25T12:05:58+00:00"
         }
       ],
       "last_seen_at": "2026-12-24T12:44:53.525088+00:00"
@@ -979,62 +1245,62 @@
       ],
       "source": "Le Monde International",
       "url": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
-      "id": 4,
+      "id": 6,
       "recent_timeline": [],
       "last_seen_at": "2026-12-24T12:44:53.525088+00:00"
     },
     {
       "iso_n3": "180",
       "country": "République démocratique du Congo",
-      "zone_label": "EST DE LA RDC ET NIVEAU DU KIVU",
+      "zone_label": "RÉPUBLIQUE DÉMOCRATIQUE DU CONGO",
       "type": "insurrection",
       "intensity_rank": 4,
-      "lat": -1.5,
-      "lon": 29.2,
+      "lat": -2.5,
+      "lon": 28.8,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              28.2,
-              -2.8
+              28.0,
+              -3.5
             ],
             [
-              29.5,
-              -2.5
-            ],
-            [
-              30.1,
-              -1.8
+              29.2,
+              -3.2
             ],
             [
               29.8,
-              -0.8
+              -2.5
             ],
             [
-              28.9,
-              -0.5
+              29.5,
+              -1.5
             ],
             [
-              28.1,
+              28.5,
               -1.2
             ],
             [
-              28.0,
-              -2.1
+              27.8,
+              -2.0
             ],
             [
-              28.2,
+              27.5,
               -2.8
+            ],
+            [
+              28.0,
+              -3.5
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées de la RDC (FARDC) et milices alliées contre le M23 et divers groupes armés rebelles",
-      "since": "1996",
-      "status": "Intensification des combats dans le Sud-Kivu et crise sanitaire critique",
-      "summary": "L'instabilité chronique dans l'est de la République démocratique du Congo remonte aux guerres du Congo déclenchées en 1996 dans le sillage du génocide rwandais, alimentées par des rivalités foncières, ethniques et minières. Le conflit actuel oppose les Forces armées de la RDC (FARDC) et des milices locales d'autodéfense au mouvement rebelle M23, soutenu selon l'ONU par le Rwanda, ainsi qu'à de nombreux autres groupes armés. Les affrontements se concentrent dans les provinces stratégiques du Nord-Kivu et du Sud-Kivu, riches en minerais critiques tels que le coltan, l'or et la cassitérite. L'impact humanitaire est catastrophique, avec des millions de personnes déplacées internes, des violences contre les civils et un accès gravement compromis aux soins médicaux et à l'alimentation. Les enjeux stratégiques dépassent le cadre national en impliquant les pays des Grands Lacs et des initiatives diplomatiques régionales restées fragiles. Fin décembre 2026, une nette intensification des combats dans le Sud-Kivu contraint désormais le personnel soignant et les patients à fuir les structures sanitaires de la région.",
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Conflit_au_Kivu",
+      "belligerents": "FARDC et milices supplétives contre M23 et forces supplétives régionales",
+      "since": "2021",
+      "status": "Offensives rebelles persistantes dans l'Est",
+      "summary": "La résurgence de la rébellion du Mouvement du 23 mars (M23) fin 2021 dans l'est de la République démocratique du Congo a ravivé un conflit enraciné dans les séquelles des guerres régionales des années 1990 et les rivalités autour des ressources minières. Les combats opposent les Forces armées de la RDC (FARDC), appuyées par des milices locales Wazalendo et des partenaires régionaux, aux combattants du M23 et à des forces supplétives régionales. L'instabilité se concentre principalement dans les provinces du Nord-Kivu et du Sud-Kivu, où les offensives rebelles ont visé des pôles urbains majeurs tels que Goma, Bukavu et l'axe d'Uvira. Sur le plan humanitaire, les affrontements incessants ont provoqué le déplacement de millions de civils, aggravant l'insécurité alimentaire et la précarité dans des camps surpeuplés. Les enjeux stratégiques dépassent le cadre national, impliquant le contrôle de gisements critiques de coltan, d'or et d'étain ainsi que l'influence géopolitique dans la région des Grands Lacs. En décembre 2026, malgré plusieurs tentatives de médiation internationale et des trêves fragiles, la situation demeure extrêmement tendue avec une nouvelle offensive rebelle d'ampleur en direction d'Uvira.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Conflit_du_M23",
       "timeline": [
         {
           "date": "Mars 2009",
@@ -1084,130 +1350,26 @@
           "source": "Le Monde International",
           "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
           "published_at": "2026-12-25T02:21:55+00:00"
-        }
-      ],
-      "source": "Le Monde International",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
-      "id": 5,
-      "last_seen_at": "2026-12-25T06:53:28.095303+00:00"
-    },
-    {
-      "iso_n3": "275",
-      "country": "Palestine",
-      "zone_label": "BANDE DE GAZA",
-      "type": "international",
-      "intensity_rank": 4,
-      "lat": 31.42,
-      "lon": 34.38,
-      "zone_polygon": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              34.48,
-              31.59
-            ],
-            [
-              34.55,
-              31.54
-            ],
-            [
-              34.43,
-              31.43
-            ],
-            [
-              34.38,
-              31.34
-            ],
-            [
-              34.32,
-              31.24
-            ],
-            [
-              34.22,
-              31.32
-            ],
-            [
-              34.31,
-              31.42
-            ],
-            [
-              34.41,
-              31.53
-            ],
-            [
-              34.48,
-              31.59
-            ]
-          ]
-        ]
-      },
-      "belligerents": "Forces de défense d'Israël (Tsahal) vs Hamas, Jihad islamique palestinien et factions armées",
-      "since": "2023",
-      "status": "Opérations militaires persistantes et dévastation",
-      "summary": "Le conflit dans la bande de Gaza s'inscrit dans l'histoire longue de la question israélo-palestinienne et du blocus imposé depuis la prise de pouvoir du Hamas en 2007, avant de connaître une escalade sans précédent en octobre 2023. Il met aux prises les Forces de défense d'Israël (Tsahal) face aux branches armées du Hamas, du Jihad islamique palestinien et de factions alliées opérant dans un territoire densément peuplé. Les combats urbains et les bombardements ont touché l'ensemble de l'enclave, de la ville de Gaza et Jabaliya au nord jusqu'à Khan Younès et Rafah au sud. Sur le plan humanitaire, la population palestinienne subit des pertes humaines massives, la destruction quasi totale des logements, des hôpitaux et des réseaux d'eau, ainsi qu'une crise alimentaire critique. Stratégiquement, les négociations achoppent sur l'avenir politique et sécuritaire de Gaza, la reconstruction du territoire et la perspective d'un État palestinien souverain. Fin décembre 2026, les répercussions psychologiques, sociales et sécuritaires du conflit continuent d'affecter profondément les populations palestiniennes et l'ensemble des acteurs impliqués sur le terrain.",
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_à_Gaza_depuis_2023",
-      "timeline": [
-        {
-          "date": "Juin 2007",
-          "event": "Prise de contrôle de la bande de Gaza par le Hamas et mise en place du blocus"
-        },
-        {
-          "date": "Oct. 2023",
-          "event": "Attaque du Hamas en Israël et lancement des opérations militaires israéliennes sur Gaza"
-        },
-        {
-          "date": "Nov. 2023",
-          "event": "Première trêve humanitaire d'une semaine permettant la libération de 105 otages"
-        },
-        {
-          "date": "Mai 2024",
-          "event": "Offensive terrestre israélienne à Rafah et fermeture du point de passage avec l'Égypte"
-        },
-        {
-          "date": "Juil. 2024",
-          "event": "Assassinat du chef politique du Hamas Ismaïl Haniyeh à Téhéran"
-        },
-        {
-          "date": "Oct. 2024",
-          "event": "Élimination du dirigeant du Hamas Yahya Sinouar dans le sud de Gaza"
-        },
-        {
-          "date": "2025",
-          "event": "Maintien d'une présence militaire israélienne dans les corridors stratégiques de l'enclave"
         },
         {
           "date": "Déc. 2026",
-          "event": "Entrée en fonctions du Premier ministre israélien Gadi Eisenkot et rencontre avec Donald Trump"
-        }
-      ],
-      "recent_timeline": [
+          "event": "Les rebelles mènent une nouvelle offensive d'envergure vers Uvira dans le sud du Kivu.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/dans-l-est-de-la-rdc-les-rebelles-menent-une-nouvelle-offensive-d-ampleur-vers-uvira-un-an-apres-leur-depart-de-la-ville_6825251_3212.html",
+          "published_at": "2026-12-25T10:15:10+00:00"
+        },
         {
           "date": "Déc. 2026",
-          "event": "La ville sainte de Bethléem en Cisjordanie est désertée par les pèlerins pour les célébrations de Noël.",
+          "event": "Célébrations de Noël sous tension à Goma sous contrôle rebelle.",
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-bethl%C3%A9em-la-ville-sainte-de-cisjordanie-d%C3%A9sert%C3%A9e-par-les-p%C3%A8lerins",
-          "published_at": "2026-12-24T09:49:49+00:00"
-        },
-        {
-          "date": "Déc. 2026",
-          "event": "Annonce de l'acheminement et du déploiement d'une Force internationale de stabilisation dans la bande de Gaza pour février.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-          "published_at": "2026-12-24T10:44:22+00:00"
-        },
-        {
-          "date": "Déc. 2026",
-          "event": "Poursuite des frappes israéliennes mortelles à Gaza et panne critique du générateur de l'hôpital pour enfants.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-          "published_at": "2026-12-24T10:46:42+00:00"
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+          "published_at": "2026-12-25T11:23:54+00:00"
         }
       ],
-      "source": "Le Monde International / BBC World",
-      "url": "https://www.lemonde.fr/international/video/2026/12/23/ce-qu-il-faut-retenir-de-la-premiere-rencontre-entre-donald-trump-et-gadi-eisenkot-le-nouveau-premier-ministre-israelien_6824915_3210.html",
-      "id": 6,
-      "last_seen_at": "2026-12-24T18:34:56.780747+00:00"
+      "source": "France 24, Le Monde International",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
+      "id": 7,
+      "last_seen_at": "2026-12-25T12:40:33.562790+00:00"
     },
     {
       "iso_n3": "566",
@@ -1310,7 +1472,7 @@
       ],
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
-      "id": 7,
+      "id": 8,
       "last_seen_at": "2026-12-24T12:44:53.525088+00:00"
     },
     {
@@ -1381,7 +1543,7 @@
       "summary": "Amorcée en janvier 2012 par une rébellion touarègue rapidement supplantée par des groupes djihadistes dans le nord du pays, la guerre du Mali s'est muée en un conflit insurrectionnel durable touchant aussi le centre du territoire et les pays voisins du Sahel. Après le retrait des forces françaises de l'opération Barkhane et de la mission onusienne MINUSMA, la junte de Bamako s'est appuyée sur des supplétifs russes et sur l'Alliance des États du Sahel formée avec le Burkina Faso et le Niger. Les forces maliennes font face à une double menace : le Groupe de soutien à l'islam et aux musulmans (JNIM) et l'État islamique au Grand Sahara (EIGS), ainsi que la coalition séparatiste du Front de libération de l'Azawad depuis la rupture de l'accord d'Alger. La reprise de Kidal par l'armée fin 2023 n'a pas mis fin aux embuscades meurtrières, aux blocus de villes ni aux attaques contre les convois civils et militaires. En décembre 2026, l'insécurité reste aiguë dans les régions de Mopti, Tombouctou, Gao et Kidal.",
       "source": "France 24 / RFI",
       "url": "https://www.france24.com/fr/tag/mali/",
-      "id": 8,
+      "id": 9,
       "timeline": [
         {
           "date": "Jan. 2012",
@@ -1443,54 +1605,50 @@
     {
       "iso_n3": "104",
       "country": "Birmanie",
-      "zone_label": "INDIFFÉRENCE DES FRONTIÈRES ET ÉTATS ETHNIQUES",
+      "zone_label": "BIRMANIE",
       "type": "insurrection",
       "intensity_rank": 4,
       "lat": 21.0,
-      "lon": 96.0,
+      "lon": 97.0,
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              94.0,
-              18.0
+              96.0,
+              19.5
             ],
             [
               97.5,
-              18.5
+              19.0
             ],
             [
               99.0,
-              21.0
+              20.5
             ],
             [
               98.5,
-              23.5
+              22.5
             ],
             [
-              96.5,
-              25.0
-            ],
-            [
-              94.5,
+              97.0,
               23.0
             ],
             [
-              93.8,
-              20.0
+              95.5,
+              22.0
             ],
             [
-              94.0,
-              18.0
+              96.0,
+              19.5
             ]
           ]
         ]
       },
-      "belligerents": "Junte militaire birmane (Conseil d'administration de l'État) contre Alliance des armées ethniques et Forces de défense du peuple (PDF)",
+      "belligerents": "Junte militaire birmane contre Alliance des Fraternité et Forces de défense du peuple",
       "since": "2021",
-      "status": "Poursuite de la guerre civile généralisée et perte de contrôle territoriale de la junte",
-      "summary": "Le conflit en Birmanie s'est profondément transformé à la suite du coup d'État militaire de février 2021 mené par le Conseil d'administration de l'État dirigé par la junte. Ce putsch a mis fin à une décennie de transition démocratique et a déclenché une résistance nationale d'une ampleur inédite. Les belligérants opposent les forces armées de la junte (Tatmadaw) à une alliance hétérogène regroupant des armées ethniques autonomistes de longue date et les Forces de défense du peuple (PDF), bras armé du gouvernement d'unité nationale. Les zones de combat s'étendent à travers tout le pays, des États frontaliers ethniques aux plaines centrales traditionnellement acquises au pouvoir central. Les enjeux humanitaires sont dramatiques, avec des centaines de milliers de déplacés, des destructions massives de villages par des frappes aériennes et une crise économique profonde. Sur le plan stratégique, la junte a subi des pertes territoriales historiques face aux offensives coordonnées des rebelles, perdant le contrôle de vastes portions de frontières stratégiques. La situation actuelle montre un régime de plus en plus isolé et assiégé, peinant à stabiliser le pays malgré la répression brutale qu'il exerce.",
+      "status": "Guerre civile asymétrique et perte de contrôle territoriale de la junte",
+      "summary": "Depuis le coup d'État militaire de février 2021, la Birmanie est secouée par une guerre civile généralisée opposant la junte au pouvoir à une coalition hétéroclite de groupes armés ethniques et de forces pro-démocratie. L'opération 1027 lancée fin 2023 a marqué un tournant, infligeant des revers historiques à l'armée régulière et lui faisant perdre le contrôle de pans entiers du territoire le long des frontières chinoise et indienne. Malgré les frappes aériennes répétées et la répression sanglante, la résistance armée consolide ses positions, transformant le pays en un archipel de zones autonomes et de conflits persistants.",
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_en_Birmanie_(depuis_2021)",
       "timeline": [
         {
@@ -1536,9 +1694,9 @@
       ],
       "source": "BBC World",
       "url": "https://www.bbc.com/news/topics/c302m85q5xzt",
-      "id": 9,
+      "id": 10,
       "recent_timeline": [],
-      "last_seen_at": "2026-12-25T06:53:28.095303+00:00"
+      "last_seen_at": "2026-12-25T12:40:33.562790+00:00"
     },
     {
       "iso_n3": "887",
@@ -1628,7 +1786,7 @@
       ],
       "source": "Le Monde International",
       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
-      "id": 10,
+      "id": 11,
       "recent_timeline": [
         {
           "date": "Déc. 2026",
@@ -1771,13 +1929,13 @@
       ],
       "source": "BBC World / ICG",
       "url": "https://www.bbc.com/news/topics/cjnwl8q4g7nt",
-      "id": 11,
+      "id": 12,
       "last_seen_at": "2026-12-24T12:44:53.525088+00:00"
     },
     {
       "iso_n3": "586",
       "country": "Pakistan",
-      "zone_label": "PROVINCE DE KHYBER PAKHTUNKHWA",
+      "zone_label": "PAKISTAN",
       "type": "insurrection",
       "intensity_rank": 3,
       "lat": 34.0,
@@ -1787,45 +1945,45 @@
         "coordinates": [
           [
             [
-              70.5,
-              32.5
+              69.5,
+              32.0
             ],
             [
-              72.0,
-              32.8
+              71.0,
+              31.8
             ],
             [
-              73.5,
-              34.0
+              72.5,
+              33.0
             ],
             [
-              73.0,
-              35.2
-            ],
-            [
-              71.8,
-              35.8
-            ],
-            [
-              70.2,
+              73.2,
               34.5
             ],
             [
-              69.8,
-              33.2
+              72.0,
+              35.8
             ],
             [
               70.5,
-              32.5
+              35.2
+            ],
+            [
+              69.5,
+              33.5
+            ],
+            [
+              69.5,
+              32.0
             ]
           ]
         ]
       },
-      "belligerents": "Forces armées pakistanaises contre Tehrik-e-Taliban Pakistan (TTP) et cellules djihadistes",
-      "since": "2004",
-      "status": "Vague d'attentats-suicides meurtriers ciblant les rassemblements civils",
-      "summary": "Le conflit armé au Pakistan, particulièrement intense dans la province frontalière de Khyber Pakhtunkhwa, s'est intensifié à la suite de la « guerre contre le terrorisme » lancée au début des années 2000 et s'est profondément remobilisé après le retour des talibans au pouvoir en Afghanistan en 2021. Les belligérants opposent les forces armées pakistanaises au Tehrik-e-Taliban Pakistan (TTP), un mouvement taliban pakistanais idéologiquement proche des autorités de Kaboul, ainsi qu'à diverses cellules djihadistes et séparatistes. Les zones de combat se concentrent dans les districts tribaux et montagneux de Khyber Pakhtunkhwa, servant de bases arrière et de refuges pour les insurgés. Les enjeux humanitaires touchent directement les populations locales, prises entre les opérations de contre-terrorisme de l'armée et la violence aveugle des attentats kamikazes ciblant civils, forces de l'ordre et rassemblements publics. Stratégiquement, ce conflit fragilise la sécurité intérieure du Pakistan et détériore ses relations diplomatiques avec son voisin afghan. La situation actuelle est marquée par une recrudescence alarmante des attaques suicides et des embuscades, témoignant de la résilience persistante des réseaux extrémistes dans la région.",
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Insurrection_islamiste_au_Pakistan",
+      "belligerents": "Forces armées pakistanaises contre Tehrik-e-Taliban Pakistan (TTP) et groupes affiliés",
+      "since": "2007",
+      "status": "Attentats terroristes répétés et opérations anti-insurrectionnelles",
+      "summary": "L'insurrection au Pakistan a pris son essor en 2007 avec la création du Tehrik-e-Taliban Pakistan (TTP), une coalition de factions militantes islamistes formée en réaction aux opérations militaires pakistanaises dans les zones tribales frontalières de l'Afghanistan. Le conflit oppose les forces armées et les services de sécurité pakistanais au TTP ainsi qu'à divers groupes affiliés et mouvances armées actives dans l'ouest du pays. Les zones de combat et d'attentats se concentrent essentiellement dans la province du Khyber Pakhtunkhwa, incluant les anciens districts tribaux, ainsi qu'au Baloutchistan où la violence sécuritaire demeure persistante. Sur le plan humanitaire et sécuritaire, les attaques visant les forces de l'ordre, les rassemblements civils et les infrastructures fragilisent la cohésion sociale et entravent le développement économique des régions frontalières. L'enjeu stratégique majeur réside dans la stabilité interne d'une puissance nucléaire et dans les tensions diplomatiques récurrentes avec Kaboul au sujet de la présence présumée de sanctuaires du TTP en territoire afghan. En décembre 2026, la menace sécuritaire reste élevée, comme en témoigne un nouvel attentat-suicide meurtrier perpétré lors de funérailles.",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Insurg%C3%e9rence_islamiste_au_Pakistan",
       "timeline": [
         {
           "date": "Mars 2004",
@@ -1872,10 +2030,10 @@
           "published_at": "2026-12-24T17:44:40+00:00"
         }
       ],
-      "source": "BBC World, NY Times",
+      "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "last_seen_at": "2026-12-25T06:53:28.095303+00:00",
-      "id": 12
+      "last_seen_at": "2026-12-25T12:40:33.562790+00:00",
+      "id": 13
     },
     {
       "iso_n3": "508",
@@ -1974,7 +2132,7 @@
       "recent_timeline": [],
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
-      "id": 13,
+      "id": 14,
       "last_seen_at": "2026-12-24T12:44:53.525088+00:00"
     },
     {
@@ -2073,7 +2231,7 @@
       ],
       "source": "France 24",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-le-parlement-nouvellement-%C3%A9lu-se-r%C3%A9unit-pour-la-premi%C3%A8re-fois-depuis-les-%C3%A9lections",
-      "id": 14,
+      "id": 15,
       "recent_timeline": [],
       "last_seen_at": "2026-12-25T06:53:28.095303+00:00"
     },
@@ -2129,7 +2287,7 @@
       "summary": "La Libye demeure profondément fracturée depuis la chute du régime de Mouammar Kadhafi en 2011, s'enfonçant dans une guerre civile structurée en 2014 entre l'Armée nationale libyenne (ANL) dirigée par le maréchal Khalifa Haftar, ancrée à l'Est et soutenue par des puissances étrangères, et les autorités de l'Ouest reconnues par l'ONU. Les zones de combat se sont historiquement concentrées autour de Tripoli, de Syrte et du Croissant pétrolier, pivot économique du pays. Les enjeux stratégiques majeurs incluent le contrôle des vastes ressources hydrocarbures, la gestion des flux migratoires transsahariens vers l'Europe et l'influence géopolitique entre puissances régionales et internationales. Sur le plan humanitaire, la population subit des déplacements chroniques, des violations des droits humains et une instabilité institutionnelle permanente qui paralyse la reconstruction. En cette fin d'année 2026, malgré un cessez-le-feu formel globalement respecté depuis 2020, les pourparlers politiques interlibyens patinent et le pays reste divisé de facto en deux administrations rivales.",
       "source": "France 24",
       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne",
-      "id": 15,
+      "id": 16,
       "timeline": [
         {
           "date": "Fév. 2011",
@@ -2251,7 +2409,7 @@
       ],
       "source": "Le Monde International",
       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-liban-sud-le-dernier-noel-des-casques-bleus-dans-un-village-chretien_6825100_3210.html",
-      "id": 16,
+      "id": 17,
       "recent_timeline": [
         {
           "date": "Déc. 2026",
@@ -2371,7 +2529,7 @@
       ],
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-      "id": 17,
+      "id": 18,
       "last_seen_at": "2026-12-25T06:53:28.095303+00:00"
     }
   ]
