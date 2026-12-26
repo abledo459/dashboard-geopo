@@ -28,6 +28,13 @@ WORLD_FEEDS = {
 }
 
 FRANCE_FEEDS = {
+    "franceinfo France": "https://www.franceinfo.fr/france.rss",
+    "franceinfo Faits divers": "https://www.franceinfo.fr/faits-divers.rss",
+    "franceinfo Politique": "https://www.franceinfo.fr/politique.rss",
+    "RFI France": "https://www.rfi.fr/fr/france/rss",
+    "BFMTV Police Justice": "https://www.bfmtv.com/rss/police-justice/",
+    "Le Monde Société": "https://www.lemonde.fr/societe/rss_full.xml",
+    "Le Monde Police Justice": "https://www.lemonde.fr/police-justice/rss_full.xml",
     "Le Monde Politique": "https://www.lemonde.fr/politique/rss_full.xml",
     "France 24 France": "https://www.france24.com/fr/france/rss",
     "Le Parisien": "https://feeds.leparisien.fr/leparisien/rss",
@@ -321,3 +328,40 @@ def data_paths():
     dest.parent.mkdir(parents=True, exist_ok=True)
     db.parent.mkdir(parents=True, exist_ok=True)
     return dest, db
+
+
+# Les rubriques orientent la collecte. Le pays vérifié détermine seul le classement.
+REGIONAL = {}
+for area, bbc, guardian, fr in [
+    ("Europe", "europe", None, "europe"),
+    ("Afrique", "africa", "world/africa", "afrique"),
+    ("Amérique latine", "latin_america", "world/americas", "am%C3%A9riques"),
+    ("Amérique du Nord", "us_and_canada", "us-news", None),
+    ("Moyen-Orient", "middle_east", "world/middleeast", "moyen-orient"),
+    ("Asie-Pacifique", "asia", "world/asia", "asie-pacifique"),
+    ("Océanie", None, "australia-news", None),
+]:
+    channels = {}
+    if bbc:
+        channels["BBC"] = f"https://feeds.bbci.co.uk/news/world/{bbc}/rss.xml"
+    if guardian:
+        channels["The Guardian"] = f"https://www.theguardian.com/{guardian}/rss"
+    if fr:
+        channels["RFI"] = f"https://www.rfi.fr/fr/{fr}/rss"
+        if area != "Amérique latine":
+            channels["France 24"] = f"https://www.france24.com/fr/{fr}/rss"
+    if area == "Amérique latine":
+        channels.update(
+            {
+                "MercoPress": "https://en.mercopress.com/rss",
+                "Buenos Aires Times": "https://www.batimes.com.ar/feed",
+            }
+        )
+    for channel, feed_url in channels.items():
+        key = f"{channel} · {area}"
+        WORLD_FEEDS[key] = feed_url
+        REGIONAL[key] = area
+
+
+def detailed(value):
+    return isinstance(value, str) and len(" ".join(value.split())) >= 450

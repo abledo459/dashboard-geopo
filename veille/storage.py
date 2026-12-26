@@ -6,10 +6,10 @@ import tempfile
 from collections import Counter
 from pathlib import Path
 
-from .config import FRANCE_FAITS_DIVERS_QUOTA, FRANCE_IMPORTANT_QUOTA, REGION_QUOTAS
+from .config import FRANCE_FAITS_DIVERS_QUOTA, FRANCE_IMPORTANT_QUOTA, REGION_QUOTAS, detailed
 from .conflicts import timeline
-from .geography import valid_point, valid_zone
-from .merge import parse_score
+from .geography import COUNTRIES, norm, region, valid_point, valid_zone
+from .merge import parse_score, urls
 from .rss import canonical, parse_date, recent
 from .schemas import SECTIONS
 
@@ -47,7 +47,7 @@ def valid_item(section, f, now):
         return bool(
             valid_zone(f)
             and f.get("geometry_kind") in ("admin1", "country_point")
-            and f.get("summary")
+            and detailed(f.get("summary"))
             and f.get("country")
             and f.get("iso_n3")
             and f.get("last_seen_at") == f["published_at"]
@@ -93,6 +93,8 @@ def valid_item(section, f, now):
     return bool(
         f.get("analysis")
         and f.get("region") in REGION_QUOTAS
+        and f.get("country_code") in COUNTRIES
+        and region(f["country_code"]) == f["region"]
         and score
         and (f["region"] != "Océanie" or score >= 3)
     )
@@ -112,6 +114,15 @@ def previous(obj, now):
     return result
 
 
+def deficits(rows):
+    counts = Counter(f["region"] for f in rows)
+    return {
+        area: n - counts[area]
+        for area, n in REGION_QUOTAS.items()
+        if area != "Océanie" and counts[area] < n
+    }
+
+
 def validate(obj, now):
     if not obj.get("daily_facts"):
         raise ValueError("Aucune actualité mondiale valide. Fichier conservé.")
@@ -129,6 +140,18 @@ def validate(obj, now):
         for key, n in Counter(f[field] for f in obj[s]).items():
             if n > limits[key]:
                 raise ValueError("Quota dépassé " + key)
+    rows = obj["daily_facts"]
+    if deficits(rows) or len(rows) not in (21, 22):
+        raise ValueError(
+            f"Globe incomplet ({len(rows)}). Manques par région {deficits(rows)}. Fichier conservé."
+        )
+    seen = set()
+    titles = set()
+    for f in rows:
+        if seen & urls(f) or norm(f["title"]) in titles:
+            raise ValueError("Doublon sur le globe")
+        seen.update(urls(f))
+        titles.add(norm(f["title"]))
     if len(obj["weekly_facts"]) > 5:
         raise ValueError("Trop de tendances")
     codes = [z["iso_n3"] for z in obj["conflict_zones"]]

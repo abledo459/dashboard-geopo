@@ -36,8 +36,9 @@ class Gemini:
         self.flash, self.hydrogen = flash, hydrogen
         self.sleep = sleep
         self.used = 0
-        self.max_calls = 5
-        self.wait_budget = 65.0
+        self.max_calls = 20
+        self.hydrogen_calls = 0
+        self.wait_budget = 240.0
         self.failed = False
 
     def _book(self, m, cost, keep):
@@ -46,7 +47,7 @@ class Gemini:
                 return self.ledger.reserve(m, cost, keep)
             except Blocked as exc:
                 delay = max(0.1, exc.until - self.ledger.now())
-                if delay > self.wait_budget or m == self.hydrogen:
+                if delay > min(65, self.wait_budget) or m == self.hydrogen:
                     logging.warning("%s ignoré (%s)", m.name, exc)
                     return None
                 self.wait_budget -= delay
@@ -61,11 +62,7 @@ class Gemini:
                     "role": "user",
                     "parts": [
                         {"text": instructions},
-                        {
-                            "text": json.dumps(
-                                documents, ensure_ascii=False, separators=(",", ":")
-                            )
-                        },
+                        {"text": json.dumps(documents, ensure_ascii=False, separators=(",", ":"))},
                     ],
                 }
             ],
@@ -97,10 +94,13 @@ class Gemini:
             for attempt in range(2):
                 if self.used >= self.max_calls - int(not audit):
                     break
+                if m == self.hydrogen and self.hydrogen_calls >= 2:
+                    break
                 row = self._book(m, cost, keep)
                 if row is None:
                     break
                 self.used += 1
+                self.hydrogen_calls += int(m == self.hydrogen)
                 logging.info(
                     "Appel %d/%d · %s · %s",
                     self.used,
@@ -143,15 +143,9 @@ class Gemini:
                         "jusqu’au prochain jour Pacifique" if daily else "temporaire",
                     )
                     break
-                if (
-                    r.status_code in (500, 502, 503, 504)
-                    and not attempt
-                    and m == self.flash
-                ):
+                if r.status_code in (500, 502, 503, 504) and not attempt and m == self.flash:
                     delay = retry_seconds(r, self.ledger.now()) or 5
-                    if delay <= self.wait_budget and self.used < self.max_calls - int(
-                        not audit
-                    ):
+                    if delay <= self.wait_budget and self.used < self.max_calls - int(not audit):
                         self.wait_budget -= delay
                         self.sleep(delay)
                         continue
@@ -161,11 +155,7 @@ class Gemini:
                     msg = "Réponse sans motif exploitable"
                     try:
                         err = r.json()["error"]
-                        msg = (
-                            str(err.get("status", ""))
-                            + " "
-                            + str(err.get("message", ""))
-                        )
+                        msg = str(err.get("status", "")) + " " + str(err.get("message", ""))
                         msg = msg.replace(self.key, "[clé masquée]")
                         msg = re.sub(
                             r"(?i)(?:AIza[\w-]{15,}|(?:key|api_key|x-goog-api-key)\s*[=:]\s*[^\s&]+)",
@@ -185,17 +175,11 @@ class Gemini:
                     break
                 try:
                     doc = r.json()
-                    self.ledger.actual(
-                        row, doc.get("usageMetadata", {}).get("promptTokenCount")
-                    )
+                    self.ledger.actual(row, doc.get("usageMetadata", {}).get("promptTokenCount"))
                     c = doc["candidates"][0]
                     if c.get("finishReason") != "STOP":
                         raise ValueError("sortie incomplète")
-                    txt = "".join(
-                        p.get("text", "")
-                        for p in c["content"]["parts"]
-                        if not p.get("thought")
-                    )
+                    txt = "".join(p.get("text", "") for p in c["content"]["parts"] if not p.get("thought"))
                     result = json.loads(txt)
                     if not isinstance(result, dict):
                         raise ValueError("objet JSON requis")

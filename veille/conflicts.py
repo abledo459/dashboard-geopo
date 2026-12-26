@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from .config import CONFLICT_RETENTION_DAYS, FR_MONTHS
+from .config import CONFLICT_RETENTION_DAYS, FR_MONTHS, detailed
 from .geography import norm, valid_zone
 from .merge import indexed
 from .rss import canonical, parse_date, recent
@@ -50,7 +50,11 @@ def merge_zones(old, new, now, history):
     references = reference_history()
     zones = {}
     for z in sorted(old + new, key=lambda z: (z["published_at"], z["intensity_rank"], z["url"])):
-        if not recent(z.get("last_seen_at"), now, 24 * CONFLICT_RETENTION_DAYS) or not valid_zone(z):
+        if (
+            not detailed(z.get("summary"))
+            or not recent(z.get("last_seen_at"), now, 24 * CONFLICT_RETENTION_DAYS)
+            or not valid_zone(z)
+        ):
             continue
         iso = z["iso_n3"]
         previous = zones.get(iso, {})
@@ -73,5 +77,5 @@ def merge_zones(old, new, now, history):
         row["timeline"] = timeline(earlier + older, now, limit=10, days=None)
         zones[iso] = row
     return indexed(
-        sorted(zones.values(), key=lambda z: (z["intensity_rank"], z["published_at"]), reverse=True)
+        sorted(zones.values(), key=lambda z: (z["intensity_rank"], z["published_at"]), reverse=True)[:10]
     )

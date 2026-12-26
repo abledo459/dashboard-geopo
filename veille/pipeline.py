@@ -7,6 +7,7 @@ from datetime import datetime
 
 from . import editorial as ed
 from . import storage
+from .config import REGION_QUOTAS, REGIONAL
 from .conflicts import merge_zones
 from .geography import CREDIT
 from .merge import indexed, merge_news
@@ -36,25 +37,57 @@ def archive_world(ledger, current, now):
     return selected
 
 
-def jobs(world, france, past, now):
-    def as_map(entries):
-        return {r["rss_id"]: r for r in entries}
+def latest(rows, n):
+    return sorted(rows, key=lambda r: r["published_iso"], reverse=True)[:n]
 
+
+def global_job(name, focus, daily, archive):
+    return (
+        name,
+        GlobalBatch,
+        ed.WORLD_PROMPT + "\n" + focus,
+        dict(daily=list(map(ed.public_article, daily)), archive=list(map(ed.public_article, archive))),
+        {
+            "daily_facts": {e["rss_id"]: e for e in daily},
+            "weekly_facts": {e["rss_id"]: e for e in daily + archive},
+        },
+    )
+
+
+def as_map(entries):
+    return {e["rss_id"]: e for e in entries}
+
+
+def jobs(world, france, past, now):
     fresh = [r for r in world if recent(r["published_iso"], now, 48)]
     if fresh:
-        week = world + past
-        supplement = [e for e in week if e not in fresh]
-        yield (
+        general = [e for e in fresh if e["source"] not in REGIONAL]
+        daily = latest(general or fresh, 38)
+        older = latest([e for e in world + past if e not in fresh], 20)
+        yield global_job(
             "world",
-            GlobalBatch,
-            ed.WORLD_PROMPT,
-            dict(
-                daily=list(map(ed.public_article, fresh)),
-                archive=list(map(ed.public_article, supplement)),
-            ),
-            {"daily_facts": as_map(fresh), "weekly_facts": as_map(week)},
+            "Propose 12 à 18 sujets majeurs répartis entre les continents et 3 à 5 tendances si documentées.",
+            daily,
+            list({e["rss_id"]: e for e in older + past[:10]}.values()),
         )
+        for area in REGION_QUOTAS:
+            if area == "Océanie":
+                continue
+            batch = latest([e for e in fresh if REGIONAL.get(e["source"]) == area], 42)
+            extra = ""
+            if area == "Asie-Pacifique":
+                batch += latest([e for e in fresh if REGIONAL.get(e["source"]) == "Océanie"], 8)
+                extra = " Ajoute un fait en Océanie si score au moins 3."
+            if batch:
+                yield global_job(
+                    "region." + area,
+                    f"Pour ce lot, weekly_facts vide. Propose 7 à 10 événements distincts en {area}. Ne déduis pas le lieu de la rubrique du journal."
+                    + extra,
+                    batch,
+                    [],
+                )
     if france:
+        france = latest(france, 60)
         yield (
             "france",
             FrenchBatch,
@@ -64,6 +97,7 @@ def jobs(world, france, past, now):
         )
     armed = [e for e in world + past if ed.armed_report(e) and recent(e["published_iso"], now, 168)]
     if armed:
+        armed = latest(armed, 80)
         yield (
             "zones",
             ZoneBatch,
@@ -113,22 +147,48 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         raise ValueError("Aucune dépêche datée et exploitable. Fichier conservé.")
     if not old["daily_facts"] and not any(recent(e["published_iso"], now, 48) for e in world):
         raise ValueError("Aucune dépêche mondiale récente. Fichier conservé.")
-    first = not old["daily_facts"]
+    first = bool(storage.deficits(old["daily_facts"]))
+    staged = storage.previous(json.loads(ledger.get("draft3") or "{}"), now)
+    for section in SECTIONS:
+        for i, row in enumerate(staged[section]):
+            row["_id"] = f"draft-{section}-{i}"
+    previous = {k: old[k] + staged[k] for k in SECTIONS}
+    serial = 0
+
+    def verify(entries):
+        nonlocal serial
+        for start in range(0, len(entries), 22):
+            group = entries[start : start + 22]
+            for section, row, model in group:
+                serial += 1
+                row["_id"] = f"R{serial}"
+            chunk = ed.review(api, group, previous, articles)
+            for section, rows in chunk.items():
+                approved[section].extend(rows)
+                previous[section].extend(rows)
+
+    approved = {k: list(staged[k]) for k in SECTIONS}
+    zone_docs = None
     entries = []
     pending = {}
     attempted = False
     now_s = now.timestamp()
     for name, kind, prompt, docs, allowed in jobs(world, france, past, now):
-        if first and name != "world" and not any(s == "daily_facts" for s, _, _ in entries):
+        if (
+            first
+            and name in ("france", "zones")
+            and not staged["daily_facts"]
+            and not any(s == "daily_facts" for s, _, _ in entries)
+        ):
             raise ValueError(
                 "Premier lancement sans fiche Monde recevable. Autres appels annulés et fichier conservé."
             )
-        digest = fingerprint(["2.2", prompt, docs])
+        digest = fingerprint(["3", prompt, docs])
         cache_key = "batch." + name
         if not force:
             if not first and ledger.get(cache_key) == digest:
                 continue
-            last = float(ledger.get("attempt.2.2." + name) or 0)
+            last = float(ledger.get("attempt.3." + name) or 0)
             if now_s - last < (7200 if name == "zones" else 900):
                 continue
         status = ledger.status(api.flash)
@@ -139,12 +199,16 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         if name == "zones" and status["remaining"] <= 1 and entries:
             continue
         attempted = True
-        ledger.put("attempt.2.2." + name, str(now_s))
+        ledger.put("attempt.3." + name, str(now_s))
         resp = api.call(kind, prompt, docs, conflicts=(name == "zones"))
         if not resp:
             continue
+        if name == "zones":
+            zone_docs = (docs, allowed["conflict_zones"])
         batch = []
         for section, evidence in allowed.items():
+            if name.startswith("region.") and section == "weekly_facts":
+                continue
             rows = ed.candidates(section, resp.get(section), evidence, now)
             raw = resp.get(section)
             logging.info(
@@ -164,7 +228,55 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         if first or api.failed:
             raise ValueError("Aucune mise à jour possible pour le moment. Fichier conservé.")
         return maintain(dest, obj, old, now)
-    approved = ed.review(api, entries, old, articles)
+    verify(entries)
+    # Relancer les régions déficitaires avec des articles non retenus, toujours relus.
+    fresh = [r for r in world if recent(r["published_iso"], now, 48)]
+    for attempt in range(2):
+        current = merge_news(old["daily_facts"], approved["daily_facts"], now)
+        missing = storage.deficits(current)
+        if not missing or not entries or api.used + 2 > api.max_calls:
+            break
+        used = {r["url"] for f in current for r in f["source_refs"]}
+        free = [r for r in fresh if r["url"] not in used]
+        focus = []
+        for area in missing:
+            regional = latest([r for r in free if REGIONAL.get(r["source"]) == area], 50)
+            width = max(7, 40 // len(missing))
+            focus += regional[attempt * width : (attempt + 1) * width] or regional[:width]
+        focus += latest([r for r in free if r["source"] not in REGIONAL], 45)[
+            attempt * 20 : attempt * 20 + 20
+        ]
+        if not focus:
+            break
+        logging.info("Complément Monde · %s", missing)
+        _, kind, prompt, docs, evidence = global_job(
+            "rescue",
+            f"weekly_facts vide. Manques par région {missing}. Propose le double des manques si documenté, 26 maximum. Ne reprends pas les événements déjà sélectionnés dans exclus.",
+            focus,
+            [],
+        )
+        docs["exclus"] = [r["title"] for r in current]
+        resp = api.call(kind, prompt, docs)
+        if resp:
+            verify(ed.candidates("daily_facts", resp.get("daily_facts"), evidence["daily_facts"], now))
+
+    if (
+        zone_docs
+        and len({z["iso_n3"] for z in approved["conflict_zones"]}) < 6
+        and api.used + 2 <= api.max_calls
+    ):
+        docs, allowed = zone_docs
+        skip = [z["country"] for z in approved["conflict_zones"]]
+        logging.info("Complément conflits · recherche de dossiers documentés")
+        resp = api.call(
+            ZoneBatch,
+            ed.ZONE_PROMPT
+            + "\nReprends les dossiers incomplets en croisant plusieurs extraits. Ignore les pays déjà traités dans exclus.",
+            dict(exclus=skip, articles=docs),
+            conflicts=True,
+        )
+        if resp:
+            verify(ed.candidates("conflict_zones", resp.get("conflict_zones"), allowed, now))
     if first and entries and not approved["daily_facts"]:
         raise ValueError("Aucune fiche approuvée pour le Monde après vérification. Fichier conservé.")
     if not any(approved.values()):
@@ -172,10 +284,15 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             raise ValueError("Aucune fiche approuvée. Fichier et horodatages conservés.")
         return maintain(dest, obj, old, now)
     history = json.loads(ledger.get("history") or "{}")
+    weekly = (
+        approved["weekly_facts"][len(staged["weekly_facts"]) :]
+        or staged["weekly_facts"]
+        or old["weekly_facts"]
+    )
     results = {
         "daily_facts": merge_news(old["daily_facts"], approved["daily_facts"], now),
         "france_facts": merge_news(old["france_facts"], approved["france_facts"], now, france=True),
-        "weekly_facts": indexed(approved["weekly_facts"] or old["weekly_facts"]),
+        "weekly_facts": indexed(weekly),
         "conflict_zones": merge_zones(old["conflict_zones"], approved["conflict_zones"], now, history),
     }
     for section, rows in results.items():
@@ -184,6 +301,19 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             section,
             len(approved[section]),
             len(rows),
+        )
+    if storage.deficits(results["daily_facts"]) or (
+        obj["conflict_zones"]
+        and not results["conflict_zones"]
+        and any(
+            recent(z.get("published_at"), now, 168) for z in obj["conflict_zones"] if isinstance(z, dict)
+        )
+    ):
+        ledger.put("draft3", json.dumps(results, ensure_ascii=False))
+        if storage.deficits(results["daily_facts"]):
+            storage.validate(results, now)
+        raise ValueError(
+            "Aucun dossier de conflit détaillé pour remplacer les fiches courtes encore récentes. Brouillon enregistré, fichier conservé."
         )
     stamps = obj.get("section_updated_at") or {}
     updated = {s: stamps.get(s) for s in SECTIONS}
@@ -201,6 +331,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             **results,
         )
         storage.publish(dest, payload, now)
+        ledger.put("draft3", "{}")
         ledger.put("history", json.dumps(history, ensure_ascii=False))
         logging.info("Mise à jour de %s", ", ".join(changed_sections))
     for k, (digest, sections) in pending.items():

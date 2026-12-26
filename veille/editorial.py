@@ -24,9 +24,9 @@ Pour un sujet national, accepte le pays explicitement cité ou une institution f
 WORLD_PROMPT = (
     COMMON
     + """
-daily_facts, cherche à couvrir tous les sujets distincts suffisamment étayés, jusqu’à 22 faits géopolitiques récents provenant de daily, score entier de 1 à 5.
-Maximum 4 Europe, 4 Afrique, 3 Amérique latine, 3 Amérique du Nord, 3 Moyen-Orient,
-4 Asie-Pacifique, 1 Océanie si score >= 3. Origine de la décision, cible bilatérale explicite
+daily_facts, cherche à couvrir tous les sujets distincts suffisamment étayés, issus de daily. Score entier de 1 à 5 selon la portée géopolitique, 5 pour une rupture
+majeure, 4 pour une décision stratégique, 3 pour un enjeu régional, 1 à 2 pour une portée limitée.
+Diversifie pays et domaines à importance comparable. Origine de la décision, cible bilatérale explicite
 dans target ou null. analysis en 1 à 3 phrases.
 weekly_facts, jusqu'à 5 tendances étayées par au moins 2 articles distincts de daily ou archive
 de la semaine. analysis en 1 à 3 phrases, score d'importance entier. Ne déduis pas de tendance
@@ -43,11 +43,14 @@ Nationale obligatoire pour les sujets de sécurité nationale, qui sont toujours
 ZONE_PROMPT = (
     COMMON
     + """
-conflict_zones, jusqu'à 10 foyers de conflits armés explicitement documentés dans le lot.
+conflict_zones, vise 6 à 10 foyers de conflits armés explicitement documentés dans le lot.
 Chaque source citée doit se rapporter au conflit ET mentionner le lieu choisi.
-Privilégie une ville ou région citée. Si seul le pays est nommé, indique le pays sans inventer de ville. Choisis une seule dépêche principale par événement. Un événement récent par fiche,
-event en une phrase et summary de longueur proportionnée aux faits disponibles,
-incluant acteurs et contexte seulement s'ils sont documentés. Pour since et belligerents,
+Privilégie une ville ou région citée. Si seul le pays est nommé, indique le pays sans inventer de ville. Regroupe 2 à 4 pièces pertinentes par conflit si possible. Un dossier par pays.
+event décrit en une phrase la dépêche la plus récente. summary doit faire 550 à 850 caractères
+(minimum absolu 450, espaces simples compris). Explique contexte, belligérants, enjeux,
+tournants majeurs documentés et évolution récente. Distingue déclarations et faits établis.
+Ne complète jamais de mémoire, ne répète rien pour atteindre la longueur, omets le dossier
+si les pièces sont insuffisantes. Pour since et belligerents,
 réponds par une chaîne vide quand l'information manque. intensity_rank est une estimation
 éditoriale de 1 à 5 pour le tri, 5 pour le plus intense. Aucun dessin de frontière."""
 )
@@ -221,7 +224,8 @@ def prepare(model, allowed, now):
         fact.update(category=cat, is_abroad=abroad)
     else:
         if (
-            not all(armed_report(r) for r in refs)
+            not cfg.detailed(fact["summary"])
+            or not all(armed_report(r) for r in refs)
             or not valid_zone(fact)
             or not all(
                 contains(t, place["location"]) or country_cited(model.country_code, t) for t in texts

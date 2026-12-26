@@ -1,4 +1,4 @@
-"""Fusion reproductible. Les plafonds ne sont jamais des objectifs à remplir de force."""
+"""Fusion reproductible. Le contrôle des effectifs définitifs est réalisé dans storage."""
 
 import re
 from collections import Counter
@@ -116,12 +116,18 @@ def merge_news(old, new, now, france=False):
     )
     counts = Counter()
     selected = []
+    seen_urls = set()
+    seen_titles = set()
     for f in sorted(pool, key=lambda e: (parse_score(e.get("score")) or 0, sort_key(e)), reverse=True):
         group = f.get("category" if france else "region")
         if group not in limits or counts[group] >= limits[group]:
             continue
         if group == "Océanie" and parse_score(f["score"]) < 3:
             continue
+        if not france and (seen_urls & urls(f) or norm(f["title"]) in seen_titles):
+            continue
+        seen_urls.update(urls(f))
+        seen_titles.add(norm(f["title"]))
         selected.append(f)
         counts[group] += 1
     return indexed(selected)

@@ -83,7 +83,7 @@ def parse_feed(content, source, prefix, now, limit):
             rss_id=key,
             source=source,
             title=title,
-            summary=clean(entry.get("summary"), 550),
+            summary=clean(entry.get("summary"), 950),
             published_iso=dt.isoformat(),
             url=url,
             date_kind="published" if published else "updated",
@@ -103,7 +103,7 @@ def fetch_one(client, source, url, prefix, now):
                 if len(buf) + len(chunk) > 4_000_000 or time.monotonic() - start > 20:
                     raise ValueError("limite de taille ou de temps")
                 buf.extend(chunk)
-        return parse_feed(bytes(buf), source, prefix, now, 8 if prefix == "W" else 6)
+        return parse_feed(bytes(buf), source, prefix, now, 20 if prefix == "W" else 9)
     except httpx.HTTPStatusError as exc:
         logging.warning("Flux ignoré %s (HTTP %d)", source, exc.response.status_code)
         return []
