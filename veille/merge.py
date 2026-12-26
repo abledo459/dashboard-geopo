@@ -83,7 +83,7 @@ def combine(a, b):
     return chosen
 
 
-def merge_news(old, new, now, france=False):
+def merge_news(old, new, now, france=False, *, reserve=False):
     hours = 24 if france else 48
     pool = []
     for group, fresh in [(old, False), (new, True)]:
@@ -115,6 +115,8 @@ def merge_news(old, new, now, france=False):
         if france
         else cfg.REGION_QUOTAS
     )
+    if reserve and not france:
+        limits = {k: 2 * v if k != "Océanie" else v for k, v in limits.items()}
     counts = Counter()
     selected = []
     seen_urls = set()

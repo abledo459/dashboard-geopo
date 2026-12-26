@@ -11,6 +11,7 @@ from . import storage
 from .config import FRANCE_FAITS_DIVERS_QUOTA, FRANCE_IMPORTANT_QUOTA, REGION_QUOTAS
 from .conflicts import merge_zones
 from .context import historical_documents
+from .extractive import proposals
 from .geography import CREDIT
 from .merge import indexed, merge_news, urls
 from .rss import canonical, recent
@@ -50,7 +51,11 @@ def global_job(name, focus, daily, archive):
         name,
         GlobalBatch,
         ed.WORLD_PROMPT + "\n" + focus,
-        dict(daily=list(map(ed.public_article, daily)), archive=list(map(ed.public_article, archive))),
+        dict(
+            daily=list(map(ed.public_article, daily)),
+            archive=list(map(ed.public_article, archive)),
+            include_weekly=name == "world",
+        ),
         {
             "daily_facts": {e["rss_id"]: e for e in daily},
             "weekly_facts": {e["rss_id"]: e for e in daily + archive},
@@ -213,6 +218,14 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     for section in SECTIONS:
         for i, row in enumerate(staged[section]):
             row["_id"] = f"draft-{section}-{i}"
+    saved_reserve = storage.previous({"daily_facts": json.loads(ledger.get("reserve32") or "[]")}, now)[
+        "daily_facts"
+    ]
+    already = {canonical(f["url"]) for f in old["daily_facts"] + staged["daily_facts"]}
+    saved_reserve = [f for f in saved_reserve if canonical(f["url"]) not in already]
+    for i, row in enumerate(saved_reserve):
+        row["_id"] = f"reserve-{i}"
+    staged["daily_facts"] += saved_reserve
     previous = {k: old[k] + staged[k] for k in SECTIONS}
     approved = {k: list(staged[k]) for k in SECTIONS}
     pending_review = []
@@ -277,12 +290,12 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     def generate(job, limit, *, retry=False):
         nonlocal attempted
         name, kind, prompt, docs, allowed = job
-        digest = fingerprint(["3.1", prompt, docs])
+        digest = fingerprint(["3.2", prompt, docs])
         cache_key = "batch." + name
         if not (force or retry):
             if not first and ledger.get(cache_key) == digest:
                 return []
-            last = float(ledger.get("attempt.31." + name) or 0)
+            last = float(ledger.get("attempt.32." + name) or 0)
             if now_s - last < (7200 if name == "zones" else 900):
                 return []
         if kind in api.disabled_kinds:
@@ -295,7 +308,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             api.failed = True
             return []
         attempted = True
-        ledger.put("attempt.31." + name, str(now_s))
+        ledger.put("attempt.32." + name, str(now_s))
         logging.info("Lot %s", name)
         resp = api.call(kind, prompt, docs, conflicts=(kind is ZoneBatch), limit=limit)
         refresh_now()
@@ -370,13 +383,32 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     # Chaque appel vise une région précise (ou deux s'il ne reste qu'un créneau).
     offsets = Counter()
     tried_urls = set()
-    for _ in range(6 if attempted or replay else 0):
+    extractive_tried = set()
+
+    def try_extract(limit):
+        if api.used >= limit:
+            return
+        current = world_rows()
+        missing = storage.deficits(current)
+        if not missing:
+            return
+        batch = proposals(fresh, missing, current, now, extractive_tried)
+        if batch:
+            extractive_tried.update(canonical(r["url"]) for _, r, _ in batch)
+            logging.info("Complément RSS · %d candidats à relire · %s", len(batch), missing)
+            review_entries(batch, limit)
+
+    for attempt in range(4 if attempted or replay else 0):
         current = world_rows()
         missing = storage.deficits(current)
         # Garder deux tentatives pour un dossier de conflit détaillé si aucun
         # n'a encore pu être validé et que du matériel source existe.
         reserve = 2 if zones and not zone_rows() else 0
         limit = api.max_calls - reserve
+        if attempt == 2:
+            try_extract(limit)
+            current = world_rows()
+            missing = storage.deficits(current)
         if not missing or api.used + 2 > limit:
             break
         used = set().union(*(urls(f) for f in current)) if current else set()
@@ -386,7 +418,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         selected = selected[:2] if api.max_calls - api.used - reserve < 4 else selected[:1]
         for area in selected:
             pool = [r for r in free if canonical(r["url"]) not in tried_urls]
-            lot = regional_lot(pool, area, 24 if len(selected) == 1 else 14)
+            lot = regional_lot(pool, area, 18 if len(selected) == 1 else 10)
             if not lot:
                 lot = regional_lot(free, area, 18, offsets[area] * 12)
             offsets[area] += 1
@@ -409,6 +441,10 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         if api.used == usage:
             break
 
+    # Une seule relecture compacte peut sauver les faits issus directement
+    # des RSS lorsque les générations de texte échouent.
+    if attempted or replay:
+        try_extract(api.max_calls - (2 if zones and not zone_rows() else 0))
     # Les budgets restants servent aux dossiers français et aux conflits.
     if (attempted or replay) and zones and len(zone_rows()) < 6 and api.used + 2 <= api.max_calls:
         armed = [e for e in world if ed.armed_report(e) and recent(e["published_iso"], now, 168)]
@@ -485,6 +521,9 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         "weekly_facts": indexed(weekly[:5]),
         "conflict_zones": zone_rows(),
     }
+    reserve_rows = merge_news(old["daily_facts"], approved["daily_facts"], now, reserve=True)
+    ledger.put("reserve32", json.dumps(reserve_rows, ensure_ascii=False))
+    logging.info("Réserve Monde vérifiée · %d candidats au total", len(reserve_rows))
     for section, rows in results.items():
         logging.info(
             "%s · %d nouvelles approuvées · %d publiables après fusion",

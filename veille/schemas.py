@@ -54,7 +54,7 @@ class Weekly(Sourced):
 
 class Conflict(Sourced, Place):
     event: Short
-    summary: Text
+    summary: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=2400)]
     type: Literal["international", "intra_national", "insurrection"]
     intensity_rank: Score
     belligerents: str = Field(default="", max_length=220)
