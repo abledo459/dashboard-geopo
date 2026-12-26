@@ -1,0 +1,34 @@
+{
+  "804": [
+    {
+      "published_at": "2022-03-02",
+      "event": "L’Assemblée générale de l’ONU demande à la Russie de retirer ses forces d’Ukraine.",
+      "source": "ONU, résolution ES-11/1",
+      "url": "https://mandates.un.org/mandate/A/RES/ES-11/1"
+    }
+  ],
+  "729": [
+    {
+      "published_at": "2024-06-13",
+      "event": "Le Conseil de sécurité exige que les Forces de soutien rapide lèvent le siège d’El-Fasher.",
+      "source": "ONU, résolution 2736",
+      "url": "https://mandates.un.org/mandate/S/RES/2736(2024)"
+    }
+  ],
+  "180": [
+    {
+      "published_at": "2025-02-21",
+      "event": "Le Conseil de sécurité demande au M23 de quitter Goma, Bukavu et les autres zones qu’il contrôle.",
+      "source": "ONU, résolution 2773",
+      "url": "https://mandates.un.org/mandate/S/RES/2773(2025)"
+    }
+  ],
+  "104": [
+    {
+      "published_at": "2022-12-21",
+      "event": "Le Conseil de sécurité adopte la résolution 2669 pour demander la fin des violences en Birmanie.",
+      "source": "ONU, résolution 2669",
+      "url": "https://mandates.un.org/mandate/S/RES/2669(2022)"
+    }
+  ]
+}
