@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from .config import CONFLICT_RETENTION_DAYS, FR_MONTHS
-from .geography import norm, valid_polygon
+from .geography import norm, valid_zone
 from .merge import indexed
 from .rss import canonical, parse_date, recent
 
@@ -50,7 +50,7 @@ def merge_zones(old, new, now, history):
     references = reference_history()
     zones = {}
     for z in sorted(old + new, key=lambda z: (z["published_at"], z["intensity_rank"], z["url"])):
-        if not recent(z.get("last_seen_at"), now, 24 * CONFLICT_RETENTION_DAYS) or not valid_polygon(z):
+        if not recent(z.get("last_seen_at"), now, 24 * CONFLICT_RETENTION_DAYS) or not valid_zone(z):
             continue
         iso = z["iso_n3"]
         previous = zones.get(iso, {})

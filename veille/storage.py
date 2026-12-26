@@ -8,7 +8,7 @@ from pathlib import Path
 
 from .config import FRANCE_FAITS_DIVERS_QUOTA, FRANCE_IMPORTANT_QUOTA, REGION_QUOTAS
 from .conflicts import timeline
-from .geography import valid_point, valid_polygon
+from .geography import valid_point, valid_zone
 from .merge import parse_score
 from .rss import canonical, parse_date, recent
 from .schemas import SECTIONS
@@ -45,8 +45,8 @@ def valid_item(section, f, now):
         return False
     if section == "conflict_zones":
         return bool(
-            valid_polygon(f)
-            and f.get("geometry_kind") == "admin1"
+            valid_zone(f)
+            and f.get("geometry_kind") in ("admin1", "country_point")
             and f.get("summary")
             and f.get("country")
             and f.get("iso_n3")

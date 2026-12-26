@@ -176,3 +176,76 @@ def distance_km(a, b):
     dl = math.radians(a["lon"] - b["lon"])
     h = math.sin((lat1 - lat2) / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin(dl / 2) ** 2
     return 12742 * math.asin(math.sqrt(min(1, h)))
+
+
+COUNTRY_TERMS = {
+    "US": ("USA", "United States", "U.S.", "U.S.A.", "États-Unis", "American", "américain", "américaine"),
+    "GB": ("Royaume-Uni", "Britain", "United Kingdom", "UK", "British"),
+    "FR": ("français", "française", "françaises", "French", "Élysée", "Matignon", "Assemblée nationale"),
+    "UA": ("Ukraine", "Ukrainian", "ukrainienne", "ukrainien"),
+    "RU": ("Russia", "Russie", "Russian", "russe"),
+    "CD": ("RDC", "DR Congo", "DRC", "RD Congo", "Congo-Kinshasa"),
+    "PS": ("Palestine", "Palestinian territories", "Gaza", "Cisjordanie"),
+    "MM": ("Myanmar", "Birmanie", "Burma"),
+    "CN": ("China", "Chine", "Chinese", "chinois"),
+    "IR": ("Iran", "iranien", "iranienne", "Iranian"),
+    "IL": ("Israël", "Israeli", "israélien", "israélienne"),
+}
+CITY_TERMS = {
+    ("UA", "Kyiv"): ("Kiev", "Kyiv"),
+    ("CN", "Beijing"): ("Pékin", "Beijing"),
+    ("GB", "London"): ("Londres", "London"),
+    ("US", "Washington"): ("Washington DC", "Washington D.C.", "Washington"),
+    ("UA", "Odesa"): ("Odessa", "Odesa"),
+    ("CH", "Genève"): ("Geneva", "Genève"),
+    ("BE", "Bruxelles"): ("Brussels", "Bruxelles"),
+    ("RU", "Moscow"): ("Moscow", "Moscou"),
+}
+
+
+def country_cited(cc, text):
+    names = [COUNTRIES[cc]["name"], FR.get(cc, ""), *COUNTRY_TERMS.get(cc, ())]
+    return any(contains(text, n) for n in names if n)
+
+
+def locate(place, text, zone=False, allow_country=True):
+    """Résolution précise puis indication nationale si la pièce justifie ce niveau."""
+    cc = place.country_code
+    if cc not in COUNTRIES:
+        return None
+    options = [place.location]
+    first = place.location.split(",")[0].split(" (")[0].strip()
+    if first != place.location:
+        options.append(first)
+    for (code, _), aliases in CITY_TERMS.items():
+        if cc == code and norm(first) in {norm(n) for n in aliases}:
+            options.extend(aliases)
+    for name in dict.fromkeys(options):
+        match = resolve(place.model_copy(update={"location": name}), text, zone)
+        if match:
+            return match
+    if not allow_country or not country_cited(cc, text):
+        return None
+    name = FR.get(cc, COUNTRIES[cc]["name"])
+    country = resolve(place.model_copy(update={"location": name}), name)
+    if country and zone:
+        country.update(
+            country=name,
+            iso_n3=str(COUNTRIES[cc]["isonumeric"]).zfill(3),
+            geometry_kind="country_point",
+            zone_polygon=None,
+            zone_label="PAYS · LIEU PRÉCIS NON CONFIRMÉ",
+            geometry_source=MAP_SOURCE,
+        )
+    return country
+
+
+def valid_zone(z):
+    if z.get("geometry_kind") == "country_point":
+        return (
+            z.get("zone_polygon") is None
+            and z.get("geo_precision") == "pays"
+            and valid_point(z)
+            and z.get("country_code") in COUNTRIES
+        )
+    return valid_polygon(z)
