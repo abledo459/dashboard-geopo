@@ -40,20 +40,31 @@ class Gemini:
         self.hydrogen_calls = 0
         self.wait_budget = 240.0
         self.failed = False
+        self.disabled_kinds = set()
+        self.deadline = self.ledger.now() + 900
 
     def _book(self, m, cost, keep):
         while True:
+            if self.ledger.now() + 10 >= self.deadline:
+                return None
             try:
                 return self.ledger.reserve(m, cost, keep)
             except Blocked as exc:
                 delay = max(0.1, exc.until - self.ledger.now())
-                if delay > min(65, self.wait_budget) or m == self.hydrogen:
+                if (
+                    delay > min(65, self.wait_budget, self.deadline - self.ledger.now() - 10)
+                    or m == self.hydrogen
+                ):
                     logging.warning("%s ignoré (%s)", m.name, exc)
                     return None
                 self.wait_budget -= delay
                 self.sleep(delay)
 
-    def call(self, kind, instructions, documents, *, conflicts=False):
+    def call(self, kind, instructions, documents, *, conflicts=False, limit=None):
+        ceiling = min(self.max_calls, limit if limit is not None else self.max_calls)
+        if kind in self.disabled_kinds:
+            self.failed = True
+            return None
         audit = kind is Review
         payload = {
             "systemInstruction": {"parts": [{"text": SYSTEM}]},
@@ -92,7 +103,7 @@ class Gemini:
                 raise ValueError("Nom de modèle invalide")
             keep = int(not audit and m == self.flash)
             for attempt in range(2):
-                if self.used >= self.max_calls - int(not audit):
+                if self.used >= ceiling - int(not audit):
                     break
                 if m == self.hydrogen and self.hydrogen_calls >= 2:
                     break
@@ -116,7 +127,9 @@ class Gemini:
                             "x-goog-api-key": self.key,
                             "Content-Type": "application/json",
                         },
-                        timeout=httpx.Timeout(110, connect=10),
+                        timeout=httpx.Timeout(
+                            min(80, max(10, self.deadline - self.ledger.now())), connect=10
+                        ),
                         follow_redirects=False,
                     )
                 except httpx.HTTPError as exc:
@@ -142,10 +155,22 @@ class Gemini:
                         m.name,
                         "jusqu’au prochain jour Pacifique" if daily else "temporaire",
                     )
+                    if (
+                        not daily
+                        and delay is not None
+                        and not attempt
+                        and m == self.flash
+                        and max(60, delay)
+                        <= min(65, self.wait_budget, self.deadline - self.ledger.now() - 10)
+                        and self.used < ceiling - int(not audit)
+                    ):
+                        continue  # _book attend la fin de la suspension avant de réserver.
                     break
                 if r.status_code in (500, 502, 503, 504) and not attempt and m == self.flash:
                     delay = retry_seconds(r, self.ledger.now()) or 5
-                    if delay <= self.wait_budget and self.used < self.max_calls - int(not audit):
+                    if delay <= min(
+                        self.wait_budget, self.deadline - self.ledger.now() - 10
+                    ) and self.used < ceiling - int(not audit):
                         self.wait_budget -= delay
                         self.sleep(delay)
                         continue
@@ -165,6 +190,8 @@ class Gemini:
                         msg = " ".join(msg.split())[:420]
                     except (ValueError, KeyError, TypeError, AttributeError):
                         pass
+                    if r.status_code == 400 and m == self.flash:
+                        self.disabled_kinds.add(kind)
                     logging.warning(
                         "Gemini %s · %s · HTTP %s · %s",
                         m.name,
@@ -178,6 +205,7 @@ class Gemini:
                     self.ledger.actual(row, doc.get("usageMetadata", {}).get("promptTokenCount"))
                     c = doc["candidates"][0]
                     if c.get("finishReason") != "STOP":
+                        logging.warning("Réponse interrompue · %s", str(c.get("finishReason", ""))[:40])
                         raise ValueError("sortie incomplète")
                     txt = "".join(p.get("text", "") for p in c["content"]["parts"] if not p.get("thought"))
                     result = json.loads(txt)
@@ -185,7 +213,7 @@ class Gemini:
                         raise ValueError("objet JSON requis")
                     return result
                 except (KeyError, ValueError, IndexError, TypeError, AttributeError):
-                    logging.warning("Sortie invalide ou incomplète (%s)", m.name)
+                    logging.warning("Sortie invalide ou incomplète (%s · %s)", m.name, kind.__name__)
                     break
         self.failed = True
         return None

@@ -179,7 +179,33 @@ def distance_km(a, b):
 
 
 COUNTRY_TERMS = {
-    "US": ("USA", "United States", "U.S.", "U.S.A.", "États-Unis", "American", "américain", "américaine"),
+    "US": (
+        "USA",
+        "United States",
+        "U.S.",
+        "U.S.A.",
+        "États-Unis",
+        "American",
+        "américain",
+        "américaine",
+        "US government",
+        "US president",
+        "Maison-Blanche",
+        "White House",
+    ),
+    "CA": ("Canadian", "Canadien", "Canadienne", "Canada"),
+    "MX": ("Mexican", "Mexicain", "Mexicaine", "México"),
+    "BR": ("Brazilian", "Brésilien", "Brésilienne", "Brasil"),
+    "AR": ("Argentinian", "Argentine", "Argentin", "Argentina"),
+    "VE": ("Venezuelan", "Vénézuélien", "Vénézuélienne"),
+    "CO": ("Colombian", "Colombien", "Colombienne"),
+    "CL": ("Chilean", "Chilien", "Chilienne"),
+    "PE": ("Peruvian", "Péruvien", "Péruvienne"),
+    "CU": ("Cuban", "Cubain", "Cubaine"),
+    "HT": ("Haitian", "Haïtien", "Haïtienne"),
+    "BO": ("Bolivian", "Bolivien", "Bolivienne"),
+    "EC": ("Ecuadorian", "Équatorien", "Équatorienne"),
+    "GT": ("Guatemalan", "Guatémaltèque"),
     "GB": ("Royaume-Uni", "Britain", "United Kingdom", "UK", "British"),
     "FR": ("français", "française", "françaises", "French", "Élysée", "Matignon", "Assemblée nationale"),
     "UA": ("Ukraine", "Ukrainian", "ukrainienne", "ukrainien"),
@@ -204,6 +230,8 @@ CITY_TERMS = {
 
 
 def country_cited(cc, text):
+    if cc == "US" and re.search(r"(?<![A-Za-z])US(?![A-Za-z])", text):
+        return True
     names = [COUNTRIES[cc]["name"], FR.get(cc, ""), *COUNTRY_TERMS.get(cc, ())]
     return any(contains(text, n) for n in names if n)
 

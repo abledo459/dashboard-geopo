@@ -34,7 +34,8 @@ def same_event(a, b):
     if a.get("country_code") != b.get("country_code"):
         return False
     local = "fait_divers" in (a.get("category"), b.get("category"))
-    if distance_km(a, b) > (12 if local else 95):
+    national = not local and "pays" in (a.get("geo_precision"), b.get("geo_precision"))
+    if not national and distance_km(a, b) > (12 if local else 95):
         return False
     if local and norm(a.get("location")) != norm(b.get("location")):
         return False
@@ -118,7 +119,14 @@ def merge_news(old, new, now, france=False):
     selected = []
     seen_urls = set()
     seen_titles = set()
-    for f in sorted(pool, key=lambda e: (parse_score(e.get("score")) or 0, sort_key(e)), reverse=True):
+    ranked = sorted(pool, key=lambda e: (parse_score(e.get("score")) or 0, sort_key(e)), reverse=True)
+    if not france:
+        # Les régions avec peu de solutions passent en premier si une même dépêche
+        # pourrait occuper deux régions. Le rang final reste importance puis date.
+        supply = Counter(f["region"] for f in ranked)
+        areas = sorted(limits, key=lambda r: (r == "Océanie", supply[r] - limits[r], r))
+        ranked = [f for area in areas for f in ranked if f.get("region") == area]
+    for f in ranked:
         group = f.get("category" if france else "region")
         if group not in limits or counts[group] >= limits[group]:
             continue
@@ -130,4 +138,6 @@ def merge_news(old, new, now, france=False):
         seen_titles.add(norm(f["title"]))
         selected.append(f)
         counts[group] += 1
-    return indexed(selected)
+    return indexed(
+        sorted(selected, key=lambda e: (parse_score(e.get("score")) or 0, sort_key(e)), reverse=True)
+    )

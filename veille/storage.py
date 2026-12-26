@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .config import FRANCE_FAITS_DIVERS_QUOTA, FRANCE_IMPORTANT_QUOTA, REGION_QUOTAS, detailed
 from .conflicts import timeline
+from .context import historical_documents
 from .geography import COUNTRIES, norm, region, valid_point, valid_zone
 from .merge import parse_score, urls
 from .rss import canonical, parse_date, recent
@@ -44,6 +45,14 @@ def valid_item(section, f, now):
     if f.get("url") != refs[0]["url"] or f["published_at"] != refs[0]["published_at"]:
         return False
     if section == "conflict_zones":
+        hr = f.get("history_refs", [])
+        authorized = [
+            dict(source=h["source"], url=h["url"], published_at=h["published_iso"])
+            for h in historical_documents().values()
+            if h["country_code"] == f.get("country_code") and parse_date(h["published_iso"], now)
+        ]
+        if not isinstance(hr, list) or any(r not in authorized for r in hr):
+            return False
         return bool(
             valid_zone(f)
             and f.get("geometry_kind") in ("admin1", "country_point")

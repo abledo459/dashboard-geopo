@@ -120,5 +120,20 @@ def fetch(client, now):
     ]
     with ThreadPoolExecutor(max_workers=8) as pool:
         batches = pool.map(lambda args: fetch_one(client, *args, now), tasks)
-        items = {e["rss_id"]: e for batch in batches for e in batch}
+        items = {}
+        for batch in batches:
+            for e in batch:
+                key = e["rss_id"]
+                previous = items.get(key)
+                if previous is None:
+                    items[key] = dict(e, feed_sources=[e["source"]])
+                    continue
+                names = sorted(set(previous["feed_sources"] + [e["source"]]))
+                # Priorité aux dates de publication explicites, jamais de rajeunissement
+                # artificiel par la date de modification d'une autre rubrique.
+                chosen = min(
+                    [previous, e],
+                    key=lambda r: (r["date_kind"] != "published", r["published_iso"], -len(r["summary"])),
+                )
+                items[key] = dict(chosen, feed_sources=names)
     return sorted(items.values(), key=lambda e: e["rss_id"])

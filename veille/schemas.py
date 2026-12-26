@@ -17,7 +17,9 @@ class Strict(BaseModel):
 
 class Proof(Strict):
     source_id: Short
-    quote: Annotated[str, StringConstraints(strip_whitespace=True, min_length=12, max_length=240)]
+    quote: (
+        Annotated[str, StringConstraints(strip_whitespace=True, min_length=12, max_length=240)] | None
+    ) = None
 
 
 class Sourced(Strict):
@@ -55,8 +57,9 @@ class Conflict(Sourced, Place):
     summary: Text
     type: Literal["international", "intra_national", "insurrection"]
     intensity_rank: Score
-    belligerents: str = Field(max_length=220)
-    since: str = Field(max_length=24)
+    belligerents: str = Field(default="", max_length=220)
+    since: str = Field(default="", max_length=24)
+    history_ids: list[Short] = Field(default_factory=list, max_length=4)
 
 
 class GlobalBatch(Strict):
@@ -75,7 +78,7 @@ class ZoneBatch(Strict):
 class Decision(Strict):
     id: Short
     supported: bool
-    same_as: str = Field(max_length=80)
+    same_as: str = Field(default="", max_length=80)
 
 
 class Review(Strict):
