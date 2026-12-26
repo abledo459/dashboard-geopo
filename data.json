@@ -1,14 +1,92 @@
 {
   "schema_version": 2,
-  "updated_at": "26/12/2026 19:14 UTC",
+  "updated_at": "26/12/2026 20:55 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-26T19:14:12.914120+00:00",
+    "daily_facts": "2026-12-26T20:55:29.709846+00:00",
     "weekly_facts": "2026-12-26T19:14:12.914120+00:00",
     "france_facts": "2026-12-26T19:14:12.914120+00:00",
-    "conflict_zones": "2026-12-26T19:14:12.914120+00:00"
+    "conflict_zones": "2026-12-26T20:55:29.709846+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
+    {
+      "location": "Kiev",
+      "title": "Frappes de missiles nord-coréens sur une centrale à Kiev",
+      "analysis": "Le président ukrainien Volodymyr Zelensky a affirmé que la Russie avait eu recours à des missiles balistiques fournis par la Corée du Nord pour viser une infrastructure énergétique ukrainienne.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+      "published_at": "2026-12-26T19:54:47+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+          "published_at": "2026-12-26T19:54:47+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "UA",
+      "lat": 50.45466,
+      "lon": 30.5238,
+      "geo_precision": "ville",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "5/5",
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "Irak",
+      "title": "Alerte de la milice près de l'ambassade américaine à Bagdad",
+      "analysis": "Une milice alliée à l'Iran a émis un avertissement d'évacuation à destination des résidents situés près de l'ambassade américaine en Irak, accentuant les tensions régionales.",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "published_at": "2026-12-26T18:51:15+00:00",
+      "sources": "NY Times",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+          "published_at": "2026-12-26T18:51:15+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IQ",
+      "lat": 33.2064,
+      "lon": 41.5450499828591,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "Iran",
+      "title": "Un pétrolier en feu après une collision dans le détroit d'Hormuz",
+      "analysis": "Un pétrolier a pris feu dans le détroit d'Hormuz après avoir heurté une mine maritime, selon les autorités navales iraniennes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-26T16:55:29+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "published_at": "2026-12-26T16:55:29+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 32.4022,
+      "lon": 55.28226431313324,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 3
+    },
     {
       "location": "Taiz",
       "title": "Frappe de drone houthie contre une école à Taiz",
@@ -32,8 +110,34 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
+      "is_new": false,
+      "id": 4
+    },
+    {
+      "location": "Finlande",
+      "title": "Accusation de violation de l'espace aérien finnois par la Russie",
+      "analysis": "La Finlande a officiellement accusé la Russie d'avoir commis une nouvelle violation de son espace aérien, quelques jours seulement après l'interception d'un missile suspect.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T16:48:08+00:00",
+      "sources": "BBC World",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:48:08+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FI",
+      "lat": 64.93895,
+      "lon": 27.42220129478817,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "3/5",
       "is_new": true,
-      "id": 1
+      "id": 5
     },
     {
       "location": "Abidjan",
@@ -58,8 +162,8 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 2
+      "is_new": false,
+      "id": 6
     }
   ],
   "france_facts": [
@@ -85,7 +189,7 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
@@ -110,7 +214,7 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 2
     }
   ],
@@ -384,6 +488,439 @@
       ],
       "timeline": [],
       "id": 1
+    },
+    {
+      "location": "Tchad",
+      "summary": "Des affrontements avec le groupe Boko Haram dans la région du lac Tchad ont entraîné la mort de 56 militaires.",
+      "belligerents": "Boko Haram et armée tchadienne",
+      "since": "",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T15:19:58+00:00",
+      "sources": "BBC World",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T15:19:58+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "TD",
+      "lat": 15.453411616302589,
+      "lon": 20.57743088398094,
+      "geo_precision": "pays",
+      "country": "Tchad",
+      "iso_n3": "148",
+      "geometry_kind": "country_point",
+      "zone_polygon": null,
+      "zone_label": "PAYS · LIEU PRÉCIS NON CONFIRMÉ",
+      "geometry_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "type": "insurrection",
+      "intensity_rank": 4,
+      "source": "BBC World",
+      "status": "Activité rapportée",
+      "wikipedia_url": "",
+      "last_seen_at": "2026-12-26T15:19:58+00:00",
+      "recent_timeline": [
+        {
+          "date": "Déc. 2026",
+          "event": "Une attaque de Boko Haram a causé la mort de dizaines de militaires tchadiens.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T15:19:58+00:00"
+        }
+      ],
+      "timeline": [],
+      "id": 2
+    },
+    {
+      "location": "Riyadh",
+      "summary": "Des débris de missile ont tué deux personnes à Riyad à la suite d'une attaque imputée aux rebelles houthis.",
+      "belligerents": "Houthis et autorités saoudiennes",
+      "since": "",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "published_at": "2026-12-26T20:45:09+00:00",
+      "sources": "NY Times",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+          "published_at": "2026-12-26T20:45:09+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "SA",
+      "lat": 24.68773,
+      "lon": 46.72185,
+      "geo_precision": "ville",
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.7235,
+              25.5939
+            ],
+            [
+              44.7375,
+              25.6621
+            ],
+            [
+              44.668,
+              25.8904
+            ],
+            [
+              44.6777,
+              25.9967
+            ],
+            [
+              44.3807,
+              26.3648
+            ],
+            [
+              44.3888,
+              26.6254
+            ],
+            [
+              44.4102,
+              26.6707
+            ],
+            [
+              44.5245,
+              26.7163
+            ],
+            [
+              44.6797,
+              26.8862
+            ],
+            [
+              44.8011,
+              26.9401
+            ],
+            [
+              44.8413,
+              26.9863
+            ],
+            [
+              44.8153,
+              27.0985
+            ],
+            [
+              44.6276,
+              27.2224
+            ],
+            [
+              44.6112,
+              27.2705
+            ],
+            [
+              44.6676,
+              27.4349
+            ],
+            [
+              44.7989,
+              27.5204
+            ],
+            [
+              44.9016,
+              27.4582
+            ],
+            [
+              45.0002,
+              27.5278
+            ],
+            [
+              45.1451,
+              27.4153
+            ],
+            [
+              45.1982,
+              27.2788
+            ],
+            [
+              45.2453,
+              27.2319
+            ],
+            [
+              45.5285,
+              27.0857
+            ],
+            [
+              45.6924,
+              27.0534
+            ],
+            [
+              45.9126,
+              26.8617
+            ],
+            [
+              46.2304,
+              26.8185
+            ],
+            [
+              46.5879,
+              26.6106
+            ],
+            [
+              46.8302,
+              26.6231
+            ],
+            [
+              47.0621,
+              26.4088
+            ],
+            [
+              47.403,
+              26.2826
+            ],
+            [
+              47.4525,
+              26.2254
+            ],
+            [
+              47.4963,
+              24.7891
+            ],
+            [
+              47.5346,
+              24.7346
+            ],
+            [
+              47.8885,
+              24.5021
+            ],
+            [
+              48.1412,
+              24.2701
+            ],
+            [
+              48.2653,
+              24.071
+            ],
+            [
+              48.3046,
+              23.8782
+            ],
+            [
+              48.2991,
+              23.655
+            ],
+            [
+              47.7451,
+              19.5313
+            ],
+            [
+              47.615,
+              19.4961
+            ],
+            [
+              45.2726,
+              19.2569
+            ],
+            [
+              44.9199,
+              19.2954
+            ],
+            [
+              44.5168,
+              19.5126
+            ],
+            [
+              44.1064,
+              19.867
+            ],
+            [
+              43.9368,
+              20.1069
+            ],
+            [
+              43.9687,
+              20.3343
+            ],
+            [
+              44.0552,
+              20.477
+            ],
+            [
+              44.0559,
+              20.5607
+            ],
+            [
+              43.8137,
+              20.8535
+            ],
+            [
+              43.6675,
+              20.9762
+            ],
+            [
+              43.3947,
+              21.3617
+            ],
+            [
+              43.4362,
+              21.6116
+            ],
+            [
+              43.4258,
+              21.7993
+            ],
+            [
+              43.5077,
+              21.956
+            ],
+            [
+              43.4584,
+              22.3096
+            ],
+            [
+              43.4852,
+              22.5018
+            ],
+            [
+              43.3109,
+              22.5541
+            ],
+            [
+              43.1252,
+              22.5202
+            ],
+            [
+              43.0588,
+              22.536
+            ],
+            [
+              42.9933,
+              22.604
+            ],
+            [
+              43.0105,
+              22.8176
+            ],
+            [
+              42.9647,
+              22.8802
+            ],
+            [
+              42.8707,
+              22.909
+            ],
+            [
+              42.4614,
+              22.9287
+            ],
+            [
+              42.3531,
+              23.0007
+            ],
+            [
+              42.2243,
+              23.2844
+            ],
+            [
+              42.107,
+              23.6626
+            ],
+            [
+              41.9793,
+              23.7919
+            ],
+            [
+              42.0169,
+              24.3264
+            ],
+            [
+              42.0013,
+              24.4052
+            ],
+            [
+              42.1816,
+              24.7411
+            ],
+            [
+              42.2688,
+              24.7859
+            ],
+            [
+              42.5118,
+              24.7018
+            ],
+            [
+              43.0503,
+              24.6869
+            ],
+            [
+              43.134,
+              24.7784
+            ],
+            [
+              43.0876,
+              24.9102
+            ],
+            [
+              43.1063,
+              24.9619
+            ],
+            [
+              43.2976,
+              25.1659
+            ],
+            [
+              43.72,
+              25.2806
+            ],
+            [
+              43.8905,
+              25.4042
+            ],
+            [
+              44.0193,
+              25.5673
+            ],
+            [
+              44.1303,
+              25.5868
+            ],
+            [
+              44.3432,
+              25.5612
+            ],
+            [
+              44.6724,
+              25.5692
+            ],
+            [
+              44.7235,
+              25.5939
+            ]
+          ]
+        ]
+      },
+      "zone_label": "RIYAD · ZONE ADMINISTRATIVE",
+      "geometry_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "geometry_kind": "admin1",
+      "geometry_version": "5.1.1",
+      "country": "Arabie saoudite",
+      "iso_n3": "682",
+      "type": "international",
+      "intensity_rank": 3,
+      "source": "NY Times",
+      "status": "Activité rapportée",
+      "wikipedia_url": "",
+      "last_seen_at": "2026-12-26T20:45:09+00:00",
+      "recent_timeline": [
+        {
+          "date": "Déc. 2026",
+          "event": "Une attaque de missile houthie a fait deux morts dans la capitale saoudienne.",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+          "published_at": "2026-12-26T20:45:09+00:00"
+        }
+      ],
+      "timeline": [],
+      "id": 3
     }
   ]
 }
