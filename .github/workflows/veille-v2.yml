@@ -1,0 +1,125 @@
+name: Veille geopolitique V2
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Mode de lancement
+        type: choice
+        required: true
+        default: diagnostic
+        options:
+          - diagnostic
+          - initialiser
+          - publier
+  schedule:
+    - cron: '0 6,12,18 * * *'
+
+concurrency:
+  group: veille-geopo-v2
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  veille:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || vars.VEILLE_AUTO == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    env:
+      QUOTA_DB: .etat-veille/compteurs.sqlite3
+      DATA_PATH: data.json
+      QUOTA_SNAPSHOT_DAY: ${{ vars.QUOTA_SNAPSHOT_DAY || '2026-12-26' }}
+      FLASH_USED: ${{ vars.FLASH_USED || '84' }}
+      HYDROGEN_USED: ${{ vars.HYDROGEN_USED || '21' }}
+      MODE: ${{ inputs.mode || 'publier' }}
+    outputs:
+      deploy: ${{ steps.site.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Restaurer les compteurs
+        id: restore
+        uses: actions/cache/restore@v5
+        with:
+          path: .etat-veille
+          key: geopo-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            geopo-v2-
+      - name: Vérifier les fichiers et les compteurs
+        id: etat
+        run: |
+          test -s index.html
+          python -m json.tool data.json > /dev/null
+          test -s veille/data/admin1.json.gz
+          if [[ ! -s "$QUOTA_DB" ]]; then
+            echo "Aucun registre restauré."
+            if [[ "$MODE" == publier ]]; then
+              echo "::error::Vérifier la consommation dans AI Studio avant de relancer en mode initialiser."
+              exit 1
+            fi
+          fi
+          python update_geopo.py --quotas
+      - name: Tester les flux sans Gemini
+        if: env.MODE == 'diagnostic'
+        run: python update_geopo.py --rss-only
+      - name: Produire les données
+        id: generation
+        if: env.MODE != 'diagnostic'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python update_geopo.py
+          python update_geopo.py --check
+      - name: Sauvegarder le registre même après une erreur
+        if: always() && env.MODE != 'diagnostic' && steps.etat.outcome == 'success'
+        uses: actions/cache/save@v5
+        with:
+          path: .etat-veille
+          key: geopo-v2-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Enregistrer uniquement data.json
+        id: site
+        if: success() && env.MODE != 'diagnostic'
+        run: |
+          python update_geopo.py --quotas
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualiser les données géopolitiques"
+            git push
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          elif [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Préparer le site
+        if: vars.VEILLE_PAGES == 'true' && steps.site.outputs.deploy == 'true'
+        run: |
+          mkdir -p _site
+          cp index.html data.json _site/
+      - uses: actions/upload-pages-artifact@v4
+        if: vars.VEILLE_PAGES == 'true' && steps.site.outputs.deploy == 'true'
+        with:
+          path: _site
+
+  pages:
+    needs: veille
+    if: vars.VEILLE_PAGES == 'true' && needs.veille.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
