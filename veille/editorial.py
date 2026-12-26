@@ -79,7 +79,10 @@ def armed_report(article):
 
 
 def public_article(e):
-    return {k: e[k] for k in ("rss_id", "title", "summary", "source", "published_iso", "date_kind")}
+    return {
+        k: e[k]
+        for k in ("rss_id", "title", "summary", "source", "published_iso", "date_kind")
+    }
 
 
 def local(source):
@@ -133,18 +136,23 @@ def digits(text):
 
 
 def prepare(model, allowed, now):
+    def reject(reason):
+        logging.info("Motif de rejet · %s", reason)
+
     refs = []
     for proof in model.evidence:
         article = allowed.get(proof.source_id)
         if not article or not quoted(proof.quote, article):
-            return None
+            return reject("identifiant absent du lot ou extrait RSS introuvable")
         if article not in refs:
             refs.append(article)
     if isinstance(model, Weekly) and len({r["url"] for r in refs}) < 2:
-        return None
-    hours = 168 if isinstance(model, Weekly) else 24 if isinstance(model, France) else 48
+        return reject("deux articles distincts requis")
+    hours = (
+        168 if isinstance(model, Weekly) else 24 if isinstance(model, France) else 48
+    )
     if any(not recent(e["published_iso"], now, hours) for e in refs):
-        return None
+        return reject("date hors fenêtre")
     refs.sort(key=lambda e: (e["published_iso"], e["url"]), reverse=True)
     texts = [r["title"] + " " + r["summary"] for r in refs]
     text = "\n".join(texts)
@@ -161,8 +169,10 @@ def prepare(model, allowed, now):
         }
     )
     written = " ".join(content.values())
-    if not digits(written) <= digits(text) or re.search(r"https?://|<[^>]+>", written, re.I):
-        return None
+    if not digits(written) <= digits(text) or re.search(
+        r"https?://|<[^>]+>", written, re.IGNORECASE
+    ):
+        return reject("nombre absent du RSS ou balisage interdit")
     names = list(dict.fromkeys(r["source"] for r in refs))
     fact = dict(
         **content,
@@ -171,7 +181,10 @@ def prepare(model, allowed, now):
         sources=", ".join(names),
         source_refs=[
             dict(
-                source=r["source"], url=r["url"], published_at=r["published_iso"], date_kind=r["date_kind"]
+                source=r["source"],
+                url=r["url"],
+                published_at=r["published_iso"],
+                date_kind=r["date_kind"],
             )
             for r in refs
         ],
@@ -182,26 +195,34 @@ def prepare(model, allowed, now):
         return fact
     place = resolve(model, text, zone=isinstance(model, Conflict))
     if not place:
-        return None
+        return reject("lieu non cité ou introuvable dans le référentiel")
     fact.update(place)
     if isinstance(model, World):
-        fact.update(region=region(model.country_code), domain=model.domain, score=f"{model.score}/5")
-        if fact["region"] not in cfg.REGION_QUOTAS or (fact["region"] == "Océanie" and model.score < 3):
-            return None
+        fact.update(
+            region=region(model.country_code),
+            domain=model.domain,
+            score=f"{model.score}/5",
+        )
+        if fact["region"] not in cfg.REGION_QUOTAS or (
+            fact["region"] == "Océanie" and model.score < 3
+        ):
+            return reject("région ou score hors critères")
         if model.target:
             target = resolve(model.target, text)
             if not target:
-                return None
+                return reject("cible géographique introuvable")
             fact.update(
-                target_location=target["location"], target_lat=target["lat"], target_lon=target["lon"]
+                target_location=target["location"],
+                target_lat=target["lat"],
+                target_lon=target["lon"],
             )
     elif isinstance(model, France):
         abroad = model.country_code != "FR" and model.country_code not in OVERSEAS
         if abroad and not (france_link(text) and france_link(written)):
-            return None
+            return reject("lien France non établi")
         cat = category(written, names, model.category)
         if cat is None:
-            return None
+            return reject("source locale non éligible")
         fact.update(category=cat, is_abroad=abroad)
     else:
         if (
@@ -209,7 +230,7 @@ def prepare(model, allowed, now):
             or not valid_polygon(fact)
             or not all(contains(t, model.location) for t in texts)
         ):
-            return None
+            return reject("conflit ou lieu insuffisamment documenté")
         fact.update(
             type=model.type,
             intensity_rank=model.intensity_rank,
@@ -232,7 +253,11 @@ def candidates(section, raw, allowed, now):
         try:
             model = SECTIONS[section].model_validate(entry)
             result = prepare(model, allowed, now)
-        except (ValidationError, ValueError, TypeError):
+        except ValidationError as exc:
+            err = exc.errors(include_input=False, include_url=False)[0]
+            logging.info("Validation · %s · %s", str(err["loc"])[:100], err["type"])
+            result = None
+        except (ValueError, TypeError):
             result = None
         if result is None:
             logging.info("Fiche écartée %s #%d", section, idx + 1)
@@ -248,7 +273,9 @@ def review(api, entries, previous, articles):
         return approved
     ids = {p.source_id for _, _, m in entries for p in m.evidence}
     docs = {
-        "candidates": [dict(id=f["_id"], section=s, item=m.model_dump()) for s, f, m in entries],
+        "candidates": [
+            dict(id=f["_id"], section=s, item=m.model_dump()) for s, f, m in entries
+        ],
         "articles": {k: public_article(articles[k]) for k in sorted(ids)},
         "previous": [
             dict(
@@ -263,7 +290,9 @@ def review(api, entries, previous, articles):
         ],
     }
     response = api.call(Review, REVIEW_PROMPT, docs)
-    if not isinstance(response, dict) or not isinstance(response.get("decisions"), list):
+    if not isinstance(response, dict) or not isinstance(
+        response.get("decisions"), list
+    ):
         return approved
     decisions = []
     for raw in response["decisions"]:

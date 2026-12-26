@@ -15,15 +15,21 @@ from .schemas import SECTIONS, FrenchBatch, GlobalBatch, ZoneBatch
 
 
 def fingerprint(value):
-    binary = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    binary = json.dumps(
+        value, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    ).encode()
     return hashlib.sha256(binary).hexdigest()
 
 
 def archive_world(ledger, current, now):
     # Le complément hebdomadaire est un échantillon de la semaine, borné en taille.
     old = json.loads(ledger.get("archive") or "[]")
-    combined = {e["rss_id"]: e for e in old + current if recent(e["published_iso"], now, 168)}
-    ordered = sorted(combined.values(), key=lambda e: (e["published_iso"], e["rss_id"]), reverse=True)
+    combined = {
+        e["rss_id"]: e for e in old + current if recent(e["published_iso"], now, 168)
+    }
+    ordered = sorted(
+        combined.values(), key=lambda e: (e["published_iso"], e["rss_id"]), reverse=True
+    )
     daily_count = {}
     selected = []
     current_ids = {e["rss_id"] for e in current}
@@ -49,7 +55,8 @@ def jobs(world, france, past, now):
             GlobalBatch,
             ed.WORLD_PROMPT,
             dict(
-                daily=list(map(ed.public_article, fresh)), archive=list(map(ed.public_article, supplement))
+                daily=list(map(ed.public_article, fresh)),
+                archive=list(map(ed.public_article, supplement)),
             ),
             {"daily_facts": as_map(fresh), "weekly_facts": as_map(week)},
         )
@@ -77,7 +84,11 @@ def changed(prev, rows):
     # ne prouvent pas qu'une nouvelle information a été publiée.
     def key(r):
         return fingerprint(
-            {k: v for k, v in r.items() if not k.startswith("_") and k not in ("id", "is_new", "sources")}
+            {
+                k: v
+                for k, v in r.items()
+                if not k.startswith("_") and k not in ("id", "is_new", "sources")
+            }
         )
 
     before = {key(e) for e in prev}
@@ -104,13 +115,23 @@ def maintain(dest, obj, old, now):
 def run(dest, ledger, api, items, now: datetime, *, force=False):
     obj = storage.load(dest)
     old = storage.previous(obj, now)
-    world = [e for e in items if e["rss_id"].startswith("W") and recent(e["published_iso"], now, 168)]
-    france = [e for e in items if e["rss_id"].startswith("F") and recent(e["published_iso"], now, 24)]
+    world = [
+        e
+        for e in items
+        if e["rss_id"].startswith("W") and recent(e["published_iso"], now, 168)
+    ]
+    france = [
+        e
+        for e in items
+        if e["rss_id"].startswith("F") and recent(e["published_iso"], now, 24)
+    ]
     past = archive_world(ledger, world, now)
     articles = {e["rss_id"]: e for e in past + items}
     if not world and not france:
         raise ValueError("Aucune dépêche datée et exploitable. Fichier conservé.")
-    if not old["daily_facts"] and not any(recent(e["published_iso"], now, 48) for e in world):
+    if not old["daily_facts"] and not any(
+        recent(e["published_iso"], now, 48) for e in world
+    ):
         raise ValueError("Aucune dépêche mondiale récente. Fichier conservé.")
     first = not old["daily_facts"]
     entries = []
@@ -118,29 +139,47 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     attempted = False
     now_s = now.timestamp()
     for name, kind, prompt, docs, allowed in jobs(world, france, past, now):
-        digest = fingerprint([prompt, docs])
+        if (
+            first
+            and name != "world"
+            and not any(s == "daily_facts" for s, _, _ in entries)
+        ):
+            raise ValueError(
+                "Premier lancement sans fiche Monde recevable. Autres appels annulés et fichier conservé."
+            )
+        digest = fingerprint(["2.1", prompt, docs])
         cache_key = "batch." + name
         if not force:
             if not first and ledger.get(cache_key) == digest:
                 continue
-            last = float(ledger.get("attempt." + name) or 0)
+            last = float(ledger.get("attempt.2.1." + name) or 0)
             if now_s - last < (7200 if name == "zones" else 900):
                 continue
         status = ledger.status(api.flash)
         if not status["remaining"] or status["pause_until"]:
             api.failed = True
-            logging.warning("Flash Lite indisponible pour la vérification, arrêt des générations.")
+            logging.warning(
+                "Flash Lite indisponible pour la vérification, arrêt des générations."
+            )
             break
         if name == "zones" and status["remaining"] <= 1 and entries:
             continue
         attempted = True
-        ledger.put("attempt." + name, str(now_s))
+        ledger.put("attempt.2.1." + name, str(now_s))
         resp = api.call(kind, prompt, docs, conflicts=(name == "zones"))
         if not resp:
             continue
         batch = []
         for section, evidence in allowed.items():
-            batch += ed.candidates(section, resp.get(section), evidence, now)
+            rows = ed.candidates(section, resp.get(section), evidence, now)
+            raw = resp.get(section)
+            logging.info(
+                "%s · %d fiches recevables sur %s",
+                section,
+                len(rows),
+                len(raw) if isinstance(raw, list) else "tableau absent",
+            )
+            batch += rows
         if batch:
             entries += batch
             pending[cache_key] = (digest, tuple(allowed))
@@ -149,19 +188,31 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             ledger.put(cache_key, digest)
     if not attempted:
         if first or api.failed:
-            raise ValueError("Aucune mise à jour possible pour le moment. Fichier conservé.")
+            raise ValueError(
+                "Aucune mise à jour possible pour le moment. Fichier conservé."
+            )
         return maintain(dest, obj, old, now)
     approved = ed.review(api, entries, old, articles)
+    if first and entries and not approved["daily_facts"]:
+        raise ValueError(
+            "Aucune fiche approuvée pour le Monde après vérification. Fichier conservé."
+        )
     if not any(approved.values()):
         if api.failed or entries or first:
-            raise ValueError("Aucune fiche approuvée. Fichier et horodatages conservés.")
+            raise ValueError(
+                "Aucune fiche approuvée. Fichier et horodatages conservés."
+            )
         return maintain(dest, obj, old, now)
     history = json.loads(ledger.get("history") or "{}")
     results = {
         "daily_facts": merge_news(old["daily_facts"], approved["daily_facts"], now),
-        "france_facts": merge_news(old["france_facts"], approved["france_facts"], now, france=True),
+        "france_facts": merge_news(
+            old["france_facts"], approved["france_facts"], now, france=True
+        ),
         "weekly_facts": indexed(approved["weekly_facts"] or old["weekly_facts"]),
-        "conflict_zones": merge_zones(old["conflict_zones"], approved["conflict_zones"], now, history),
+        "conflict_zones": merge_zones(
+            old["conflict_zones"], approved["conflict_zones"], now, history
+        ),
     }
     stamps = obj.get("section_updated_at") or {}
     updated = {s: stamps.get(s) for s in SECTIONS}
