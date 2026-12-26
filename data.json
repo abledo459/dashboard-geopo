@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "26/12/2026 20:55 UTC",
+  "updated_at": "26/12/2026 23:00 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-26T20:55:29.709846+00:00",
-    "weekly_facts": "2026-12-26T19:14:12.914120+00:00",
-    "france_facts": "2026-12-26T19:14:12.914120+00:00",
-    "conflict_zones": "2026-12-26T20:55:29.709846+00:00"
+    "daily_facts": "2026-12-26T23:00:39.438684+00:00",
+    "weekly_facts": "2026-12-26T23:00:39.438684+00:00",
+    "france_facts": "2026-12-26T23:00:39.438684+00:00",
+    "conflict_zones": "2026-12-26T23:00:39.438684+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
@@ -32,17 +32,52 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "5/5",
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
-      "location": "Irak",
-      "title": "Alerte de la milice près de l'ambassade américaine à Bagdad",
-      "analysis": "Une milice alliée à l'Iran a émis un avertissement d'évacuation à destination des résidents situés près de l'ambassade américaine en Irak, accentuant les tensions régionales.",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-      "published_at": "2026-12-26T18:51:15+00:00",
+      "location": "Riyadh",
+      "title": "Attaque de missiles à Riyad",
+      "analysis": "Des attaques attribuées aux Houthis ont causé des victimes civiles dans la capitale saoudienne, constituant un regain de tension dans le conflit yéménite.",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "published_at": "2026-12-26T20:45:09+00:00",
       "sources": "NY Times",
       "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+          "published_at": "2026-12-26T20:45:09+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "SA",
+      "lat": 24.68773,
+      "lon": 46.72185,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Riyadh",
+      "target_lat": 24.68773,
+      "target_lon": 46.72185,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "Irak",
+      "title": "Menaces contre l'ambassade américaine en Irak",
+      "analysis": "La milice pro-iranienne Kataib Hezbollah a menacé l'ambassade des États-Unis et appelé les résidents des environs à évacuer. L'Irak a été placé en état d'alerte face à cette escalade.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "published_at": "2026-12-26T20:22:46+00:00",
+      "sources": "Al Jazeera, NY Times",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+          "published_at": "2026-12-26T20:22:46+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "NY Times",
           "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
@@ -58,8 +93,40 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "is_new": false,
+      "id": 3
+    },
+    {
+      "location": "États-Unis",
+      "title": "Contrôle des exportations de puces d'intelligence artificielle",
+      "analysis": "Le président américain a annoncé son intention de signer un projet de loi visant à renforcer les contrôles à l'exportation pour limiter l'accès de la Chine aux puces d'intelligence artificielle.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "published_at": "2026-12-26T19:04:00+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+          "published_at": "2026-12-26T19:04:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "Chine",
+      "target_lat": 36.90565,
+      "target_lon": 91.35051014313387,
       "is_new": true,
-      "id": 2
+      "id": 4
     },
     {
       "location": "Iran",
@@ -84,47 +151,85 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 5
     },
     {
-      "location": "Taiz",
-      "title": "Frappe de drone houthie contre une école à Taiz",
-      "analysis": "Une frappe de drone attribuée aux Houthis a touché une école abritant des personnes déplacées dans la ville yéménite de Taiz, faisant plusieurs morts et blessés.",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "published_at": "2026-12-26T16:23:08+00:00",
-      "sources": "The Guardian World",
+      "location": "Japon",
+      "title": "Hausse du financement des troupes américaines par le Japon",
+      "analysis": "Sous la pression de l'administration américaine, le Japon a accepté d'augmenter significativement sa contribution financière pour la présence des troupes américaines sur son territoire pour les prochaines années.",
+      "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+      "published_at": "2026-12-26T15:50:13+00:00",
+      "sources": "NY Times",
       "source_refs": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "published_at": "2026-12-26T16:23:08+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+          "published_at": "2026-12-26T15:50:13+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "YE",
-      "lat": 13.57952,
-      "lon": 44.02091,
+      "country_code": "JP",
+      "lat": 37.47045,
+      "lon": 139.8350005214797,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "La Havane",
+      "title": "Navire de guerre américain repéré au large de Cuba",
+      "analysis": "Un navire militaire américain a été observé près de Cuba sur fond de tensions accrues avec Washington. Cette situation alimente les craintes d'une intervention militaire des États-Unis dans la région.",
+      "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
+      "published_at": "2026-12-26T13:29:38+00:00",
+      "sources": "Le Monde International, France 24",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
+          "published_at": "2026-12-26T13:29:38+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+          "published_at": "2026-12-26T11:07:21+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CU",
+      "lat": 23.13302,
+      "lon": -82.38304,
       "geo_precision": "ville",
-      "region": "Moyen-Orient",
+      "region": "Amérique latine",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": false,
-      "id": 4
+      "target_location": "Washington",
+      "target_lat": 38.89511,
+      "target_lon": -77.03637,
+      "is_new": true,
+      "id": 7
     },
     {
       "location": "Finlande",
-      "title": "Accusation de violation de l'espace aérien finnois par la Russie",
-      "analysis": "La Finlande a officiellement accusé la Russie d'avoir commis une nouvelle violation de son espace aérien, quelques jours seulement après l'interception d'un missile suspect.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T16:48:08+00:00",
-      "sources": "BBC World",
+      "title": "La Finlande convoque l'ambassadeur russe",
+      "analysis": "Le gouvernement finlandais a convoqué l'ambassadeur de Russie à la suite d'une grave violation de son espace aérien impliquant un engin identifié comme un missile de croisière. Helsinki prend cet incident très au sérieux.",
+      "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+      "published_at": "2026-12-25T14:30:33+00:00",
+      "sources": "France 24 · Europe",
       "source_refs": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:48:08+00:00",
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+          "published_at": "2026-12-25T14:30:33+00:00",
           "date_kind": "published"
         }
       ],
@@ -134,10 +239,172 @@
       "lon": 27.42220129478817,
       "geo_precision": "pays",
       "region": "Europe",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "location": "Massachusetts",
+      "title": "Bilan record des décès dans les centres de détention de l'ICE",
+      "analysis": "L'année a enregistré un nombre record de décès de migrants en détention sous l'égide de l'Immigration and Customs Enforcement. Parallèlement, une juge fédérale a ordonné à l'agence de cesser de dissimuler les lieux de détention des personnes sous le coup d'ordres d'expulsion.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "published_at": "2026-12-26T22:44:23+00:00",
+      "sources": "The Guardian World, The Guardian · Amérique du Nord",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+          "published_at": "2026-12-26T22:44:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique du Nord",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+          "published_at": "2026-12-25T00:02:41+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 42.16015,
+      "lon": -72.08367073197017,
+      "geo_precision": "région",
+      "region": "Amérique du Nord",
       "domain": "Securite",
       "score": "3/5",
       "is_new": true,
-      "id": 5
+      "id": 9
+    },
+    {
+      "location": "Mexico",
+      "title": "Saisie de cocaïne au Mexique",
+      "analysis": "Le gouvernement mexicain a annoncé la saisie d'importants produits stupéfiants au large de sa côte pacifique, dans un contexte de renforcement des opérations de lutte contre le trafic de drogue.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "published_at": "2026-12-26T20:47:28+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+          "published_at": "2026-12-26T20:47:28+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "MX",
+      "lat": 23.624800046806435,
+      "lon": -102.25434039148692,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 10
+    },
+    {
+      "location": "États-Unis",
+      "title": "Orientation diplomatique américaine",
+      "analysis": "Le secrétaire d'État américain promeut des orientations conservatrices assumant l'héritage historique de la puissance et de l'expansionnisme occidental.",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "published_at": "2026-12-26T20:18:06+00:00",
+      "sources": "NY Times",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+          "published_at": "2026-12-26T20:18:06+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 11
+    },
+    {
+      "location": "Paraguay",
+      "title": "Évacuations préventives au Paraguay",
+      "analysis": "Face aux risques d'inondations majeures alimentées par le phénomène climatique El Niño, les autorités paraguayennes ont procédé à des évacuations préventives.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "published_at": "2026-12-26T19:31:34+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+          "published_at": "2026-12-26T19:31:34+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "PY",
+      "lat": -23.43327984943391,
+      "lon": -58.754723204313805,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Climat",
+      "score": "3/5",
+      "is_new": true,
+      "id": 12
+    },
+    {
+      "location": "Serbie",
+      "title": "Élection présidentielle en Serbie",
+      "analysis": "La Serbie organise un scrutin présidentiel qui constitue un test politique d'importance pour les mouvements contestataires et étudiants.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+      "published_at": "2026-12-26T19:31:12+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+          "published_at": "2026-12-26T19:31:12+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "RS",
+      "lat": 44.19829415090177,
+      "lon": 19.900707742361366,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 13
+    },
+    {
+      "location": "Royaume-Uni",
+      "title": "Démission de Valery Zaloujny de son poste d'ambassadeur",
+      "analysis": "L'ancien commandant en chef de l'armée ukrainienne a quitté ses fonctions d'ambassadeur au Royaume-Uni. Son retour potentiel en Ukraine ravive les spéculations sur ses intentions politiques futures.",
+      "url": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky",
+      "published_at": "2026-12-26T18:12:43+00:00",
+      "sources": "RFI · Europe",
+      "source_refs": [
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261226-ukraine-la-d%C3%A9mission-de-zaloujny-au-poste-d-ambassadeur-au-royaume-uni-inqui%C3%A8te-l-entourage-de-zelensky",
+          "published_at": "2026-12-26T18:12:43+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "GB",
+      "lat": 54.2991,
+      "lon": -1.3576822315855188,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 14
     },
     {
       "location": "Abidjan",
@@ -163,10 +430,287 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 6
+      "id": 15
+    },
+    {
+      "location": "Bangladesh",
+      "title": "Tensions politiques au Bangladesh",
+      "analysis": "L'approche du retour annoncé de l'ancienne cheffe du gouvernement Sheikh Hasina a entraîné des heurts et des dégradations de véhicules dans le pays.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+      "published_at": "2026-12-26T15:13:38+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+          "published_at": "2026-12-26T15:13:38+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BD",
+      "lat": 23.689149999999998,
+      "lon": 90.24924314573428,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 16
+    },
+    {
+      "location": "Tchad",
+      "title": "Attaque de Boko Haram au Tchad",
+      "analysis": "Une offensive menée par le groupe Boko Haram dans la région du lac Tchad a causé la mort de plus de cinquante soldats tchadiens.",
+      "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
+      "published_at": "2026-12-26T07:31:21+00:00",
+      "sources": "France 24 · Afrique",
+      "source_refs": [
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
+          "published_at": "2026-12-26T07:31:21+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "TD",
+      "lat": 15.453411616302589,
+      "lon": 20.57743088398094,
+      "geo_precision": "pays",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 17
+    },
+    {
+      "location": "Kinshasa",
+      "title": "Inondations meurtrières à Kinshasa",
+      "analysis": "De graves inondations causées par des pluies diluviennes ont frappé la capitale de la République démocratique du Congo, faisant plus d'une centaine de morts.",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+      "published_at": "2026-12-26T01:09:24+00:00",
+      "sources": "RFI · Afrique",
+      "source_refs": [
+        {
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+          "published_at": "2026-12-26T01:09:24+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CD",
+      "lat": -4.32758,
+      "lon": 15.31357,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Climat",
+      "score": "3/5",
+      "target_location": "Kinshasa",
+      "target_lat": -4.32758,
+      "target_lon": 15.31357,
+      "is_new": true,
+      "id": 18
+    },
+    {
+      "location": "Indonésie",
+      "title": "Glissement de terrain en Indonésie",
+      "analysis": "Un glissement de terrain survenu dans la zone de Mandeh a provoqué d'importants dégâts matériels et des coupures d'électricité.",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T20:33:37+00:00",
+      "sources": "BBC World",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T20:33:37+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "ID",
+      "lat": 0.12625,
+      "lon": 113.32810356636767,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Climat",
+      "score": "2/5",
+      "is_new": true,
+      "id": 19
+    },
+    {
+      "location": "Bauchi",
+      "title": "Mouvement de foule tragique au Nigeria",
+      "analysis": "Une bousculade mortelle s'est produite lors d'un événement caritatif dans le nord du pays, endeuillant les célébrations de fin d'année.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+      "published_at": "2026-12-26T16:47:36+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+          "published_at": "2026-12-26T16:47:36+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "NG",
+      "lat": 10.31032,
+      "lon": 9.84388,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "2/5",
+      "is_new": true,
+      "id": 20
+    },
+    {
+      "location": "Islamabad",
+      "title": "Fermeture de bureau de presse au Pakistan",
+      "analysis": "Les autorités pakistanaises ont ordonné la fermeture du bureau de la chaîne Al Jazeera à Islamabad, suscitant une réaction officielle du média.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "published_at": "2026-12-26T15:46:05+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+          "published_at": "2026-12-26T15:46:05+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "PK",
+      "lat": 33.72148,
+      "lon": 73.04329,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Diplomatie",
+      "score": "2/5",
+      "is_new": true,
+      "id": 21
     }
   ],
   "france_facts": [
+    {
+      "location": "Aix-en-Provence",
+      "title": "Vol de cuivre répété dans un immeuble à Aix-en-Provence",
+      "summary": "Après des vols de cuivre répétés dans son immeuble, une propriétaire a décidé de monter elle-même la garde.",
+      "url": "https://www.franceinfo.fr/faits-divers/c-est-le-seul-moyen-que-j-ai-trouve-pour-eviter-les-vols-de-cuivre-dans-son-immeuble-une-proprietaire-monte-la-garde_8345477.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2026-12-26T22:27:42+00:00",
+      "sources": "franceinfo France",
+      "source_refs": [
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/faits-divers/c-est-le-seul-moyen-que-j-ai-trouve-pour-eviter-les-vols-de-cuivre-dans-son-immeuble-une-proprietaire-monte-la-garde_8345477.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-26T22:27:42+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.5283,
+      "lon": 5.44973,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "Meurthe-et-Moselle",
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle",
+      "summary": "D'importantes recherches ont été engagées pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue depuis le 24 décembre en Meurthe-et-Moselle. Une enquête a été ouverte par le parquet de Nancy.",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-valentin-15-ans-d-importantes-recherches-mobilisent-les-habitants-de-meurthe-et-moselle_8345453.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2026-12-26T22:21:41+00:00",
+      "sources": "franceinfo France, BFMTV Police Justice, Le Monde Société",
+      "source_refs": [
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-valentin-15-ans-d-importantes-recherches-mobilisent-les-habitants-de-meurthe-et-moselle_8345453.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-26T22:21:41+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-la-battue-citoyenne-a-rassemble-plus-de-250-personnes_VN-202612260251.html",
+          "published_at": "2026-12-26T22:15:08+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-26T20:13:50+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
+          "published_at": "2026-12-26T19:25:17+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.96915,
+      "lon": 5.959690785781108,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "France",
+      "title": "Évolution de la météo en France pour la fin d'année",
+      "summary": "Après une période de grande douceur, la météo en France s'apprête à changer pour laisser place à un temps plus froid et agité à l'approche de la Saint-Sylvestre.",
+      "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226",
+      "published_at": "2026-12-26T21:46:07+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226",
+          "published_at": "2026-12-26T21:46:07+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Somme",
+      "title": "Mort accidentelle d'un adolescent lors d'une partie de chasse dans la Somme",
+      "summary": "Un adolescent de 17 ans a perdu la vie dans la Somme lors d'une partie de chasse en famille, touché par un tir consécutif à la chute d'une arme.",
+      "url": "https://www.bfmtv.com/police-justice/faits-divers/un-adolescent-meurt-accidentellement-lors-d-une-partie-de-chasse-en-famille-dans-la-somme_AN-202612260242.html",
+      "published_at": "2026-12-26T21:29:08+00:00",
+      "sources": "BFMTV Police Justice",
+      "source_refs": [
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/faits-divers/un-adolescent-meurt-accidentellement-lors-d-une-partie-de-chasse-en-famille-dans-la-somme_AN-202612260242.html",
+          "published_at": "2026-12-26T21:29:08+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.932050000000004,
+      "lon": 2.378447343317199,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
     {
       "location": "Lagny-sur-Marne",
       "title": "Vol de deux bus à Lagny-sur-Marne",
@@ -190,7 +734,32 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 1
+      "id": 5
+    },
+    {
+      "location": "Paris",
+      "title": "Interpellations à Paris après des manifestations sauvages",
+      "summary": "Vingt-huit personnes ont été interpellées à Paris par la Préfecture de police à la suite de dégradations commises lors de manifestations sauvages.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+      "published_at": "2026-12-26T18:09:50+00:00",
+      "sources": "Le Monde Société",
+      "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+          "published_at": "2026-12-26T18:09:50+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
     },
     {
       "location": "Pantin",
@@ -198,12 +767,30 @@
       "summary": "Un homme de 48 ans a été mis en examen et écroué pour le meurtre et les tentatives de meurtre de bébés jumelles à Pantin.",
       "url": "https://www.midilibre.fr/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-13720691.php",
       "published_at": "2026-12-26T17:51:06+00:00",
-      "sources": "Midi Libre",
+      "sources": "Midi Libre, Le Figaro, BFMTV Police Justice, Le Monde Société",
       "source_refs": [
         {
           "source": "Midi Libre",
           "url": "https://www.midilibre.fr/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-13720691.php",
           "published_at": "2026-12-26T17:51:06+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentative-de-meurtre-20261226",
+          "published_at": "2026-12-26T17:29:38+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-bebes-defenestres-a-pantin-le-suspect-a-ete-place-en-detention-provisoire_VN-202612260199.html",
+          "published_at": "2026-12-26T17:18:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html",
+          "published_at": "2026-12-26T17:11:30+00:00",
           "date_kind": "published"
         }
       ],
@@ -215,37 +802,74 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 2
-    }
-  ],
-  "weekly_facts": [
+      "id": 7
+    },
     {
-      "title": "Recrudescence des attaques de Boko Haram au Tchad",
-      "analysis": "Plusieurs sources confirment une offensive meurtrière de Boko Haram dans la région du lac Tchad, ayant entraîné la mort de dizaines de militaires et une riposte de l'armée.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
-      "published_at": "2026-12-26T15:50:08+00:00",
-      "sources": "France 24, BBC World",
+      "location": "France",
+      "title": "Cartographie inédite des forêts anciennes françaises",
+      "summary": "Une collaboration entre l’Inrae et l’IGN a permis de concevoir une carte inédite des forêts anciennes du territoire européen de la France à partir de données historiques.",
+      "url": "https://www.sudouest.fr/environnement/foret/elles-gardent-la-trace-de-l-agriculture-ancienne-une-carte-inedite-devoile-l-etat-de-nos-forets-anciennes-pour-mieux-les-proteger-32036197.php",
+      "published_at": "2026-12-26T17:05:58+00:00",
+      "sources": "Sud Ouest",
       "source_refs": [
         {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
-          "published_at": "2026-12-26T15:50:08+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00",
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/environnement/foret/elles-gardent-la-trace-de-l-agriculture-ancienne-une-carte-inedite-devoile-l-etat-de-nos-forets-anciennes-pour-mieux-les-proteger-32036197.php",
+          "published_at": "2026-12-26T17:05:58+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "tag": "Securite · 4/5",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
+    }
+  ],
+  "weekly_facts": [
+    {
+      "title": "Poursuite du conflit ukrainien malgré les trêves",
+      "analysis": "Malgré la mise en place de cessez-le-feu temporaires pour les fêtes de fin d'année, les frappes russes se sont poursuivies sur les infrastructures énergétiques ukrainiennes.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+      "published_at": "2026-12-26T19:54:47+00:00",
+      "sources": "Le Monde International, Al Jazeera, NY Times, France 24 · Europe",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+          "published_at": "2026-12-26T19:54:47+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+          "published_at": "2026-12-26T18:44:12+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "published_at": "2026-12-26T17:51:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-la-tr%C3%AAve-de-no%C3%ABl-est-entr%C3%A9e-en-vigueur-dans-une-ukraine-%C3%A9puis%C3%A9e-par-la-guerre",
+          "published_at": "2026-12-24T16:39:50+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Securite · 5/5",
       "id": 1
     },
     {
-      "title": "Impacts de missiles au Yémen et en Arabie saoudite",
-      "analysis": "L'intensification du conflit au Yémen et les tirs de missiles interceptés touchent directement la capitale saoudienne, faisant des victimes civiles.",
+      "title": "Intensification des attaques houthistes en Arabie saoudite",
+      "analysis": "La capitale saoudienne a subi des frappes de missiles ayant entraîné des victimes civiles, illustrant une recrudescence des actions armées régionales.",
       "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
       "published_at": "2026-12-26T17:54:47+00:00",
       "sources": "Al Jazeera, Le Monde International",
@@ -268,285 +892,533 @@
       "id": 2
     },
     {
-      "title": "Reprise des bombardements massifs en Ukraine après la trêve",
-      "analysis": "La fin de la trêve de Noël négociée a immédiatement été suivie par une reprise des frappes russes d'envergure sur la capitale ukrainienne.",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "published_at": "2026-12-26T17:51:00+00:00",
-      "sources": "NY Times, France 24",
+      "title": "Séries de mouvements de foule mortels au Nigeria",
+      "analysis": "Le Nigeria a connu plusieurs bousculades tragiques successives lors d'événements caritatifs de Noël, provoquant des dizaines de morts.",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "published_at": "2026-12-26T15:45:54+00:00",
+      "sources": "NY Times, Al Jazeera",
       "source_refs": [
         {
           "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-          "published_at": "2026-12-26T17:51:00+00:00",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+          "published_at": "2026-12-26T15:45:54+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
-          "published_at": "2026-12-26T14:33:44+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+          "published_at": "2026-12-26T15:43:43+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "tag": "Securite · 5/5",
+      "tag": "Securite · 3/5",
       "id": 3
     }
   ],
   "conflict_zones": [
     {
-      "location": "Taiz",
-      "summary": "Une frappe de drone imputée aux Houthis a touché une école abritant des personnes déplacées dans la ville yéménite de Taiz, faisant sept morts et de nombreux blessés.",
-      "belligerents": "Houthis, forces gouvernementales yéménites soutenues par l'Arabie saoudite",
-      "since": "",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "published_at": "2026-12-26T16:23:08+00:00",
-      "sources": "The Guardian World",
+      "location": "Kyiv",
+      "summary": "La guerre en Ukraine est marquée par la fin de la première d'une série de trêves prévues pour la période des fêtes de fin d'année. Après l'expiration de ce cessez-le-feu de quarante-huit heures, la capitale ukrainienne a été la cible de frappes de missiles russes, faisant au moins un mort et plusieurs blessés. Le président ukrainien Volodymyr Zelensky a accusé Moscou d'avoir recouru à des missiles balistiques fournis par la Corée du Nord pour viser une centrale électrique dans la région de Kiev. Parallèlement, les tensions géopolitiques persistent aux frontières de l'Europe, l'Estonie, la Finlande et la Pologne signalant des violations de leur espace aérien, tandis que les autorités russes prévoient une augmentation significative des incorporations militaires pour l'année prochaine. La situation humanitaire et sécuritaire reste extrêmement tendue à l'approche de la fin de l'année, sur fond d'appels répétés des dirigeants ukrainiens en faveur d'un renforcement des systèmes de défense antiaérienne face aux bombardements russes continus qui épuisent la population civile.",
+      "belligerents": "Russie et Ukraine",
+      "since": "2022",
+      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+      "published_at": "2026-12-26T19:54:47+00:00",
+      "sources": "Le Monde International, Al Jazeera, The Guardian World",
       "source_refs": [
         {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+          "published_at": "2026-12-26T19:54:47+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+          "published_at": "2026-12-26T18:44:12+00:00",
+          "date_kind": "published"
+        },
+        {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "published_at": "2026-12-26T16:23:08+00:00",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "published_at": "2026-12-26T14:39:23+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "YE",
-      "lat": 13.57952,
-      "lon": 44.02091,
+      "country_code": "UA",
+      "lat": 50.45466,
+      "lon": 30.5238,
       "geo_precision": "ville",
       "zone_polygon": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              43.4623,
-              12.6933
+              30.8349,
+              50.6388
             ],
             [
-              43.4732,
-              12.8466
+              30.8423,
+              50.584
             ],
             [
-              43.2263,
-              13.2839
+              30.7506,
+              50.5063
             ],
             [
-              43.2542,
-              13.5266
+              30.7603,
+              50.4399
             ],
             [
-              43.2952,
-              13.5856
+              30.846,
+              50.3535
             ],
             [
-              43.2843,
-              13.6649
+              30.7902,
+              50.3326
             ],
             [
-              43.4444,
-              13.7468
+              30.792,
+              50.2926
             ],
             [
-              43.541,
-              13.8755
+              30.7243,
+              50.3096
             ],
             [
-              43.6843,
-              13.912
+              30.7181,
+              50.2625
             ],
             [
-              43.7118,
-              13.8612
+              30.6059,
+              50.2675
             ],
             [
-              43.8865,
-              13.8777
+              30.6544,
+              50.156
             ],
             [
-              43.9008,
-              13.8351
+              30.6208,
+              50.1227
             ],
             [
-              43.961,
-              13.8468
+              30.6482,
+              50.0337
             ],
             [
-              43.9634,
-              13.8018
+              30.5856,
+              50.0142
             ],
             [
-              44.3213,
-              13.703
+              30.5685,
+              50.0911
             ],
             [
-              44.4069,
-              13.761
+              30.5111,
+              50.1462
             ],
             [
-              44.4282,
-              13.7111
+              30.5208,
+              50.1901
             ],
             [
-              44.4142,
-              13.6432
+              30.4769,
+              50.1998
             ],
             [
-              44.5253,
-              13.6101
+              30.4456,
+              50.2636
             ],
             [
-              44.5332,
-              13.5771
+              30.4106,
+              50.262
             ],
             [
-              44.4388,
-              13.4885
+              30.4137,
+              50.3039
             ],
             [
-              44.3767,
-              13.4673
+              30.3188,
+              50.4083
             ],
             [
-              44.3773,
-              13.4358
+              30.2382,
+              50.4147
             ],
             [
-              44.4516,
-              13.3868
+              30.1966,
+              50.3744
             ],
             [
-              44.3546,
-              13.368
+              30.2003,
+              50.4781
             ],
             [
-              44.3568,
-              13.2513
+              30.2174,
+              50.5424
             ],
             [
-              44.2817,
-              13.2214
+              30.2586,
+              50.5659
             ],
             [
-              44.1965,
-              13.2274
+              30.2499,
+              50.6007
             ],
             [
-              44.0922,
-              13.0923
+              30.2856,
+              50.589
             ],
             [
-              44.0218,
-              13.1122
+              30.2702,
+              50.6334
             ],
             [
-              44.0207,
-              13.0473
+              30.3335,
+              50.6379
             ],
             [
-              43.8621,
-              13.1158
+              30.334,
+              50.663
             ],
             [
-              43.7395,
-              13.0672
+              30.4327,
+              50.6624
             ],
             [
-              43.735,
-              12.9903
+              30.5481,
+              50.549
             ],
             [
-              43.5307,
-              12.6955
+              30.5518,
+              50.5808
             ],
             [
-              43.4623,
-              12.6933
+              30.6472,
+              50.5752
+            ],
+            [
+              30.7386,
+              50.6682
+            ],
+            [
+              30.8349,
+              50.6388
             ]
           ]
         ]
       },
-      "zone_label": "TA'IZZ · ZONE ADMINISTRATIVE",
+      "zone_label": "KIEV · ZONE ADMINISTRATIVE",
       "geometry_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
       "geometry_kind": "admin1",
       "geometry_version": "5.1.1",
-      "country": "Yémen",
-      "iso_n3": "887",
-      "type": "intra_national",
-      "intensity_rank": 4,
-      "source": "The Guardian World",
+      "country": "Ukraine",
+      "iso_n3": "804",
+      "history_refs": [
+        {
+          "source": "ONU, résolution ES-11/1",
+          "url": "https://mandates.un.org/mandate/A/RES/ES-11/1",
+          "published_at": "2022-03-02"
+        }
+      ],
+      "type": "international",
+      "intensity_rank": 5,
+      "source": "Le Monde International, Al Jazeera, The Guardian World",
       "status": "Activité rapportée",
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_y%C3%A9m%C3%A9nite",
-      "last_seen_at": "2026-12-26T16:23:08+00:00",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_russo-ukrainienne",
+      "last_seen_at": "2026-12-26T19:54:47+00:00",
       "recent_timeline": [
         {
           "date": "Déc. 2026",
-          "event": "Une frappe de drone houthiste tue sept civils dans une école.",
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "published_at": "2026-12-26T16:23:08+00:00"
+          "event": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+          "published_at": "2026-12-26T18:44:12+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Moscou a utilisé des missiles balistiques nord-coréens contre une centrale électrique à Kiev, selon Volodymyr Zelensky.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+          "published_at": "2026-12-26T19:54:47+00:00"
         }
       ],
-      "timeline": [],
+      "timeline": [
+        {
+          "date": "Mars 2022",
+          "event": "L’Assemblée générale de l’ONU demande à la Russie de retirer ses forces d’Ukraine.",
+          "source": "ONU, résolution ES-11/1",
+          "url": "https://mandates.un.org/mandate/A/RES/ES-11/1",
+          "published_at": "2022-03-02T00:00:00+00:00"
+        }
+      ],
       "id": 1
     },
     {
-      "location": "Tchad",
-      "summary": "Des affrontements avec le groupe Boko Haram dans la région du lac Tchad ont entraîné la mort de 56 militaires.",
-      "belligerents": "Boko Haram et armée tchadienne",
+      "location": "Gedaref",
+      "summary": "Le conflit persistant au Soudan a pris une tournure transfrontalière lorsque le commandement général des Forces armées soudanaises a mis en cause l'Éthiopie. Selon un communiqué officiel, le territoire éthiopien aurait servi de base de lancement pour deux attaques de drones ayant visé des sites civils et des positions militaires dans l'État de Gedaref, situé dans l'Est du pays. De son côté, le Premier ministre éthiopien a réaffirmé la neutralité d'Addis-Abeba, tout en proposant une médiation et en sommant les Forces de soutien rapide de s'éloigner de la frontière commune, sans aborder directement les récentes frappes.",
+      "belligerents": "Forces armées soudanaises et Forces de soutien rapide",
       "since": "",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T15:19:58+00:00",
-      "sources": "BBC World",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+      "published_at": "2026-12-25T11:09:09+00:00",
+      "sources": "France 24 · Afrique",
       "source_refs": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00",
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+          "published_at": "2026-12-25T11:09:09+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "TD",
-      "lat": 15.453411616302589,
-      "lon": 20.57743088398094,
-      "geo_precision": "pays",
-      "country": "Tchad",
-      "iso_n3": "148",
-      "geometry_kind": "country_point",
-      "zone_polygon": null,
-      "zone_label": "PAYS · LIEU PRÉCIS NON CONFIRMÉ",
+      "country_code": "SD",
+      "lat": 14.03493,
+      "lon": 35.38344,
+      "geo_precision": "ville",
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.3821,
+              13.571
+            ],
+            [
+              36.2336,
+              13.3616
+            ],
+            [
+              36.1369,
+              13.0324
+            ],
+            [
+              36.1499,
+              12.9802
+            ],
+            [
+              36.1144,
+              12.9339
+            ],
+            [
+              36.1433,
+              12.8326
+            ],
+            [
+              36.115,
+              12.7018
+            ],
+            [
+              36.03,
+              12.7172
+            ],
+            [
+              35.7014,
+              12.6654
+            ],
+            [
+              35.271,
+              12.7772
+            ],
+            [
+              34.9482,
+              12.9899
+            ],
+            [
+              34.7614,
+              13.1763
+            ],
+            [
+              34.4233,
+              13.3609
+            ],
+            [
+              34.2588,
+              13.6174
+            ],
+            [
+              34.3035,
+              13.731
+            ],
+            [
+              34.1479,
+              13.7523
+            ],
+            [
+              34.0832,
+              13.8301
+            ],
+            [
+              34.0742,
+              13.8967
+            ],
+            [
+              34.0117,
+              13.9538
+            ],
+            [
+              33.9078,
+              14.1625
+            ],
+            [
+              34.2512,
+              14.7608
+            ],
+            [
+              34.2495,
+              14.7994
+            ],
+            [
+              34.0225,
+              15.171
+            ],
+            [
+              33.6642,
+              15.3175
+            ],
+            [
+              33.5441,
+              15.432
+            ],
+            [
+              33.5933,
+              15.5286
+            ],
+            [
+              33.6799,
+              15.6461
+            ],
+            [
+              33.7956,
+              15.7066
+            ],
+            [
+              34.0188,
+              15.6305
+            ],
+            [
+              34.3622,
+              15.5774
+            ],
+            [
+              34.6246,
+              15.5026
+            ],
+            [
+              34.8399,
+              15.3854
+            ],
+            [
+              34.9214,
+              15.31
+            ],
+            [
+              34.9949,
+              15.2119
+            ],
+            [
+              35.1306,
+              14.8879
+            ],
+            [
+              35.4083,
+              14.607
+            ],
+            [
+              35.5098,
+              14.6119
+            ],
+            [
+              36.0574,
+              14.7927
+            ],
+            [
+              36.4622,
+              14.7938
+            ],
+            [
+              36.5264,
+              14.2635
+            ],
+            [
+              36.4321,
+              13.9699
+            ],
+            [
+              36.4582,
+              13.8201
+            ],
+            [
+              36.3821,
+              13.571
+            ]
+          ]
+        ]
+      },
+      "zone_label": "AL QADARIF · ZONE ADMINISTRATIVE",
       "geometry_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
-      "type": "insurrection",
-      "intensity_rank": 4,
-      "source": "BBC World",
+      "geometry_kind": "admin1",
+      "geometry_version": "5.1.1",
+      "country": "Soudan",
+      "iso_n3": "729",
+      "history_refs": [
+        {
+          "source": "ONU, résolution 2736",
+          "url": "https://mandates.un.org/mandate/S/RES/2736(2024)",
+          "published_at": "2024-06-13"
+        }
+      ],
+      "type": "intra_national",
+      "intensity_rank": 5,
+      "source": "France 24 · Afrique",
       "status": "Activité rapportée",
-      "wikipedia_url": "",
-      "last_seen_at": "2026-12-26T15:19:58+00:00",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(depuis_2023)",
+      "last_seen_at": "2026-12-25T11:09:09+00:00",
       "recent_timeline": [
         {
           "date": "Déc. 2026",
-          "event": "Une attaque de Boko Haram a causé la mort de dizaines de militaires tchadiens.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00"
+          "event": "Les Forces armées soudanaises accusent l'Éthiopie d'avoir servi de point de départ à des attaques de drones.",
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
+          "published_at": "2026-12-25T11:09:09+00:00"
         }
       ],
-      "timeline": [],
+      "timeline": [
+        {
+          "date": "Juin 2024",
+          "event": "Le Conseil de sécurité exige que les Forces de soutien rapide lèvent le siège d’El-Fasher.",
+          "source": "ONU, résolution 2736",
+          "url": "https://mandates.un.org/mandate/S/RES/2736(2024)",
+          "published_at": "2024-06-13T00:00:00+00:00"
+        }
+      ],
       "id": 2
     },
     {
       "location": "Riyadh",
-      "summary": "Des débris de missile ont tué deux personnes à Riyad à la suite d'une attaque imputée aux rebelles houthis.",
-      "belligerents": "Houthis et autorités saoudiennes",
+      "summary": "Le conflit régional s'est intensifié avec une attaque de missiles menée contre la capitale de l'Arabie saoudite, Riyad. Des débris consécutifs à l'interception d'un projectile par la défense antiaérienne ont causé la mort de deux femmes et fait plusieurs blessés. Le mouvement houthi, allié de l'Iran et basé au Yémen, a revendiqué ces actions en guise de riposte aux bombardements menés par la coalition menée par le royaume saoudien sur le territoire yéménite. Cette attaque marque un tournant préoccupant en provoquant les premiers décès de civils dans la capitale saoudite depuis une frappe antérieure menée contre l'aéroport international de la ville. Les autorités locales et les observateurs internationaux s'inquiètent de la dégradation rapide de la situation humanitaire et de l'extension des hostilités dans la région, qui font craindre une escalade militaire durable entre les belligérants au Moyen-Orient et menacent la stabilité des infrastructures énergétiques et des populations civiles des deux côtés de la frontière.",
+      "belligerents": "Coalition menée par l'Arabie saoudite et les Houthis",
       "since": "",
       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
       "published_at": "2026-12-26T20:45:09+00:00",
-      "sources": "NY Times",
+      "sources": "NY Times, Al Jazeera, RFI · Moyen-Orient",
       "source_refs": [
         {
           "source": "NY Times",
           "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
           "published_at": "2026-12-26T20:45:09+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+          "published_at": "2026-12-26T17:54:47+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
+          "published_at": "2026-12-26T16:33:21+00:00",
           "date_kind": "published"
         }
       ],
@@ -904,9 +1776,10 @@
       "geometry_version": "5.1.1",
       "country": "Arabie saoudite",
       "iso_n3": "682",
+      "history_refs": [],
       "type": "international",
-      "intensity_rank": 3,
-      "source": "NY Times",
+      "intensity_rank": 4,
+      "source": "NY Times, Al Jazeera, RFI · Moyen-Orient",
       "status": "Activité rapportée",
       "wikipedia_url": "",
       "last_seen_at": "2026-12-26T20:45:09+00:00",
@@ -921,6 +1794,268 @@
       ],
       "timeline": [],
       "id": 3
+    },
+    {
+      "location": "Tchad",
+      "summary": "L'armée tchadienne a payé un lourd tribut lors de combats acharnés menés contre le groupe jihadiste Boko Haram dans la région stratégique du lac Tchad. Une attaque d'envergure perpétrée par les insurgés contre une patrouille militaire a provoqué la mort d'au moins cinquante-six soldats et fait plus d'une centaine de blessés dans les rangs des forces armées nationales. En réponse à cette offensive meurtrière, l'état-major tchadien a affirmé avoir riposté vigoureusement en neutralisant plus de deux cents combattants jihadistes au cours des affrontements. Le président de la transition, Mahamat Idriss Déby, s'est rendu sur place pour rendre hommage aux victimes et a réaffirmé la détermination absolue de l'État à poursuivre les opérations militaires pour éradiquer la menace terroriste dans cette zone frontalière instable. Cet épisode tragique met en lumière la persistance de la menace posée par les groupes armés extrémistes dans le bassin du lac Tchad, malgré les offensives régulières menées par les forces de sécurité de la région pour sécuriser les populations et rétablir l'autorité de l'État.",
+      "belligerents": "Forces armées tchadiennes et Boko Haram",
+      "since": "",
+      "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
+      "published_at": "2026-12-26T18:53:04+00:00",
+      "sources": "RFI · Afrique, France 24",
+      "source_refs": [
+        {
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
+          "published_at": "2026-12-26T18:53:04+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+          "published_at": "2026-12-26T15:54:50+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
+          "published_at": "2026-12-26T15:50:08+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "TD",
+      "lat": 15.453411616302589,
+      "lon": 20.57743088398094,
+      "geo_precision": "pays",
+      "country": "Tchad",
+      "iso_n3": "148",
+      "geometry_kind": "country_point",
+      "zone_polygon": null,
+      "zone_label": "PAYS · LIEU PRÉCIS NON CONFIRMÉ",
+      "geometry_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "history_refs": [],
+      "type": "insurrection",
+      "intensity_rank": 4,
+      "source": "RFI · Afrique, France 24",
+      "status": "Activité rapportée",
+      "wikipedia_url": "",
+      "last_seen_at": "2026-12-26T18:53:04+00:00",
+      "recent_timeline": [
+        {
+          "date": "Déc. 2026",
+          "event": "Une attaque de Boko Haram a causé la mort de dizaines de militaires tchadiens.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T15:19:58+00:00"
+        },
+        {
+          "date": "Déc. 2026",
+          "event": "Au Tchad, de violents affrontements contre le groupe jihadiste Boko Haram dans la région du lac Tchad ont fait un lourd bilan humain parmi les forces armées.",
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
+          "published_at": "2026-12-26T18:53:04+00:00"
+        }
+      ],
+      "timeline": [],
+      "id": 4
+    },
+    {
+      "location": "Taiz",
+      "summary": "La situation humanitaire et sécuritaire au Yémen demeure critique, illustrée par une attaque de drone menée par les Houthis contre une école abritant des personnes déplacées dans la ville de Taiz. Cette frappe a entraîné la mort de sept civils et blessé des dizaines d'autres personnes. Les autorités gouvernementales yéménites, soutenues par l'Arabie saoudite, ont vigoureusement dénoncé ces agissements, qualifiant l'offensive de crime contre les civils dans une cité assiégée. Les belligérants continuent ainsi de s'affronter pour le contrôle de positions stratégiques dans la région, aggravant la souffrance des populations locales.",
+      "belligerents": "Houthis et gouvernement yéménite",
+      "since": "",
+      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "published_at": "2026-12-26T16:23:08+00:00",
+      "sources": "The Guardian World",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+          "published_at": "2026-12-26T16:23:08+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "YE",
+      "lat": 13.57952,
+      "lon": 44.02091,
+      "geo_precision": "ville",
+      "zone_polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.4623,
+              12.6933
+            ],
+            [
+              43.4732,
+              12.8466
+            ],
+            [
+              43.2263,
+              13.2839
+            ],
+            [
+              43.2542,
+              13.5266
+            ],
+            [
+              43.2952,
+              13.5856
+            ],
+            [
+              43.2843,
+              13.6649
+            ],
+            [
+              43.4444,
+              13.7468
+            ],
+            [
+              43.541,
+              13.8755
+            ],
+            [
+              43.6843,
+              13.912
+            ],
+            [
+              43.7118,
+              13.8612
+            ],
+            [
+              43.8865,
+              13.8777
+            ],
+            [
+              43.9008,
+              13.8351
+            ],
+            [
+              43.961,
+              13.8468
+            ],
+            [
+              43.9634,
+              13.8018
+            ],
+            [
+              44.3213,
+              13.703
+            ],
+            [
+              44.4069,
+              13.761
+            ],
+            [
+              44.4282,
+              13.7111
+            ],
+            [
+              44.4142,
+              13.6432
+            ],
+            [
+              44.5253,
+              13.6101
+            ],
+            [
+              44.5332,
+              13.5771
+            ],
+            [
+              44.4388,
+              13.4885
+            ],
+            [
+              44.3767,
+              13.4673
+            ],
+            [
+              44.3773,
+              13.4358
+            ],
+            [
+              44.4516,
+              13.3868
+            ],
+            [
+              44.3546,
+              13.368
+            ],
+            [
+              44.3568,
+              13.2513
+            ],
+            [
+              44.2817,
+              13.2214
+            ],
+            [
+              44.1965,
+              13.2274
+            ],
+            [
+              44.0922,
+              13.0923
+            ],
+            [
+              44.0218,
+              13.1122
+            ],
+            [
+              44.0207,
+              13.0473
+            ],
+            [
+              43.8621,
+              13.1158
+            ],
+            [
+              43.7395,
+              13.0672
+            ],
+            [
+              43.735,
+              12.9903
+            ],
+            [
+              43.5307,
+              12.6955
+            ],
+            [
+              43.4623,
+              12.6933
+            ]
+          ]
+        ]
+      },
+      "zone_label": "TA'IZZ · ZONE ADMINISTRATIVE",
+      "geometry_source": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/",
+      "geometry_kind": "admin1",
+      "geometry_version": "5.1.1",
+      "country": "Yémen",
+      "iso_n3": "887",
+      "history_refs": [],
+      "type": "intra_national",
+      "intensity_rank": 4,
+      "source": "The Guardian World",
+      "status": "Activité rapportée",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_y%C3%A9m%C3%A9nite",
+      "last_seen_at": "2026-12-26T16:23:08+00:00",
+      "recent_timeline": [
+        {
+          "date": "Déc. 2026",
+          "event": "Une frappe de drone houthiste tue sept civils dans une école.",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+          "published_at": "2026-12-26T16:23:08+00:00"
+        }
+      ],
+      "timeline": [],
+      "id": 5
     }
   ]
 }
