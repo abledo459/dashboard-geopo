@@ -321,7 +321,7 @@
       <!-- Onglets Globe 3D -->
       <div id="globeTabsBar" class="flex border-b border-slate-800/80 text-xs font-medium shrink-0">
         <button id="tabDailyBtn" type="button" class="flex-1 py-2.5 text-sky-400 border-b-2 border-sky-400 transition">
-          Faits du jour (<span id="dailyCountBadge">0</span>)
+          Dernières 48 h (<span id="dailyCountBadge">0</span>)
         </button>
         <button id="tabWeeklyBtn" type="button" class="flex-1 py-2.5 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition">
           Semaine (<span id="weeklyCountBadge">0</span>)
@@ -371,9 +371,10 @@
         <button id="closeMethodBtn" type="button" aria-label="Fermer" class="w-7 h-7 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-slate-300 hover:text-white text-xs transition">✕</button>
       </div>
       <div class="p-5 space-y-3 text-xs text-slate-300 leading-relaxed">
-        <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera.</p>
-        <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest.</p>
-        <p><strong class="text-white">Conflits 2D :</strong> les surfaces V2 indiquent les divisions administratives citées par les dépêches. Les points nationaux signalent une localisation imprécise. Les lignes de front et le contrôle territorial ne sont pas représentés.</p>
+        <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera, RFI, MercoPress et Buenos Aires Times. Les flux disponibles varient selon les éditions.</p>
+        <p>21 faits répartis entre six régions, plus un sujet en Océanie si son importance atteint 3/5. Les sujets sont classés par importance puis par date dans chaque thème. Les dates correspondent aux publications des sources. Les tendances couvrent sept jours.</p>
+        <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest, franceinfo, RFI, BFMTV et les rubriques Société et Police Justice du Monde.</p>
+        <p><strong class="text-white">Conflits 2D :</strong> les surfaces indiquent les divisions administratives citées par les dépêches. Les points nationaux signalent une localisation imprécise. Les lignes de front et le contrôle territorial ne sont pas représentés.</p>
         <p><strong class="text-white">Routes maritimes :</strong> tracés schématiques statiques des principaux corridors mondiaux de commerce et d'énergie (Suez, Ormuz, Malacca, Le Cap, Panama, Atlantique, Pacifique, Mer Noire, Golfe de Guinée).</p>
         <p><strong class="text-white">Cartographie libre :</strong> Sentinel-2 cloudless (<a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer" class="text-sky-400 underline">s2maps.eu</a>) by EOX IT Services GmbH (CC BY 4.0, données Copernicus Sentinel 2016-2017) · <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer" class="underline">GeoNames</a> (CC BY) · Natural Earth / world-atlas · Natural Earth 5.1.1 (France).</p>
       </div>
@@ -422,6 +423,7 @@
               <span id="conflictModalBelligerents" class="text-slate-300"></span>
             </div>
             <p id="conflictModalSummary" class="text-sm text-slate-200 leading-relaxed"></p>
+            <div id="conflictProofs" class="flex flex-wrap gap-2"></div>
           </div>
 
           <div class="flex flex-wrap items-center justify-end gap-2.5 pt-3 border-t border-slate-800/90">
@@ -526,6 +528,10 @@
           ? 'Mise à jour · ' + time.toLocaleString('fr-FR', { timeZone:'Europe/Paris', dateStyle:'short', timeStyle:'short' }) + ' (Paris)'
           : loadedData.section_updated_at ? 'Aucune publication pour cette rubrique'
           : 'Mise à jour globale · ' + (loadedData.updated_at || '—');
+        const hours = {daily_facts:48, france_facts:24, weekly_facts:168, conflict_zones:168}[key];
+        const stale = (loadedData[key] || []).some(f => Date.now() - Date.parse(f.published_at) > hours * 3600000);
+        if (stale) node.textContent = 'Édition archivée · ' + node.textContent;
+        node.classList.toggle('text-amber-300', stale);
       }
 
       function sourceLink(item) {
@@ -1198,6 +1204,7 @@
         byId('conflictModalStatus').textContent = `${conflict.status || 'Actif'}${conflict.since ? ' · Depuis ' + conflict.since : ''}`;
         byId('conflictModalBelligerents').textContent = conflict.belligerents ? `Acteurs : ${conflict.belligerents}` : '';
         byId('conflictModalSummary').textContent = conflict.summary || '';
+        byId('conflictProofs').innerHTML = (conflict.source_refs || []).map(sourceLink).join(' ');
 
         const tlEl = byId('conflictModalTimeline');
         tlEl.innerHTML = '';
