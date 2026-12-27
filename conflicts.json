@@ -1,7 +1,7 @@
 {
   "version": 1,
   "week": "2026-52",
-  "checked_at": "2026-12-27T01:06:44.565096+00:00",
+  "checked_at": "2026-12-27T08:18:54.431785+00:00",
   "dossiers": [
     {
       "id": "mm",
@@ -1115,6 +1115,14 @@
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_russo-ukrainienne",
       "archive": [
         {
+          "date": "2026-12-27",
+          "event": "La Russie a repris ses frappes sur l'Ukraine après l'expiration d'une trêve de courte durée pour les fêtes.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+          "published_at": "2026-12-27T05:37:23+00:00",
+          "kind": "review"
+        },
+        {
           "kind": "press",
           "date": "2026-12-26",
           "published_at": "2026-12-26T19:54:47+00:00",
@@ -1291,6 +1299,14 @@
       ],
       "recent_timeline": [
         {
+          "date": "2026-12-27",
+          "event": "La Russie a repris ses frappes sur l'Ukraine après l'expiration d'une trêve de courte durée pour les fêtes.",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+          "published_at": "2026-12-27T05:37:23+00:00",
+          "kind": "review"
+        },
+        {
           "kind": "press",
           "date": "2026-12-26",
           "published_at": "2026-12-26T19:54:47+00:00",
@@ -1313,14 +1329,6 @@
           "event": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
           "source": "NY Times",
           "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-26",
-          "published_at": "2026-12-26T14:38:46+00:00",
-          "event": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine"
         },
         {
           "date": "2026-11",
@@ -1396,12 +1404,12 @@
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_entre_Isra%C3%ABl_et_le_Hamas_(depuis_2023)",
       "archive": [
         {
-          "kind": "press",
           "date": "2026-12-26",
-          "published_at": "2026-12-26T20:04:02+00:00",
-          "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+          "event": "Des frappes israéliennes dans la bande de Gaza ont fait plusieurs morts, dont un dirigeant du Hamas.",
           "source": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
+          "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+          "published_at": "2026-12-26T20:04:02+00:00",
+          "kind": "review"
         },
         {
           "kind": "press",
@@ -1500,12 +1508,12 @@
       ],
       "recent_timeline": [
         {
-          "kind": "press",
           "date": "2026-12-26",
-          "published_at": "2026-12-26T20:04:02+00:00",
-          "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+          "event": "Des frappes israéliennes dans la bande de Gaza ont fait plusieurs morts, dont un dirigeant du Hamas.",
           "source": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
+          "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+          "published_at": "2026-12-26T20:04:02+00:00",
+          "kind": "review"
         },
         {
           "kind": "press",
