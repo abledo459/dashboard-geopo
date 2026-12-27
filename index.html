@@ -259,7 +259,9 @@
       <div id="conflictLegend" class="hidden flex-wrap items-center gap-2.5 absolute bottom-3 left-3 z-10 px-3 py-1.5 rounded-full bg-slate-950/85 border border-slate-800/80 backdrop-blur text-[10px] font-mono text-slate-300">
         <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#ef4444]"></span>International</span>
         <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#f97316]"></span>Guerre civile</span>
-        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#eab308]"></span>Insurrection / Régional</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#eab308]"></span>Insurrection</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#c084fc]"></span>Violences organisées</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#38bdf8]"></span>Conflit régional</span>
       </div>
 
       <!-- Boutons d'accès rapide (en haut à droite de la carte) -->
@@ -307,7 +309,7 @@
       <!-- En-tête & Filtres Conflits 2D -->
       <div id="conflictHeaderBar" class="hidden p-3 border-b border-slate-800/80 space-y-2 shrink-0">
         <div class="flex items-center justify-between">
-          <span class="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-semibold">Zones de conflit actives</span>
+          <span class="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-semibold">Conflits et crises suivis</span>
           <span id="conflictCountBadge" class="text-[10px] font-mono text-slate-400">0 zone(s)</span>
         </div>
         <div class="flex flex-wrap gap-1.5">
@@ -315,6 +317,8 @@
           <button type="button" data-ctype="international" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">International</button>
           <button type="button" data-ctype="intra_national" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Guerre civile</button>
           <button type="button" data-ctype="insurrection" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Insurrection</button>
+          <button type="button" data-ctype="organised" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Violences organisées</button>
+          <button type="button" data-ctype="regional" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Conflit régional</button>
         </div>
       </div>
 
@@ -374,7 +378,8 @@
         <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera, RFI, MercoPress et Buenos Aires Times. Les flux disponibles varient selon les éditions.</p>
         <p>21 faits répartis entre six régions, plus un sujet en Océanie si son importance atteint 3/5. Les sujets sont classés par importance puis par date dans chaque thème. Les dates correspondent aux publications des sources. Les tendances couvrent sept jours.</p>
         <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest, franceinfo, RFI, BFMTV et les rubriques Société et Police Justice du Monde.</p>
-        <p><strong class="text-white">Conflits 2D :</strong> les surfaces indiquent les divisions administratives citées par les dépêches. Les points nationaux signalent une localisation imprécise. Les lignes de front et le contrôle territorial ne sont pas représentés.</p>
+        <p><strong class="text-white">Conflits 2D :</strong> chaque point situe un dossier ou un théâtre régional de façon indicative. Les surfaces correspondent aux divisions administratives citées par les dépêches. Un même conflit peut avoir plusieurs dossiers. Les catégories sont éditoriales et ne constituent pas une qualification juridique. Les titres de presse sont rapprochés par mots-clés, sans confirmer une reprise des combats.</p>
+        <p>Les signaux provisoires sont des rapprochements mensuels par pays et acteurs, parfois par région. Un mois sans correspondance ne prouve pas la paix. Données adaptées de <a class="underline" href="https://ucdp.uu.se/downloads/#candidate" target="_blank" rel="noopener">UCDP Candidate</a> (Université d’Uppsala, <a class="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Hegre, Croicu, Eck et Högbladh (2020), <a class="underline" href="https://doi.org/10.1177/2053168020935257">Introducing the UCDP Candidate Events Dataset</a>.  Les lignes de front et le contrôle territorial ne sont pas représentés.</p>
         <p><strong class="text-white">Routes maritimes :</strong> tracés schématiques statiques des principaux corridors mondiaux de commerce et d'énergie (Suez, Ormuz, Malacca, Le Cap, Panama, Atlantique, Pacifique, Mer Noire, Golfe de Guinée).</p>
         <p><strong class="text-white">Cartographie libre :</strong> Sentinel-2 cloudless (<a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer" class="text-sky-400 underline">s2maps.eu</a>) by EOX IT Services GmbH (CC BY 4.0, données Copernicus Sentinel 2016-2017) · <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer" class="underline">GeoNames</a> (CC BY) · Natural Earth / world-atlas · Natural Earth 5.1.1 (France).</p>
       </div>
@@ -405,11 +410,11 @@
 
           <div class="flex-1 min-w-0 grid grid-cols-1 md:grid-cols-2 gap-4">
             <div class="rounded-xl border border-slate-800/90 bg-slate-900/40 p-4 overflow-y-auto max-h-[340px]">
-              <h3 class="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-semibold mb-3">Tournants majeurs (10 max)</h3>
+              <h3 class="text-[11px] font-mono uppercase tracking-wider text-rose-300 font-semibold mb-3">Repères historiques</h3>
               <ol id="conflictModalTimeline" class="relative border-l border-slate-700/80 ml-2 space-y-3 pl-4"></ol>
             </div>
             <div class="rounded-xl border border-slate-800/90 bg-slate-900/40 p-4 overflow-y-auto max-h-[340px]">
-              <h3 class="text-[11px] font-mono uppercase tracking-wider text-sky-300 font-semibold mb-3">6 derniers mois (5 max)</h3>
+              <h3 class="text-[11px] font-mono uppercase tracking-wider text-sky-300 font-semibold mb-3">Six derniers mois · sources datées</h3>
               <ol id="conflictModalRecentTimeline" class="relative border-l border-slate-700/80 ml-2 space-y-3 pl-4"></ol>
             </div>
           </div>
@@ -423,7 +428,8 @@
               <span id="conflictModalBelligerents" class="text-slate-300"></span>
             </div>
             <p id="conflictModalSummary" class="text-sm text-slate-200 leading-relaxed"></p>
-            <div id="conflictProofs" class="flex flex-wrap gap-2"></div>
+            <div id="relatedDossiers" class="flex flex-wrap gap-2 text-xs text-sky-300"></div>
+            <div id="conflictProofs"  class="flex flex-wrap gap-2"></div>
           </div>
 
           <div class="flex flex-wrap items-center justify-end gap-2.5 pt-3 border-t border-slate-800/90">
@@ -486,9 +492,11 @@
       const DOMAIN_ORDER = ['Securite', 'Diplomatie', 'Commerce/Tech', 'Energie', 'Climat'];
 
       const CONFLICT_TYPE_CONFIG = {
+        organised: { label: 'Violences organisées', color:'#c084fc', badgeClass:'bg-purple-500/20 text-purple-200 border-purple-500/60' },
+        regional: { label: 'Conflit régional', color:'#38bdf8', badgeClass:'bg-sky-500/20 text-sky-200 border-sky-500/60' },
         international: { label: 'International', color: '#ef4444', badgeClass: 'bg-red-500/20 text-red-200 border-red-500/60' },
         intra_national: { label: 'Guerre civile', color: '#f97316', badgeClass: 'bg-orange-500/20 text-orange-200 border-orange-500/60' },
-        insurrection: { label: 'Insurrection / Régional', color: '#eab308', badgeClass: 'bg-yellow-500/20 text-yellow-200 border-yellow-500/60' },
+        insurrection: { label: 'Insurrection', color: '#eab308', badgeClass: 'bg-yellow-500/20 text-yellow-200 border-yellow-500/60' },
       };
 
       function escapeHtml(val) {
@@ -515,9 +523,21 @@
       const FRANCE_FACTS = [];
       const CONFLICT_ZONES = [];
       let loadedData = null;
+      let registryStamp = '';
+      function signalLabel(c) {
+        if (!c.title) return c.status || 'Dépêche';
+        const age = Date.now() - Date.parse(c.signal_month + '-01T00:00:00Z');
+        return age >= 0 && age < 183*86400000 ? c.status : 'Dossier suivi · activité à confirmer';
+      }
 
       function showDate(key, target = 'lastUpdatedLabel') {
         const node = byId(target);
+        if (key === 'conflict_zones' && registryStamp) {
+          const time = new Date(registryStamp);
+          node.textContent = 'Collecte des dossiers · ' + time.toLocaleString('fr-FR',{timeZone:'Europe/Paris',dateStyle:'short',timeStyle:'short'}) + ' (Paris)';
+          node.classList.toggle('text-amber-300', Date.now()-time.getTime()>48*3600000);
+          return;
+        }
         if (!loadedData) {
           node.textContent = 'Données indisponibles · réessaie plus tard';
           return;
@@ -922,6 +942,23 @@
         } catch (error) {
           console.warn('Chargement de data.json impossible', error);
         }
+        try {
+          const r = await fetch('./conflicts.json?t='+Date.now(), {cache:'no-store'});
+          if (!r.ok) throw new Error('Registre indisponible');
+          const reg = await r.json();
+          if (reg.version!==1 || !Array.isArray(reg.dossiers) || !reg.dossiers.length ||
+              !Number.isFinite(Date.parse(reg.checked_at)) ||
+              !reg.dossiers.every(z=>z.title && z.summary?.length>=450 && Number.isFinite(z.lon) && Number.isFinite(z.lat))) throw new Error('Registre invalide');
+          const legacy = CONFLICT_ZONES.filter(z=>Date.parse(z.published_at)<=Date.now() && Date.now()-Date.parse(z.published_at)<=168*3600000);
+          const extras = [];
+          for (const z of legacy) {
+            const same = reg.dossiers.filter(d=>d.country_code===String(z.iso_n3));
+            if (!same.length) extras.push(z);
+            else for (const d of same) d.national = z;
+          }
+          CONFLICT_ZONES.splice(0,CONFLICT_ZONES.length,...reg.dossiers,...extras);
+          registryStamp=reg.checked_at;
+        } catch(e) { console.warn('Utilisation de la rubrique de secours',e); }
         showDate('daily_facts');
         showDate('france_facts', 'franceUpdated');
       }
@@ -1014,6 +1051,10 @@
 
         const pathGen = d3.geoPath().projection(conflictProjection);
         const list = getFilteredConflicts();
+        // Préserver les surfaces administratives sans compter deux fois le dossier national.
+        const areas = new Set(list.map(c=>c.national).filter(z=>z?.geometry_kind==='admin1' &&
+          (activeConflictType==='ALL' || z.type===activeConflictType)));
+        list.unshift(...areas);
         const k = Math.max(1, currentZoomScale || 1);
 
         list.forEach((c) => {
@@ -1032,7 +1073,7 @@
           const cy = (y0 + y1) / 2;
           const labelX = cx;
           const labelY = y0;
-          const labelText = (c.zone_label || c.country || '').toUpperCase();
+          const labelText = (c.title || c.zone_label || c.country || '').toUpperCase();
 
           const g = conflictZoneLayer.append('g')
             .attr('data-conflict-id', String(c.id))
@@ -1192,7 +1233,7 @@
         badge.textContent = cfg.label.toUpperCase();
         badge.className = `px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider border shrink-0 ${cfg.badgeClass}`;
 
-        byId('conflictModalTitle').textContent = conflict.country || '';
+        byId('conflictModalTitle').textContent = conflict.title || conflict.country || '';
         const zoneBadge = byId('conflictModalZoneBadge');
         if (conflict.zone_label) {
           zoneBadge.textContent = conflict.zone_label;
@@ -1201,11 +1242,21 @@
           zoneBadge.classList.add('hidden');
         }
 
-        byId('conflictModalStatus').textContent = `${conflict.status || 'Actif'}${conflict.since ? ' · Depuis ' + conflict.since : ''}`;
+        byId('conflictModalStatus').textContent = `${signalLabel(conflict)}${conflict.since ? ' · Depuis ' + conflict.since : ''}`;
         byId('conflictModalBelligerents').textContent = conflict.belligerents ? `Acteurs : ${conflict.belligerents}` : '';
         byId('conflictModalSummary').textContent = conflict.summary || '';
         byId('conflictProofs').innerHTML = (conflict.source_refs || []).map(sourceLink).join(' ');
 
+        const related = byId('relatedDossiers');
+        related.replaceChildren();
+        const linkDossier = (title,action) => {
+          const b = document.createElement('button');
+          b.className='underline'; b.textContent=title; b.onclick=action; related.appendChild(b);
+        };
+        for (const other of CONFLICT_ZONES.filter(z=>z.title && z.id!==conflict.id && z.country_code===conflict.country_code)) {
+          linkDossier(other.title,()=>selectConflict(other));
+        }
+        if (conflict.national) linkDossier('Dépêche vérifiée sur le pays · '+conflict.country,()=>selectConflict(conflict.national));
         const tlEl = byId('conflictModalTimeline');
         tlEl.innerHTML = '';
         const steps = Array.isArray(conflict.timeline) ? conflict.timeline.slice(0, 10) : [];
@@ -1228,18 +1279,25 @@
         const recentEl = byId('conflictModalRecentTimeline');
         if (recentEl) {
           recentEl.innerHTML = '';
-          const recentSteps = Array.isArray(conflict.recent_timeline) ? conflict.recent_timeline.slice(0, 5) : [];
+          const recentSteps = Array.isArray(conflict.recent_timeline) ? conflict.recent_timeline.filter(s=>!s.published_at || Date.now()-Date.parse(s.published_at)<=183*86400000).slice(0, 5) : [];
           if (recentSteps.length === 0) {
             recentEl.innerHTML = '<li class="text-xs text-slate-500">Aucun événement récent enregistré.</li>';
           } else {
             recentSteps.forEach((step) => {
+              const kind = step.kind==='report' ? 'Rapport · ' : step.kind==='press' ? 'Presse associée · ' : step.kind==='ucdp' ? 'Signal mensuel · ' : '';
               const li = document.createElement('li');
               li.className = 'relative';
               li.innerHTML = `
                 <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full border border-slate-950 bg-sky-400"></span>
-                <div class="text-[11px] font-mono font-semibold text-sky-300">${escapeHtml(step.date || '')}</div>
+                <div class="text-[11px] font-mono font-semibold text-sky-300">${kind}${escapeHtml(step.date || '')}</div>
                 <div class="text-xs text-slate-200 leading-snug">${escapeHtml(step.event || '')}</div>
               `;
+              if (step.kind==='ucdp' && step.actors) {
+                const note=document.createElement('div');
+                note.className='text-xs text-slate-400';
+                note.textContent='Exemple de paire UCDP · '+step.actors;
+                li.appendChild(note);
+              }
               li.insertAdjacentHTML('beforeend', sourceLink(step));
               recentEl.appendChild(li);
             });
@@ -1281,7 +1339,8 @@
 
         byId('conflictModal').classList.remove('hidden');
 
-        const thumb = await fetchWikipediaThumbnail(conflict.wikipedia_url, conflict.country);
+        const thumb = conflict.title && !conflict.wikipedia_url ? '' :
+          await fetchWikipediaThumbnail(conflict.wikipedia_url, conflict.title ? '' : conflict.country);
         if (requestId !== conflictModalRequestId) return;
 
         if (thumb) {
@@ -1333,7 +1392,7 @@
       function renderConflictList() {
         const panel = byId('conflictPanel');
         const filtered = getFilteredConflicts();
-        byId('conflictCountBadge').textContent = `${filtered.length} zone(s)`;
+        byId('conflictCountBadge').textContent = `${filtered.length} dossier(s)`;
         panel.innerHTML = '';
 
         if (filtered.length === 0) {
@@ -1355,11 +1414,11 @@
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="flex items-center gap-1.5 text-xs font-semibold text-white">
                 <span class="w-2.5 h-2.5 rounded-sm shrink-0" style="background:${escapeHtml(cfg.color)}"></span>
-                <span>${escapeHtml(c.country || '')}</span>
+                <span>${escapeHtml(c.title || c.country || '')}</span>
               </span>
               <span class="text-[10px] font-mono text-slate-400">${escapeHtml(cfg.label)}</span>
             </div>
-            <div class="text-[10px] font-mono text-slate-400 mb-1">${escapeHtml(c.zone_label || '')}</div>
+            <div class="text-[10px] font-mono text-slate-400 mb-1">${escapeHtml(c.zone_label || '')} · ${escapeHtml(signalLabel(c))}</div>
             <div class="text-[11px] text-slate-300 line-clamp-2 leading-snug">${escapeHtml(c.summary || '')}</div>
           `;
           btn.addEventListener('click', () => selectConflict(c));
@@ -2376,7 +2435,7 @@
         byId('weeklyPanel').classList.add('hidden');
 
         if (isConflicts) {
-          byId('headerSubtitle').textContent = 'Conflits 2D · Régions citées et repères nationaux';
+          byId('headerSubtitle').textContent = 'Conflits 2D · Dossiers et théâtres régionaux';
           byId('detailCard').classList.add('hidden');
           await ensureConflictMap();
           renderConflictList();

@@ -1,0 +1,937 @@
+[
+  {
+    "id": "mm",
+    "country_code": "104",
+    "country": "Birmanie",
+    "title": "Birmanie · guerre civile",
+    "zone_label": "Myanmar",
+    "lat": 21,
+    "lon": 96,
+    "type": "intra_national",
+    "belligerents": "Armée birmane, forces de défense populaires et organisations armées ethniques",
+    "summary": "En Birmanie, le coup d’État de février 2021 a relié deux crises jusque-là en partie distinctes. Les mouvements armés de plusieurs minorités revendiquaient depuis des décennies une plus grande autonomie. La répression des manifestations contre la prise de pouvoir militaire a aussi poussé des opposants à former des forces de défense populaires. Certaines coopèrent avec des organisations ethniques, sans partager toutes leurs priorités. La question du partage du pouvoir entre le centre et les régions est au cœur des projets de fédération. Les déplacements de civils et le sort des Rohingyas donnent à la crise une dimension régionale, notamment au Bangladesh.",
+    "timeline": [
+      {
+        "date": "1948",
+        "event": "Indépendance et premières rébellions.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      },
+      {
+        "date": "1962",
+        "event": "Coup d’État militaire.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      },
+      {
+        "date": "2015",
+        "event": "Victoire électorale de la Ligue nationale pour la démocratie.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      },
+      {
+        "date": "2017",
+        "event": "Exode massif des Rohingyas vers le Bangladesh.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      },
+      {
+        "date": "2021",
+        "event": "Les militaires renversent le gouvernement civil.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      },
+      {
+        "date": "2022-12-21",
+        "event": "Le Conseil de sécurité adopte la résolution 2669 pour demander la fin des violences en Birmanie.",
+        "source": "ONU, résolution 2669",
+        "url": "https://mandates.un.org/mandate/S/RES/2669(2022)"
+      },
+      {
+        "date": "2023",
+        "event": "Plusieurs groupes armés coordonnent une offensive dans le nord.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      },
+      {
+        "source": "ONU Myanmar",
+        "url": "https://myanmar.un.org/en/309267-statement-attributable-spokesperson-secretary-general-5-year-mark-military-takeover-myanmar"
+      }
+    ],
+    "ucdp": [
+      "Myanmar (Burma)",
+      "SCEF|ULA"
+    ],
+    "place": "birmanie|myanmar|burma|birman|birmane",
+    "topic": "junte|junta|rebelles|rebels|arakan|military|armee|combats",
+    "parent": null
+  },
+  {
+    "id": "ht",
+    "country_code": "332",
+    "country": "Haïti",
+    "title": "Haïti · violences des gangs",
+    "zone_label": "Port-au-Prince et environs",
+    "lat": 18.55,
+    "lon": -72.34,
+    "type": "organised",
+    "belligerents": "Coalitions de gangs dont Viv Ansanm, police nationale et forces internationales de soutien",
+    "summary": "À Port-au-Prince, des groupes criminels armés disputent aux autorités le contrôle de quartiers et d’axes de circulation. Leurs liens anciens avec des intérêts économiques et politiques ont contribué à leur implantation. L’assassinat du président Jovenel Moïse en 2021 a aggravé une crise institutionnelle qui limitait déjà la capacité de la police à protéger les habitants. Le regroupement de gangs rivaux au sein de Viv Ansanm a accru leur poids dans la crise politique. Les restrictions de circulation perturbent le ravitaillement, la scolarité et les soins. La qualification retenue ici décrit cette violence organisée sans présumer du statut juridique du conflit.",
+    "timeline": [
+      {
+        "date": "2004",
+        "event": "Début de la mission de stabilisation de l’ONU.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      },
+      {
+        "date": "2010",
+        "event": "Le séisme fragilise les institutions et les services publics.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      },
+      {
+        "date": "2017",
+        "event": "Fin de la mission de stabilisation.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      },
+      {
+        "date": "2021",
+        "event": "Assassinat du président Moïse.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      },
+      {
+        "date": "2023",
+        "event": "Le Conseil de sécurité autorise une mission multinationale de soutien.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      },
+      {
+        "date": "2024",
+        "event": "Arrivée des premiers policiers kényans.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      },
+      {
+        "source": "ONU · DPPA",
+        "url": "https://dppa.un.org/en/news/haiti-elections-on-hold-as-gangs-adapt-to-security-crackdown-security-council-hears"
+      }
+    ],
+    "ucdp": [
+      "Haiti",
+      "Viv Ansanm"
+    ],
+    "place": "haiti|haitian|port au prince",
+    "topic": "gangs|gang|viv ansanm|bandes armees",
+    "parent": null
+  },
+  {
+    "id": "sd",
+    "country_code": "729",
+    "country": "Soudan",
+    "title": "Soudan · guerre nationale",
+    "zone_label": "Ensemble du pays",
+    "lat": 15.5,
+    "lon": 32.5,
+    "type": "intra_national",
+    "belligerents": "Forces armées soudanaises et Forces de soutien rapide (FSR), avec leurs alliés",
+    "summary": "La chute d’Omar el-Béchir en 2019 a ouvert une transition pendant laquelle les militaires ont conservé deux centres de pouvoir armés. L’armée régulière dirigée par Abdel Fattah al-Burhan et les Forces de soutien rapide dirigées par Mohamed Hamdan Dagalo ont participé au coup d’État de 2021. Le calendrier de l’intégration des FSR à l’armée et la question du commandement ont ensuite cristallisé leur rivalité. En avril 2023, les affrontements ont gagné Khartoum et plusieurs régions. Le contrôle des ressources et les soutiens extérieurs compliquent les médiations. Le Darfour possède une histoire propre détaillée dans la fiche régionale.",
+    "timeline": [
+      {
+        "date": "2019",
+        "event": "Déposition d’Omar el-Béchir.",
+        "source": "ONU · Soudan",
+        "url": "https://www.un.org/en/spotlight-on-sudan/background"
+      },
+      {
+        "date": "2019",
+        "event": "Accord de transition entre civils et militaires.",
+        "source": "ONU · Soudan",
+        "url": "https://www.un.org/en/spotlight-on-sudan/background"
+      },
+      {
+        "date": "2020",
+        "event": "Signature de l’accord de paix de Djouba.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "date": "2021",
+        "event": "Coup d’État militaire.",
+        "source": "ONU · Soudan",
+        "url": "https://www.un.org/en/spotlight-on-sudan/background"
+      },
+      {
+        "date": "2023",
+        "event": "Guerre ouverte entre les deux forces.",
+        "source": "ONU · Soudan",
+        "url": "https://www.un.org/en/spotlight-on-sudan/background"
+      },
+      {
+        "date": "2023",
+        "event": "Pourparlers de Djeddah.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "date": "2024-06-13",
+        "event": "Le Conseil de sécurité exige que les Forces de soutien rapide lèvent le siège d’El-Fasher.",
+        "source": "ONU, résolution 2736",
+        "url": "https://mandates.un.org/mandate/S/RES/2736(2024)"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "source": "ONU · Soudan",
+        "url": "https://www.un.org/en/spotlight-on-sudan/background"
+      }
+    ],
+    "ucdp": [
+      "Sudan",
+      "SFA"
+    ],
+    "place": "soudan|sudan|khartoum|sudanese|soudanais",
+    "topic": "fsr|rsf|guerre|war|armee|combats|fighting",
+    "parent": null
+  },
+  {
+    "id": "darfur",
+    "country_code": "729",
+    "country": "Soudan",
+    "title": "Darfour · théâtre régional",
+    "zone_label": "Ouest du Soudan",
+    "lat": 13.5,
+    "lon": 24.5,
+    "type": "intra_national",
+    "belligerents": "Armée soudanaise, FSR, mouvements armés du Darfour et milices alliées",
+    "summary": "Dans l’ouest du Soudan, les tensions sur l’accès à la terre et la marginalisation politique du Darfour ont nourri une rébellion en 2003. Le pouvoir central a mobilisé des milices, dont les Janjawids, contre les mouvements rebelles. Les violences visant des communautés civiles ont provoqué des déplacements massifs, y compris vers le Tchad. Les Forces de soutien rapide ont en partie hérité de ces réseaux armés. Depuis 2023, le conflit national a réactivé des fractures locales et divisé d’anciens mouvements rebelles. Cette fiche régionale permet de suivre le sort des populations du Darfour dans le cadre de la guerre soudanaise.",
+    "timeline": [
+      {
+        "date": "2003",
+        "event": "Début de la rébellion au Darfour.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "date": "2005",
+        "event": "Saisine de la Cour pénale internationale par le Conseil de sécurité.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "date": "2007",
+        "event": "Création de la mission conjointe ONU–Union africaine.",
+        "source": "ONU · MINUAD",
+        "url": "https://peacekeeping.un.org/en/factsheet/unamid"
+      },
+      {
+        "date": "2020",
+        "event": "Fin du mandat de cette mission.",
+        "source": "ONU · MINUAD",
+        "url": "https://peacekeeping.un.org/en/factsheet/unamid"
+      },
+      {
+        "date": "2023",
+        "event": "La guerre nationale gagne le Darfour.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "date": "2024-06-13",
+        "event": "Le Conseil de sécurité exige que les Forces de soutien rapide lèvent le siège d’El-Fasher.",
+        "source": "ONU, résolution 2736",
+        "url": "https://mandates.un.org/mandate/S/RES/2736(2024)"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "source": "ONU · MINUAD",
+        "url": "https://peacekeeping.un.org/en/factsheet/unamid"
+      }
+    ],
+    "ucdp": [
+      "Sudan",
+      "SFA",
+      "Darfur"
+    ],
+    "place": "darfour|darfur|el fasher|el facher|el geneina",
+    "topic": "fsr|rsf|siege|guerre|war|combats|fighting|violences",
+    "parent": "sd"
+  },
+  {
+    "id": "ly",
+    "country_code": "434",
+    "country": "Libye",
+    "title": "Libye · rivalités armées",
+    "zone_label": "Tripolitaine, Cyrénaïque et Fezzan",
+    "lat": 27,
+    "lon": 17,
+    "type": "organised",
+    "belligerents": "Autorités rivales, forces de Khalifa Haftar et groupes armés de l’ouest",
+    "summary": "La chute de Mouammar Kadhafi en 2011 a laissé une multitude de groupes armés conserver des pouvoirs locaux. La division institutionnelle de 2014 a consacré la rivalité entre des autorités de l’est et de l’ouest, appuyées par des partenaires étrangers. Après l’échec de l’offensive de Khalifa Haftar contre Tripoli, le cessez-le-feu de 2020 a interrompu les grandes campagnes militaires. L’unification des forces de sécurité, le partage des revenus du pétrole et les conditions d’élections nationales restent des sujets de désaccord. Une confrontation entre milices locales ne suffit pas à conclure à une reprise générale de la guerre civile.",
+    "timeline": [
+      {
+        "date": "2011",
+        "event": "Chute du régime de Kadhafi.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      },
+      {
+        "date": "2014",
+        "event": "Division des institutions.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      },
+      {
+        "date": "2015",
+        "event": "Accord politique de Skhirat.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      },
+      {
+        "date": "2019",
+        "event": "Offensive de Haftar sur Tripoli.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      },
+      {
+        "date": "2020",
+        "event": "Accord de cessez-le-feu.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      },
+      {
+        "date": "2021",
+        "event": "Report des élections prévues en décembre.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      },
+      {
+        "source": "ONU · Rapport sur la Libye",
+        "url": "https://digitallibrary.un.org/record/4135775/files/S_2026_967-EN.pdf"
+      }
+    ],
+    "ucdp": [
+      "Libya",
+      "LNA|Libyan National Army"
+    ],
+    "place": "libye|libya|tripoli|libyan|libyen",
+    "topic": "milices|militias|haftar|affrontements|clashes|groupes armes",
+    "parent": null,
+    "notes": [
+      {
+        "date": "2026-12-08",
+        "published_at": "2026-12-08",
+        "kind": "report",
+        "event": "Le secrétaire général de l’ONU décrit une situation fragile malgré une stabilité relative. Il signale un accord sur les étapes électorales dont l’approbation restait incomplète à la mi-novembre.",
+        "source": "ONU · Rapport sur la Libye",
+        "url": "https://digitallibrary.un.org/record/4135775/files/S_2026_967-EN.pdf"
+      }
+    ]
+  },
+  {
+    "id": "pk-is",
+    "country_code": "586",
+    "country": "Pakistan",
+    "title": "Pakistan · État islamique",
+    "zone_label": "Pakistan",
+    "lat": 30,
+    "lon": 69,
+    "type": "insurrection",
+    "belligerents": "Autorités pakistanaises et réseaux se réclamant de l’État islamique",
+    "summary": "La branche dite du Khorassan de l’État islamique s’est constituée en 2015 autour de dissidents de plusieurs mouvements, notamment des talibans pakistanais. Son histoire relie le Pakistan à l’Afghanistan voisin. Les revendications de l’organisation dans les deux pays ont donné à la réponse des autorités une dimension transfrontalière. Les violences contre des communautés religieuses ont également un effet sur les relations entre minorités et institutions. Le Tehrik-e-Taliban Pakistan poursuit ses propres objectifs. Cette fiche sépare les événements attribués à l’EI de ceux du TTP et ne déduit pas la branche précise de la seule mention de l’EI.",
+    "timeline": [
+      {
+        "date": "2015",
+        "event": "Formation de l’EI au Khorassan.",
+        "source": "Conseil de sécurité · EI-K",
+        "url": "https://main.un.org/securitycouncil/en/content/islamic-state-iraq-and-levant-khorasan-isil-k"
+      },
+      {
+        "date": "2019",
+        "event": "Inscription de cette branche sur la liste des sanctions de l’ONU.",
+        "source": "Conseil de sécurité · EI-K",
+        "url": "https://main.un.org/securitycouncil/en/content/islamic-state-iraq-and-levant-khorasan-isil-k"
+      },
+      {
+        "date": "2021",
+        "event": "Retour des talibans au pouvoir en Afghanistan et changement du contexte régional.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      },
+      {
+        "source": "Conseil de sécurité · EI-K",
+        "url": "https://main.un.org/securitycouncil/en/content/islamic-state-iraq-and-levant-khorasan-isil-k"
+      }
+    ],
+    "ucdp": [
+      "Pakistan",
+      "IS"
+    ],
+    "place": "pakistan|pakistanais|pakistani",
+    "topic": "islamic state|etat islamique|daech|isis|isil|ei k|iskp",
+    "parent": null
+  },
+  {
+    "id": "sy-is",
+    "country_code": "760",
+    "country": "Syrie",
+    "title": "Syrie · insurrection de l’EI",
+    "zone_label": "Syrie",
+    "lat": 35,
+    "lon": 39,
+    "type": "insurrection",
+    "belligerents": "État islamique, autorités syriennes, Forces démocratiques syriennes et coalition internationale",
+    "summary": "La guerre syrienne née de la répression des manifestations de 2011 a permis à l’État islamique de s’implanter durablement dans l’est du pays et de relier ses possessions à celles d’Irak. La perte de Raqqa puis de Baghouz a mis fin à son administration territoriale continue. Des cellules ont pourtant poursuivi des violences sous une forme insurrectionnelle. Le devenir des personnes détenues et des familles vivant dans des camps lie les questions de sécurité à celles de la justice et du rapatriement. La chute du régime Assad a ensuite modifié les rapports entre les autorités centrales, les forces kurdes et leurs partenaires internationaux.",
+    "timeline": [
+      {
+        "date": "2011",
+        "event": "Soulèvement contre le régime Assad.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+      },
+      {
+        "date": "2014",
+        "event": "L’EI proclame un califat.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+      },
+      {
+        "date": "2014",
+        "event": "Début de l’intervention de la coalition en Syrie.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+      },
+      {
+        "date": "2017",
+        "event": "Les Forces démocratiques syriennes reprennent Raqqa.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+      },
+      {
+        "date": "2019",
+        "event": "Perte de la dernière enclave territoriale à Baghouz.",
+        "source": "ONU · Rapport sur Daech",
+        "url": "https://documents.un.org/api/symbol/access?l=fr&s=S%2F2019%2F570&t=pdf"
+      },
+      {
+        "date": "2024",
+        "event": "Chute du régime Assad.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+      },
+      {
+        "source": "ONU · Rapport sur Daech",
+        "url": "https://documents.un.org/api/symbol/access?l=fr&s=S%2F2019%2F570&t=pdf"
+      }
+    ],
+    "ucdp": [
+      "Syria",
+      "IS"
+    ],
+    "place": "syrie|syria|syrian|syrien",
+    "topic": "islamic state|etat islamique|daech|isis|isil",
+    "parent": null
+  },
+  {
+    "id": "pk-ttp",
+    "country_code": "586",
+    "country": "Pakistan",
+    "title": "Pakistan · talibans pakistanais",
+    "zone_label": "Nord-ouest du Pakistan",
+    "lat": 34.1,
+    "lon": 71.5,
+    "type": "insurrection",
+    "belligerents": "État pakistanais et Tehrik-e-Taliban Pakistan (TTP)",
+    "summary": "Le Tehrik-e-Taliban Pakistan rassemble des groupes qui contestent le pouvoir d’Islamabad et veulent imposer leur propre ordre politique et religieux. Ses liens avec les talibans afghans remontent à la guerre menée en Afghanistan après 2001. Le retour de ces derniers au pouvoir à Kaboul en 2021 a modifié les rapports entre les deux États. Islamabad accuse le mouvement de bénéficier de refuges en Afghanistan, ce que les autorités afghanes contestent. Plusieurs tentatives de négociation ont achoppé. La sécurité des populations du nord-ouest du Pakistan dépend ainsi à la fois de la politique intérieure et des relations entre les deux voisins.",
+    "timeline": [
+      {
+        "date": "2001",
+        "event": "L’intervention en Afghanistan transforme la situation frontalière.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      },
+      {
+        "date": "2007",
+        "event": "Constitution du TTP.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      },
+      {
+        "date": "2015",
+        "event": "Des dissidents rejoignent l’EI au Khorassan.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      },
+      {
+        "date": "2021",
+        "event": "Les talibans afghans reprennent Kaboul.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      },
+      {
+        "date": "2022",
+        "event": "Rupture du cessez-le-feu avec le TTP.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      }
+    ],
+    "ucdp": [
+      "Pakistan",
+      "TTP"
+    ],
+    "place": "pakistan|pakistanais|pakistani",
+    "topic": "ttp|talibans pakistanais|pakistani taliban|tehrik e taliban",
+    "parent": null
+  },
+  {
+    "id": "ua",
+    "country_code": "804",
+    "country": "Ukraine",
+    "title": "Ukraine · invasion russe",
+    "zone_label": "Ukraine",
+    "lat": 49,
+    "lon": 32,
+    "type": "international",
+    "belligerents": "Ukraine et Fédération de Russie",
+    "summary": "La guerre russo-ukrainienne a commencé en 2014 avec l’annexion de la Crimée par la Russie et les combats dans le Donbass. Les accords de Minsk devaient associer un cessez-le-feu à un règlement politique, mais les parties se sont opposées sur leur mise en œuvre. En février 2022, la Russie a élargi l’invasion à une grande partie de l’Ukraine. La souveraineté ukrainienne, le statut des territoires occupés et les garanties de sécurité sont au centre des débats diplomatiques. L’aide extérieure à Kyiv et les sanctions contre Moscou ont donné au conflit des répercussions durables sur la sécurité européenne, l’énergie et le commerce agricole.",
+    "timeline": [
+      {
+        "date": "1991",
+        "event": "Indépendance de l’Ukraine.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      },
+      {
+        "date": "2014",
+        "event": "Annexion de la Crimée par la Russie.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      },
+      {
+        "date": "2014",
+        "event": "Début des combats dans le Donbass.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      },
+      {
+        "date": "2014",
+        "event": "Premier protocole de Minsk.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      },
+      {
+        "date": "2015",
+        "event": "Accord de Minsk II.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      },
+      {
+        "date": "2022",
+        "event": "Invasion russe à grande échelle.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      },
+      {
+        "date": "2022-03-02",
+        "event": "L’Assemblée générale de l’ONU demande à la Russie de retirer ses forces d’Ukraine.",
+        "source": "ONU, résolution ES-11/1",
+        "url": "https://mandates.un.org/mandate/A/RES/ES-11/1"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      }
+    ],
+    "ucdp": [
+      "Ukraine",
+      "Government of Ukraine"
+    ],
+    "place": "ukraine|ukrainien|ukrainian|kyiv|kiev",
+    "topic": "russie|russia|russe|russian|invasion|guerre|war",
+    "parent": null
+  },
+  {
+    "id": "gaza",
+    "country_code": "275",
+    "country": "Palestine",
+    "title": "Gaza · Israël et Hamas",
+    "zone_label": "Bande de Gaza",
+    "lat": 31.42,
+    "lon": 34.38,
+    "type": "regional",
+    "belligerents": "Israël, Hamas et autres groupes armés palestiniens",
+    "summary": "Le conflit autour de Gaza s’inscrit dans le différend israélo-palestinien sur la souveraineté, les frontières, la sécurité et le sort des réfugiés. Après le retrait israélien de 2005 et la prise de contrôle de Gaza par le Hamas en 2007, les restrictions de circulation et les affrontements successifs ont isolé davantage le territoire. Les attaques du Hamas et d’autres groupes en Israël le 7 octobre 2023, les prises d’otages et la campagne militaire israélienne à Gaza ont profondément aggravé la crise humanitaire. Les médiations portent notamment sur les otages, les prisonniers, l’aide aux civils et les conditions d’un cessez-le-feu.",
+    "timeline": [
+      {
+        "date": "1967",
+        "event": "Israël occupe Gaza.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+      },
+      {
+        "date": "1993",
+        "event": "Signature des accords d’Oslo.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+      },
+      {
+        "date": "2005",
+        "event": "Retrait des colonies israéliennes de Gaza.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+      },
+      {
+        "date": "2006",
+        "event": "Victoire électorale du Hamas.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+      },
+      {
+        "date": "2007",
+        "event": "Le Hamas prend le contrôle de Gaza.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+      },
+      {
+        "date": "2023",
+        "event": "Attaques du 7 octobre puis guerre à Gaza.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+      }
+    ],
+    "ucdp": [
+      "Israel",
+      "Hamas|PIJ",
+      "Gaza Strip"
+    ],
+    "place": "gaza|gazaoui",
+    "topic": "hamas|israel|israeli|cessez le feu|ceasefire",
+    "parent": null
+  },
+  {
+    "id": "ye",
+    "country_code": "887",
+    "country": "Yémen",
+    "title": "Yémen · guerre civile",
+    "zone_label": "Yémen",
+    "lat": 15,
+    "lon": 47,
+    "type": "intra_national",
+    "belligerents": "Houthis, Conseil de direction présidentiel et forces locales dont des mouvements du Sud",
+    "summary": "La transition ouverte au Yémen par les manifestations de 2011 n’a pas résolu les désaccords sur le partage du pouvoir. Le mouvement houthi, issu du nord du pays, a pris Sanaa en 2014. L’intervention d’une coalition menée par l’Arabie saoudite en appui au gouvernement reconnu internationalement a élargi la guerre. Les aspirations autonomistes et indépendantistes dans le Sud ont également fragmenté le camp opposé aux Houthis. La trêve négociée sous l’égide de l’ONU en 2022 a réduit les affrontements à grande échelle. Les tensions en mer Rouge ont donné une dimension maritime internationale à cette crise politique et humanitaire.",
+    "timeline": [
+      {
+        "date": "1990",
+        "event": "Unification du Yémen.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      },
+      {
+        "date": "2011",
+        "event": "Manifestations contre le président Saleh.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      },
+      {
+        "date": "2012",
+        "event": "Transition présidentielle.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      },
+      {
+        "date": "2014",
+        "event": "Prise de Sanaa par les Houthis.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      },
+      {
+        "date": "2015",
+        "event": "Intervention de la coalition menée par Riyad.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      },
+      {
+        "date": "2022",
+        "event": "Trêve négociée par les Nations unies.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      },
+      {
+        "date": "2023",
+        "event": "Extension de la crise à la mer Rouge.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      }
+    ],
+    "ucdp": [
+      "Yemen (North Yemen)",
+      "Forces of the Presidential Leadership Council|Ansarallah"
+    ],
+    "place": "yemen|yemenite|yemeni",
+    "topic": "houthi|houthis|ansar allah|guerre civile|civil war",
+    "parent": null
+  },
+  {
+    "id": "cd",
+    "country_code": "180",
+    "country": "RDC",
+    "title": "RDC · conflits de l’Est",
+    "zone_label": "Kivu et Ituri",
+    "lat": -1,
+    "lon": 29,
+    "type": "insurrection",
+    "belligerents": "Armée congolaise, M23, groupes locaux et autres mouvements armés",
+    "summary": "Dans l’est de la République démocratique du Congo, les conflits autour de la terre, de la citoyenneté et de l’autorité locale se sont mêlés aux conséquences régionales du génocide des Tutsi au Rwanda. Les guerres congolaises ont laissé de nombreux groupes armés et des processus d’intégration militaire inachevés. Le M23 a émergé en contestant l’application d’un accord antérieur, puis a repris les armes après plusieurs années de recul. Les tensions entre Kinshasa et Kigali compliquent les médiations. En Ituri et au Kivu, d’autres groupes poursuivent leurs propres objectifs. L’accès aux ressources et les déplacements de population renforcent les rivalités locales.",
+    "timeline": [
+      {
+        "date": "1994",
+        "event": "Afflux de réfugiés après le génocide au Rwanda.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      },
+      {
+        "date": "1996",
+        "event": "Première guerre du Congo.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      },
+      {
+        "date": "1998",
+        "event": "Deuxième guerre du Congo.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      },
+      {
+        "date": "2012",
+        "event": "Le M23 occupe brièvement Goma.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      },
+      {
+        "date": "2013",
+        "event": "Défaite militaire du M23.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      },
+      {
+        "date": "2021",
+        "event": "Reprise de l’insurrection du M23.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      },
+      {
+        "date": "2025-02-21",
+        "event": "Le Conseil de sécurité demande au M23 de quitter Goma, Bukavu et les autres zones qu’il contrôle.",
+        "source": "ONU, résolution 2773",
+        "url": "https://mandates.un.org/mandate/S/RES/2773(2025)"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      }
+    ],
+    "ucdp": [
+      "DR Congo (Zaire)",
+      "FRN|M23|Mayi Mayi|CRP|IS",
+      "Kivu|Ituri"
+    ],
+    "place": "rdc|congo|goma|bukavu|kivu|ituri",
+    "topic": "m23|m 23|rebels|rebelles|afc|groupes armes|milices|armed groups",
+    "parent": null
+  },
+  {
+    "id": "so",
+    "country_code": "706",
+    "country": "Somalie",
+    "title": "Somalie · Al-Shabaab",
+    "zone_label": "Centre et sud de la Somalie",
+    "lat": 3,
+    "lon": 45,
+    "type": "insurrection",
+    "belligerents": "Gouvernement fédéral, forces régionales et partenaires africains face à Al-Shabaab",
+    "summary": "Après la chute du régime de Siad Barré en 1991, la fragmentation du pouvoir a laissé une grande place aux autorités locales et aux milices. Al-Shabaab est issu du mouvement des tribunaux islamiques et a gagné en influence pendant l’intervention éthiopienne. Le groupe, affilié à Al-Qaïda, conteste l’autorité du gouvernement fédéral et exerce des formes de contrainte économique et judiciaire dans certaines communautés. Les missions africaines ont soutenu les institutions somaliennes dans leur reconstruction. La répartition des pouvoirs entre Mogadiscio et les États fédérés, les rivalités locales et les crises alimentaires influencent les possibilités de stabilisation.",
+    "timeline": [
+      {
+        "date": "1991",
+        "event": "Chute du régime de Siad Barré.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      },
+      {
+        "date": "2006",
+        "event": "Intervention éthiopienne.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      },
+      {
+        "date": "2007",
+        "event": "Début de la mission africaine AMISOM.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      },
+      {
+        "date": "2011",
+        "event": "Retrait d’Al-Shabaab de l’essentiel de Mogadiscio.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      },
+      {
+        "date": "2012",
+        "event": "Affiliation officielle à Al-Qaïda.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      },
+      {
+        "date": "2022",
+        "event": "La mission ATMIS succède à l’AMISOM.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+      }
+    ],
+    "ucdp": [
+      "Somalia",
+      "Al-Shabaab"
+    ],
+    "place": "somalie|somalia|somali|mogadiscio|mogadishu",
+    "topic": "shebab|shabaab|shabab|chebab",
+    "parent": null
+  },
+  {
+    "id": "ml",
+    "country_code": "466",
+    "country": "Mali",
+    "title": "Mali · insurrections au Sahel",
+    "zone_label": "Mali",
+    "lat": 16,
+    "lon": -3,
+    "type": "insurrection",
+    "belligerents": "Forces maliennes, groupes indépendantistes, JNIM et branche sahélienne de l’EI",
+    "summary": "La rébellion de 2012 dans le nord du Mali a réuni temporairement des mouvements indépendantistes et des groupes djihadistes aux projets incompatibles. Les seconds ont évincé leurs anciens alliés de plusieurs villes avant l’intervention française de 2013. L’accord d’Alger a ensuite cherché à régler les rapports entre Bamako et les mouvements du Nord. Dans le centre, les conflits liés à la terre et à la protection des communautés ont favorisé d’autres mobilisations armées. Les coups d’État et le retrait des missions internationales ont changé les partenariats du Mali. Le JNIM et l’État islamique au Sahel suivent des trajectoires distinctes qui dépassent les frontières maliennes.",
+    "timeline": [
+      {
+        "date": "2012",
+        "event": "Rébellion dans le nord du Mali.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      },
+      {
+        "date": "2013",
+        "event": "Intervention française et création de la MINUSMA.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      },
+      {
+        "date": "2015",
+        "event": "Accord pour la paix issu du processus d’Alger.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      },
+      {
+        "date": "2017",
+        "event": "Constitution du JNIM.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      },
+      {
+        "date": "2020",
+        "event": "Coup d’État à Bamako.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      },
+      {
+        "date": "2021",
+        "event": "Nouveau coup d’État.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      },
+      {
+        "date": "2023",
+        "event": "Retrait de la MINUSMA.",
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      }
+    ],
+    "source_refs": [
+      {
+        "source": "CFR · Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+      }
+    ],
+    "ucdp": [
+      "Mali",
+      "JNIM|FLA|IS"
+    ],
+    "place": "mali|malien|malienne|malian|bamako",
+    "topic": "jnim|gsim|djihadistes|jihadists|jihadistes|rebelles|rebels|etat islamique",
+    "parent": null
+  }
+]
