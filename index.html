@@ -375,6 +375,7 @@
       <div class="p-5 space-y-3 text-xs text-slate-300 leading-relaxed">
         <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera, RFI, MercoPress et Buenos Aires Times. Les flux disponibles varient selon les éditions.</p>
         <p>21 faits répartis entre six régions, plus un sujet en Océanie si son importance atteint 3/5. Les sujets sont classés par importance puis par date dans chaque thème. Les dates correspondent aux publications des sources. Les tendances couvrent sept jours.</p>
+        <p>Une ville peut apparaître dans plusieurs domaines pour des événements distincts. Dans chaque domaine, la priorité va au sujet le plus important puis au plus récent. La sélection retient deux sujets par pays au maximum, avec une place supplémentaire si un sujet atteint 5/5. Les points d’une même ville sont espacés à l’écran pour faciliter la sélection.</p>
         <p>Les articles décrivant le même événement peuvent être réunis dans une synthèse après vérification. La fiche mentionne les médias utilisés et propose un lien vers la source principale. La date affichée correspond à la publication la plus récente retenue.</p>
         <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest, franceinfo, RFI, BFMTV et les rubriques Société et Police Justice du Monde.</p>
         <h3 class="font-semibold text-base text-white">Comment lire la carte des conflits</h3>
@@ -1627,28 +1628,24 @@
         return DAILY_FACTS.filter((f) => f.domain === activeDomain);
       }
 
+      function cityLabel(value) {
+        const name = String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+        return name.replace(/^kyiv$/, 'kiev').replace(/^washington d ?c$/, 'washington');
+      }
+
       function getSpreadFacts(facts) {
-        const placed = [];
-        const thresholdDeg = 2.2;
-        facts.forEach((fact) => {
-          const baseLat = Number(fact.lat) || 0;
-          const baseLon = Number(fact.lon) || 0;
-          const neighbors = placed.filter((p) => Math.hypot(p.baseLat - baseLat, p.baseLon - baseLon) < thresholdDeg);
-          if (neighbors.length === 0) {
-            placed.push({ ...fact, baseLat, baseLon, renderLat: baseLat, renderLon: baseLon });
-          } else {
-            const angle = (neighbors.length * 137.5) * (Math.PI / 180);
-            const radius = 0.8 + Math.min(neighbors.length, 4) * 0.35;
-            placed.push({
-              ...fact,
-              baseLat,
-              baseLon,
-              renderLat: baseLat + Math.sin(angle) * radius,
-              renderLon: baseLon + Math.cos(angle) * radius
-            });
-          }
-        });
-        return placed;
+        const groups = new Map();
+        for (const f of facts) {
+          const key = [f.country_code, cityLabel(f.location) || f.lat + ',' + f.lon].join('|');
+          if (!groups.has(key)) groups.set(key, []);
+          groups.get(key).push(f);
+        }
+        // Un même ancrage géographique, des cibles de clic séparées à tout niveau de zoom.
+        return Array.from(groups.values()).flatMap(group => group.map((f,i) => ({
+          ...f, renderLat: Number(group[0].lat), renderLon: Number(group[0].lon),
+          pinOffset: (i - (group.length - 1) / 2) * 44,
+          sharedCity: group.length > 1
+        })));
       }
 
       function getRingData(spreadFacts) {
@@ -1785,7 +1782,7 @@
           globeInstance.arcsData(arcs);
           return;
         }
-        const targetPins = arcs.map((a, idx) => ({
+        const targetPins = arcs.filter(a => !spread.some(f => cityLabel(f.location) === cityLabel(a.label) && Math.hypot(f.renderLat-a.endLat, f.renderLon-a.endLng)<0.2)).map((a, idx) => ({
           id: `target-${idx}`,
           isTarget: true,
           renderLat: a.endLat,
@@ -2362,12 +2359,24 @@
               const el = document.createElement('div');
               el.className = `geopo-pin${isSelected ? ' is-selected' : ''}`;
               el.style.setProperty('--pin-glow', cfg.color);
+              if (d.sharedCity) {
+                el.style.top = d.pinOffset + 'px';
+                el.style.width = '22px';
+                el.style.height = '22px';
+                el.title = cfg.label + ' — ' + d.title;
+              }
               const dot = document.createElement('span');
               dot.className = 'geopo-pin-dot';
               dot.style.background = cfg.color;
               const lbl = document.createElement('span');
               lbl.className = 'geopo-pin-label';
               lbl.textContent = d.location || '';
+              if (d.sharedCity) {
+                lbl.style.top = '16px';
+                lbl.style.borderColor = cfg.color;
+                lbl.style.pointerEvents = 'auto';
+                lbl.style.lineHeight = '13px';
+              }
               el.appendChild(dot);
               el.appendChild(lbl);
               el.addEventListener('click', (e) => { e.stopPropagation(); selectFact(d); });

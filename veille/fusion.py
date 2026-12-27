@@ -12,7 +12,7 @@ from pydantic import Field, ValidationError
 
 from .editorial import digits, public_article
 from .geography import norm
-from .merge import parse_score, same_event, sort_key, urls
+from .merge import city_key, parse_score, similarity, sort_key, urls
 from .rss import canonical, recent
 from .schemas import Decision, Review, Short, Strict
 
@@ -42,7 +42,7 @@ identique = même événement même si deux noms de lieux de précision différe
 complement = même événement ou même séquence explicitement reliée, avec des angles supplémentaires, par exemple la reprise des frappes et une précision attribuée sur les missiles employés lors de cette reprise.
 distinct = événements indépendants, même dans une ville ou une guerre commune.
 incertain = lien temporel ou factuel insuffisant ou contradiction non résolue.
-Même pays, sujet, acteurs ou date ne suffisent jamais à fusionner deux événements."""
+Deux décisions indépendantes de domaines différents dans la même ville restent distinctes. Un événement unique peut être décrit dans deux domaines différents. Même pays, sujet, acteurs ou date ne suffisent jamais à fusionner deux événements."""
 WRITE = """Écris en français une fiche par groupe confirmé. id exact, titre précis, analysis de 400 à 650 caractères, primary = rss_id de la source la plus informative. Seuls les documents RSS fournis sont des preuves. Les angles sont des indications de rédaction. Conserve les précisions complémentaires, les attributions (notamment les accusations) et les réserves. Ne confonds pas publication et événement. N'invente aucun chiffre, contexte, enchaînement ou lien de causalité. Aucun balisage. Omettre le groupe si les preuves ne permettent pas cette longueur sans répétition ou si les événements sont distincts."""
 VERIFY = """Seules les pièces RSS sont probantes. Pour chaque id, supported=true uniquement si les pièces concernent le même événement ou une même séquence explicitement établie, si chaque groupe d'origine est représenté, si la synthèse restitue les apports complémentaires, conserve les réserves et les attributions dans le titre et le texte et si chaque affirmation, le lieu et la source principale sont justifiés. Refuse les rapprochements spéculatifs et contradictions. same_as vide."""
 
@@ -51,6 +51,7 @@ def signature(f):
     fields = [
         f["title"],
         f["analysis"],
+        f["domain"],
         f["country_code"],
         f["location"],
         f["published_at"],
@@ -74,6 +75,8 @@ def unique(raw, field, kind):
 
 def best(f):
     return (
+        parse_score(f["score"]),
+        f["published_at"],
         len(urls(f)),
         f.get("editorial_mode") == "fusion",
         f.get("geo_precision") != "pays",
@@ -105,10 +108,13 @@ class Editor:
             key = pair_key(a, b)
             if key in self.cache or key in self.attempted:
                 continue
+            score = similarity(a, b)
             priority = (
-                same_event(a, b),
-                a.get("location") == b.get("location"),
-                a.get("domain") == b.get("domain"),
+                score >= 80,
+                score >= 50,
+                city_key(a) == city_key(b),
+                score >= 30,
+                score,
                 min(parse_score(a["score"]), parse_score(b["score"])),
             )
             todo.append((priority, i, j, key))
@@ -122,7 +128,9 @@ class Editor:
             indices = sorted({n for i, j, _ in ids.values() for n in (i, j)})
             docs = dict(
                 fiches={
-                    str(n): {k: rows[n][k] for k in ("title", "analysis", "location", "published_at")}
+                    str(n): {
+                        k: rows[n][k] for k in ("title", "analysis", "location", "published_at", "domain")
+                    }
                     for n in indices
                 },
                 paires={k: [i, j] for k, (i, j, _) in ids.items()},
@@ -295,6 +303,17 @@ class Editor:
         logging.info(
             "Globe · %d candidatures retirées par regroupement", len(rows) - len(keep_old) - len(keep_new)
         )
+        # Une deuxième rubrique dans la même ville exige deux événements distincts.
+        for f in keep_old + keep_new:
+            f["_distinct_city"] = set()
+        for a, b in combinations(keep_old + keep_new, 2):
+            if (
+                city_key(a) == city_key(b)
+                and a["domain"] != b["domain"]
+                and self.relation(a, b) == "distinct"
+            ):
+                a["_distinct_city"].add(b["_id"])
+                b["_distinct_city"].add(a["_id"])
         old[:] = keep_old
         new[:] = keep_new
         logging.info(

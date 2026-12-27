@@ -2,6 +2,7 @@
 
 import re
 from collections import Counter
+from datetime import datetime
 
 from . import config as cfg
 from .editorial import category
@@ -27,6 +28,68 @@ def tokens(f):
     excluded = EXCLUDED.copy()
     excluded.update(norm(f.get("location")).split())
     return {w for w in norm(f["title"]).split() if len(w) > 2 and w not in excluded}
+
+
+def city_key(f):
+    name = norm(f.get("location"))
+    return f.get("country_code"), {
+        "kyiv": "kiev",
+        "washington dc": "washington",
+        "washington d c": "washington",
+    }.get(name, name)
+
+
+def similarity(a, b):
+    # Indices lexicaux pour hiérarchiser les comparaisons, jamais une preuve.
+    def terms(text):
+        aliases = {
+            "frappes": "frappe",
+            "bombardements": "frappe",
+            "bombardement": "frappe",
+            "missiles": "missile",
+            "negociations": "negociation",
+            "pourparlers": "negociation",
+            "russes": "russie",
+            "russe": "russie",
+            "ukrainienne": "ukraine",
+            "ukrainien": "ukraine",
+        }
+        words = {aliases.get(w, w) for w in norm(text).split() if len(w) > 2 and w not in EXCLUDED}
+        # Vocabulaire apparenté, sans assimiler les faits eux-mêmes.
+        for topic, vocabulary in {
+            "@frappes": {"frappe", "missile", "raid", "pilonnage"},
+            "@commerce": {"douane", "douaniers", "tarifs", "importations", "exportations"},
+            "@diplomatie": {"negociation", "mediation", "treve", "cessez"},
+        }.items():
+            if words & vocabulary:
+                words.add(topic)
+        return words
+
+    def features(f):
+        title = f.get("title", "")
+        summary = f.get("analysis", "")
+        place = set(norm(f.get("location")).split())
+        names = terms(" ".join(re.findall(r"\b[A-ZÀ-Þ][^\W_]{2,}", title + " " + summary)))
+        return terms(title) - place, terms(summary) - place, names - place
+
+    def overlap(x, y):
+        return 2 * len(x & y) / max(1, len(x) + len(y))
+
+    x, y = features(a), features(b)
+    hours = (
+        abs(
+            (
+                datetime.fromisoformat(a["published_at"]) - datetime.fromisoformat(b["published_at"])
+            ).total_seconds()
+        )
+        / 3600
+    )
+    return (
+        sum(w * overlap(u, v) for w, u, v in zip((25, 25, 20), x, y, strict=True))
+        + 15 * (city_key(a) == city_key(b))
+        + 10 * max(0, 1 - hours / 48)
+        + 5 * (a.get("domain") == b.get("domain"))
+    )
 
 
 def same_event(a, b):
@@ -130,6 +193,9 @@ def merge_news(old, new, now, france=False, *, reserve=False):
         supply = Counter(f["region"] for f in ranked)
         areas = sorted(limits, key=lambda r: (r == "Océanie", supply[r] - limits[r], r))
         ranked = [f for area in areas for f in ranked if f.get("region") == area]
+    cities = set()
+    countries = Counter()
+    exceptional = set()
     for f in ranked:
         group = f.get("category" if france else "region")
         if group not in limits or counts[group] >= limits[group]:
@@ -138,6 +204,31 @@ def merge_news(old, new, now, france=False, *, reserve=False):
             continue
         if not france and (seen_urls & urls(f) or norm(f["title"]) in seen_titles):
             continue
+        if not france and not reserve:
+            cc = f["country_code"]
+            city = city_key(f)
+            slot = (city, f["domain"])
+            if f.get("geo_precision") == "ville" and slot in cities:
+                continue
+            # Le classement décroissant présente les 5/5 en premier.
+            if (
+                f.get("geo_precision") == "ville"
+                and "_distinct_city" in f
+                and any(
+                    other.get("geo_precision") == "ville"
+                    and city_key(other) == city
+                    and other.get("_id") not in f["_distinct_city"]
+                    for other in selected
+                )
+            ):
+                continue
+            if countries[cc] >= 2 + int(cc in exceptional):
+                continue
+            if parse_score(f["score"]) == 5:
+                exceptional.add(cc)
+            countries[cc] += 1
+            if f.get("geo_precision") == "ville":
+                cities.add(slot)
         seen_urls.update(urls(f))
         seen_titles.add(norm(f["title"]))
         selected.append(f)

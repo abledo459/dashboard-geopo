@@ -427,7 +427,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             review_entries(batch, limit)
             reconcile()
 
-    rescue = attempted or replay or (editor and editor.changed)
+    rescue = attempted or replay or (editor and (editor.changed or storage.deficits(world_rows())))
     for attempt in range((8 if enhanced else 4) if rescue else 0):
         current = world_rows()
         missing = storage.deficits(current)
@@ -596,7 +596,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     changed_sections = []
     for s, rows in results.items():
         if s == "daily_facts" and editor:
-            modified = changed(baseline, rows) or (editor.changed and len(rows) != len(baseline))
+            modified = changed(baseline, rows) or len(rows) != len(baseline)
         else:
             modified = approved[s] and changed(old[s], rows)
         if modified:
