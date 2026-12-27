@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "27/12/2026 12:34 UTC",
+  "updated_at": "27/12/2026 18:30 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-27T12:34:27.741691+00:00",
-    "weekly_facts": "2026-12-27T12:34:27.741691+00:00",
-    "france_facts": "2026-12-27T12:34:27.741691+00:00",
+    "daily_facts": "2026-12-27T18:30:10.499391+00:00",
+    "weekly_facts": "2026-12-27T18:30:10.499391+00:00",
+    "france_facts": "2026-12-27T18:30:10.499391+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -50,7 +50,7 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "5/5",
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
@@ -183,10 +183,42 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "5/5",
-      "is_new": true,
+      "is_new": false,
       "id": 3,
       "primary_url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
       "editorial_mode": "fusion"
+    },
+    {
+      "location": "Ukraine",
+      "title": "Frappe ukrainienne au moyen de missiles balistiques nationaux",
+      "analysis": "L'Ukraine a qualifié d'étape majeure une attaque menée à l'aide de missiles balistiques de conception nationale contre une usine russe. Cette action s'inscrit dans les efforts constants de Kiev pour développer son propre arsenal balistique afin de réduire l'écart technologique avec Moscou dans le cadre du conflit en cours.",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "published_at": "2026-12-27T18:07:13+00:00",
+      "sources": "NY Times, Al Jazeera",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+          "published_at": "2026-12-27T18:07:13+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "published_at": "2026-12-27T16:30:35+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "UA",
+      "lat": 48.7925184263647,
+      "lon": 30.555543103203096,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 4
     },
     {
       "location": "Tel-Aviv",
@@ -236,7 +268,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 4
+      "id": 5
     },
     {
       "location": "Belgrade",
@@ -300,7 +332,7 @@
       "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
       "editorial_mode": "fusion",
       "is_new": false,
-      "id": 5
+      "id": 6
     },
     {
       "location": "Bangladesh",
@@ -349,7 +381,7 @@
       "primary_url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
       "editorial_mode": "fusion",
       "is_new": false,
-      "id": 6
+      "id": 7
     },
     {
       "location": "Pologne",
@@ -375,7 +407,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 7
+      "id": 8
     },
     {
       "location": "Gaza",
@@ -400,8 +432,8 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 8
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "États-Unis",
@@ -430,7 +462,7 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 9
+      "id": 10
     },
     {
       "location": "Tchad",
@@ -485,8 +517,8 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 10,
+      "is_new": false,
+      "id": 11,
       "primary_url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
       "editorial_mode": "fusion"
     },
@@ -520,53 +552,7 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Finlande",
-      "title": "Violations de l'espace aérien en Finlande et convocation de l'ambassadeur russe",
-      "analysis": "La Finlande a convoqué l'ambassadeur de Russie par l'intermédiaire de sa ministre des Affaires étrangères, Elina Valtonen, suite à une grave violation de son espace aérien. Cet événement survient après qu'un engin volant, identifié très probablement comme un missile de croisière russe chargé d'explosifs, a été abattu au-dessus du territoire finlandais, suivi par les soupçons d'une nouvelle violation impliquant un avion militaire russe. Une enquête a été ouverte par les autorités finlandaises.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T16:48:08+00:00",
-      "sources": "BBC World, France 24 · Europe, RFI · Europe",
-      "source_refs": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:48:08+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
-          "published_at": "2026-12-26T09:03:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
-          "published_at": "2026-12-26T04:01:29+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
-          "published_at": "2026-12-25T14:30:33+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FI",
-      "lat": 64.93895,
-      "lon": 27.42220129478817,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 12,
-      "primary_url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
-      "editorial_mode": "fusion"
+      "id": 12
     },
     {
       "location": "Japon",
@@ -635,7 +621,7 @@
       "target_location": "Islamabad",
       "target_lat": 33.72148,
       "target_lon": 73.04329,
-      "is_new": true,
+      "is_new": false,
       "id": 14
     },
     {
@@ -747,33 +733,74 @@
       "id": 17
     },
     {
-      "location": "Khartoum",
-      "title": "Soudan : tensions frontalières et affrontements avec l'Éthiopie",
-      "analysis": "Des affrontements armés à la frontière entre le Soudan et l'Éthiopie ont causé la mort de plusieurs personnes selon une source médicale. Les Forces armées soudanaises ont publiquement accusé l'Éthiopie d'abriter des points de départ pour des attaques de drones sur leur territoire, entraînant une montée des tensions diplomatiques et sécuritaires.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-      "published_at": "2026-12-25T15:36:48+00:00",
-      "sources": "France 24 · Afrique",
+      "location": "Yaoundé",
+      "title": "Bousculade meurtrière à Yaoundé",
+      "analysis": "Au moins 21 personnes sont mortes dans un mouvement de foule survenu à l'entrée du stade de Yaoundé où devait se produire le rappeur français Tiakola. Suite à cet événement dramatique et à une précédente organisation défaillante en Côte d'Ivoire, l'artiste a pris la décision d'annuler l'ensemble de sa tournée en Afrique.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+      "published_at": "2026-12-27T18:20:44+00:00",
+      "sources": "Le Monde International, NY Times, Al Jazeera",
       "source_refs": [
         {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-          "published_at": "2026-12-25T15:36:48+00:00",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+          "published_at": "2026-12-27T18:20:44+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html",
+          "published_at": "2026-12-27T16:52:59+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+          "published_at": "2026-12-27T16:44:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "published_at": "2026-12-27T15:21:37+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "SD",
-      "lat": 15.55177,
-      "lon": 32.53241,
+      "country_code": "CM",
+      "lat": 3.86667,
+      "lon": 11.51667,
       "geo_precision": "ville",
       "region": "Afrique",
       "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Addis Abeba",
-      "target_lat": 9.02497,
-      "target_lon": 38.74689,
-      "is_new": false,
+      "score": "3/5",
+      "is_new": true,
       "id": 18
+    },
+    {
+      "location": "Paraguay",
+      "title": "Inondations liées à El Niño en Amérique du Sud",
+      "analysis": "De graves inondations attribuées au phénomène climatique El Niño ont entraîné l'évacuation de nombreuses familles à travers plusieurs régions du Paraguay, du Brésil et de l'Équateur, provoquant d'importants dégâts matériels.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+      "published_at": "2026-12-27T15:23:21+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+          "published_at": "2026-12-27T15:23:21+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "PY",
+      "lat": -23.43327984943391,
+      "lon": -58.754723204313805,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Climat",
+      "score": "3/5",
+      "is_new": true,
+      "id": 19
     },
     {
       "location": "Nouakchott",
@@ -798,83 +825,31 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 19
-    },
-    {
-      "location": "Yaoundé",
-      "title": "Bousculade mortelle lors d'un concert au Cameroun",
-      "analysis": "Une bousculade survenue à l'entrée d'un concert du rappeur français Tiakola au stade militaire de Yaoundé, au Cameroun, a provoqué la mort d'au moins neuf personnes, majoritairement de jeunes filles selon les autorités sanitaires, et a fait plusieurs blessés. Le mouvement de foule s'est produit alors que des milliers de spectateurs tachaient d'accéder au site de l'événement. Ce drame intervient une semaine seulement après l'interruption d'un précédent spectacle du même artiste à Abidjan.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
-      "published_at": "2026-12-27T11:32:26+00:00",
-      "sources": "France 24, Le Monde International, BBC World, RFI · Afrique",
-      "source_refs": [
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
-          "published_at": "2026-12-27T11:32:26+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
-          "published_at": "2026-12-27T09:42:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
-          "published_at": "2026-12-27T09:32:06+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T07:26:19+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
-          "published_at": "2026-12-27T03:08:03+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CM",
-      "lat": 3.86667,
-      "lon": 11.51667,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "3/5",
-      "primary_url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
-      "editorial_mode": "fusion",
-      "is_new": true,
+      "is_new": false,
       "id": 20
     },
     {
-      "location": "Bolivie",
-      "title": "Vague de chaleur mortelle en Bolivie liée au phénomène climatique El Niño",
-      "analysis": "Les températures extrêmes associées à une vague de chaleur dans le sud de la Bolivie ont causé la mort de plusieurs personnes en l'espace de trois jours. Le président a publiquement mis en cause l'intensité du phénomène climatique El Niño, désormais qualifié de « Super El Niño », illustrant les répercussions dramatiques des dérèglements climatiques dans la région.",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
-      "published_at": "2026-12-27T10:45:43+00:00",
-      "sources": "RFI · Amérique latine",
+      "location": "Nigeria",
+      "title": "Mouvements de foule mortels lors d'événements caritatifs au Nigéria",
+      "analysis": "Des mouvements de foule survenus lors d'événements caritatifs de Noël au Nigéria ont entraîné la mort d'au moins 39 personnes en l'espace de deux jours, selon les bilans communiqués.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "published_at": "2026-12-27T08:36:45+00:00",
+      "sources": "Al Jazeera",
       "source_refs": [
         {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
-          "published_at": "2026-12-27T10:45:43+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+          "published_at": "2026-12-27T08:36:45+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "BO",
-      "lat": -16.29325,
-      "lon": -64.15661522003538,
+      "country_code": "NG",
+      "lat": 9.0868,
+      "lon": 10.196438818565937,
       "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Climat",
+      "region": "Afrique",
+      "domain": "Securite",
       "score": "3/5",
       "is_new": true,
       "id": 21
@@ -908,6 +883,179 @@
   ],
   "france_facts": [
     {
+      "location": "Nice",
+      "title": "Incendie mortel dans une cellule à la maison d'arrêt de Nice",
+      "summary": "Un détenu âgé de ans est mort dans l'incendie de sa cellule et une enquête a été ouverte.",
+      "url": "https://www.sudouest.fr/faits-divers/un-detenu-meurt-a-la-maison-d-arret-de-nice-dans-l-incendie-de-sa-cellule-une-enquete-ouverte-32043245.php",
+      "published_at": "2026-12-27T18:14:33+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/faits-divers/un-detenu-meurt-a-la-maison-d-arret-de-nice-dans-l-incendie-de-sa-cellule-une-enquete-ouverte-32043245.php",
+          "published_at": "2026-12-27T18:14:33+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.70313,
+      "lon": 7.26608,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "Paris",
+      "title": "Fermeture définitive du BHV",
+      "summary": "Le grand magasin parisien BHV a fermé définitivement ses portes après plusieurs années de difficultés financières.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+      "published_at": "2026-12-27T18:09:48+00:00",
+      "sources": "Le Monde Société, Le Figaro, L'Humanité, Sud Ouest, L'Indépendant, RFI France, Midi Libre",
+      "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+          "published_at": "2026-12-27T18:09:48+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/c-est-un-desastre-ca-me-brise-le-coeur-a-paris-le-bhv-a-vecu-son-dernier-jour-d-existence-20261227",
+          "published_at": "2026-12-27T17:20:21+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/social-et-economie/bhv/le-bhv-ferme-definitivement-ses-portes-florine-biais-la-deleguee-cgt-qui-demande-des-comptes-aux-responsables-de-ce-naufrage",
+          "published_at": "2026-12-27T16:58:11+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+          "published_at": "2026-12-27T09:56:14+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/economie/conso-distribution/apres-170-ans-d-histoire-le-rideau-se-ferme-definitivement-sur-le-bhv-emblematique-grand-magasin-parisien-32039382.php",
+          "published_at": "2026-12-27T09:43:04+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/27/si-tout-le-monde-avait-joue-le-jeu-on-aurait-pu-sauvegarder-au-moins-150-emplois-ouvert-en-1856-le-bhv-emblematique-grand-magasin-de-paris-va-13721349.php",
+          "published_at": "2026-12-27T09:16:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227",
+          "published_at": "2026-12-27T09:04:16+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
+          "published_at": "2026-12-27T08:54:58+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/27/apres-170-ans-dexistence-le-bhv-marais-et-le-bhv-parly-2-ferment-definitivement-leurs-portes-ce-dimanche-faute-de-repreneur-13721285.php",
+          "published_at": "2026-12-27T06:40:08+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 2
+    },
+    {
+      "location": "Bordeaux",
+      "title": "Palmarès des villes idéales en France",
+      "summary": "Un nouveau palmarès établi par un cabinet spécialisé agrège les classements pour identifier les villes privilégiées par les Français.",
+      "url": "https://www.sudouest.fr/societe/bordeaux-biarritz-toulouse-quelle-est-la-ville-ideale-des-francais-le-palmares-des-palmares-devoile-32042506.php",
+      "published_at": "2026-12-27T17:11:39+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/societe/bordeaux-biarritz-toulouse-quelle-est-la-ville-ideale-des-francais-le-palmares-des-palmares-devoile-32042506.php",
+          "published_at": "2026-12-27T17:11:39+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 44.84124,
+      "lon": -0.58046,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Lille",
+      "title": "Exposition sur William Turner à Lille",
+      "summary": "Le palais des Beaux-arts de Lille met à l'honneur les œuvres de William Turner et des artistes du Grand Tour.",
+      "url": "https://www.humanite.fr/culture-et-savoir/expositions/au-palais-des-beaux-arts-de-lille-william-turner-et-les-artistes-du-grand-tour-mis-a-lhonneur",
+      "published_at": "2026-12-27T17:03:40+00:00",
+      "sources": "L'Humanité",
+      "source_refs": [
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/culture-et-savoir/expositions/au-palais-des-beaux-arts-de-lille-william-turner-et-les-artistes-du-grand-tour-mis-a-lhonneur",
+          "published_at": "2026-12-27T17:03:40+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 50.63391,
+      "lon": 3.05512,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "France",
+      "title": "Réaction politique face aux tensions géopolitiques",
+      "summary": "Raphaël Glucksmann a mis en garde contre l'attitude de certains candidats vis-à-vis de la Russie à la suite de violations de l'espace aérien en Europe.",
+      "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
+      "published_at": "2026-12-27T16:59:02+00:00",
+      "sources": "franceinfo Politique",
+      "source_refs": [
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-27T16:59:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
       "location": "France",
       "title": "Réflexions du cycliste Paul Seixas face à la présidentielle",
       "summary": "Le cycliste français Paul Seixas s'est exprimé sur les sollicitations politiques potentielles à l'approche de l'élection présidentielle de 2027.",
@@ -929,8 +1077,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 1
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Guyane",
@@ -961,7 +1109,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 2
+      "id": 7
     },
     {
       "location": "Guadeloupe",
@@ -1016,7 +1164,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 3
+      "id": 8
     },
     {
       "location": "France",
@@ -1040,8 +1188,8 @@
       "geo_precision": "pays",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "Paris",
@@ -1066,7 +1214,7 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 5
+      "id": 10
     },
     {
       "location": "Somme",
@@ -1097,32 +1245,7 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Savoie",
-      "title": "Sauvetage de skieurs par un judoka en Savoie",
-      "summary": "Un grand espoir du judo français et son frère ont permis de sauver deux skieurs emportés par une avalanche en Savoie grâce à leur équipement de secours.",
-      "url": "https://www.midilibre.fr/2026/12/27/on-peut-parler-de-miracle-un-grand-espoir-du-judo-francais-sauve-deux-skieurs-pieges-par-une-avalanche-avec-son-frere-13721378.php",
-      "published_at": "2026-12-27T10:21:34+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/on-peut-parler-de-miracle-un-grand-espoir-du-judo-francais-sauve-deux-skieurs-pieges-par-une-avalanche-avec-son-frere-13721378.php",
-          "published_at": "2026-12-27T10:21:34+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 45.500299999999996,
-      "lon": 6.3571325014326465,
-      "geo_precision": "région",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 7
+      "id": 11
     },
     {
       "location": "La Courneuve",
@@ -1147,163 +1270,39 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 8
-    },
-    {
-      "location": "Yaoundé",
-      "title": "Bousculade mortelle au concert de Tiakola au Cameroun",
-      "summary": "Au moins neuf personnes sont mortes dans une bousculade survenue en amont du concert du rappeur français Tiakola au Cameroun.",
-      "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
-      "published_at": "2026-12-27T09:58:06+00:00",
-      "sources": "Le Figaro, Midi Libre",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
-          "published_at": "2026-12-27T09:58:06+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/les-gens-se-bousculaient-les-autres-se-poussaient-au-moins-neuf-morts-en-marge-dun-concert-du-rappeur-francais-tiakola-13721314.php",
-          "published_at": "2026-12-27T08:22:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CM",
-      "lat": 3.86667,
-      "lon": 11.51667,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": true,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "Paris",
-      "title": "Fermeture définitive du BHV Marais et de Parly 2",
-      "summary": "Le grand magasin parisien le BHV et sa succursale Parly 2 ferment définitivement leurs portes après cent soixante-dix ans d'histoire, faute de repreneur.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-      "published_at": "2026-12-27T09:56:14+00:00",
-      "sources": "Le Monde Société, Sud Ouest, L'Indépendant, Le Figaro, RFI France, Midi Libre",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-          "published_at": "2026-12-27T09:56:14+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/economie/conso-distribution/apres-170-ans-d-histoire-le-rideau-se-ferme-definitivement-sur-le-bhv-emblematique-grand-magasin-parisien-32039382.php",
-          "published_at": "2026-12-27T09:43:04+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/27/si-tout-le-monde-avait-joue-le-jeu-on-aurait-pu-sauvegarder-au-moins-150-emplois-ouvert-en-1856-le-bhv-emblematique-grand-magasin-de-paris-va-13721349.php",
-          "published_at": "2026-12-27T09:16:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227",
-          "published_at": "2026-12-27T09:04:16+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
-          "published_at": "2026-12-27T08:54:58+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/apres-170-ans-dexistence-le-bhv-marais-et-le-bhv-parly-2-ferment-definitivement-leurs-portes-ce-dimanche-faute-de-repreneur-13721285.php",
-          "published_at": "2026-12-27T06:40:08+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Dynamisme du secteur de l'écoconstruction à Felletin",
-      "summary": "La commune de Felletin se distingue par le succès de son lycée des métiers du bâtiment, qui dynamise l'économie locale et positionne la ville sur l'écoconstruction.",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html",
-      "published_at": "2026-12-27T06:30:04+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html",
-          "published_at": "2026-12-27T06:30:04+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Toulouse",
-      "title": "Tribunes et alertes concernant la gestion des urgences",
-      "summary": "Le directeur du SAMU alerte sur la surcharge de responsabilités confiée au service d'appel d'urgence et demande une réorganisation.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html",
-      "published_at": "2026-12-27T05:00:20+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/27/vincent-bounes-directeur-du-samu-31-ce-qu-on-nous-demande-est-impossible-et-nous-le-faisons-quand-meme-tous-les-jours_6825662_3232.html",
-          "published_at": "2026-12-27T05:00:20+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.60426,
-      "lon": 1.44367,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Tensions persistantes et escalade militaire au Proche-Orient",
-      "analysis": "Les récents développements au Liban, marqués par l'élimination d'un haut responsable du Hezbollah et les représailles sous forme de frappes israéliennes dans la vallée de la Bekaa, font planer un risque majeur sur la pérennité de la trêve en cours.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-      "published_at": "2026-12-27T11:24:35+00:00",
-      "sources": "Al Jazeera",
+      "title": "Intensification des conflits et tensions régionales en Europe de l'Est et au Proche-Orient",
+      "analysis": "La semaine a été marquée par une recrudescence des opérations militaires croisées entre la Russie et l'Ukraine, Kiev revendiquant l'utilisation de missiles balistiques nationaux tandis que les attaques aériennes massives se poursuivent de part et d'autre. Simultanément, le front israélo-libanais a connu une escalade marquée par des frappes d'envergure dans la vallée de la Bekaa suite à l'élimination de cadres militaires du Hezbollah.",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "published_at": "2026-12-27T18:07:13+00:00",
+      "sources": "NY Times, Le Monde International, Al Jazeera",
       "source_refs": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-          "published_at": "2026-12-27T11:24:35+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+          "published_at": "2026-12-27T18:07:13+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
+          "published_at": "2026-12-27T17:51:39+00:00",
           "date_kind": "published"
         },
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-          "published_at": "2026-12-27T03:11:59+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "published_at": "2026-12-27T16:30:35+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+          "published_at": "2026-12-27T11:24:35+00:00",
           "date_kind": "published"
         }
       ],
@@ -1312,28 +1311,88 @@
       "id": 1
     },
     {
-      "title": "Implication de l'Ukraine dans les conflits par proxy en Afrique",
-      "analysis": "Des analyses et rapports d'investigation récents soulignent la stratégie de Kiev consistant à ouvrir de nouveaux théâtres d'affrontements asymétriques contre la Russie en Afrique, notamment à travers un soutien logistique et technologique apporté à des groupes rebelles locaux.",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-      "published_at": "2026-12-27T10:00:59+00:00",
-      "sources": "NY Times, RFI · Europe",
+      "title": "Crises sanitaires et sécuritaires persistantes sur le continent africain",
+      "analysis": "Plusieurs pays africains font face à des urgences majeures, illustrées par la bousculade mortelle survenue lors d'un concert au Cameroun, la propagation rapide de l'épidémie d'Ebola en République démocratique du Congo accompagnée d'attaques contre les infrastructures médicales, ainsi que par les tensions frontalières entre le Soudan et l'Éthiopie.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+      "published_at": "2026-12-27T18:20:44+00:00",
+      "sources": "Le Monde International, Al Jazeera, RFI · Afrique",
       "source_refs": [
         {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-          "published_at": "2026-12-27T10:00:59+00:00",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+          "published_at": "2026-12-27T18:20:44+00:00",
           "date_kind": "published"
         },
         {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post",
-          "published_at": "2026-12-25T10:40:26+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+          "published_at": "2026-12-27T18:01:45+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+          "published_at": "2026-12-27T11:34:26+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261225-soudan-l-arm%C3%A9e-accuse-les-paramilitaires-des-fsr-d-avoir-attaqu%C3%A9-depuis-l-%C3%A9thiopie",
+          "published_at": "2026-12-25T16:54:17+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "tag": "Securite · 3/5",
       "id": 2
+    },
+    {
+      "title": "Pressions géopolitiques et sanctions économiques accrues autour de Cuba",
+      "analysis": "Les relations entre Washington et La Havane continuent de se détériorer sur fond de menaces politiques américaines et d'extension des sanctions économiques ciblant notamment les importations de technologies solaires chinoises, provoquant des réactions fermes de Pékin et des répercussions psychologiques et sociales sur la population cubaine.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+      "published_at": "2026-12-27T15:23:16+00:00",
+      "sources": "Al Jazeera, RFI · Amérique latine",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+          "published_at": "2026-12-27T15:23:16+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
+          "published_at": "2026-12-25T16:48:44+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Diplomatie · 3/5",
+      "id": 3
+    },
+    {
+      "title": "Incidents transfrontaliers et répercussions collatérales du conflit ukrainien en Europe",
+      "analysis": "Les répercussions de la guerre en Ukraine continuent de se faire sentir au-delà des zones de combat direct, comme en témoignent l'interception d'un objet volant non identifié identifié comme un missile russe en Finlande et les interrogations politiques en Serbie suite à des accusations de bombardement visant une usine locale.",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "published_at": "2026-12-27T16:54:42+00:00",
+      "sources": "NY Times",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+          "published_at": "2026-12-27T16:54:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "published_at": "2026-12-25T17:47:16+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Securite · 3/5",
+      "id": 4
     }
   ],
   "conflict_zones": [
