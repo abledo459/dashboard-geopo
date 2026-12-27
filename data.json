@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "updated_at": "27/12/2026 10:08 UTC",
+  "updated_at": "27/12/2026 10:41 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-27T10:08:43.347642+00:00",
-    "weekly_facts": "2026-12-27T10:08:43.347642+00:00",
-    "france_facts": "2026-12-27T10:08:43.347642+00:00",
+    "daily_facts": "2026-12-27T10:41:19.894128+00:00",
+    "weekly_facts": "2026-12-27T10:41:19.894128+00:00",
+    "france_facts": "2026-12-27T10:41:19.894128+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
     {
       "location": "Floride",
-      "title": "Déploiement militaire américain et tensions accrues autour de Cuba",
-      "analysis": "Les tensions s'intensifient entre les États-Unis et Cuba après des déclarations menaçantes de Donald Trump et l'ambassadeur américain à l'ONU qualifiant le régime de fragile. L'armée américaine a repositionné des avions ravitailleurs en Floride et renforcé sa présence à Guantánamo Bay, suscitant les critiques de législateurs américains sur l'absence d'approbation du Congrès. De son côté, le président cubain Miguel Diaz-Canel rejette toute reddition face à ce blocus et à la pression diplomatique.",
+      "title": "Tensions et mouvements militaires américains autour de Cuba",
+      "analysis": "Les tensions entre les États-Unis et Cuba s'intensifient avec le repositionnement d'une vingtaine d'avions ravitailleurs américains en Floride et le déploiement de troupes à Guantánamo Bay. Donald Trump a évoqué la possibilité d'une action militaire à venir, tandis que le président cubain Miguel Diaz-Canel a affirmé qu'il n'y aurait aucune reddition en cas d'attaque. Ces mouvements suscitent des inquiétudes parmi des parlementaires américains quant à la légalité d'un conflit sans l'approbation du Congrès.",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T08:33:11+00:00",
-      "sources": "BBC World, NY Times, Al Jazeera, France 24, The Guardian · Amérique latine, RFI · Amérique latine",
+      "sources": "BBC World, NY Times, Al Jazeera, France 24, The Guardian · Amérique latine, Le Monde International, RFI · Amérique latine",
       "source_refs": [
         {
           "source": "BBC World",
@@ -48,6 +48,12 @@
           "date_kind": "published"
         },
         {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+          "published_at": "2026-12-26T21:50:27+00:00",
+          "date_kind": "published"
+        },
+        {
           "source": "RFI · Amérique latine",
           "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride",
           "published_at": "2026-12-26T20:45:41+00:00",
@@ -72,7 +78,9 @@
       "target_lat": 21.5262,
       "target_lon": -77.95520495839112,
       "is_new": true,
-      "id": 1
+      "id": 1,
+      "primary_url": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
+      "editorial_mode": "fusion"
     },
     {
       "location": "Kiev",
@@ -145,13 +153,83 @@
       "id": 3
     },
     {
-      "location": "Liban",
-      "title": "Frappes israéliennes au Liban après la mort d'un haut responsable du Hezbollah",
-      "analysis": "L'armée israélienne a mené des frappes dans l'est du Liban et ordonné l'évacuation de secteurs, suite à l'élimination d'un haut responsable militaire du Hezbollah, Bilal Abou Issa. Il s'agit des premières opérations d'envergure de ce type menées sous la nouvelle direction israélienne depuis le cessez-le-feu.",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-      "published_at": "2026-12-27T08:20:34+00:00",
-      "sources": "RFI · Moyen-Orient, BBC World, The Guardian World",
+      "location": "Belgrade",
+      "title": "Élection présidentielle en Serbie après les explosions de Baric",
+      "analysis": "Les Serbes sont appelés aux urnes pour élire un nouveau président lors d'un scrutin qui se tient sous le choc des explosions inexpliquées survenues le 12 décembre dans une usine d'armement à Baric, ayant fait au moins vingt morts. Radomir Saicic, un professeur de 65 ans adoubé par la Liste étudiante majoritaire au Parlement, fait figure de grand favori de cette élection qui constitue une étape importante dans la transition démocratique du pays après la démission d'Aleksandar Vucic.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
+      "published_at": "2026-12-27T10:28:03+00:00",
+      "sources": "France 24, RFI · Europe, Le Monde International, France 24 · Europe",
       "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
+          "published_at": "2026-12-27T10:28:03+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
+          "published_at": "2026-12-27T10:18:19+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+          "published_at": "2026-12-27T05:28:32+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+          "published_at": "2026-12-26T19:31:12+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
+          "published_at": "2026-12-26T15:42:40+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261226-serbie-le-candidat-des-%C3%A9tudiants-favori-de-la-pr%C3%A9sidentielle-apr%C3%A8s-le-choc-de-l-explosion-%C3%A0-baric",
+          "published_at": "2026-12-26T12:21:54+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
+          "published_at": "2026-12-26T09:58:19+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "RS",
+      "lat": 44.80401,
+      "lon": 20.46513,
+      "geo_precision": "ville",
+      "region": "Europe",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
+      "editorial_mode": "fusion",
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Liban",
+      "title": "Frappes israéliennes au Liban et mort d'un haut responsable du Hezbollah",
+      "analysis": "L'armée israélienne a mené une série de frappes dans l'est du Liban et ordonné l'évacuation de secteurs, après avoir tué un haut responsable militaire du Hezbollah lors d'une frappe menée dans la région de Dohat al-Hoss, près de Beyrouth. Le Hezbollah a confirmé la mort de son commandant, identifié par certaines sources comme Mohammed Ali Charaf ou Bilal Abou Issa. Il s'agit des premières opérations d'envergure de ce type depuis septembre dans le pays.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
+      "published_at": "2026-12-27T10:11:49+00:00",
+      "sources": "France 24, RFI · Moyen-Orient, BBC World, The Guardian World",
+      "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
+          "published_at": "2026-12-27T10:11:49+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "RFI · Moyen-Orient",
           "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
@@ -162,6 +240,12 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-27T06:48:17+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
+          "published_at": "2026-12-27T06:10:12+00:00",
           "date_kind": "published"
         },
         {
@@ -185,8 +269,48 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": false,
-      "id": 4
+      "is_new": true,
+      "id": 5,
+      "primary_url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
+      "editorial_mode": "fusion"
+    },
+    {
+      "location": "Tel-Aviv",
+      "title": "Violentes manifestations et heurts à Tel-Aviv contre le gouvernement israélien",
+      "analysis": "Une manifestation convoquée par l'ancien Premier ministre Benjamin Netanyahu pour contester le nouveau gouvernement de Gadi Eisenkot a dégénéré en affrontements à Tel-Aviv. Les heurts avec les forces de l'ordre ont fait plusieurs blessés parmi les policiers et conduit à de nombreuses interpellations.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
+      "published_at": "2026-12-27T09:54:29+00:00",
+      "sources": "France 24, The Guardian World, RFI · Moyen-Orient",
+      "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
+          "published_at": "2026-12-27T09:54:29+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "published_at": "2026-12-27T09:45:53+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
+          "published_at": "2026-12-26T21:12:54+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IL",
+      "lat": 32.08088,
+      "lon": 34.78057,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 6
     },
     {
       "location": "Bangladesh",
@@ -234,8 +358,8 @@
       "target_lon": 80.23260158046696,
       "primary_url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
       "editorial_mode": "fusion",
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Pologne",
@@ -261,51 +385,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Serbie",
-      "title": "Élection présidentielle en Serbie",
-      "analysis": "Les électeurs serbes élisent leur président lors d'un scrutin marquant une étape de la transition démocratique. Le candidat de la Liste étudiante, Radomir Saicic, fait figure de grand favori.",
-      "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-      "published_at": "2026-12-27T05:28:32+00:00",
-      "sources": "RFI · Europe, Le Monde International, France 24, France 24 · Europe",
-      "source_refs": [
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-          "published_at": "2026-12-27T05:28:32+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
-          "published_at": "2026-12-26T19:31:12+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
-          "published_at": "2026-12-26T15:42:40+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
-          "published_at": "2026-12-26T09:58:19+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "RS",
-      "lat": 44.19829415090177,
-      "lon": 19.900707742361366,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": false,
-      "id": 7
+      "id": 8
     },
     {
       "location": "Beyrouth",
@@ -340,7 +420,7 @@
       "target_lat": 33.89332,
       "target_lon": 35.50157,
       "is_new": false,
-      "id": 8
+      "id": 9
     },
     {
       "location": "États-Unis",
@@ -369,7 +449,7 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 9
+      "id": 10
     },
     {
       "location": "Tchad",
@@ -419,7 +499,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 10
+      "id": 11
     },
     {
       "location": "États-Unis",
@@ -450,33 +530,7 @@
       "region": "Amérique du Nord",
       "domain": "Diplomatie",
       "score": "4/5",
-      "is_new": true,
-      "id": 11
-    },
-    {
-      "location": "Iran",
-      "title": "Un pétrolier en feu après une collision dans le détroit d'Hormuz",
-      "analysis": "Un pétrolier a pris feu dans le détroit d'Hormuz après avoir heurté une mine maritime, selon les autorités navales iraniennes.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "published_at": "2026-12-26T16:55:29+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-          "published_at": "2026-12-26T16:55:29+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IR",
-      "lat": 32.4022,
-      "lon": 55.28226431313324,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "id": 12
     },
     {
@@ -578,7 +632,7 @@
       "region": "Amérique latine",
       "domain": "Climat",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "id": 15
     },
     {
@@ -613,7 +667,7 @@
       "target_location": "Washington",
       "target_lat": 38.89511,
       "target_lon": -77.03637,
-      "is_new": true,
+      "is_new": false,
       "id": 16
     },
     {
@@ -646,9 +700,35 @@
       "id": 17
     },
     {
+      "location": "Brésil",
+      "title": "Incendie mortel dans une maison de retraite au Brésil",
+      "analysis": "Un incendie s'est déclaré dans une maison de retraite dans le sud du Brésil le jour de Noël, faisant plus d'une dizaine de morts, selon les informations rapportées par les sources locales.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "published_at": "2026-12-27T10:33:45+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+          "published_at": "2026-12-27T10:33:45+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BR",
+      "lat": -14.23735,
+      "lon": -44.971711707572496,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 18
+    },
+    {
       "location": "Yaoundé",
-      "title": "Bousculade mortelle lors d'un concert à Yaoundé",
-      "analysis": "Une bousculade survenue avant un concert du rappeur français Tiakola a provoqué la mort d'au moins neuf personnes à Yaoundé. Cet événement tragique intervient une semaine après l'interruption d'un précédent spectacle de l'artiste à Abidjan, marquant une nouvelle perturbation dans sa tournée.",
+      "title": "Mouvement de foule tragique lors d'un concert au Cameroun",
+      "analysis": "Une bousculade survenue avant un concert du rappeur français Tiakola à Yaoundé a entraîné la mort de plusieurs personnes, une semaine après un incident similaire à Abidjan.",
       "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
       "published_at": "2026-12-27T09:42:49+00:00",
       "sources": "Le Monde International",
@@ -668,8 +748,8 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 18
+      "is_new": false,
+      "id": 19
     },
     {
       "location": "Yaoundé",
@@ -707,7 +787,7 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 19
+      "id": 20
     },
     {
       "location": "Queensland",
@@ -731,38 +811,6 @@
       "geo_precision": "région",
       "region": "Océanie",
       "domain": "Climat",
-      "score": "3/5",
-      "is_new": true,
-      "id": 20
-    },
-    {
-      "location": "Asuncion",
-      "title": "Le Brésil déploie une mission humanitaire au Paraguay face aux inondations",
-      "analysis": "Le président brésilien a ordonné une mission humanitaire au Paraguay, où les inondations exacerbées par El Niño ont provoqué des dizaines de morts et conduit la capitale à décréter l'état de catastrophe climatique.",
-      "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-      "published_at": "2026-12-27T03:39:22+00:00",
-      "sources": "Le Monde International, MercoPress · Amérique latine",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-          "published_at": "2026-12-27T03:39:22+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "MercoPress · Amérique latine",
-          "url": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "published_at": "2026-12-26T01:34:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "PY",
-      "lat": -25.28646,
-      "lon": -57.647,
-      "geo_precision": "ville",
-      "region": "Amérique latine",
-      "domain": "Securite",
       "score": "3/5",
       "is_new": false,
       "id": 21
@@ -813,18 +861,148 @@
       "target_lon": 73.04329,
       "primary_url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
       "editorial_mode": "fusion",
-      "is_new": true,
+      "is_new": false,
       "id": 22
     }
   ],
   "france_facts": [
+    {
+      "location": "Guyane",
+      "title": "Visite de Sébastien Lecornu en Guyane",
+      "summary": "Sébastien Lecornu se rendra auprès des militaires engagés dans l'opération Harpie de lutte contre l'orpaillage illégal.",
+      "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
+      "published_at": "2026-12-27T10:34:21+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
+          "published_at": "2026-12-27T10:34:21+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 3.9242,
+      "lon": -53.03850803964758,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "France",
+      "title": "Meeting de Teddy Riner en Guadeloupe pour la présidentielle",
+      "summary": "Le champion olympique de judo Teddy Riner a tenu son premier meeting de campagne pour l'élection présidentielle devant plus de 400 personnes en Guadeloupe, son île natale.",
+      "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+      "published_at": "2026-12-27T10:30:57+00:00",
+      "sources": "France 24 France, Midi Libre, Le Figaro, L'Indépendant, Le Monde Politique",
+      "source_refs": [
+        {
+          "source": "France 24 France",
+          "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+          "published_at": "2026-12-27T10:30:57+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/27/presidentielle-2027-teddy-riner-de-retour-dans-la-course-depuis-sa-terre-natale-en-guadeloupe-13721363.php",
+          "published_at": "2026-12-27T09:40:20+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "published_at": "2026-12-27T09:29:46+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/27/presidentielle-2027-teddy-riner-prend-un-bain-de-foule-pour-son-premier-meeting-en-guadeloupe-13721308.php",
+          "published_at": "2026-12-27T08:11:04+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+          "published_at": "2026-12-27T05:55:29+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 2
+    },
+    {
+      "location": "Savoie",
+      "title": "Sauvetage de skieurs par un judoka en Savoie",
+      "summary": "Un grand espoir du judo français et son frère ont permis de sauver deux skieurs emportés par une avalanche en Savoie grâce à leur équipement de secours.",
+      "url": "https://www.midilibre.fr/2026/12/27/on-peut-parler-de-miracle-un-grand-espoir-du-judo-francais-sauve-deux-skieurs-pieges-par-une-avalanche-avec-son-frere-13721378.php",
+      "published_at": "2026-12-27T10:21:34+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/27/on-peut-parler-de-miracle-un-grand-espoir-du-judo-francais-sauve-deux-skieurs-pieges-par-une-avalanche-avec-son-frere-13721378.php",
+          "published_at": "2026-12-27T10:21:34+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 45.500299999999996,
+      "lon": 6.3571325014326465,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Yaoundé",
+      "title": "Bousculade mortelle au concert de Tiakola au Cameroun",
+      "summary": "Au moins neuf personnes sont mortes dans une bousculade survenue en amont du concert du rappeur français Tiakola au Cameroun.",
+      "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
+      "published_at": "2026-12-27T09:58:06+00:00",
+      "sources": "Le Figaro, Midi Libre",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
+          "published_at": "2026-12-27T09:58:06+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/27/les-gens-se-bousculaient-les-autres-se-poussaient-au-moins-neuf-morts-en-marge-dun-concert-du-rappeur-francais-tiakola-13721314.php",
+          "published_at": "2026-12-27T08:22:45+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CM",
+      "lat": 3.86667,
+      "lon": 11.51667,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": true,
+      "is_new": true,
+      "id": 4
+    },
     {
       "location": "Paris",
       "title": "Fermeture définitive du BHV Marais et de Parly 2",
       "summary": "Le grand magasin parisien le BHV et sa succursale Parly 2 ferment définitivement leurs portes après cent soixante-dix ans d'histoire, faute de repreneur.",
       "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
       "published_at": "2026-12-27T09:56:14+00:00",
-      "sources": "Le Monde Société, Sud Ouest, RFI France, Midi Libre, Le Figaro",
+      "sources": "Le Monde Société, Sud Ouest, L'Indépendant, Le Figaro, RFI France, Midi Libre",
       "source_refs": [
         {
           "source": "Le Monde Société",
@@ -839,6 +1017,18 @@
           "date_kind": "published"
         },
         {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/27/si-tout-le-monde-avait-joue-le-jeu-on-aurait-pu-sauvegarder-au-moins-150-emplois-ouvert-en-1856-le-bhv-emblematique-grand-magasin-de-paris-va-13721349.php",
+          "published_at": "2026-12-27T09:16:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227",
+          "published_at": "2026-12-27T09:04:16+00:00",
+          "date_kind": "published"
+        },
+        {
           "source": "RFI France",
           "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
           "published_at": "2026-12-27T08:54:58+00:00",
@@ -848,12 +1038,6 @@
           "source": "Midi Libre",
           "url": "https://www.midilibre.fr/2026/12/27/apres-170-ans-dexistence-le-bhv-marais-et-le-bhv-parly-2-ferment-definitivement-leurs-portes-ce-dimanche-faute-de-repreneur-13721285.php",
           "published_at": "2026-12-27T06:40:08+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/l-emblematique-bhv-ferme-definitivement-ses-portes-ce-dimanche-20261227",
-          "published_at": "2026-12-27T03:25:36+00:00",
           "date_kind": "published"
         }
       ],
@@ -865,7 +1049,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 1
+      "id": 5
     },
     {
       "location": "Pantin",
@@ -895,8 +1079,8 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 2
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Montpellier",
@@ -920,8 +1104,8 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "France",
@@ -946,7 +1130,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 4
+      "id": 8
     },
     {
       "location": "Narbonne",
@@ -971,63 +1155,7 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 5
-    },
-    {
-      "location": "Nice",
-      "title": "Blessure grave causée par une borne escamotable à Nice",
-      "summary": "Une habitante exprime son mécontentement après avoir été sévèrement blessée et avoir eu le coude cassé par une borne escamotable.",
-      "url": "https://www.midilibre.fr/2026/12/27/elle-se-releve-avec-le-coude-casse-une-femme-severement-blessee-apres-avoir-ete-percutee-par-une-borne-escamotable-13720714.php",
-      "published_at": "2026-12-27T06:01:06+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/elle-se-releve-avec-le-coude-casse-une-femme-severement-blessee-apres-avoir-ete-percutee-par-une-borne-escamotable-13720714.php",
-          "published_at": "2026-12-27T06:01:06+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.70313,
-      "lon": 7.26608,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Guadeloupe",
-      "title": "Meeting de Teddy Riner en Guadeloupe pour la présidentielle",
-      "summary": "Le candidat à l'élection présidentielle a tenu son premier meeting de campagne dans son archipel natal afin de récolter des parrainages.",
-      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
-      "published_at": "2026-12-27T05:55:29+00:00",
-      "sources": "Le Monde Politique, Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
-          "published_at": "2026-12-27T05:55:29+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
-          "published_at": "2026-12-27T05:08:25+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 16.15495,
-      "lon": -61.67596017138991,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 7
+      "id": 9
     },
     {
       "location": "Toulouse",
@@ -1052,7 +1180,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 8
+      "id": 10
     },
     {
       "location": "Ajaccio",
@@ -1077,7 +1205,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 9
+      "id": 11
     },
     {
       "location": "Meurthe-et-Moselle",
@@ -1120,77 +1248,57 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Évolution de la météo en France pour la fin d'année",
-      "summary": "Après une période de grande douceur, la météo en France s'apprête à changer pour laisser place à un temps plus froid et agité à l'approche de la Saint-Sylvestre.",
-      "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226",
-      "published_at": "2026-12-26T21:46:07+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226",
-          "published_at": "2026-12-26T21:46:07+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Paris",
-      "title": "Interpellations à Paris après des manifestations sauvages",
-      "summary": "Vingt-huit personnes ont été interpellées à Paris par la Préfecture de police à la suite de dégradations commises lors de manifestations sauvages.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
-      "published_at": "2026-12-26T18:09:50+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
-          "published_at": "2026-12-26T18:09:50+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Pression accrue des États-Unis et mesures d'isolement contre Cuba",
-      "analysis": "Washington accentue ses pressions diplomatiques et économiques sur Cuba, envisageant potentiellement une intervention militaire et interceptant des approvisionnements en carburant à destination de l'île. En réaction, La Havane renforce sa préparation militaire tandis qu'un potentiel successeur émerge au sein du pouvoir.",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-      "published_at": "2026-12-27T08:03:35+00:00",
-      "sources": "NY Times, Al Jazeera, RFI · Amérique latine",
+      "title": "Reprise des hostilités et incidents frontaliers après la trêve en Ukraine",
+      "analysis": "La trêve de Noël décrétée entre la Russie et l'Ukraine a pris fin, marquée par des violations signalées de part et d'autre, des attaques de missiles balistiques sur Kiev et la chute d'un drone en territoire polonais, illustrant la fragilité persistante du répit.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+      "published_at": "2026-12-27T05:37:23+00:00",
+      "sources": "Le Monde International, France 24 · Europe, RFI · Europe",
       "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+          "published_at": "2026-12-27T05:37:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+          "published_at": "2026-12-25T10:05:59+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+          "published_at": "2026-12-25T06:15:13+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Securite · 4/5",
+      "id": 1
+    },
+    {
+      "title": "Tensions géopolitiques accrues autour du régime cubain et pressions américaines",
+      "analysis": "Washington accentue sa pression sur Cuba en évoquant une possible intervention militaire future et en entravant l'approvisionnement énergétique de l'île, tandis que La Havane tente de renforcer sa préparation et promeut de nouveaux dirigeants.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+      "published_at": "2026-12-27T10:14:17+00:00",
+      "sources": "Al Jazeera, NY Times, RFI · Amérique latine",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+          "published_at": "2026-12-27T10:14:17+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "NY Times",
           "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
           "published_at": "2026-12-27T08:03:35+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-          "published_at": "2026-12-27T05:06:12+00:00",
           "date_kind": "published"
         },
         {
@@ -1208,43 +1316,37 @@
       ],
       "verification": "rss_reviewed",
       "tag": "Diplomatie · 4/5",
-      "id": 1
+      "id": 2
     },
     {
-      "title": "Fin de la trêve de Noël et reprise des hostilités entre la Russie et l'Ukraine",
-      "analysis": "La trêve de quarante-huit heures convenue entre Moscou et Kiev pour les fêtes a officiellement pris fin, malgré un respect global durant son application. Les frappes et alertes aux missiles ont immédiatement repris, soulignant la fragilité des perspectives de désescalade dans le conflit.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
-      "published_at": "2026-12-25T10:05:59+00:00",
-      "sources": "France 24 · Europe, RFI · Europe",
+      "title": "Crise politique et contestations populaires en Israël autour du gouvernement",
+      "analysis": "Des manifestations d'envergure menées par des partisans de l'ancien Premier ministre Benjamin Netanyahu ont dégénéré en affrontements violents avec la police à Tel-Aviv, sur fond de désaccords profonds concernant la nouvelle direction politique.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T09:13:58+00:00",
+      "sources": "BBC World, NY Times, Al Jazeera",
       "source_refs": [
         {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
-          "published_at": "2026-12-25T10:05:59+00:00",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T09:13:58+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
-          "published_at": "2026-12-25T10:04:46+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "published_at": "2026-12-27T07:17:21+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
-          "published_at": "2026-12-25T06:17:11+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
-          "published_at": "2026-12-25T06:15:13+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+          "published_at": "2026-12-26T23:26:07+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "tag": "Securite · 4/5",
-      "id": 2
+      "id": 3
     }
   ],
   "conflict_zones": [
