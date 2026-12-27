@@ -1,22 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "27/12/2026 06:36 UTC",
+  "updated_at": "27/12/2026 10:08 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-27T06:36:40.496654+00:00",
-    "weekly_facts": "2026-12-27T06:36:40.496654+00:00",
-    "france_facts": "2026-12-27T06:36:40.496654+00:00",
+    "daily_facts": "2026-12-27T10:08:43.347642+00:00",
+    "weekly_facts": "2026-12-27T10:08:43.347642+00:00",
+    "france_facts": "2026-12-27T10:08:43.347642+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
     {
-      "location": "Washington",
-      "title": "Tensions entre les États-Unis et Cuba : menaces d'intervention militaire et renforcement des troupes",
-      "analysis": "Le président américain Donald Trump a évoqué une éventuelle intervention militaire contre Cuba et un repositionnement de moyens militaires, suscitant des réactions de rejet au Congrès et l'avertissement de Pékin face aux sanctions visant les importations solaires.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-      "published_at": "2026-12-26T22:47:40+00:00",
-      "sources": "The Guardian · Amérique latine, RFI · Amérique latine",
+      "location": "Floride",
+      "title": "Déploiement militaire américain et tensions accrues autour de Cuba",
+      "analysis": "Les tensions s'intensifient entre les États-Unis et Cuba après des déclarations menaçantes de Donald Trump et l'ambassadeur américain à l'ONU qualifiant le régime de fragile. L'armée américaine a repositionné des avions ravitailleurs en Floride et renforcé sa présence à Guantánamo Bay, suscitant les critiques de législateurs américains sur l'absence d'approbation du Congrès. De son côté, le président cubain Miguel Diaz-Canel rejette toute reddition face à ce blocus et à la pression diplomatique.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T08:33:11+00:00",
+      "sources": "BBC World, NY Times, Al Jazeera, France 24, The Guardian · Amérique latine, RFI · Amérique latine",
       "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T08:33:11+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+          "published_at": "2026-12-27T08:03:35+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+          "published_at": "2026-12-27T05:06:12+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
+          "published_at": "2026-12-27T03:15:54+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "The Guardian · Amérique latine",
           "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
@@ -34,25 +58,19 @@
           "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
           "published_at": "2026-12-25T16:48:44+00:00",
           "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
-          "published_at": "2026-12-25T06:59:43+00:00",
-          "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "US",
-      "lat": 38.89511,
-      "lon": -77.03637,
-      "geo_precision": "ville",
+      "lat": 28.0735,
+      "lon": -81.68207287244577,
+      "geo_precision": "région",
       "region": "Amérique du Nord",
-      "domain": "Diplomatie",
+      "domain": "Securite",
       "score": "5/5",
-      "target_location": "La Havane",
-      "target_lat": 23.13302,
-      "target_lon": -82.38304,
+      "target_location": "Cuba",
+      "target_lat": 21.5262,
+      "target_lon": -77.95520495839112,
       "is_new": true,
       "id": 1
     },
@@ -123,21 +141,39 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "5/5",
-      "is_new": true,
+      "is_new": false,
       "id": 3
     },
     {
       "location": "Liban",
-      "title": "Frappe aérienne israélienne près de Beyrouth",
-      "analysis": "L'armée israélienne a mené une frappe dans la zone du mont Liban tuant un haut commandant militaire du Hezbollah, marquant la première opération de cette envergure près de la capitale depuis le cessez-le-feu de juin.",
-      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "published_at": "2026-12-27T05:40:00+00:00",
-      "sources": "The Guardian World",
+      "title": "Frappes israéliennes au Liban après la mort d'un haut responsable du Hezbollah",
+      "analysis": "L'armée israélienne a mené des frappes dans l'est du Liban et ordonné l'évacuation de secteurs, suite à l'élimination d'un haut responsable militaire du Hezbollah, Bilal Abou Issa. Il s'agit des premières opérations d'envergure de ce type menées sous la nouvelle direction israélienne depuis le cessez-le-feu.",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
+      "published_at": "2026-12-27T08:20:34+00:00",
+      "sources": "RFI · Moyen-Orient, BBC World, The Guardian World",
       "source_refs": [
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
+          "published_at": "2026-12-27T08:20:34+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T06:48:17+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "The Guardian World",
           "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
           "published_at": "2026-12-27T05:40:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
+          "published_at": "2026-12-26T23:06:45+00:00",
           "date_kind": "published"
         }
       ],
@@ -149,11 +185,57 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "target_location": "Liban",
-      "target_lat": 33.8686,
-      "target_lon": 35.91391552810779,
-      "is_new": true,
+      "is_new": false,
       "id": 4
+    },
+    {
+      "location": "Bangladesh",
+      "title": "Tensions politiques et avertissement sur le retour de Sheikh Hasina au Bangladesh",
+      "analysis": "Des tensions et des violences éclatent au Bangladesh à l'approche du retour annoncé de l'ancienne Première ministre déchue Sheikh Hasina, exilée en Inde depuis 2024. Condamnée à mort par contumace pour crimes contre l'humanité, elle prévoit de tenter d'entrer dans le pays par le poste-frontière de Benapole. Le procureur général a averti qu'elle ferait l'objet d'une arrestation immédiate en cas de retour. Des partisans ont dressé des barricades, incendié des voitures et affronté la police dans le sud du pays.",
+      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "published_at": "2026-12-27T07:15:17+00:00",
+      "sources": "The Guardian World, BBC World, Al Jazeera, RFI · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "published_at": "2026-12-27T07:15:17+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:14:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+          "published_at": "2026-12-26T15:13:38+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
+          "published_at": "2026-12-26T15:09:11+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BD",
+      "lat": 23.689149999999998,
+      "lon": 90.24924314573428,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Inde",
+      "target_lat": 21.791249999999998,
+      "target_lon": 80.23260158046696,
+      "primary_url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "editorial_mode": "fusion",
+      "is_new": true,
+      "id": 5
     },
     {
       "location": "Pologne",
@@ -178,8 +260,8 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Serbie",
@@ -223,7 +305,7 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 6
+      "id": 7
     },
     {
       "location": "Beyrouth",
@@ -257,35 +339,6 @@
       "target_location": "Beyrouth",
       "target_lat": 33.89332,
       "target_lon": 35.50157,
-      "is_new": true,
-      "id": 7
-    },
-    {
-      "location": "Riyadh",
-      "title": "Attaque de missiles à Riyad",
-      "analysis": "Des attaques attribuées aux Houthis ont causé des victimes civiles dans la capitale saoudienne, constituant un regain de tension dans le conflit yéménite.",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-      "published_at": "2026-12-26T20:45:09+00:00",
-      "sources": "NY Times",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-          "published_at": "2026-12-26T20:45:09+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "SA",
-      "lat": 24.68773,
-      "lon": 46.72185,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Riyadh",
-      "target_lat": 24.68773,
-      "target_lon": 46.72185,
       "is_new": false,
       "id": 8
     },
@@ -369,6 +422,64 @@
       "id": 10
     },
     {
+      "location": "États-Unis",
+      "title": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
+      "analysis": "Le Congrès américain a voté massivement pour renverser le veto de Donald Trump concernant la loi sur la transparence des fichiers Epstein II, infligeant un camouflet à l'administration sortante. Des législateurs démocrates accentuent la pression sur le département de la justice pour obtenir la publication intégrale des documents d'enquête, promettant de poursuivre le dossier dès le début de la nouvelle mandature parlementaire.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "published_at": "2026-12-26T17:24:42+00:00",
+      "sources": "The Guardian World, The Guardian · Amérique du Nord",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+          "published_at": "2026-12-26T17:24:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique du Nord",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+          "published_at": "2026-12-25T12:00:54+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "is_new": true,
+      "id": 11
+    },
+    {
+      "location": "Iran",
+      "title": "Un pétrolier en feu après une collision dans le détroit d'Hormuz",
+      "analysis": "Un pétrolier a pris feu dans le détroit d'Hormuz après avoir heurté une mine maritime, selon les autorités navales iraniennes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-26T16:55:29+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "published_at": "2026-12-26T16:55:29+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 32.4022,
+      "lon": 55.28226431313324,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 12
+    },
+    {
       "location": "Japon",
       "title": "Hausse du financement des troupes américaines par le Japon",
       "analysis": "Sous la pression de l'administration américaine, le Japon a accepté d'augmenter significativement sa contribution financière pour la présence des troupes américaines sur son territoire pour les prochaines années.",
@@ -395,7 +506,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 11
+      "id": 13
     },
     {
       "location": "La Havane",
@@ -430,12 +541,85 @@
       "target_lat": 38.89511,
       "target_lon": -77.03637,
       "is_new": false,
-      "id": 12
+      "id": 14
+    },
+    {
+      "location": "Esmeraldas",
+      "title": "Intempéries et glissements de terrain dévastateurs en Équateur",
+      "analysis": "Des pluies diluviennes et des inondations ont frappé la province côtière d'Esmeraldas en Équateur, provoquant des glissements de terrain qui ont fait au moins dix-sept morts selon un bilan provisoire. Cette catastrophe s'inscrit dans un contexte d'intempéries aggravées par le phénomène climatique El Niño dans la région.",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "published_at": "2026-12-26T07:27:33+00:00",
+      "sources": "The Guardian · Amérique latine, BBC · Amérique latine, RFI · Amérique latine",
+      "source_refs": [
+        {
+          "source": "The Guardian · Amérique latine",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "published_at": "2026-12-26T07:27:33+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC · Amérique latine",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T03:50:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
+          "published_at": "2026-12-26T03:26:22+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "EC",
+      "lat": 0.9592,
+      "lon": -79.65397,
+      "geo_precision": "ville",
+      "region": "Amérique latine",
+      "domain": "Climat",
+      "score": "4/5",
+      "is_new": true,
+      "id": 15
+    },
+    {
+      "location": "Pékin",
+      "title": "Mises en garde de la Chine face aux restrictions américaines sur les puces",
+      "analysis": "Pékin a vivement réagi en promettant des mesures de rétorsion et un chaos international si les États-Unis venaient à durcir leurs restrictions sur l'exportation de semi-conducteurs vers la Chine. Cette escalade verbale intervient alors que le président américain Donald Trump lui-même a reconnu qu'une telle législation risquait d'engendrer une guerre commerciale à grande échelle.",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+      "published_at": "2026-12-26T02:27:03+00:00",
+      "sources": "RFI · Asie-Pacifique, BBC · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+          "published_at": "2026-12-26T02:27:03+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC · Asie-Pacifique",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T14:01:20+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CN",
+      "lat": 39.9075,
+      "lon": 116.39723,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "Washington",
+      "target_lat": 38.89511,
+      "target_lon": -77.03637,
+      "is_new": true,
+      "id": 16
     },
     {
       "location": "Khartoum",
-      "title": "Affrontements frontaliers et tensions entre le Soudan et l'Éthiopie",
-      "analysis": "Des heurts armés à la frontière ont fait plusieurs morts sur fond de tensions accrues entre Khartoum et Addis-Abeba. L'armée soudanaise impute à l'Éthiopie des attaques de drones menées depuis son territoire.",
+      "title": "Soudan : tensions frontalières et affrontements avec l'Éthiopie",
+      "analysis": "Des affrontements armés à la frontière entre le Soudan et l'Éthiopie ont causé la mort de plusieurs personnes selon une source médicale. Les Forces armées soudanaises ont publiquement accusé l'Éthiopie d'abriter des points de départ pour des attaques de drones sur leur territoire, entraînant une montée des tensions diplomatiques et sécuritaires.",
       "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
       "published_at": "2026-12-25T15:36:48+00:00",
       "sources": "France 24 · Afrique",
@@ -453,52 +637,58 @@
       "lon": 32.53241,
       "geo_precision": "ville",
       "region": "Afrique",
-      "domain": "Diplomatie",
+      "domain": "Securite",
       "score": "4/5",
       "target_location": "Addis Abeba",
       "target_lat": 9.02497,
       "target_lon": 38.74689,
-      "is_new": true,
-      "id": 13
+      "is_new": false,
+      "id": 17
     },
     {
-      "location": "Niger",
-      "title": "Ultimatum et expulsions de nomades Mahamid au Niger",
-      "analysis": "Les autorités nigériennes ont fixé une échéance pour le départ de membres de la communauté Mahamid, provoquant la fuite de milliers de personnes vers les pays voisins. Face à cet afflux, le Nigeria a fermé une portion de sa frontière pour des motifs sécuritaires.",
-      "url": "https://www.rfi.fr/fr/afrique/20261227-expuls%C3%A9s-du-niger-leur-pays-natal-des-nomades-arabes-mahamid-t%C3%A9moignent-rien-n-a-%C3%A9t%C3%A9-%C3%A9pargn%C3%A9",
-      "published_at": "2026-12-27T05:33:11+00:00",
-      "sources": "RFI · Afrique",
+      "location": "Yaoundé",
+      "title": "Bousculade mortelle lors d'un concert à Yaoundé",
+      "analysis": "Une bousculade survenue avant un concert du rappeur français Tiakola a provoqué la mort d'au moins neuf personnes à Yaoundé. Cet événement tragique intervient une semaine après l'interruption d'un précédent spectacle de l'artiste à Abidjan, marquant une nouvelle perturbation dans sa tournée.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+      "published_at": "2026-12-27T09:42:49+00:00",
+      "sources": "Le Monde International",
       "source_refs": [
         {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261227-expuls%C3%A9s-du-niger-leur-pays-natal-des-nomades-arabes-mahamid-t%C3%A9moignent-rien-n-a-%C3%A9t%C3%A9-%C3%A9pargn%C3%A9",
-          "published_at": "2026-12-27T05:33:11+00:00",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+          "published_at": "2026-12-27T09:42:49+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "NE",
-      "lat": 17.49795,
-      "lon": 9.877632761547487,
-      "geo_precision": "pays",
+      "country_code": "CM",
+      "lat": 3.86667,
+      "lon": 11.51667,
+      "geo_precision": "ville",
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
       "is_new": true,
-      "id": 14
+      "id": 18
     },
     {
       "location": "Yaoundé",
-      "title": "Mouvement de foule tragique lors d'un concert au Cameroun",
-      "analysis": "Une bousculade survenue dans un stade à Yaoundé avant un concert a causé la mort de plusieurs personnes et fait de nombreux blessés. Aucun bilan officiel définitif n'a été communiqué par les autorités pour le moment.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T05:20:03+00:00",
-      "sources": "BBC World, RFI · Afrique",
+      "title": "Cameroun : bousculade mortelle lors d'un concert à Yaoundé",
+      "analysis": "Une bousculade survenue à l'entrée d'un concert du rappeur Tiakola à Yaoundé, au Cameroun, a provoqué la mort de plusieurs personnes, majoritairement des jeunes filles selon les autorités sanitaires. Le drame s'est produit alors que des milliers de spectateurs tentaient d'accéder au site, entraînant des mouvements de foule et des piétinements.",
+      "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+      "published_at": "2026-12-27T09:32:06+00:00",
+      "sources": "France 24, BBC World, RFI · Afrique",
       "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+          "published_at": "2026-12-27T09:32:06+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T05:20:03+00:00",
+          "published_at": "2026-12-27T07:26:19+00:00",
           "date_kind": "published"
         },
         {
@@ -516,8 +706,34 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
+      "is_new": false,
+      "id": 19
+    },
+    {
+      "location": "Queensland",
+      "title": "Alerte cyclonique en Australie",
+      "analysis": "Les autorités du Queensland se préparent à faire face au premier cyclone de la saison, issu d'une dépression tropicale en développement au large de la péninsule du Cap York. En parallèle, des risques d'incendies de forêt catastrophiques sont annoncés dans le sud du pays.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "published_at": "2026-12-27T06:21:25+00:00",
+      "sources": "The Guardian World",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+          "published_at": "2026-12-27T06:21:25+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "AU",
+      "lat": -19.9237,
+      "lon": 143.0591766891892,
+      "geo_precision": "région",
+      "region": "Océanie",
+      "domain": "Climat",
+      "score": "3/5",
       "is_new": true,
-      "id": 15
+      "id": 20
     },
     {
       "location": "Asuncion",
@@ -548,108 +764,39 @@
       "region": "Amérique latine",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 16
-    },
-    {
-      "location": "République dominicaine",
-      "title": "Saisie d'un chargement de carburant destiné à Cuba par la République dominicaine",
-      "analysis": "Les autorités dominicaines ont saisi un chargement de carburant destiné à Cuba sur un navire, avec l'assistance de services gouvernementaux américains.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-      "published_at": "2026-12-27T00:00:02+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-          "published_at": "2026-12-27T00:00:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "DO",
-      "lat": 18.76745,
-      "lon": -71.22836604591637,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "target_location": "Cuba",
-      "target_lat": 21.5262,
-      "target_lon": -77.95520495839112,
-      "is_new": true,
-      "id": 17
-    },
-    {
-      "location": "Massachusetts",
-      "title": "Bilan record des décès dans les centres de détention de l'ICE",
-      "analysis": "L'année a enregistré un nombre record de décès de migrants en détention sous l'égide de l'Immigration and Customs Enforcement. Parallèlement, une juge fédérale a ordonné à l'agence de cesser de dissimuler les lieux de détention des personnes sous le coup d'ordres d'expulsion.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
-      "published_at": "2026-12-26T22:44:23+00:00",
-      "sources": "The Guardian World, The Guardian · Amérique du Nord",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
-          "published_at": "2026-12-26T22:44:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique du Nord",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
-          "published_at": "2026-12-25T00:02:41+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 42.16015,
-      "lon": -72.08367073197017,
-      "geo_precision": "région",
-      "region": "Amérique du Nord",
-      "domain": "Securite",
-      "score": "3/5",
       "is_new": false,
-      "id": 18
-    },
-    {
-      "location": "Bangladesh",
-      "title": "Tensions politiques au Bangladesh",
-      "analysis": "L'approche du retour annoncé de l'ancienne cheffe du gouvernement Sheikh Hasina a entraîné des heurts et des dégradations de véhicules dans le pays.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "published_at": "2026-12-26T15:13:38+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-          "published_at": "2026-12-26T15:13:38+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "BD",
-      "lat": 23.689149999999998,
-      "lon": 90.24924314573428,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": false,
-      "id": 19
+      "id": 21
     },
     {
       "location": "Islamabad",
-      "title": "Le Pakistan ferme le bureau d'Al Jazeera à Islamabad",
-      "analysis": "Le gouvernement pakistanais a ordonné la fermeture du bureau de la chaîne de télévision sur fond de griefs liés à la couverture d'un attentat meurtri dans le pays.",
+      "title": "Fermeture du bureau d'Al Jazeera au Pakistan",
+      "analysis": "Le Pakistan a invalidé les licences permettant à la chaîne Al Jazeera de travailler dans le pays et a fermé son bureau à Islamabad. Les autorités ont attribué cette décision à des violations de la réglementation, sur fond de critiques gouvernementales concernant la couverture par le réseau qatari d'une attaque séparatiste contre un projet minier ayant fait huit morts. La chaîne a dénoncé une grave escalade qui porte atteinte à la liberté de la presse, après la diffusion d'images montrant des agents de sécurité pénétrant dans ses locaux.",
       "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
       "published_at": "2026-12-26T22:27:05+00:00",
-      "sources": "NY Times",
+      "sources": "NY Times, The Guardian · Asie-Pacifique, BBC World, France 24 · Asie-Pacifique",
       "source_refs": [
         {
           "source": "NY Times",
           "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
           "published_at": "2026-12-26T22:27:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Asie-Pacifique",
+          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+          "published_at": "2026-12-26T13:45:26+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T07:05:51+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Asie-Pacifique",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
+          "published_at": "2026-12-25T16:49:50+00:00",
           "date_kind": "published"
         }
       ],
@@ -659,51 +806,48 @@
       "lon": 73.04329,
       "geo_precision": "ville",
       "region": "Asie-Pacifique",
-      "domain": "Diplomatie",
-      "score": "2/5",
+      "domain": "Securite",
+      "score": "3/5",
+      "target_location": "Islamabad",
+      "target_lat": 33.72148,
+      "target_lon": 73.04329,
+      "primary_url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "editorial_mode": "fusion",
       "is_new": true,
-      "id": 20
-    },
-    {
-      "location": "Indonésie",
-      "title": "Glissement de terrain en Indonésie",
-      "analysis": "Un glissement de terrain survenu dans la zone de Mandeh a provoqué d'importants dégâts matériels et des coupures d'électricité.",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T20:33:37+00:00",
-      "sources": "BBC World",
-      "source_refs": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T20:33:37+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "ID",
-      "lat": 0.12625,
-      "lon": 113.32810356636767,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Climat",
-      "score": "2/5",
-      "is_new": false,
-      "id": 21
+      "id": 22
     }
   ],
   "france_facts": [
     {
       "location": "Paris",
-      "title": "Fermeture définitive du BHV Marais et du BHV Parly 2",
-      "summary": "Le grand magasin parisien ferme définitivement ses portes faute d'offre de reprise satisfaisante.",
-      "url": "https://www.midilibre.fr/2026/12/27/apres-170-ans-dexistence-le-bhv-marais-et-le-bhv-parly-2-ferment-definitivement-leurs-portes-ce-dimanche-faute-de-repreneur-13721285.php",
-      "published_at": "2026-12-27T06:34:55+00:00",
-      "sources": "Midi Libre, Le Figaro",
+      "title": "Fermeture définitive du BHV Marais et de Parly 2",
+      "summary": "Le grand magasin parisien le BHV et sa succursale Parly 2 ferment définitivement leurs portes après cent soixante-dix ans d'histoire, faute de repreneur.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+      "published_at": "2026-12-27T09:56:14+00:00",
+      "sources": "Le Monde Société, Sud Ouest, RFI France, Midi Libre, Le Figaro",
       "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+          "published_at": "2026-12-27T09:56:14+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/economie/conso-distribution/apres-170-ans-d-histoire-le-rideau-se-ferme-definitivement-sur-le-bhv-emblematique-grand-magasin-parisien-32039382.php",
+          "published_at": "2026-12-27T09:43:04+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
+          "published_at": "2026-12-27T08:54:58+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "Midi Libre",
           "url": "https://www.midilibre.fr/2026/12/27/apres-170-ans-dexistence-le-bhv-marais-et-le-bhv-parly-2-ferment-definitivement-leurs-portes-ce-dimanche-faute-de-repreneur-13721285.php",
-          "published_at": "2026-12-27T06:34:55+00:00",
+          "published_at": "2026-12-27T06:40:08+00:00",
           "date_kind": "published"
         },
         {
@@ -720,13 +864,69 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
+      "location": "Pantin",
+      "title": "Mise en examen après la mort d'un bébé à Pantin",
+      "summary": "Un homme a été mis en examen et écroué à la suite de la défenestration de jumelles de trois mois, un drame ayant entraîné la mort de l'une d'elles.",
+      "url": "https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-a-ete-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_AN-202612260155.html",
+      "published_at": "2026-12-27T08:28:32+00:00",
+      "sources": "BFMTV Police Justice, franceinfo Faits divers",
+      "source_refs": [
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-a-ete-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_AN-202612260155.html",
+          "published_at": "2026-12-27T08:28:32+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/pantin-l-homme-suspecte-d-avoir-defenestre-deux-bebes-mis-en-examen-pour-tentative-de-meurtre_8345819.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-27T07:58:21+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.89437,
+      "lon": 2.40935,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "Montpellier",
+      "title": "Croissance démographique autour de Montpellier",
+      "summary": "La métropole de Montpellier poursuit son expansion démographique, portée en grande partie par la croissance de ses communes périphériques.",
+      "url": "https://www.midilibre.fr/2026/12/27/la-metropole-de-montpellier-poursuit-sa-croissance-decouvrez-ou-la-population-augmente-le-plus-13720499.php",
+      "published_at": "2026-12-27T07:15:02+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/27/la-metropole-de-montpellier-poursuit-sa-croissance-decouvrez-ou-la-population-augmente-le-plus-13720499.php",
+          "published_at": "2026-12-27T07:15:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.61093,
+      "lon": 3.87635,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
       "location": "France",
-      "title": "Dynamisme du lycée des métiers du bâtiment à Felletin",
-      "summary": "La commune attire de nombreux élèves dans son établissement de formation, dynamisant l'économie locale et l'écoconstruction.",
+      "title": "Dynamisme du secteur de l'écoconstruction à Felletin",
+      "summary": "La commune de Felletin se distingue par le succès de son lycée des métiers du bâtiment, qui dynamise l'économie locale et positionne la ville sur l'écoconstruction.",
       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/27/dans-la-creuse-les-metiers-du-batiment-font-rayonner-la-petite-ville-de-felletin-ce-qui-se-construit-ici-c-est-un-recit-alternatif-a-celui-des-grandes-metropoles_6825823_4500055.html",
       "published_at": "2026-12-27T06:30:04+00:00",
       "sources": "Le Monde Société",
@@ -745,8 +945,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 2
+      "is_new": false,
+      "id": 4
     },
     {
       "location": "Narbonne",
@@ -770,8 +970,8 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 5
     },
     {
       "location": "Nice",
@@ -795,8 +995,8 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Guadeloupe",
@@ -826,33 +1026,8 @@
       "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 5
-    },
-    {
-      "location": "Sète",
-      "title": "Création d'un jeu vidéo sur les joutes à Sète",
-      "summary": "Un habitant conçoit un jeu immersif pour rendre hommage à la tradition locale des joutes sétoises.",
-      "url": "https://www.midilibre.fr/2026/12/27/je-veux-quon-retrouve-lenvironnement-de-la-saint-louis-ne-dans-une-famille-de-jouteurs-il-cree-un-jeu-video-insolite-sur-les-joutes-a-sete-13718995.php",
-      "published_at": "2026-12-27T05:01:02+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/je-veux-quon-retrouve-lenvironnement-de-la-saint-louis-ne-dans-une-famille-de-jouteurs-il-cree-un-jeu-video-insolite-sur-les-joutes-a-sete-13718995.php",
-          "published_at": "2026-12-27T05:01:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.4028,
-      "lon": 3.69278,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Toulouse",
@@ -876,8 +1051,8 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 7
+      "is_new": false,
+      "id": 8
     },
     {
       "location": "Ajaccio",
@@ -900,31 +1075,6 @@
       "lon": 8.73812,
       "geo_precision": "ville",
       "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 8
-    },
-    {
-      "location": "Aix-en-Provence",
-      "title": "Vol de cuivre répété dans un immeuble à Aix-en-Provence",
-      "summary": "Après des vols de cuivre répétés dans son immeuble, une propriétaire a décidé de monter elle-même la garde.",
-      "url": "https://www.franceinfo.fr/faits-divers/c-est-le-seul-moyen-que-j-ai-trouve-pour-eviter-les-vols-de-cuivre-dans-son-immeuble-une-proprietaire-monte-la-garde_8345477.html#xtor=RSS-3-%5Bfrance%5D",
-      "published_at": "2026-12-26T22:27:42+00:00",
-      "sources": "franceinfo France",
-      "source_refs": [
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/faits-divers/c-est-le-seul-moyen-que-j-ai-trouve-pour-eviter-les-vols-de-cuivre-dans-son-immeuble-une-proprietaire-monte-la-garde_8345477.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-26T22:27:42+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.5283,
-      "lon": 5.44973,
-      "geo_precision": "ville",
-      "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
       "id": 9
@@ -1025,16 +1175,58 @@
   ],
   "weekly_facts": [
     {
-      "title": "Multiplication des violations de l'espace aérien des pays riverains de la Baltique par la Russie",
-      "analysis": "Les signalements successifs de survols ou d'intrusions d'appareils russes en Finlande et en Pologne font craindre une extension de la confrontation armée aux frontières de l'Alliance atlantique.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "published_at": "2026-12-26T21:25:48+00:00",
-      "sources": "Al Jazeera, France 24 · Europe",
+      "title": "Pression accrue des États-Unis et mesures d'isolement contre Cuba",
+      "analysis": "Washington accentue ses pressions diplomatiques et économiques sur Cuba, envisageant potentiellement une intervention militaire et interceptant des approvisionnements en carburant à destination de l'île. En réaction, La Havane renforce sa préparation militaire tandis qu'un potentiel successeur émerge au sein du pouvoir.",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+      "published_at": "2026-12-27T08:03:35+00:00",
+      "sources": "NY Times, Al Jazeera, RFI · Amérique latine",
       "source_refs": [
         {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+          "published_at": "2026-12-27T08:03:35+00:00",
+          "date_kind": "published"
+        },
+        {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-          "published_at": "2026-12-26T21:25:48+00:00",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+          "published_at": "2026-12-27T05:06:12+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+          "published_at": "2026-12-27T00:00:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+          "published_at": "2026-12-25T06:59:43+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Diplomatie · 4/5",
+      "id": 1
+    },
+    {
+      "title": "Fin de la trêve de Noël et reprise des hostilités entre la Russie et l'Ukraine",
+      "analysis": "La trêve de quarante-huit heures convenue entre Moscou et Kiev pour les fêtes a officiellement pris fin, malgré un respect global durant son application. Les frappes et alertes aux missiles ont immédiatement repris, soulignant la fragilité des perspectives de désescalade dans le conflit.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+      "published_at": "2026-12-25T10:05:59+00:00",
+      "sources": "France 24 · Europe, RFI · Europe",
+      "source_refs": [
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+          "published_at": "2026-12-25T10:05:59+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-la-tr%C3%AAve-fragile-entre-kiev-et-moscou-tient-malgr%C3%A9-des-violations-%C3%A9voqu%C3%A9es-de-part-et-d-autre",
+          "published_at": "2026-12-25T10:04:46+00:00",
           "date_kind": "published"
         },
         {
@@ -1042,11 +1234,17 @@
           "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
           "published_at": "2026-12-25T06:17:11+00:00",
           "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+          "published_at": "2026-12-25T06:15:13+00:00",
+          "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "tag": "Securite · 4/5",
-      "id": 1
+      "id": 2
     }
   ],
   "conflict_zones": [
