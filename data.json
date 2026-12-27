@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "27/12/2026 10:41 UTC",
+  "updated_at": "27/12/2026 11:03 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-27T10:41:19.894128+00:00",
-    "weekly_facts": "2026-12-27T10:41:19.894128+00:00",
-    "france_facts": "2026-12-27T10:41:19.894128+00:00",
+    "daily_facts": "2026-12-27T11:03:19.070743+00:00",
+    "weekly_facts": "2026-12-27T11:03:19.070743+00:00",
+    "france_facts": "2026-12-27T11:03:19.070743+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -77,45 +77,25 @@
       "target_location": "Cuba",
       "target_lat": 21.5262,
       "target_lon": -77.95520495839112,
-      "is_new": true,
+      "is_new": false,
       "id": 1,
       "primary_url": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
       "editorial_mode": "fusion"
     },
     {
       "location": "Kiev",
-      "title": "Frappes de missiles nord-coréens sur une centrale à Kiev",
-      "analysis": "Le président ukrainien Volodymyr Zelensky a affirmé que la Russie avait eu recours à des missiles balistiques fournis par la Corée du Nord pour viser une infrastructure énergétique ukrainienne.",
+      "title": "Reprise des frappes russes en Ukraine après la trêve de Noël",
+      "analysis": "La Russie a repris ses frappes sur Kiev et d'autres régions avec des missiles balistiques dès la fin de la trêve de Noël de 48 heures, faisant plusieurs victimes et touchant des infrastructures selon les autorités ukrainiennes. Le président ukrainien Volodymyr Zelensky a affirmé que Moscou avait utilisé des missiles balistiques nord-coréens contre une centrale électrique à Kiev et a prévenu de possibles frappes massives à venir. Les informations proviennent de sources concordantes sur place.",
       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
       "published_at": "2026-12-26T19:54:47+00:00",
-      "sources": "Le Monde International",
+      "sources": "Le Monde International, France 24, BBC World, RFI · Europe",
       "source_refs": [
         {
           "source": "Le Monde International",
           "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
           "published_at": "2026-12-26T19:54:47+00:00",
           "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "UA",
-      "lat": 50.45466,
-      "lon": 30.5238,
-      "geo_precision": "ville",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "5/5",
-      "is_new": false,
-      "id": 2
-    },
-    {
-      "location": "Kiev",
-      "title": "Reprise des frappes russes en Ukraine après la trêve",
-      "analysis": "La trêve de Noël de 48 heures entre la Russie et l'Ukraine a pris fin, entraînant une reprise immédiate des bombardements de missiles russes sur Kiev et d'autres villes ukrainiennes.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
-      "published_at": "2026-12-26T14:38:46+00:00",
-      "sources": "France 24, BBC World, RFI · Europe",
-      "source_refs": [
+        },
         {
           "source": "France 24",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
@@ -150,7 +130,9 @@
       "domain": "Securite",
       "score": "5/5",
       "is_new": false,
-      "id": 3
+      "id": 2,
+      "primary_url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+      "editorial_mode": "fusion"
     },
     {
       "location": "Belgrade",
@@ -213,8 +195,8 @@
       "score": "4/5",
       "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
       "editorial_mode": "fusion",
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 3
     },
     {
       "location": "Liban",
@@ -269,8 +251,8 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 5,
+      "is_new": false,
+      "id": 4,
       "primary_url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
       "editorial_mode": "fusion"
     },
@@ -309,8 +291,8 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 5
     },
     {
       "location": "Bangladesh",
@@ -359,7 +341,7 @@
       "primary_url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
       "editorial_mode": "fusion",
       "is_new": false,
-      "id": 7
+      "id": 6
     },
     {
       "location": "Pologne",
@@ -385,7 +367,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 8
+      "id": 7
     },
     {
       "location": "Beyrouth",
@@ -420,7 +402,7 @@
       "target_lat": 33.89332,
       "target_lon": 35.50157,
       "is_new": false,
-      "id": 9
+      "id": 8
     },
     {
       "location": "États-Unis",
@@ -449,7 +431,7 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 10
+      "id": 9
     },
     {
       "location": "Tchad",
@@ -499,7 +481,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 11
+      "id": 10
     },
     {
       "location": "États-Unis",
@@ -531,7 +513,53 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 12
+      "id": 11
+    },
+    {
+      "location": "Finlande",
+      "title": "Violations de l'espace aérien en Finlande et convocation de l'ambassadeur russe",
+      "analysis": "La Finlande a convoqué l'ambassadeur de Russie par l'intermédiaire de sa ministre des Affaires étrangères, Elina Valtonen, suite à une grave violation de son espace aérien. Cet événement survient après qu'un engin volant, identifié très probablement comme un missile de croisière russe chargé d'explosifs, a été abattu au-dessus du territoire finlandais, suivi par les soupçons d'une nouvelle violation impliquant un avion militaire russe. Une enquête a été ouverte par les autorités finlandaises.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T16:48:08+00:00",
+      "sources": "BBC World, France 24 · Europe, RFI · Europe",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:48:08+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
+          "published_at": "2026-12-26T09:03:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+          "published_at": "2026-12-26T04:01:29+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+          "published_at": "2026-12-25T14:30:33+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FI",
+      "lat": 64.93895,
+      "lon": 27.42220129478817,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 12,
+      "primary_url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+      "editorial_mode": "fusion"
     },
     {
       "location": "Japon",
@@ -722,43 +750,23 @@
       "region": "Amérique latine",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
+      "is_new": false,
       "id": 18
     },
     {
       "location": "Yaoundé",
-      "title": "Mouvement de foule tragique lors d'un concert au Cameroun",
-      "analysis": "Une bousculade survenue avant un concert du rappeur français Tiakola à Yaoundé a entraîné la mort de plusieurs personnes, une semaine après un incident similaire à Abidjan.",
+      "title": "Bousculade mortelle lors d'un concert au Cameroun",
+      "analysis": "Un mouvement de foule survenu à l'entrée d'un concert du rappeur français Tiakola au stade militaire de Yaoundé, au Cameroun, a provoqué la mort d'au moins neuf personnes, majoritairement des jeunes filles selon les autorités sanitaires. La bousculade s'est produite alors que des milliers de spectateurs tentaient d'accéder au site de l'événement. Un bilan de huit morts avait également été évoqué par une source du ministère de la Défense.",
       "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
       "published_at": "2026-12-27T09:42:49+00:00",
-      "sources": "Le Monde International",
+      "sources": "Le Monde International, France 24, BBC World, RFI · Afrique",
       "source_refs": [
         {
           "source": "Le Monde International",
           "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
           "published_at": "2026-12-27T09:42:49+00:00",
           "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CM",
-      "lat": 3.86667,
-      "lon": 11.51667,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": false,
-      "id": 19
-    },
-    {
-      "location": "Yaoundé",
-      "title": "Cameroun : bousculade mortelle lors d'un concert à Yaoundé",
-      "analysis": "Une bousculade survenue à l'entrée d'un concert du rappeur Tiakola à Yaoundé, au Cameroun, a provoqué la mort de plusieurs personnes, majoritairement des jeunes filles selon les autorités sanitaires. Le drame s'est produit alors que des milliers de spectateurs tentaient d'accéder au site, entraînant des mouvements de foule et des piétinements.",
-      "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
-      "published_at": "2026-12-27T09:32:06+00:00",
-      "sources": "France 24, BBC World, RFI · Afrique",
-      "source_refs": [
+        },
         {
           "source": "France 24",
           "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
@@ -787,6 +795,34 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
+      "id": 19,
+      "primary_url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+      "editorial_mode": "fusion"
+    },
+    {
+      "location": "Nigeria",
+      "title": "Mouvements de foule mortels lors d'événements caritatifs au Nigéria",
+      "analysis": "Des mouvements de foule survenus lors d'événements caritatifs de Noël au Nigéria ont entraîné la mort d'au moins 39 personnes en l'espace de deux jours, selon les bilans communiqués.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "published_at": "2026-12-27T08:36:45+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+          "published_at": "2026-12-27T08:36:45+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "NG",
+      "lat": 9.0868,
+      "lon": 10.196438818565937,
+      "geo_precision": "pays",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
       "id": 20
     },
     {
@@ -817,16 +853,22 @@
     },
     {
       "location": "Islamabad",
-      "title": "Fermeture du bureau d'Al Jazeera au Pakistan",
-      "analysis": "Le Pakistan a invalidé les licences permettant à la chaîne Al Jazeera de travailler dans le pays et a fermé son bureau à Islamabad. Les autorités ont attribué cette décision à des violations de la réglementation, sur fond de critiques gouvernementales concernant la couverture par le réseau qatari d'une attaque séparatiste contre un projet minier ayant fait huit morts. La chaîne a dénoncé une grave escalade qui porte atteinte à la liberté de la presse, après la diffusion d'images montrant des agents de sécurité pénétrant dans ses locaux.",
+      "title": "Fermeture du bureau d'Al Jazeera au Pakistan et interdiction d'exercer",
+      "analysis": "Le gouvernement pakistanais a invalidé les licences permettant à la chaîne qatarie Al Jazeera de travailler dans le pays et a fermé son bureau d'Islamabad. Les autorités ont attribué cette décision à des violations réglementaires, sur fond de mécontentement gouvernemental concernant la couverture par le réseau de la couverture médiatique d'une attaque séparatiste meurtrière sur un projet minier. La chaîne a dénoncé une grave escalade qui nuit à la liberté de la presse.",
       "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
       "published_at": "2026-12-26T22:27:05+00:00",
-      "sources": "NY Times, The Guardian · Asie-Pacifique, BBC World, France 24 · Asie-Pacifique",
+      "sources": "NY Times, Al Jazeera, The Guardian · Asie-Pacifique, BBC World, France 24 · Asie-Pacifique",
       "source_refs": [
         {
           "source": "NY Times",
           "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
           "published_at": "2026-12-26T22:27:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+          "published_at": "2026-12-26T15:46:05+00:00",
           "date_kind": "published"
         },
         {
@@ -859,25 +901,25 @@
       "target_location": "Islamabad",
       "target_lat": 33.72148,
       "target_lon": 73.04329,
-      "primary_url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "primary_url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
       "editorial_mode": "fusion",
-      "is_new": false,
+      "is_new": true,
       "id": 22
     }
   ],
   "france_facts": [
     {
       "location": "Guyane",
-      "title": "Visite de Sébastien Lecornu en Guyane",
-      "summary": "Sébastien Lecornu se rendra auprès des militaires engagés dans l'opération Harpie de lutte contre l'orpaillage illégal.",
+      "title": "Sébastien Lecornu en Guyane",
+      "summary": "Sébastien Lecornu se rendra en Guyane pour soutenir les militaires engagés dans l'opération Harpie contre l'orpaillage illégal.",
       "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
-      "published_at": "2026-12-27T10:34:21+00:00",
+      "published_at": "2026-12-27T11:00:22+00:00",
       "sources": "Le Figaro",
       "source_refs": [
         {
           "source": "Le Figaro",
           "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
-          "published_at": "2026-12-27T10:34:21+00:00",
+          "published_at": "2026-12-27T11:00:22+00:00",
           "date_kind": "published"
         }
       ],
@@ -888,8 +930,64 @@
       "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 1
+    },
+    {
+      "location": "Paris",
+      "title": "Cyberattaque contre un cabinet d'avocats à Paris",
+      "summary": "Le cabinet d'avocats Darrois Villey Maillot Brochier a subi une cyberattaque entraînant le vol de données, et une enquête a été ouverte par le parquet.",
+      "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
+      "published_at": "2026-12-27T10:52:48+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
+          "published_at": "2026-12-27T10:52:48+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "Somme",
+      "title": "Drame lors d'une partie de chasse dans la Somme",
+      "summary": "Un jeune homme de 17 ans a perdu la vie touché par un tir lors d'une partie de chasse en famille.",
+      "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2026-12-27T10:42:00+00:00",
+      "sources": "franceinfo Faits divers, Le Monde Société",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-27T10:42:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
+          "published_at": "2026-12-27T10:34:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.932050000000004,
+      "lon": 2.378447343317199,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
     },
     {
       "location": "France",
@@ -938,7 +1036,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 2
+      "id": 4
     },
     {
       "location": "Savoie",
@@ -962,8 +1060,33 @@
       "geo_precision": "région",
       "category": "fait_divers",
       "is_abroad": false,
+      "is_new": false,
+      "id": 5
+    },
+    {
+      "location": "La Courneuve",
+      "title": "Tragédie lors du concert de Tiakola au Cameroun",
+      "summary": "Plusieurs personnes sont décédées dans une bousculade en amont du concert du rappeur français Tiakola à Yaoundé, au Cameroun.",
+      "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
+      "published_at": "2026-12-27T09:58:06+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
+          "published_at": "2026-12-27T09:58:06+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.92805,
+      "lon": 2.39627,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
       "is_new": true,
-      "id": 3
+      "id": 6
     },
     {
       "location": "Yaoundé",
@@ -993,8 +1116,8 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": true,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Paris",
@@ -1049,7 +1172,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 5
+      "id": 8
     },
     {
       "location": "Pantin",
@@ -1080,32 +1203,7 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Montpellier",
-      "title": "Croissance démographique autour de Montpellier",
-      "summary": "La métropole de Montpellier poursuit son expansion démographique, portée en grande partie par la croissance de ses communes périphériques.",
-      "url": "https://www.midilibre.fr/2026/12/27/la-metropole-de-montpellier-poursuit-sa-croissance-decouvrez-ou-la-population-augmente-le-plus-13720499.php",
-      "published_at": "2026-12-27T07:15:02+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/la-metropole-de-montpellier-poursuit-sa-croissance-decouvrez-ou-la-population-augmente-le-plus-13720499.php",
-          "published_at": "2026-12-27T07:15:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.61093,
-      "lon": 3.87635,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 7
+      "id": 9
     },
     {
       "location": "France",
@@ -1130,32 +1228,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 8
-    },
-    {
-      "location": "Narbonne",
-      "title": "Hommage littéraire et culturel au miel de Narbonne",
-      "summary": "L'histoire de ce produit de luxe local est mise en avant après avoir été servi aux passagers du Titanic.",
-      "url": "https://www.lindependant.fr/2026/12/27/narbonne-honey-le-miel-de-narbonne-etait-au-menu-des-passagers-de-1re-classe-sur-le-titanic-13717173.php",
-      "published_at": "2026-12-27T06:14:45+00:00",
-      "sources": "L'Indépendant",
-      "source_refs": [
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/27/narbonne-honey-le-miel-de-narbonne-etait-au-menu-des-passagers-de-1re-classe-sur-le-titanic-13717173.php",
-          "published_at": "2026-12-27T06:14:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.18396,
-      "lon": 3.00141,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
+      "id": 10
     },
     {
       "location": "Toulouse",
@@ -1180,7 +1253,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 10
+      "id": 11
     },
     {
       "location": "Ajaccio",
@@ -1205,86 +1278,13 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Meurthe-et-Moselle",
-      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle",
-      "summary": "D'importantes recherches ont été engagées pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue depuis le 24 décembre en Meurthe-et-Moselle. Une enquête a été ouverte par le parquet de Nancy.",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-valentin-15-ans-d-importantes-recherches-mobilisent-les-habitants-de-meurthe-et-moselle_8345453.html#xtor=RSS-3-%5Bfrance%5D",
-      "published_at": "2026-12-26T22:21:41+00:00",
-      "sources": "franceinfo France, BFMTV Police Justice, Le Monde Société",
-      "source_refs": [
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-valentin-15-ans-d-importantes-recherches-mobilisent-les-habitants-de-meurthe-et-moselle_8345453.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-26T22:21:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-la-battue-citoyenne-a-rassemble-plus-de-250-personnes_VN-202612260251.html",
-          "published_at": "2026-12-26T22:15:08+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-26T20:13:50+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
-          "published_at": "2026-12-26T19:25:17+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.96915,
-      "lon": 5.959690785781108,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Reprise des hostilités et incidents frontaliers après la trêve en Ukraine",
-      "analysis": "La trêve de Noël décrétée entre la Russie et l'Ukraine a pris fin, marquée par des violations signalées de part et d'autre, des attaques de missiles balistiques sur Kiev et la chute d'un drone en territoire polonais, illustrant la fragilité persistante du répit.",
-      "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
-      "published_at": "2026-12-27T05:37:23+00:00",
-      "sources": "Le Monde International, France 24 · Europe, RFI · Europe",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
-          "published_at": "2026-12-27T05:37:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
-          "published_at": "2026-12-25T10:05:59+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
-          "published_at": "2026-12-25T06:15:13+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Securite · 4/5",
-      "id": 1
-    },
-    {
-      "title": "Tensions géopolitiques accrues autour du régime cubain et pressions américaines",
-      "analysis": "Washington accentue sa pression sur Cuba en évoquant une possible intervention militaire future et en entravant l'approvisionnement énergétique de l'île, tandis que La Havane tente de renforcer sa préparation et promeut de nouveaux dirigeants.",
+      "title": "Tensions géopolitiques accrues autour de Cuba et pressions américaines",
+      "analysis": "Les États-Unis maintiennent une forte pression politique et économique sur Cuba, envisageant de possibles mesures militaires à court terme, tandis que La Havane tente de riposter par l'approbation de traitements médicaux locaux et que des interdictions de transit de carburant sont orchestrées dans la région.",
       "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
       "published_at": "2026-12-27T10:14:17+00:00",
       "sources": "Al Jazeera, NY Times, RFI · Amérique latine",
@@ -1316,11 +1316,41 @@
       ],
       "verification": "rss_reviewed",
       "tag": "Diplomatie · 4/5",
+      "id": 1
+    },
+    {
+      "title": "Reprise des hostilités militaires en Ukraine après une trêve de courte durée",
+      "analysis": "Le cessez-le-feu de quarante-huit heures négocié pour Noël a pris fin sans prolongation, entraînant la reprise immédiate des frappes de missiles russes sur Kiev et des incidents frontaliers, illustrant l'impasse persistante du conflit.",
+      "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+      "published_at": "2026-12-27T05:37:23+00:00",
+      "sources": "Le Monde International, France 24 · Europe, RFI · Europe",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+          "published_at": "2026-12-27T05:37:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
+          "published_at": "2026-12-25T10:05:59+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+          "published_at": "2026-12-25T06:15:13+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Securite · 4/5",
       "id": 2
     },
     {
-      "title": "Crise politique et contestations populaires en Israël autour du gouvernement",
-      "analysis": "Des manifestations d'envergure menées par des partisans de l'ancien Premier ministre Benjamin Netanyahu ont dégénéré en affrontements violents avec la police à Tel-Aviv, sur fond de désaccords profonds concernant la nouvelle direction politique.",
+      "title": "Contestation sociale et manifestations politiques intérieures en Israël",
+      "analysis": "Le paysage politique israélien est secoué par de vastes manifestations antigouvernementales et des heurts violents entre des milliers de protestataires et les forces de l'ordre à Tel-Aviv, sur fond de désaccords profonds sur la ligne exécutive.",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-27T09:13:58+00:00",
       "sources": "BBC World, NY Times, Al Jazeera",
@@ -1345,8 +1375,44 @@
         }
       ],
       "verification": "rss_reviewed",
-      "tag": "Securite · 4/5",
+      "tag": "Securite · 3/5",
       "id": 3
+    },
+    {
+      "title": "Instabilité persistante et violences au Proche-Orient impliquant le Liban et Gaza",
+      "analysis": "Les tensions restent vives au Liban avec des frappes ciblées israéliennes contre des responsables du Hezbollah et des perturbations durables des infrastructures de transport, témoignant de l'embrasement continu de la région.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+      "published_at": "2026-12-27T09:15:20+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+          "published_at": "2026-12-27T09:15:20+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+          "published_at": "2026-12-27T09:00:30+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+          "published_at": "2026-12-27T01:53:44+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Securite · 4/5",
+      "id": 4
     }
   ],
   "conflict_zones": [
