@@ -29,7 +29,7 @@ WORLD_PROMPT = (
 daily_facts, cherche à couvrir tous les sujets distincts suffisamment étayés, issus de daily. Score entier de 1 à 5 selon la portée géopolitique, 5 pour une rupture
 majeure, 4 pour une décision stratégique, 3 pour un enjeu régional, 1 à 2 pour une portée limitée.
 Diversifie pays et domaines à importance comparable. Origine de la décision, cible bilatérale explicite
-dans target ou null. analysis en 1 à 3 phrases.
+dans target ou null. Pour daily_facts, vise 250 à 400 caractères pour analysis, ou 400 à 650 si tu combines plusieurs angles complémentaires du même événement. Préserve les attributions et les incertitudes. Ne relie pas deux incidents sans preuve. Écris plus court si les extraits ne suffisent pas. Aucun remplissage.
 weekly_facts, jusqu'à 5 tendances étayées par au moins 2 articles distincts de daily ou archive
 de la semaine. analysis en 1 à 3 phrases, score d'importance entier. Ne déduis pas de tendance
 d'une répétition du même article."""

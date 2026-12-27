@@ -5,6 +5,8 @@ import logging
 import os
 import re
 import time
+from collections import Counter
+from dataclasses import replace
 from email.utils import parsedate_to_datetime
 
 import httpx
@@ -45,11 +47,26 @@ class Gemini:
         self.plain_shapes = set()
         self.deadline = self.ledger.now() + 900
 
+    globe35 = False
+
+    def enable_globe(self):
+        self.globe35 = True
+        self.flash = replace(self.flash, rpm=min(12, self.flash.rpm), tpm=min(220000, self.flash.tpm))
+        self.max_calls = 40
+        self.wait_budget = 420.0
+        self.phase = "monde"
+        self.budgets = dict(
+            monde=10, france=4, comparaison=4, fusion=4, relecture=6, complement=8, reprise=4
+        )
+        self.counts = Counter()
+
     def _book(self, m, cost, keep):
         while True:
             if self.ledger.now() + 10 >= self.deadline:
                 return None
             try:
+                if self.globe35 and m == self.flash:
+                    return self.ledger.reserve(m, cost, keep, spacing=5.2)
                 return self.ledger.reserve(m, cost, keep)
             except Blocked as exc:
                 delay = max(0.1, exc.until - self.ledger.now())
@@ -113,9 +130,18 @@ class Gemini:
                     break
                 if m == self.hydrogen and self.hydrogen_calls >= 2:
                     break
+                if self.globe35:
+                    phase = "reprise" if attempt else ("relecture" if audit else self.phase)
+                    if phase == "relecture" and self.counts[phase] >= self.budgets[phase]:
+                        phase = "reprise"
+                    if self.counts[phase] >= self.budgets[phase]:
+                        logging.info("Budget atteint · %s", phase)
+                        return None
                 row = self._book(m, cost, keep)
                 if row is None:
                     break
+                if self.globe35:
+                    self.counts[phase] += 1
                 self.used += 1
                 self.hydrogen_calls += int(m == self.hydrogen)
                 logging.info(

@@ -6,6 +6,7 @@ import logging
 import os
 import sqlite3
 import sys
+from dataclasses import replace
 from datetime import datetime, timezone
 
 import httpx
@@ -35,6 +36,7 @@ def main():
     logging.getLogger("httpx").setLevel(logging.WARNING)
     dest, db = data_paths()
     flash, hydrogen = limits()
+    flash = replace(flash, rpm=min(flash.rpm, 12), tpm=min(flash.tpm, 220000))
     if args.check:
         validate(load(dest), datetime.now(timezone.utc))
         print("JSON v2 valide")
@@ -61,10 +63,12 @@ def main():
             return
         ledger = Ledger(db)
         api = Gemini(client, key, ledger, flash, hydrogen)
+        api.enable_globe()
         try:
             written = run(dest, ledger, api, items, datetime.now(timezone.utc), force=args.force)
             print("Publication effectuée" if written else "Aucun changement publié")
         finally:
+            print("Répartition des appels", dict(api.counts))
             print(f"Tentatives Gemini de cette exécution = {api.used}")
             ledger.close()
 

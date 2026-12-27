@@ -13,6 +13,7 @@ from .config import FRANCE_FAITS_DIVERS_QUOTA, FRANCE_IMPORTANT_QUOTA, REGION_QU
 from .conflicts import merge_zones
 from .context import historical_documents
 from .extractive import proposals
+from .fusion import Editor
 from .geography import CREDIT
 from .merge import indexed, merge_news, urls
 from .rss import canonical, recent
@@ -207,11 +208,18 @@ def maintain(dest, obj, old, now):
 def run(dest, ledger, api, items, now: datetime, *, force=False):
     obj = storage.load(dest)
     old = storage.previous(obj, now)
+    baseline = list(old["daily_facts"])
     world = [e for e in items if e["rss_id"].startswith("W") and recent(e["published_iso"], now, 168)]
     france = [e for e in items if e["rss_id"].startswith("F") and recent(e["published_iso"], now, 24)]
+    enhanced = getattr(api, "globe35", False)
+    ev = json.loads(ledger.get("proofs35") or "[]") if enhanced else []
     past = archive_world(ledger, world, now)
     # Les archives RSS encore fraîches peuvent compléter un fil indisponible.
     world = list(as_map(past + world).values())
+    editor = None
+    if enhanced:
+        evidence = {canonical(e["url"]): e for e in ev + world if recent(e["published_iso"], now, 48)}
+        editor = Editor(ledger, api, list(evidence.values()), now)
     if not world and not france:
         raise ValueError("Aucune dépêche datée et exploitable. Fichier conservé.")
     first = bool(storage.deficits(old["daily_facts"]))
@@ -291,7 +299,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     def generate(job, limit, *, retry=False):
         nonlocal attempted
         name, kind, prompt, docs, allowed = job
-        digest = fingerprint(["3.2", prompt, docs])
+        digest = fingerprint(["3.5" if enhanced else "3.2", prompt, docs])
         cache_key = "batch." + name
         if not (force or retry):
             if not first and ledger.get(cache_key) == digest:
@@ -308,6 +316,14 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             logging.warning("Flash Lite suspendu ; lot %s reporté", name)
             api.failed = True
             return []
+        if enhanced:
+            api.phase = (
+                "france"
+                if name.startswith("france")
+                else "complement"
+                if name.startswith("rescue")
+                else "monde"
+            )
         attempted = True
         ledger.put("attempt.32." + name, str(now_s))
         logging.info("Lot %s", name)
@@ -380,6 +396,15 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     if zones:
         review_entries(generate(zones, api.max_calls - 4), api.max_calls - 4)
 
+    def reconcile():
+        if editor is None:
+            return
+        refresh_now()
+        editor.run(old["daily_facts"], approved["daily_facts"], now)
+        refresh_now()
+        previous["daily_facts"] = old["daily_facts"] + approved["daily_facts"]
+
+    reconcile()
     # Comble les déficits réellement constatés APRÈS fusion.
     # Chaque appel vise une région précise (ou deux s'il ne reste qu'un créneau).
     offsets = Counter()
@@ -398,8 +423,10 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             extractive_tried.update(canonical(r["url"]) for _, r, _ in batch)
             logging.info("Complément RSS · %d candidats à relire · %s", len(batch), missing)
             review_entries(batch, limit)
+            reconcile()
 
-    for attempt in range(4 if attempted or replay else 0):
+    rescue = attempted or replay or (editor and editor.changed)
+    for attempt in range((8 if enhanced else 4) if rescue else 0):
         current = world_rows()
         missing = storage.deficits(current)
         # Garder deux tentatives pour un dossier de conflit détaillé si aucun
@@ -439,12 +466,13 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         job[3]["exclus"] = [r["title"] for r in current]
         usage = api.used
         review_entries(generate(job, limit, retry=True), limit)
+        reconcile()
         if api.used == usage:
             break
 
     # Une seule relecture compacte peut sauver les faits issus directement
     # des RSS lorsque les générations de texte échouent.
-    if attempted or replay:
+    if rescue:
         try_extract(api.max_calls - (2 if zones and not zone_rows() else 0))
     # Les budgets restants servent aux dossiers français et aux conflits.
     if (attempted or replay) and zones and len(zone_rows()) < 6 and api.used + 2 <= api.max_calls:
@@ -523,6 +551,12 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         "conflict_zones": zone_rows(),
     }
     reserve_rows = merge_news(old["daily_facts"], approved["daily_facts"], now, reserve=True)
+    if editor:
+        needed = {url for row in reserve_rows + results["daily_facts"] for url in urls(row)}
+        ledger.put(
+            "proofs35",
+            json.dumps([evidence[k] for k in sorted(needed) if k in evidence], ensure_ascii=False),
+        )
     ledger.put("reserve32", json.dumps(reserve_rows, ensure_ascii=False))
     logging.info("Réserve Monde vérifiée · %d candidats au total", len(reserve_rows))
     for section, rows in results.items():
@@ -549,13 +583,21 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             "Aucun dossier de conflit détaillé pour remplacer les fiches courtes encore récentes. Brouillon enregistré, fichier conservé."
         )
 
-    if not any(approved.values()) and (api.failed or attempted and (batches or pending_review)):
+    if (
+        not (editor and editor.changed)
+        and not any(approved.values())
+        and (api.failed or attempted and (batches or pending_review))
+    ):
         raise ValueError("Aucune fiche approuvée. Fichier et horodatages conservés.")
     stamps = obj.get("section_updated_at") or {}
     updated = {s: stamps.get(s) for s in SECTIONS}
     changed_sections = []
     for s, rows in results.items():
-        if approved[s] and changed(old[s], rows):
+        if s == "daily_facts" and editor:
+            modified = changed(baseline, rows) or (editor.changed and len(rows) != len(baseline))
+        else:
+            modified = approved[s] and changed(old[s], rows)
+        if modified:
             updated[s] = now.isoformat()
             changed_sections.append(s)
     if changed_sections:

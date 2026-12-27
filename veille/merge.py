@@ -41,6 +41,8 @@ def same_event(a, b):
         return False
     if urls(a) & urls(b):
         return True
+    if a.get("_compared") and b.get("_compared"):
+        return False
     if a.get("_same_as") in b["_ids"] or b.get("_same_as") in a["_ids"]:
         return True
     x, y = tokens(a), tokens(b)

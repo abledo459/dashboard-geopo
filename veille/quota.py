@@ -80,7 +80,7 @@ class Ledger:
         pause = self.db.execute("SELECT until FROM pauses WHERE model=?", (m.name,)).fetchone()
         return seed + n, window, pause[0] if pause else 0
 
-    def _check(self, m: Limit, t, reserve, tokens=0, keep=0):
+    def _check(self, m: Limit, t, reserve, tokens=0, keep=0, spacing=0):
         with self.db:
             self.db.execute("BEGIN IMMEDIATE")
             used, win, pause = self._usage(m, t)
@@ -104,14 +104,16 @@ class Ledger:
                 return Blocked("Requête trop volumineuse", float("inf"))
             if rpm >= m.rpm or tpm + tokens > m.tpm:
                 return Blocked("Fenêtre RPM/TPM pleine", win[0][0] + 60.1)
+            if spacing and win and t < win[-1][0] + spacing:
+                return Blocked("Espacement des appels", win[-1][0] + spacing)
             cur = self.db.execute("INSERT INTO calls VALUES(?,?,1,?)", (m.name, t, tokens))
             return cur.lastrowid
 
     def status(self, m):
         return self._check(m, self.now(), False)
 
-    def reserve(self, m, tokens, keep=0):
-        result = self._check(m, self.now(), True, tokens, keep)
+    def reserve(self, m, tokens, keep=0, spacing=0):
+        result = self._check(m, self.now(), True, tokens, keep, spacing)
         if isinstance(result, Blocked):
             raise result
         return result

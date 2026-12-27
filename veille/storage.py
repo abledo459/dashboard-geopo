@@ -94,6 +94,12 @@ def valid_item(section, f, now):
         return False
     if section == "france_facts":
         return bool(f.get("summary") and f.get("category") in ("importante", "fait_divers"))
+    if f.get("primary_url") and f["primary_url"] not in [r["url"] for r in refs]:
+        return False
+    if f.get("editorial_mode") == "fusion" and not (
+        400 <= len(f.get("analysis", "")) <= 650 and len(refs) >= 2
+    ):
+        return False
     score = parse_score(f.get("score"))
     if f.get("target_location") and not valid_point(
         {"lat": f.get("target_lat"), "lon": f.get("target_lon")}

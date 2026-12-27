@@ -375,6 +375,7 @@
       <div class="p-5 space-y-3 text-xs text-slate-300 leading-relaxed">
         <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera, RFI, MercoPress et Buenos Aires Times. Les flux disponibles varient selon les éditions.</p>
         <p>21 faits répartis entre six régions, plus un sujet en Océanie si son importance atteint 3/5. Les sujets sont classés par importance puis par date dans chaque thème. Les dates correspondent aux publications des sources. Les tendances couvrent sept jours.</p>
+        <p>Les articles décrivant le même événement peuvent être réunis dans une synthèse après vérification. La fiche mentionne les médias utilisés et propose un lien vers la source principale. La date affichée correspond à la publication la plus récente retenue.</p>
         <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest, franceinfo, RFI, BFMTV et les rubriques Société et Police Justice du Monde.</p>
         <h3 class="font-semibold text-base text-white">Comment lire la carte des conflits</h3>
         <p>La couleur indique la nature dominante du conflit. Chaque fiche précise séparément son étendue géographique. Cette classification éditoriale peut évoluer et ne constitue pas une qualification juridique.</p>
@@ -1830,7 +1831,7 @@
         byId('detailSources').textContent = fact.sources ? `Source(s) : ${fact.sources}` : '';
 
         const link = byId('detailUrl');
-        const safeHref = safeUrl(fact.url);
+        const safeHref = safeUrl(fact.primary_url || fact.url);
         if (safeHref) {
           link.href = safeHref;
           link.classList.remove('hidden');
