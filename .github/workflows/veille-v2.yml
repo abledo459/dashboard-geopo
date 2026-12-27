@@ -31,6 +31,7 @@ jobs:
       contents: write
     env:
       QUOTA_DB: .etat-veille/compteurs.sqlite3
+      ATLAS_SEPARE: "1"
       DATA_PATH: data.json
       QUOTA_SNAPSHOT_DAY: ${{ vars.QUOTA_SNAPSHOT_DAY || '2026-12-26' }}
       FLASH_USED: ${{ vars.FLASH_USED || '84' }}

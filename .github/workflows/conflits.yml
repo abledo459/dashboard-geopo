@@ -15,6 +15,13 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write
+    env:
+      QUOTA_DB: .etat-veille/compteurs.sqlite3
+      ATLAS_SEPARE: "1"
+      DATA_PATH: data.json
+      QUOTA_SNAPSHOT_DAY: ${{ vars.QUOTA_SNAPSHOT_DAY || '2026-12-26' }}
+      FLASH_USED: ${{ vars.FLASH_USED || '84' }}
+      HYDROGEN_USED: ${{ vars.HYDROGEN_USED || '21' }}
     outputs:
       deploy: ${{ steps.site.outputs.deploy }}
     steps:
@@ -26,22 +33,38 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: python -m pip install -r requirements.txt
-      - name: Actualiser les dossiers sans Gemini
+      - name: Restaurer les compteurs
+        id: restore
+        uses: actions/cache/restore@v5
+        with:
+          path: .etat-veille
+          key: geopo-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            geopo-v2-
+      - name: Actualiser les dossiers
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         id: collecte
         continue-on-error: true
-        run: python -m veille.registre
+        run: python -m veille.atlas
+      - name: Conserver les compteurs
+        if: always() && steps.restore.outcome == 'success' && hashFiles('.etat-veille/compteurs.sqlite3') != ''
+        uses: actions/cache/save@v5
+        with:
+          path: .etat-veille
+          key: geopo-v2-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Contrôler et publier le dernier registre valide
         id: site
         run: |
           if [[ "${{ steps.collecte.outcome }}" != success ]]; then
             echo "::warning::Collecte interrompue, dernière version conservée."
-            git restore -- conflicts.json
+            git restore -- conflicts.json conflict_scores.json conflict_geometries.json
           fi
-          python -m veille.registre --check
+          python -m veille.atlas --check
           python -m json.tool data.json > /dev/null
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- conflicts.json
+          git add -- conflicts.json conflict_scores.json conflict_geometries.json
           if ! git diff --cached --quiet; then
             git commit -m "Actualiser les dossiers de conflits"
             git push
