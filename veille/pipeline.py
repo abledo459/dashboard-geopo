@@ -400,6 +400,8 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         if editor is None:
             return
         refresh_now()
+        if not hasattr(editor, "initial_selection"):
+            editor.initial_selection = world_rows()
         editor.run(old["daily_facts"], approved["daily_facts"], now)
         refresh_now()
         previous["daily_facts"] = old["daily_facts"] + approved["daily_facts"]
@@ -609,6 +611,15 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             **results,
         )
         storage.publish(dest, payload, now)
+        if editor and hasattr(editor, "initial_selection"):
+            previous_urls = set().union(*(urls(f) for f in editor.initial_selection))
+            selected = results["daily_facts"]
+            logging.info(
+                "Globe publié · %d fiches dont %d synthèses · %d nouvelles places attribuées par rapport à la sélection avant comparaison",
+                len(selected),
+                sum(f.get("editorial_mode") == "fusion" for f in selected),
+                sum(not (urls(f) & previous_urls) for f in selected),
+            )
         ledger.put("draft3", "{}")
         ledger.put("history", json.dumps(history, ensure_ascii=False))
         logging.info("Mise à jour de %s", ", ".join(changed_sections))

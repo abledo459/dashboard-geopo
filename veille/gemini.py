@@ -11,6 +11,7 @@ from email.utils import parsedate_to_datetime
 
 import httpx
 
+from .fusion import Comparison, Synthesis
 from .quota import Blocked
 from .schemas import Review, schema
 from .wire import compact_schema, normalize
@@ -102,7 +103,23 @@ class Gemini:
             },
         }
         spec = compact_schema(kind, documents)
-        if spec:
+        if kind in (Comparison, Synthesis):
+            field, keys = (
+                ("pairs", ["id", "relation"])
+                if kind is Comparison
+                else ("stories", ["id", "title", "analysis", "primary"])
+            )
+            item = {"type": "object", "properties": {k: {"type": "string"} for k in keys}, "required": keys}
+            spec = {
+                "type": "object",
+                "properties": {field: {"type": "array", "items": item}},
+                "required": [field],
+            }
+            payload["generationConfig"]["responseJsonSchema"] = spec
+            payload["contents"][0]["parts"][0]["text"] += (
+                f"\nJSON uniquement. Tableau {field}, champs texte {', '.join(keys)}. Chaque id demandé une seule fois."
+            )
+        elif spec:
             payload["generationConfig"]["responseJsonSchema"] = spec
             payload["contents"][0]["parts"][0]["text"] += (
                 "\nFORMAT PRIORITAIRE : respecte le schéma de réponse. Remplace evidence par source_ids, tableau des identifiants des articles, sans quote. "
@@ -233,7 +250,7 @@ class Gemini:
                         payload["contents"][0]["parts"][0]["text"] += "\n" + json.dumps(
                             spec, ensure_ascii=False, separators=(",", ":")
                         )
-                        logging.warning("Schéma compact refusé, repli JSON simple")
+                        logging.warning("HTTP 400 · Schéma compact refusé, repli JSON simple")
                         continue
                     if r.status_code == 400 and m == self.flash:
                         self.disabled_kinds.add(kind)

@@ -23,7 +23,7 @@ class Pair(Strict):
 
 
 class Comparison(Strict):
-    pairs: list[Pair] = Field(max_length=180)
+    pairs: list[Pair] = Field(max_length=15)
 
 
 class Rewrite(Strict):
@@ -113,10 +113,12 @@ class Editor:
             )
             todo.append((priority, i, j, key))
         todo.sort(reverse=True)
-        for start in range(0, len(todo), 150):
+        valid = Counter()
+        batches = 0
+        for start in range(0, len(todo), 15):
             if self.api.used + 3 > self.api.max_calls:
                 break
-            ids = {str(n): (i, j, k) for n, (_, i, j, k) in enumerate(todo[start : start + 150])}
+            ids = {str(n): (i, j, k) for n, (_, i, j, k) in enumerate(todo[start : start + 15])}
             indices = sorted({n for i, j, _ in ids.values() for n in (i, j)})
             docs = dict(
                 fiches={
@@ -126,13 +128,37 @@ class Editor:
                 paires={k: [i, j] for k, (i, j, _) in ids.items()},
             )
             self.api.phase = "comparaison"
+            before = self.api.used
             result = self.api.call(Comparison, COMPARE, docs)
+            batches += int(self.api.used > before)
             self.attempted.update(k for _, _, k in ids.values())
-            for decision in unique(result, "pairs", Pair):
-                if decision.id in ids:
-                    self.cache[ids[decision.id][2]] = [now.isoformat(), decision.relation]
-            if not result:
-                break
+            try:
+                pairs = Comparison.model_validate(result, strict=True).pairs
+                if Counter(p.id for p in pairs) != Counter(ids.keys()):
+                    raise ValueError("Identifiants incomplets ou répétés")
+            except ValueError:
+                logging.warning("Lot de comparaison ignoré · %d paires sans décision valide", len(ids))
+                if not result:
+                    break
+                continue
+            for decision in pairs:
+                valid[decision.relation] += 1
+                self.cache[ids[decision.id][2]] = [now.isoformat(), decision.relation]
+        missing = len(todo) - sum(valid.values())
+        logging.info(
+            "Comparaison · %d paires demandées · %d lots envoyés · %d identiques · %d complémentaires · %d distinctes · %d incertaines",
+            len(todo),
+            batches,
+            valid["identique"],
+            valid["complement"],
+            valid["distinct"],
+            valid["incertain"],
+        )
+        if missing:
+            logging.warning("Comparaison incomplète · %d paires sans décision", missing)
+            print(
+                f"::warning title=Comparaison incomplète::{missing} paires sans décision sur {len(todo)}. Vérifier les réponses Gemini et les quotas."
+            )
         self.ledger.put("pairs35", json.dumps(self.cache))
 
     def relation(self, a, b):
@@ -266,6 +292,9 @@ class Editor:
                 self.changed = True
             item["_compared"] = True
             (keep_old if all(f["_was_old"] for f in group) else keep_new).append(item)
+        logging.info(
+            "Globe · %d candidatures retirées par regroupement", len(rows) - len(keep_old) - len(keep_new)
+        )
         old[:] = keep_old
         new[:] = keep_new
         logging.info(
