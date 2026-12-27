@@ -1,0 +1,73 @@
+name: Dossiers de conflits
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 7 * * *'
+concurrency:
+  group: veille-geopo-v2
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  veille:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || vars.VEILLE_AUTO == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.site.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Actualiser les dossiers sans Gemini
+        id: collecte
+        continue-on-error: true
+        run: python -m veille.registre
+      - name: Contrôler et publier le dernier registre valide
+        id: site
+        run: |
+          if [[ "${{ steps.collecte.outcome }}" != success ]]; then
+            echo "::warning::Collecte interrompue, dernière version conservée."
+            git restore -- conflicts.json
+          fi
+          python -m veille.registre --check
+          python -m json.tool data.json > /dev/null
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- conflicts.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualiser les dossiers de conflits"
+            git push
+          fi
+          echo "deploy=true" >> "$GITHUB_OUTPUT"
+      - name: Préparer le site
+        if: vars.VEILLE_PAGES == 'true' && steps.site.outputs.deploy == 'true'
+        run: |
+          mkdir -p _site
+          cp index.html data.json conflicts.json _site/
+      - uses: actions/upload-pages-artifact@v4
+        if: vars.VEILLE_PAGES == 'true' && steps.site.outputs.deploy == 'true'
+        with:
+          path: _site
+
+  pages:
+    needs: veille
+    if: vars.VEILLE_PAGES == 'true' && needs.veille.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
