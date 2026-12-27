@@ -1,22 +1,72 @@
 {
   "schema_version": 2,
-  "updated_at": "27/12/2026 11:03 UTC",
+  "updated_at": "27/12/2026 12:34 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-27T11:03:19.070743+00:00",
-    "weekly_facts": "2026-12-27T11:03:19.070743+00:00",
-    "france_facts": "2026-12-27T11:03:19.070743+00:00",
+    "daily_facts": "2026-12-27T12:34:27.741691+00:00",
+    "weekly_facts": "2026-12-27T12:34:27.741691+00:00",
+    "france_facts": "2026-12-27T12:34:27.741691+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
     {
-      "location": "Floride",
-      "title": "Tensions et mouvements militaires américains autour de Cuba",
-      "analysis": "Les tensions entre les États-Unis et Cuba s'intensifient avec le repositionnement d'une vingtaine d'avions ravitailleurs américains en Floride et le déploiement de troupes à Guantánamo Bay. Donald Trump a évoqué la possibilité d'une action militaire à venir, tandis que le président cubain Miguel Diaz-Canel a affirmé qu'il n'y aurait aucune reddition en cas d'attaque. Ces mouvements suscitent des inquiétudes parmi des parlementaires américains quant à la légalité d'un conflit sans l'approbation du Congrès.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T08:33:11+00:00",
-      "sources": "BBC World, NY Times, Al Jazeera, France 24, The Guardian · Amérique latine, Le Monde International, RFI · Amérique latine",
+      "location": "Beyrouth",
+      "title": "Frappe aérienne israélienne et mort du chef militaire du Hezbollah",
+      "analysis": "Une frappe aérienne israélienne a coûté la vie au commandant militaire du Hezbollah, identifié par le mouvement comme Bilal Abou Issa ou Mohammed Ali Charaf, dans la région au sud de Beyrouth. Cette opération constitue l'attaque la plus marquante et la plus proche de la capitale libanaise depuis la mise en place d'un cessez-le-feu par les autorités.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T12:29:32+00:00",
+      "sources": "BBC World, France 24, The Guardian World, RFI · Moyen-Orient",
       "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T12:29:32+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
+          "published_at": "2026-12-27T06:10:12+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "published_at": "2026-12-27T05:40:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
+          "published_at": "2026-12-26T23:06:45+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "LB",
+      "lat": 33.89332,
+      "lon": 35.50157,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "5/5",
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "États-Unis",
+      "title": "Tensions accrues entre les États-Unis et Cuba sur fond de mouvements militaires",
+      "analysis": "Les tensions géopolitiques s'intensifient entre Washington et Cuba alors que l'ambassadeur américain auprès de l'ONU qualifie le régime cubain de fragile. Des observateurs et des passagers ont signalé la présence de navires et d'activités militaires américains à proximité des côtes cubaines, tandis que des avions ravitailleurs ont été déployés en Floride. Ces mouvements font craindre une intervention imminente, provoquant des avertissements de parlementaires américains sur la légalité d'un conflit sans accord du Congrès, alors que La Havane exclut toute reddition face au blocus.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+      "published_at": "2026-12-27T10:53:44+00:00",
+      "sources": "France 24, BBC World, NY Times, Al Jazeera, The Guardian · Amérique latine, Le Monde International, RFI · Amérique latine",
+      "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+          "published_at": "2026-12-27T10:53:44+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
@@ -68,27 +118,25 @@
       ],
       "verification": "rss_reviewed",
       "country_code": "US",
-      "lat": 28.0735,
-      "lon": -81.68207287244577,
-      "geo_precision": "région",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
       "region": "Amérique du Nord",
       "domain": "Securite",
       "score": "5/5",
-      "target_location": "Cuba",
-      "target_lat": 21.5262,
-      "target_lon": -77.95520495839112,
+      "target_location": "La Havane",
+      "target_lat": 23.13302,
+      "target_lon": -82.38304,
       "is_new": false,
-      "id": 1,
-      "primary_url": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
-      "editorial_mode": "fusion"
+      "id": 2
     },
     {
       "location": "Kiev",
       "title": "Reprise des frappes russes en Ukraine après la trêve de Noël",
-      "analysis": "La Russie a repris ses frappes sur Kiev et d'autres régions avec des missiles balistiques dès la fin de la trêve de Noël de 48 heures, faisant plusieurs victimes et touchant des infrastructures selon les autorités ukrainiennes. Le président ukrainien Volodymyr Zelensky a affirmé que Moscou avait utilisé des missiles balistiques nord-coréens contre une centrale électrique à Kiev et a prévenu de possibles frappes massives à venir. Les informations proviennent de sources concordantes sur place.",
+      "analysis": "La trêve de Noël de 48 heures entre la Russie et l'Ukraine a pris fin, marquant la reprise des attaques russes. Dans la nuit du vendredi au samedi, la Russie a frappé Kiev avec des missiles balistiques, faisant au moins un à deux morts ainsi que des blessés, et touchant des infrastructures selon les autorités ukrainiennes. Le président ukrainien Volodymyr Zelensky a affirmé que Moscou avait utilisé des missiles balistiques nord-coréens et a mis en garde contre de possibles frappes russes massives avant le Nouvel An, alors que les services de renseignement ukrainiens signalent des préparatifs pour de nouvelles attaques dans les jours à venir.",
       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
       "published_at": "2026-12-26T19:54:47+00:00",
-      "sources": "Le Monde International, France 24, BBC World, RFI · Europe",
+      "sources": "Le Monde International, France 24, France 24 · Europe, BBC World, RFI · Europe",
       "source_refs": [
         {
           "source": "Le Monde International",
@@ -103,7 +151,7 @@
           "date_kind": "published"
         },
         {
-          "source": "France 24",
+          "source": "France 24 · Europe",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
           "published_at": "2026-12-26T14:33:44+00:00",
           "date_kind": "published"
@@ -119,6 +167,12 @@
           "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
           "published_at": "2026-12-26T11:09:25+00:00",
           "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261226-missile-russe-en-finlande-la-russie-joue-avec-le-feu-estime-le-g%C3%A9n%C3%A9ral-dominique-trinquand",
+          "published_at": "2026-12-26T09:15:37+00:00",
+          "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
@@ -129,10 +183,60 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "5/5",
-      "is_new": false,
-      "id": 2,
+      "is_new": true,
+      "id": 3,
       "primary_url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
       "editorial_mode": "fusion"
+    },
+    {
+      "location": "Tel-Aviv",
+      "title": "Manifestations antigouvernementales et heurts violents à Tel-Aviv",
+      "analysis": "Des milliers de manifestants se sont rassemblés à Tel-Aviv à l'appel de l'ancien Premier ministre Benjamin Netanyahu pour protester contre le nouveau gouvernement de Gadi Eisenkot. Le rassemblement a dégénéré en affrontements violents avec la police, faisant de nombreux blessés et interpellations parmi les participants et les forces de l'ordre.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+      "published_at": "2026-12-27T12:06:04+00:00",
+      "sources": "Le Monde International, France 24, The Guardian World, BBC World, RFI · Moyen-Orient",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+          "published_at": "2026-12-27T12:06:04+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
+          "published_at": "2026-12-27T09:54:29+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "published_at": "2026-12-27T09:45:53+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T09:13:58+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
+          "published_at": "2026-12-26T21:12:54+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IL",
+      "lat": 32.08088,
+      "lon": 34.78057,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": false,
+      "id": 4
     },
     {
       "location": "Belgrade",
@@ -195,102 +299,6 @@
       "score": "4/5",
       "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
       "editorial_mode": "fusion",
-      "is_new": false,
-      "id": 3
-    },
-    {
-      "location": "Liban",
-      "title": "Frappes israéliennes au Liban et mort d'un haut responsable du Hezbollah",
-      "analysis": "L'armée israélienne a mené une série de frappes dans l'est du Liban et ordonné l'évacuation de secteurs, après avoir tué un haut responsable militaire du Hezbollah lors d'une frappe menée dans la région de Dohat al-Hoss, près de Beyrouth. Le Hezbollah a confirmé la mort de son commandant, identifié par certaines sources comme Mohammed Ali Charaf ou Bilal Abou Issa. Il s'agit des premières opérations d'envergure de ce type depuis septembre dans le pays.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
-      "published_at": "2026-12-27T10:11:49+00:00",
-      "sources": "France 24, RFI · Moyen-Orient, BBC World, The Guardian World",
-      "source_refs": [
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
-          "published_at": "2026-12-27T10:11:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-          "published_at": "2026-12-27T08:20:34+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T06:48:17+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
-          "published_at": "2026-12-27T06:10:12+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-          "published_at": "2026-12-27T05:40:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
-          "published_at": "2026-12-26T23:06:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "LB",
-      "lat": 33.8686,
-      "lon": 35.91391552810779,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 4,
-      "primary_url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
-      "editorial_mode": "fusion"
-    },
-    {
-      "location": "Tel-Aviv",
-      "title": "Violentes manifestations et heurts à Tel-Aviv contre le gouvernement israélien",
-      "analysis": "Une manifestation convoquée par l'ancien Premier ministre Benjamin Netanyahu pour contester le nouveau gouvernement de Gadi Eisenkot a dégénéré en affrontements à Tel-Aviv. Les heurts avec les forces de l'ordre ont fait plusieurs blessés parmi les policiers et conduit à de nombreuses interpellations.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
-      "published_at": "2026-12-27T09:54:29+00:00",
-      "sources": "France 24, The Guardian World, RFI · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
-          "published_at": "2026-12-27T09:54:29+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-          "published_at": "2026-12-27T09:45:53+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
-          "published_at": "2026-12-26T21:12:54+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IL",
-      "lat": 32.08088,
-      "lon": 34.78057,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
       "is_new": false,
       "id": 5
     },
@@ -370,38 +378,29 @@
       "id": 7
     },
     {
-      "location": "Beyrouth",
-      "title": "Frappe israélienne fatale au chef militaire du Hezbollah près de Beyrouth",
-      "analysis": "Une frappe attribuée à Israël dans le sud de Beyrouth a coûté la vie à Bilal Abou Issa, chef militaire du Hezbollah, menaçant directement la trêve en cours au Liban.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
-      "published_at": "2026-12-27T05:02:32+00:00",
-      "sources": "Le Monde International, Al Jazeera",
+      "location": "Gaza",
+      "title": "Frappes israéliennes à Gaza et décès d'un dirigeant du Hamas",
+      "analysis": "Malgré le cessez-le-feu en vigueur, des frappes israéliennes dans la bande de Gaza ont fait plusieurs morts, dont un dirigeant du Hamas. Le nouveau Premier ministre israélien, Gadi Eisenkot, a indiqué qu'Israël ne se retirerait pas de la zone à court terme.",
+      "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+      "published_at": "2026-12-26T20:04:02+00:00",
+      "sources": "France 24",
       "source_refs": [
         {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
-          "published_at": "2026-12-27T05:02:32+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-          "published_at": "2026-12-27T03:11:59+00:00",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+          "published_at": "2026-12-26T20:04:02+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "LB",
-      "lat": 33.89332,
-      "lon": 35.50157,
+      "country_code": "PS",
+      "lat": 31.50161,
+      "lon": 34.46672,
       "geo_precision": "ville",
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "target_location": "Beyrouth",
-      "target_lat": 33.89332,
-      "target_lon": 35.50157,
-      "is_new": false,
+      "is_new": true,
       "id": 8
     },
     {
@@ -436,10 +435,10 @@
     {
       "location": "Tchad",
       "title": "Affrontements meurtriers entre l'armée et Boko Haram au Tchad",
-      "analysis": "Plus de cinquante soldats tchadiens ont péri lors de combats contre le groupe Boko Haram dans la région du lac Tchad. Le président Mahamat Idriss Déby a affirmé la volonté de poursuivre les opérations militaires face à cette recrudescence des violences.",
+      "analysis": "Au moins 56 soldats tchadiens ont été tués et 145 autres ont été blessés lors d'une attaque du groupe jihadiste Boko Haram menée le 24 décembre dans la région du lac Tchad, suivie de violents combats. Face à cette recrudescence des attaques jihadistes dans la région frontalière, l'armée tchadienne affirme de son côté avoir tué plus de 200 jihadistes au cours des affrontements. Le président tchadien Mahamat Idriss Déby a publiquement honoré les victimes et promis de poursuivre les opérations militaires contre le groupe, tandis qu'une vive émotion traverse le pays suite à ce lourd bilan humain.",
       "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
       "published_at": "2026-12-26T18:53:04+00:00",
-      "sources": "RFI · Afrique, France 24, BBC World, France 24 · Afrique",
+      "sources": "RFI · Afrique, France 24 · Afrique, BBC World",
       "source_refs": [
         {
           "source": "RFI · Afrique",
@@ -448,13 +447,13 @@
           "date_kind": "published"
         },
         {
-          "source": "France 24",
+          "source": "France 24 · Afrique",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
           "published_at": "2026-12-26T15:54:50+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24",
+          "source": "France 24 · Afrique",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
           "published_at": "2026-12-26T15:50:08+00:00",
           "date_kind": "published"
@@ -463,6 +462,12 @@
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-26T15:19:58+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-dans-des-combats-avec-boko-haram-selon-l-arm%C3%A9e",
+          "published_at": "2026-12-26T14:09:53+00:00",
           "date_kind": "published"
         },
         {
@@ -480,8 +485,10 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": false,
-      "id": 10
+      "is_new": true,
+      "id": 10,
+      "primary_url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
+      "editorial_mode": "fusion"
     },
     {
       "location": "États-Unis",
@@ -556,7 +563,7 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "id": 12,
       "primary_url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
       "editorial_mode": "fusion"
@@ -591,6 +598,47 @@
       "id": 13
     },
     {
+      "location": "Islamabad",
+      "title": "Fermeture du bureau d'Al Jazeera au Pakistan",
+      "analysis": "Le gouvernement pakistanais a ordonné la fermeture du bureau de la chaîne Al Jazeera à Islamabad et a invalidé ses licences de reportage. Cette décision fait suite aux critiques des autorités concernant la couverture médiatique par le réseau qatari d'une attaque séparatiste contre un projet minier qui a causé la mort de plusieurs personnes. La chaîne dénonce une grave escalade portant atteinte à la liberté de la presse.",
+      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "published_at": "2026-12-26T13:45:26+00:00",
+      "sources": "The Guardian · Asie-Pacifique, BBC World, France 24 · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "The Guardian · Asie-Pacifique",
+          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+          "published_at": "2026-12-26T13:45:26+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T07:05:51+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Asie-Pacifique",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
+          "published_at": "2026-12-25T16:49:50+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "PK",
+      "lat": 33.72148,
+      "lon": 73.04329,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Islamabad",
+      "target_lat": 33.72148,
+      "target_lon": 73.04329,
+      "is_new": true,
+      "id": 14
+    },
+    {
       "location": "La Havane",
       "title": "Navire de guerre américain repéré au large de Cuba",
       "analysis": "Un navire militaire américain a été observé près de Cuba sur fond de tensions accrues avec Washington. Cette situation alimente les craintes d'une intervention militaire des États-Unis dans la région.",
@@ -623,7 +671,7 @@
       "target_lat": 38.89511,
       "target_lon": -77.03637,
       "is_new": false,
-      "id": 14
+      "id": 15
     },
     {
       "location": "Esmeraldas",
@@ -661,7 +709,7 @@
       "domain": "Climat",
       "score": "4/5",
       "is_new": false,
-      "id": 15
+      "id": 16
     },
     {
       "location": "Pékin",
@@ -696,7 +744,7 @@
       "target_lat": 38.89511,
       "target_lon": -77.03637,
       "is_new": false,
-      "id": 16
+      "id": 17
     },
     {
       "location": "Khartoum",
@@ -725,42 +773,48 @@
       "target_lat": 9.02497,
       "target_lon": 38.74689,
       "is_new": false,
-      "id": 17
+      "id": 18
     },
     {
-      "location": "Brésil",
-      "title": "Incendie mortel dans une maison de retraite au Brésil",
-      "analysis": "Un incendie s'est déclaré dans une maison de retraite dans le sud du Brésil le jour de Noël, faisant plus d'une dizaine de morts, selon les informations rapportées par les sources locales.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-      "published_at": "2026-12-27T10:33:45+00:00",
-      "sources": "Al Jazeera",
+      "location": "Nouakchott",
+      "title": "Mauritanie : tensions à Nouakchott après l'évacuation de sites d'orpaillage",
+      "analysis": "À Nouakchott, une manifestation de soutien à un représentant des orpailleurs protestant contre l'évacuation de sites situés près de la frontière algérienne a entraîné des tensions. L'opposition a dénoncé l'agression d'une députée par les forces de l'ordre, qualifiant l'incident d'atteinte aux libertés publiques.",
+      "url": "https://www.rfi.fr/fr/afrique/20261227-mauritanie-tensions-%C3%A0-nouakchott-autour-du-sit-in-d-un-orpailleur-l-opposition-d%C3%A9nonce-l-agression-d-une-d%C3%A9put%C3%A9e",
+      "published_at": "2026-12-27T11:44:59+00:00",
+      "sources": "RFI · Afrique",
       "source_refs": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-          "published_at": "2026-12-27T10:33:45+00:00",
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261227-mauritanie-tensions-%C3%A0-nouakchott-autour-du-sit-in-d-un-orpailleur-l-opposition-d%C3%A9nonce-l-agression-d-une-d%C3%A9put%C3%A9e",
+          "published_at": "2026-12-27T11:44:59+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "BR",
-      "lat": -14.23735,
-      "lon": -44.971711707572496,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
+      "country_code": "MR",
+      "lat": 18.08581,
+      "lon": -15.9785,
+      "geo_precision": "ville",
+      "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": false,
-      "id": 18
+      "is_new": true,
+      "id": 19
     },
     {
       "location": "Yaoundé",
       "title": "Bousculade mortelle lors d'un concert au Cameroun",
-      "analysis": "Un mouvement de foule survenu à l'entrée d'un concert du rappeur français Tiakola au stade militaire de Yaoundé, au Cameroun, a provoqué la mort d'au moins neuf personnes, majoritairement des jeunes filles selon les autorités sanitaires. La bousculade s'est produite alors que des milliers de spectateurs tentaient d'accéder au site de l'événement. Un bilan de huit morts avait également été évoqué par une source du ministère de la Défense.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
-      "published_at": "2026-12-27T09:42:49+00:00",
-      "sources": "Le Monde International, France 24, BBC World, RFI · Afrique",
+      "analysis": "Une bousculade survenue à l'entrée d'un concert du rappeur français Tiakola au stade militaire de Yaoundé, au Cameroun, a provoqué la mort d'au moins neuf personnes, majoritairement de jeunes filles selon les autorités sanitaires, et a fait plusieurs blessés. Le mouvement de foule s'est produit alors que des milliers de spectateurs tachaient d'accéder au site de l'événement. Ce drame intervient une semaine seulement après l'interruption d'un précédent spectacle du même artiste à Abidjan.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
+      "published_at": "2026-12-27T11:32:26+00:00",
+      "sources": "France 24, Le Monde International, BBC World, RFI · Afrique",
       "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
+          "published_at": "2026-12-27T11:32:26+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "Le Monde International",
           "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
@@ -794,36 +848,36 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": false,
-      "id": 19,
       "primary_url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
-      "editorial_mode": "fusion"
+      "editorial_mode": "fusion",
+      "is_new": true,
+      "id": 20
     },
     {
-      "location": "Nigeria",
-      "title": "Mouvements de foule mortels lors d'événements caritatifs au Nigéria",
-      "analysis": "Des mouvements de foule survenus lors d'événements caritatifs de Noël au Nigéria ont entraîné la mort d'au moins 39 personnes en l'espace de deux jours, selon les bilans communiqués.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-      "published_at": "2026-12-27T08:36:45+00:00",
-      "sources": "Al Jazeera",
+      "location": "Bolivie",
+      "title": "Vague de chaleur mortelle en Bolivie liée au phénomène climatique El Niño",
+      "analysis": "Les températures extrêmes associées à une vague de chaleur dans le sud de la Bolivie ont causé la mort de plusieurs personnes en l'espace de trois jours. Le président a publiquement mis en cause l'intensité du phénomène climatique El Niño, désormais qualifié de « Super El Niño », illustrant les répercussions dramatiques des dérèglements climatiques dans la région.",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
+      "published_at": "2026-12-27T10:45:43+00:00",
+      "sources": "RFI · Amérique latine",
       "source_refs": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-          "published_at": "2026-12-27T08:36:45+00:00",
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
+          "published_at": "2026-12-27T10:45:43+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "NG",
-      "lat": 9.0868,
-      "lon": 10.196438818565937,
+      "country_code": "BO",
+      "lat": -16.29325,
+      "lon": -64.15661522003538,
       "geo_precision": "pays",
-      "region": "Afrique",
-      "domain": "Securite",
+      "region": "Amérique latine",
+      "domain": "Climat",
       "score": "3/5",
       "is_new": true,
-      "id": 20
+      "id": 21
     },
     {
       "location": "Queensland",
@@ -849,73 +903,49 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 21
-    },
-    {
-      "location": "Islamabad",
-      "title": "Fermeture du bureau d'Al Jazeera au Pakistan et interdiction d'exercer",
-      "analysis": "Le gouvernement pakistanais a invalidé les licences permettant à la chaîne qatarie Al Jazeera de travailler dans le pays et a fermé son bureau d'Islamabad. Les autorités ont attribué cette décision à des violations réglementaires, sur fond de mécontentement gouvernemental concernant la couverture par le réseau de la couverture médiatique d'une attaque séparatiste meurtrière sur un projet minier. La chaîne a dénoncé une grave escalade qui nuit à la liberté de la presse.",
-      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-      "published_at": "2026-12-26T22:27:05+00:00",
-      "sources": "NY Times, Al Jazeera, The Guardian · Asie-Pacifique, BBC World, France 24 · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-          "published_at": "2026-12-26T22:27:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-          "published_at": "2026-12-26T15:46:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Asie-Pacifique",
-          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-          "published_at": "2026-12-26T13:45:26+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T07:05:51+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Asie-Pacifique",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
-          "published_at": "2026-12-25T16:49:50+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "PK",
-      "lat": 33.72148,
-      "lon": 73.04329,
-      "geo_precision": "ville",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "3/5",
-      "target_location": "Islamabad",
-      "target_lat": 33.72148,
-      "target_lon": 73.04329,
-      "primary_url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
-      "editorial_mode": "fusion",
-      "is_new": true,
       "id": 22
     }
   ],
   "france_facts": [
     {
-      "location": "Guyane",
-      "title": "Sébastien Lecornu en Guyane",
-      "summary": "Sébastien Lecornu se rendra en Guyane pour soutenir les militaires engagés dans l'opération Harpie contre l'orpaillage illégal.",
-      "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
-      "published_at": "2026-12-27T11:00:22+00:00",
+      "location": "France",
+      "title": "Réflexions du cycliste Paul Seixas face à la présidentielle",
+      "summary": "Le cycliste français Paul Seixas s'est exprimé sur les sollicitations politiques potentielles à l'approche de l'élection présidentielle de 2027.",
+      "url": "https://www.lefigaro.fr/sports/cyclisme/la-politique-c-est-un-sujet-complique-paul-seixas-face-au-dilemme-de-la-prise-de-position-a-l-approche-de-la-presidentielle-20261227",
+      "published_at": "2026-12-27T12:30:52+00:00",
       "sources": "Le Figaro",
       "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/cyclisme/la-politique-c-est-un-sujet-complique-paul-seixas-face-au-dilemme-de-la-prise-de-position-a-l-approche-de-la-presidentielle-20261227",
+          "published_at": "2026-12-27T12:30:52+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "Guyane",
+      "title": "Déplacement de Sébastien Lecornu en Guyane",
+      "summary": "Sébastien Lecornu doit se rendre en Guyane pour rencontrer les militaires engagés dans l'opération Harpie contre l'orpaillage illégal ainsi que les pompiers et soignants le soir du réveillon.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+      "published_at": "2026-12-27T12:04:40+00:00",
+      "sources": "Le Monde Politique, Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+          "published_at": "2026-12-27T12:04:40+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "Le Figaro",
           "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
@@ -931,72 +961,22 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 1
-    },
-    {
-      "location": "Paris",
-      "title": "Cyberattaque contre un cabinet d'avocats à Paris",
-      "summary": "Le cabinet d'avocats Darrois Villey Maillot Brochier a subi une cyberattaque entraînant le vol de données, et une enquête a été ouverte par le parquet.",
-      "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
-      "published_at": "2026-12-27T10:52:48+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
-          "published_at": "2026-12-27T10:52:48+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
       "id": 2
     },
     {
-      "location": "Somme",
-      "title": "Drame lors d'une partie de chasse dans la Somme",
-      "summary": "Un jeune homme de 17 ans a perdu la vie touché par un tir lors d'une partie de chasse en famille.",
-      "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2026-12-27T10:42:00+00:00",
-      "sources": "franceinfo Faits divers, Le Monde Société",
+      "location": "Guadeloupe",
+      "title": "Campagne présidentielle de Teddy Riner",
+      "summary": "Le judoka Teddy Riner tente de relancer sa campagne présidentielle lors de son premier meeting organisé en Guadeloupe, après des sondages difficiles et des faux pas.",
+      "url": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive",
+      "published_at": "2026-12-27T11:49:38+00:00",
+      "sources": "L'Humanité, France 24 France, Midi Libre, Le Figaro, L'Indépendant, Le Monde Politique",
       "source_refs": [
         {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-27T10:42:00+00:00",
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive",
+          "published_at": "2026-12-27T11:49:38+00:00",
           "date_kind": "published"
         },
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
-          "published_at": "2026-12-27T10:34:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 49.932050000000004,
-      "lon": 2.378447343317199,
-      "geo_precision": "région",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 3
-    },
-    {
-      "location": "France",
-      "title": "Meeting de Teddy Riner en Guadeloupe pour la présidentielle",
-      "summary": "Le champion olympique de judo Teddy Riner a tenu son premier meeting de campagne pour l'élection présidentielle devant plus de 400 personnes en Guadeloupe, son île natale.",
-      "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
-      "published_at": "2026-12-27T10:30:57+00:00",
-      "sources": "France 24 France, Midi Libre, Le Figaro, L'Indépendant, Le Monde Politique",
-      "source_refs": [
         {
           "source": "France 24 France",
           "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
@@ -1030,13 +1010,94 @@
       ],
       "verification": "rss_reviewed",
       "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
+      "lat": 16.15495,
+      "lon": -61.67596017138991,
+      "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
+      "id": 3
+    },
+    {
+      "location": "France",
+      "title": "Classement des personnalités préférées des Français",
+      "summary": "Le Journal du Dimanche a publié son classement annuel plaçant Jean-Jacques Goldman en tête, suivi de Zinedine Zidane et Léon Marchand.",
+      "url": "https://www.lindependant.fr/2026/12/27/personnalites-preferees-des-francais-goldman-toujours-en-tete-zidane-et-marchand-sur-le-podium-le-pen-dans-le-top-5-13721435.php",
+      "published_at": "2026-12-27T11:43:13+00:00",
+      "sources": "L'Indépendant",
+      "source_refs": [
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/27/personnalites-preferees-des-francais-goldman-toujours-en-tete-zidane-et-marchand-sur-le-podium-le-pen-dans-le-top-5-13721435.php",
+          "published_at": "2026-12-27T11:43:13+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
       "id": 4
+    },
+    {
+      "location": "Paris",
+      "title": "Cyberattaque contre un cabinet d'avocats à Paris",
+      "summary": "Le cabinet d'avocats Darrois Villey Maillot Brochier a subi une cyberattaque entraînant le vol de données, et une enquête a été ouverte par le parquet.",
+      "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
+      "published_at": "2026-12-27T10:52:48+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
+          "published_at": "2026-12-27T10:52:48+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 5
+    },
+    {
+      "location": "Somme",
+      "title": "Drame lors d'une partie de chasse dans la Somme",
+      "summary": "Un jeune homme de 17 ans a perdu la vie touché par un tir lors d'une partie de chasse en famille.",
+      "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2026-12-27T10:42:00+00:00",
+      "sources": "franceinfo Faits divers, Le Monde Société",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-27T10:42:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
+          "published_at": "2026-12-27T10:34:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.932050000000004,
+      "lon": 2.378447343317199,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Savoie",
@@ -1061,7 +1122,7 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 5
+      "id": 7
     },
     {
       "location": "La Courneuve",
@@ -1085,8 +1146,8 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 8
     },
     {
       "location": "Yaoundé",
@@ -1117,7 +1178,7 @@
       "category": "importante",
       "is_abroad": true,
       "is_new": false,
-      "id": 7
+      "id": 9
     },
     {
       "location": "Paris",
@@ -1172,38 +1233,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 8
-    },
-    {
-      "location": "Pantin",
-      "title": "Mise en examen après la mort d'un bébé à Pantin",
-      "summary": "Un homme a été mis en examen et écroué à la suite de la défenestration de jumelles de trois mois, un drame ayant entraîné la mort de l'une d'elles.",
-      "url": "https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-a-ete-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_AN-202612260155.html",
-      "published_at": "2026-12-27T08:28:32+00:00",
-      "sources": "BFMTV Police Justice, franceinfo Faits divers",
-      "source_refs": [
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/bebes-defenestres-a-pantin-le-suspect-a-ete-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_AN-202612260155.html",
-          "published_at": "2026-12-27T08:28:32+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/faits-divers/pantin-l-homme-suspecte-d-avoir-defenestre-deux-bebes-mis-en-examen-pour-tentative-de-meurtre_8345819.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-27T07:58:21+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.89437,
-      "lon": 2.40935,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
+      "id": 10
     },
     {
       "location": "France",
@@ -1228,7 +1258,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 10
+      "id": 11
     },
     {
       "location": "Toulouse",
@@ -1253,166 +1283,57 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Ajaccio",
-      "title": "Évolution de la sténotypisme à l'Assemblée de Corse",
-      "summary": "La dernière transcriptrice des débats de l'institution sera prochainement remplacée par un logiciel d'intelligence artificielle.",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
-      "published_at": "2026-12-27T04:45:08+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
-          "published_at": "2026-12-27T04:45:08+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 41.91886,
-      "lon": 8.73812,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Tensions géopolitiques accrues autour de Cuba et pressions américaines",
-      "analysis": "Les États-Unis maintiennent une forte pression politique et économique sur Cuba, envisageant de possibles mesures militaires à court terme, tandis que La Havane tente de riposter par l'approbation de traitements médicaux locaux et que des interdictions de transit de carburant sont orchestrées dans la région.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-      "published_at": "2026-12-27T10:14:17+00:00",
-      "sources": "Al Jazeera, NY Times, RFI · Amérique latine",
+      "title": "Tensions persistantes et escalade militaire au Proche-Orient",
+      "analysis": "Les récents développements au Liban, marqués par l'élimination d'un haut responsable du Hezbollah et les représailles sous forme de frappes israéliennes dans la vallée de la Bekaa, font planer un risque majeur sur la pérennité de la trêve en cours.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "published_at": "2026-12-27T11:24:35+00:00",
+      "sources": "Al Jazeera",
       "source_refs": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-          "published_at": "2026-12-27T10:14:17+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-          "published_at": "2026-12-27T08:03:35+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+          "published_at": "2026-12-27T11:24:35+00:00",
           "date_kind": "published"
         },
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-          "published_at": "2026-12-27T00:00:02+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
-          "published_at": "2026-12-25T06:59:43+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Diplomatie · 4/5",
-      "id": 1
-    },
-    {
-      "title": "Reprise des hostilités militaires en Ukraine après une trêve de courte durée",
-      "analysis": "Le cessez-le-feu de quarante-huit heures négocié pour Noël a pris fin sans prolongation, entraînant la reprise immédiate des frappes de missiles russes sur Kiev et des incidents frontaliers, illustrant l'impasse persistante du conflit.",
-      "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
-      "published_at": "2026-12-27T05:37:23+00:00",
-      "sources": "Le Monde International, France 24 · Europe, RFI · Europe",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
-          "published_at": "2026-12-27T05:37:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-les-ukrainiens-profitent-des-48-heures-de-tr%C3%AAve-pour-c%C3%A9l%C3%A9brer-no%C3%ABl-avec-leurs-proches",
-          "published_at": "2026-12-25T10:05:59+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
-          "published_at": "2026-12-25T06:15:13+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+          "published_at": "2026-12-27T03:11:59+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "tag": "Securite · 4/5",
-      "id": 2
+      "id": 1
     },
     {
-      "title": "Contestation sociale et manifestations politiques intérieures en Israël",
-      "analysis": "Le paysage politique israélien est secoué par de vastes manifestations antigouvernementales et des heurts violents entre des milliers de protestataires et les forces de l'ordre à Tel-Aviv, sur fond de désaccords profonds sur la ligne exécutive.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T09:13:58+00:00",
-      "sources": "BBC World, NY Times, Al Jazeera",
+      "title": "Implication de l'Ukraine dans les conflits par proxy en Afrique",
+      "analysis": "Des analyses et rapports d'investigation récents soulignent la stratégie de Kiev consistant à ouvrir de nouveaux théâtres d'affrontements asymétriques contre la Russie en Afrique, notamment à travers un soutien logistique et technologique apporté à des groupes rebelles locaux.",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+      "published_at": "2026-12-27T10:00:59+00:00",
+      "sources": "NY Times, RFI · Europe",
       "source_refs": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T09:13:58+00:00",
-          "date_kind": "published"
-        },
-        {
           "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-          "published_at": "2026-12-27T07:17:21+00:00",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+          "published_at": "2026-12-27T10:00:59+00:00",
           "date_kind": "published"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-          "published_at": "2026-12-26T23:26:07+00:00",
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post",
+          "published_at": "2026-12-25T10:40:26+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "tag": "Securite · 3/5",
-      "id": 3
-    },
-    {
-      "title": "Instabilité persistante et violences au Proche-Orient impliquant le Liban et Gaza",
-      "analysis": "Les tensions restent vives au Liban avec des frappes ciblées israéliennes contre des responsables du Hezbollah et des perturbations durables des infrastructures de transport, témoignant de l'embrasement continu de la région.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-27T09:15:20+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-          "published_at": "2026-12-27T09:15:20+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-          "published_at": "2026-12-27T09:00:30+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-          "published_at": "2026-12-27T01:53:44+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Securite · 4/5",
-      "id": 4
+      "id": 2
     }
   ],
   "conflict_zones": [
