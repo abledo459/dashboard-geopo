@@ -1,22 +1,19 @@
 """Registre autonome de dossiers. Aucun accès à Gemini ni à son cache."""
 
-import argparse
 import csv
 import io
 import json
 import logging
 import re
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urljoin
-
-import httpx
 
 from .config import CONFLICT_WIKI_FALLBACKS, WORLD_FEEDS
 from .geography import contains
 from .rss import canonical, fetch_one, recent
-from .storage import atomic, valid_item
+from .storage import valid_item
 
 INDEX = "https://ucdp.uu.se/downloads/"
 PATH = Path("conflicts.json")
@@ -51,6 +48,10 @@ def scan(raw, rows, now, url):
             continue
         for row in rows:
             country, actors, *areas = row["ucdp"]
+            if row.get("codes") and row["id"] == "ml" and e["country"] in ("Burkina Faso", "Niger"):
+                country, actors = e["country"], "JNIM|IS"
+            if row.get("codes") and row["id"] == "pk-is":
+                actors = "TTP|IS|BRAS"
             a = "Government of " + country if row["id"] != "ua" else "Government of Russia (Soviet Union)"
             if e["country"] != country or e["side_a"] != a or e["side_b"] not in actors.split("|"):
                 continue
@@ -72,6 +73,8 @@ def scan(raw, rows, now, url):
 
 
 def matches(row, title):
+    if row["id"] == "sd" and any(contains(title, w) for w in ("south sudan", "soudan du sud")):
+        return False
     return all(any(contains(title, w) for w in row[key].split("|")) for key in ("place", "topic"))
 
 
@@ -103,6 +106,7 @@ def merge(rows, old, signals, articles, now, legacy=()):
                         date=item["published_iso"][:10],
                         published_at=item["published_iso"],
                         event=item["title"],
+                        extract=item.get("summary", "")[:480],
                         source=item["source"],
                         url=item["url"],
                     )
@@ -114,7 +118,11 @@ def merge(rows, old, signals, articles, now, legacy=()):
             if not url or not recent(s["published_at"], now, 24 * 730):
                 continue
             k = s["date"] if s["kind"] == "ucdp" else url
-            if k not in by_key or s["kind"] != "press":
+            if (
+                k not in by_key
+                or s["kind"] != "press"
+                or (by_key[k]["kind"] == "press" and not by_key[k].get("extract"))
+            ):
                 by_key[k] = s
         archive = sorted(by_key.values(), key=lambda x: x["published_at"], reverse=True)
         events = [s for s in archive if recent(s["published_at"], now, 183 * 24)]
@@ -218,25 +226,7 @@ def refresh(client, rows, old, now, legacy):
     return merge(rows, old, signals, articles, now, legacy)
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--check", action="store_true")
-    args = parser.parse_args()
-    now = datetime.now(timezone.utc)
-    old = json.loads(PATH.read_text()) if PATH.exists() else {}
-    if args.check:
-        validate(old, now)
-        print(len(old["dossiers"]), "dossiers conformes")
-        return
-    path = Path("data.json")
-    legacy = json.loads(path.read_text()).get("conflict_zones", []) if path.exists() else []
-    with httpx.Client(timeout=30, headers={"User-Agent": "BriefingMondial/3.3"}) as client:
-        obj = refresh(client, catalog(), old, now, legacy)
-    validate(obj, now)
-    atomic(PATH, json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
-    for r in obj["dossiers"]:
-        print(r["title"], r["status"], len(r["recent_timeline"]), "repères récents")
-
-
 if __name__ == "__main__":
+    from .atlas import main
+
     main()

@@ -256,12 +256,11 @@
       </div>
 
       <!-- Légende Carte Conflits 2D -->
-      <div id="conflictLegend" class="hidden flex-wrap items-center gap-2.5 absolute bottom-3 left-3 z-10 px-3 py-1.5 rounded-full bg-slate-950/85 border border-slate-800/80 backdrop-blur text-[10px] font-mono text-slate-300">
-        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#ef4444]"></span>International</span>
+      <div id="conflictLegend" class="hidden flex-wrap items-center gap-2.5 absolute bottom-10 left-3 z-10 px-3 py-1.5 rounded-full bg-slate-950/85 border border-slate-800/80 backdrop-blur text-[10px] font-mono text-slate-300">
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#ef4444]"></span>Guerre interétatique</span>
         <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#f97316]"></span>Guerre civile</span>
         <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#eab308]"></span>Insurrection</span>
-        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#c084fc]"></span>Violences organisées</span>
-        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#38bdf8]"></span>Conflit régional</span>
+        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-[#38bdf8]"></span>Conflit internationalisé</span>
       </div>
 
       <!-- Boutons d'accès rapide (en haut à droite de la carte) -->
@@ -314,11 +313,10 @@
         </div>
         <div class="flex flex-wrap gap-1.5">
           <button type="button" data-ctype="ALL" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-rose-500/60 bg-rose-500/15 text-rose-200 transition">Tous</button>
-          <button type="button" data-ctype="international" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">International</button>
+          <button type="button" data-ctype="international" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Guerre interétatique</button>
           <button type="button" data-ctype="intra_national" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Guerre civile</button>
           <button type="button" data-ctype="insurrection" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Insurrection</button>
-          <button type="button" data-ctype="organised" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Violences organisées</button>
-          <button type="button" data-ctype="regional" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Conflit régional</button>
+          <button type="button" data-ctype="regional" class="cfilter-chip px-2.5 py-1 rounded-full text-[10px] font-mono border border-slate-800 bg-slate-900/70 text-slate-300 hover:border-rose-500/50 transition">Conflit internationalisé</button>
         </div>
       </div>
 
@@ -369,8 +367,8 @@
 
   <!-- MODALE SOURCES & MÉTHODE -->
   <div id="methodModal" class="hidden fixed inset-0 z-[80] flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
-    <div class="max-w-lg w-full rounded-2xl border border-slate-700/80 bg-[#060b18] shadow-2xl overflow-hidden">
-      <div class="px-5 py-3.5 border-b border-slate-800/90 flex items-center justify-between">
+    <div class="max-w-lg w-full rounded-2xl border border-slate-700/80 bg-[#060b18] shadow-2xl max-h-[88vh] overflow-y-auto">
+      <div class="sticky top-0 bg-slate-950 px-5 py-3.5 border-b border-slate-800/90 flex items-center justify-between">
         <h2 class="text-sm font-semibold text-white">Sources &amp; méthode</h2>
         <button id="closeMethodBtn" type="button" aria-label="Fermer" class="w-7 h-7 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-slate-300 hover:text-white text-xs transition">✕</button>
       </div>
@@ -378,7 +376,19 @@
         <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera, RFI, MercoPress et Buenos Aires Times. Les flux disponibles varient selon les éditions.</p>
         <p>21 faits répartis entre six régions, plus un sujet en Océanie si son importance atteint 3/5. Les sujets sont classés par importance puis par date dans chaque thème. Les dates correspondent aux publications des sources. Les tendances couvrent sept jours.</p>
         <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest, franceinfo, RFI, BFMTV et les rubriques Société et Police Justice du Monde.</p>
-        <p><strong class="text-white">Conflits 2D :</strong> chaque point situe un dossier ou un théâtre régional de façon indicative. Les surfaces correspondent aux divisions administratives citées par les dépêches. Un même conflit peut avoir plusieurs dossiers. Les catégories sont éditoriales et ne constituent pas une qualification juridique. Les titres de presse sont rapprochés par mots-clés, sans confirmer une reprise des combats.</p>
+        <h3 class="font-semibold text-base text-white">Comment lire la carte des conflits</h3>
+        <p>La couleur indique la nature dominante du conflit. Chaque fiche précise séparément son étendue géographique. Cette classification éditoriale peut évoluer et ne constitue pas une qualification juridique.</p>
+        <ul class="space-y-2">
+          <li><strong class="text-red-400">Guerre interétatique</strong> — Les forces de plusieurs États s’affrontent directement.</li>
+          <li><strong class="text-orange-400">Guerre civile</strong> — Des forces organisées se disputent le pouvoir ou le territoire au sein d’un État.</li>
+          <li><strong class="text-yellow-400">Insurrection</strong> — Des groupes armés contestent durablement une autorité établie. Au Sahel, cette mobilisation dépasse les frontières nationales.</li>
+          <li><strong class="text-sky-400">Conflit internationalisé</strong> — L’implication directe de plusieurs acteurs étatiques et non étatiques étrangers structure le conflit. Une simple extension transfrontalière ne suffit pas.</li>
+        </ul>
+        <p>Un seul dossier regroupe les fronts liés, comme le Darfour et le reste du conflit soudanais. Le repère permet de sélectionner un périmètre approximatif. Il ne localise aucun incident précis.</p>
+        <p>Dix dossiers prioritaires assurent la continuité du suivi. Chaque mois, jusqu’à cinq autres dossiers du catalogue peuvent être retenus selon les conséquences humanitaires (30 %), l’intensité et la persistance (25 %), les répercussions géopolitiques (20 %), les signes de régionalisation (15 %) et les conséquences économiques mondiales (10 %).</p>
+        <p>Les évaluations retiennent le niveau documenté le plus élevé sur 90 jours pour chacun des cinq critères. Un dossier complémentaire exige au moins deux familles de sources, cinq critères renseignés et la moitié des points possibles. À capacité pleine, un écart de dix points pendant deux mois est nécessaire pour remplacer un dossier encore admissible. L’absence de la carte ne signifie pas la fin des violences.</p>
+        <p>La dernière évolution documentée correspond à une date d’événement étayée ou à un mois provisoire UCDP. Les articles associés par mots-clés ne changent pas cette date. La dernière révision géographique indique la création du contour ou sa dernière modification effective.</p>
+        <p>Le contrôle hebdomadaire exige au moins trois sources distinctes et une variation de surface estimée d’au moins 10 %. Les confirmations doivent couvrir sept jours pour une extension ou trente jours pour un retrait. Le silence des médias ne réduit jamais une zone.</p>
         <p>Les signaux provisoires sont des rapprochements mensuels par pays et acteurs, parfois par région. Un mois sans correspondance ne prouve pas la paix. Données adaptées de <a class="underline" href="https://ucdp.uu.se/downloads/#candidate" target="_blank" rel="noopener">UCDP Candidate</a> (Université d’Uppsala, <a class="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Hegre, Croicu, Eck et Högbladh (2020), <a class="underline" href="https://doi.org/10.1177/2053168020935257">Introducing the UCDP Candidate Events Dataset</a>.  Les lignes de front et le contrôle territorial ne sont pas représentés.</p>
         <p><strong class="text-white">Routes maritimes :</strong> tracés schématiques statiques des principaux corridors mondiaux de commerce et d'énergie (Suez, Ormuz, Malacca, Le Cap, Panama, Atlantique, Pacifique, Mer Noire, Golfe de Guinée).</p>
         <p><strong class="text-white">Cartographie libre :</strong> Sentinel-2 cloudless (<a href="https://s2maps.eu" target="_blank" rel="noopener noreferrer" class="text-sky-400 underline">s2maps.eu</a>) by EOX IT Services GmbH (CC BY 4.0, données Copernicus Sentinel 2016-2017) · <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer" class="underline">GeoNames</a> (CC BY) · Natural Earth / world-atlas · Natural Earth 5.1.1 (France).</p>
@@ -427,6 +437,7 @@
               <span id="conflictModalStatus"></span>
               <span id="conflictModalBelligerents" class="text-slate-300"></span>
             </div>
+            <div id="atlasDates" class="text-xs leading-relaxed text-slate-400"></div>
             <p id="conflictModalSummary" class="text-sm text-slate-200 leading-relaxed"></p>
             <div id="relatedDossiers" class="flex flex-wrap gap-2 text-xs text-sky-300"></div>
             <div id="conflictProofs"  class="flex flex-wrap gap-2"></div>
@@ -492,9 +503,8 @@
       const DOMAIN_ORDER = ['Securite', 'Diplomatie', 'Commerce/Tech', 'Energie', 'Climat'];
 
       const CONFLICT_TYPE_CONFIG = {
-        organised: { label: 'Violences organisées', color:'#c084fc', badgeClass:'bg-purple-500/20 text-purple-200 border-purple-500/60' },
-        regional: { label: 'Conflit régional', color:'#38bdf8', badgeClass:'bg-sky-500/20 text-sky-200 border-sky-500/60' },
-        international: { label: 'International', color: '#ef4444', badgeClass: 'bg-red-500/20 text-red-200 border-red-500/60' },
+        regional: { label: 'Conflit internationalisé', color:'#38bdf8', badgeClass:'bg-sky-500/20 text-sky-200 border-sky-500/60' },
+        international: { label: 'Guerre interétatique', color: '#ef4444', badgeClass: 'bg-red-500/20 text-red-200 border-red-500/60' },
         intra_national: { label: 'Guerre civile', color: '#f97316', badgeClass: 'bg-orange-500/20 text-orange-200 border-orange-500/60' },
         insurrection: { label: 'Insurrection', color: '#eab308', badgeClass: 'bg-yellow-500/20 text-yellow-200 border-yellow-500/60' },
       };
@@ -946,17 +956,10 @@
           const r = await fetch('./conflicts.json?t='+Date.now(), {cache:'no-store'});
           if (!r.ok) throw new Error('Registre indisponible');
           const reg = await r.json();
-          if (reg.version!==1 || !Array.isArray(reg.dossiers) || !reg.dossiers.length ||
+          if (reg.version!==2 || !Array.isArray(reg.dossiers) || reg.dossiers.length<10 || reg.dossiers.length>15 ||
               !Number.isFinite(Date.parse(reg.checked_at)) ||
-              !reg.dossiers.every(z=>z.title && z.summary?.length>=450 && Number.isFinite(z.lon) && Number.isFinite(z.lat))) throw new Error('Registre invalide');
-          const legacy = CONFLICT_ZONES.filter(z=>Date.parse(z.published_at)<=Date.now() && Date.now()-Date.parse(z.published_at)<=168*3600000);
-          const extras = [];
-          for (const z of legacy) {
-            const same = reg.dossiers.filter(d=>d.country_code===String(z.iso_n3));
-            if (!same.length) extras.push(z);
-            else for (const d of same) d.national = z;
-          }
-          CONFLICT_ZONES.splice(0,CONFLICT_ZONES.length,...reg.dossiers,...extras);
+              !reg.dossiers.every(z=>z.zone_polygon?.coordinates?.[0]?.length>=13 && z.title && z.summary?.length>=450 && Number.isFinite(z.lon) && Number.isFinite(z.lat))) throw new Error('Registre invalide');
+          CONFLICT_ZONES.splice(0,CONFLICT_ZONES.length,...reg.dossiers);
           registryStamp=reg.checked_at;
         } catch(e) { console.warn('Utilisation de la rubrique de secours',e); }
         showDate('daily_facts');
@@ -1008,7 +1011,10 @@
             .attr('stroke-width', (isSel || isAct ? 1.6 : 1.2) / k);
 
           if (item.labelG) {
-            const showLabel = Boolean(item.labelText) && (k >= 2.6 || isAct || isSel);
+            const showLabel = Boolean(item.labelText) && k >= 2.6 && !conflictZoneCache.some(o=>o!==item &&
+              (o.id===selectedConflictId || (item.id!==selectedConflictId && String(o.id)<String(item.id))) &&
+              Math.abs(o.labelX-item.labelX)*k < 12+3.5*(o.labelText.length+item.labelText.length) &&
+              Math.abs(o.labelY-item.labelY)*k<21);
             item.labelG.style('display', showLabel ? null : 'none');
           }
         });
@@ -1037,7 +1043,10 @@
 
           if (item.labelG) {
             item.labelG.attr('transform', `translate(${item.labelX}, ${item.labelY - 8 / k}) scale(${1 / k})`);
-            const showLabel = Boolean(item.labelText) && (k >= 2.6 || isAct || isSel);
+            const showLabel = Boolean(item.labelText) && k >= 2.6 && !conflictZoneCache.some(o=>o!==item &&
+              (o.id===selectedConflictId || (item.id!==selectedConflictId && String(o.id)<String(item.id))) &&
+              Math.abs(o.labelX-item.labelX)*k < 12+3.5*(o.labelText.length+item.labelText.length) &&
+              Math.abs(o.labelY-item.labelY)*k<21);
             item.labelG.style('display', showLabel ? null : 'none');
           }
         });
@@ -1051,10 +1060,6 @@
 
         const pathGen = d3.geoPath().projection(conflictProjection);
         const list = getFilteredConflicts();
-        // Préserver les surfaces administratives sans compter deux fois le dossier national.
-        const areas = new Set(list.map(c=>c.national).filter(z=>z?.geometry_kind==='admin1' &&
-          (activeConflictType==='ALL' || z.type===activeConflictType)));
-        list.unshift(...areas);
         const k = Math.max(1, currentZoomScale || 1);
 
         list.forEach((c) => {
@@ -1069,11 +1074,10 @@
           const bounds = pathGen.bounds(feature);
           const [x0, y0] = bounds[0];
           const [x1, y1] = bounds[1];
-          const cx = (x0 + x1) / 2;
-          const cy = (y0 + y1) / 2;
+          const [cx,cy] = c.revised ? conflictProjection([c.lon,c.lat]) : [(x0+x1)/2,(y0+y1)/2];
           const labelX = cx;
           const labelY = y0;
-          const labelText = (c.title || c.zone_label || c.country || '').toUpperCase();
+          const labelText = (c.short || c.title || c.zone_label || c.country || '').toUpperCase();
 
           const g = conflictZoneLayer.append('g')
             .attr('data-conflict-id', String(c.id))
@@ -1244,6 +1248,19 @@
 
         byId('conflictModalStatus').textContent = `${signalLabel(conflict)}${conflict.since ? ' · Depuis ' + conflict.since : ''}`;
         byId('conflictModalBelligerents').textContent = conflict.belligerents ? `Acteurs : ${conflict.belligerents}` : '';
+        const dateLabel = value => {
+          if (!value) return 'Non renseignée';
+          const month = value.length===7;
+          const dt = new Date(value + (month?'-01':'')+'T00:00:00Z');
+          return Number.isFinite(+dt) ? dt.toLocaleDateString('fr-FR',{year:'numeric', month:'long',day:month?undefined:'numeric',timeZone:'UTC'})+(month?' (UCDP, provisoire)':'') : 'Non renseignée';
+        };
+        const dates = byId('atlasDates');
+        dates.replaceChildren();
+        if (conflict.revised) {
+          for (const line of ['Étendue géographique · '+conflict.extent, 'Dernière évolution documentée · '+dateLabel(conflict.evolution), 'Dernière révision géographique · '+dateLabel(conflict.revised)]) {
+            const p=document.createElement('p'); p.textContent=line; dates.appendChild(p);
+          }
+        }
         byId('conflictModalSummary').textContent = conflict.summary || '';
         byId('conflictProofs').innerHTML = (conflict.source_refs || []).map(sourceLink).join(' ');
 
@@ -1284,7 +1301,7 @@
             recentEl.innerHTML = '<li class="text-xs text-slate-500">Aucun événement récent enregistré.</li>';
           } else {
             recentSteps.forEach((step) => {
-              const kind = step.kind==='report' ? 'Rapport · ' : step.kind==='press' ? 'Presse associée · ' : step.kind==='ucdp' ? 'Signal mensuel · ' : '';
+              const kind = step.kind==='review' ? (step.event_date?'Évolution · ':'Publication · ') : step.kind==='report' ? 'Rapport · ' : step.kind==='press' ? 'Presse associée · ' : step.kind==='ucdp' ? 'Signal mensuel · ' : '';
               const li = document.createElement('li');
               li.className = 'relative';
               li.innerHTML = `
@@ -1317,9 +1334,9 @@
         relatedBtn.onclick = async () => {
           closeConflictModal();
           await setViewMode('globe');
-          const keyword = (conflict.country || '').toLowerCase();
+          const keywords = (conflict.id==="ml" ? ["mali","sahel","burkina faso","niger"] : [conflict.country,conflict.short,conflict.zone_label]).filter(Boolean).map(s=>s.toLowerCase());
           const match = DAILY_FACTS.find((f) =>
-            `${f.title} ${f.location} ${f.analysis}`.toLowerCase().includes(keyword)
+            keywords.some(keyword=>`${f.title} ${f.location} ${f.analysis}`.toLowerCase().includes(keyword))
           );
           if (match) {
             selectFact(match);
@@ -1414,7 +1431,7 @@
             <div class="flex items-center justify-between gap-2 mb-1">
               <span class="flex items-center gap-1.5 text-xs font-semibold text-white">
                 <span class="w-2.5 h-2.5 rounded-sm shrink-0" style="background:${escapeHtml(cfg.color)}"></span>
-                <span>${escapeHtml(c.title || c.country || '')}</span>
+                <span>${escapeHtml(c.short || c.title || c.country || '')}</span>
               </span>
               <span class="text-[10px] font-mono text-slate-400">${escapeHtml(cfg.label)}</span>
             </div>
@@ -1468,6 +1485,12 @@
         };
       }
 
+      function atlasView() {
+        const {width,height}=byId('conflictD3Map').getBoundingClientRect();
+        const [x,y]=conflictProjection([45,25]);
+        const k=Math.max(1,Math.min(2.48,width/(2.22*conflictProjection.scale()),height/(1.42*conflictProjection.scale())));
+        return d3.zoomIdentity.translate(width/2-k*x,height/2-k*y).scale(k);
+      }
       function resizeConflictMap() {
         if (!conflictSvg || !conflictWorldLand || !conflictProjection || !conflictZoom) return;
         const container = byId('conflictD3Map');
@@ -1593,7 +1616,7 @@
           });
 
         conflictSvg.call(conflictZoom);
-        renderMercatorTiles(conflictTileLayer, conflictProjection, width, height, d3.zoomIdentity, 7, 30);
+        conflictSvg.call(conflictZoom.transform,atlasView());
         renderConflictZonesOverlay();
       }
 
@@ -2435,7 +2458,7 @@
         byId('weeklyPanel').classList.add('hidden');
 
         if (isConflicts) {
-          byId('headerSubtitle').textContent = 'Conflits 2D · Dossiers et théâtres régionaux';
+          byId('headerSubtitle').textContent = 'Conflits 2D · Périmètres indicatifs';
           byId('detailCard').classList.add('hidden');
           await ensureConflictMap();
           renderConflictList();
@@ -2473,7 +2496,7 @@
         byId('resetViewBtn').addEventListener('click', () => {
           if (viewMode === 'conflicts') {
             if (conflictSvg && conflictZoom) {
-              conflictSvg.transition().duration(450).call(conflictZoom.transform, d3.zoomIdentity);
+              conflictSvg.transition().duration(450).call(conflictZoom.transform, atlasView());
             }
           } else {
             globeInstance?.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 800);

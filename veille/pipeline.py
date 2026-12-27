@@ -3,6 +3,7 @@
 import hashlib
 import json
 import logging
+import os
 from collections import Counter
 from datetime import datetime, timezone
 
@@ -170,7 +171,7 @@ def jobs(world, france, past, now):
             [e for e in world + past if ed.armed_report(e) and recent(e["published_iso"], now, 168)]
         ).values()
     )
-    if armed:
+    if armed and os.getenv("ATLAS_SEPARE") != "1":
         yield zone_job(conflict_lot(armed))
 
 
@@ -340,7 +341,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     replay = []
     for pack in saved.get("entries", []):
         section = pack.get("section")
-        if section not in SECTIONS:
+        if section not in SECTIONS or (section == "conflict_zones" and os.getenv("ATLAS_SEPARE") == "1"):
             continue
         evidence = pack.get("articles", {})
         rows = ed.candidates(section, [pack.get("model")], evidence, now)
@@ -533,7 +534,8 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         )
     logging.info("Monde par région · %s", dict(Counter(f["region"] for f in results["daily_facts"])))
     if storage.deficits(results["daily_facts"]) or (
-        obj["conflict_zones"]
+        os.getenv("ATLAS_SEPARE") != "1"
+        and obj["conflict_zones"]
         and not results["conflict_zones"]
         and any(
             recent(z.get("published_at"), now, 168) for z in obj["conflict_zones"] if isinstance(z, dict)

@@ -1,0 +1,2560 @@
+{
+  "registry": {
+    "version": 1,
+    "week": "2026-52",
+    "checked_at": "2026-12-27T09:35:30.281388+00:00",
+    "dossiers": [
+      {
+        "id": "ua",
+        "country_code": "804",
+        "country": "Ukraine",
+        "title": "Ukraine · invasion russe",
+        "zone_label": "Est et sud du pays",
+        "lat": 49,
+        "lon": 32,
+        "type": "international",
+        "belligerents": "Ukraine et Fédération de Russie",
+        "summary": "La guerre russo-ukrainienne a commencé en 2014 avec l’annexion de la Crimée par la Russie et les combats dans le Donbass. Les accords de Minsk devaient associer un cessez-le-feu à un règlement politique, mais les parties se sont opposées sur leur mise en œuvre. En février 2022, la Russie a élargi l’invasion à une grande partie de l’Ukraine. La souveraineté ukrainienne, le statut des territoires occupés et les garanties de sécurité sont au centre des débats diplomatiques. L’aide extérieure à Kyiv et les sanctions contre Moscou ont donné au conflit des répercussions durables sur la sécurité européenne, l’énergie et le commerce agricole.",
+        "timeline": [
+          {
+            "date": "1991",
+            "event": "Indépendance de l’Ukraine.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+          },
+          {
+            "date": "2014",
+            "event": "Annexion de la Crimée par la Russie.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+          },
+          {
+            "date": "2014",
+            "event": "Début des combats dans le Donbass.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+          },
+          {
+            "date": "2014",
+            "event": "Premier protocole de Minsk.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+          },
+          {
+            "date": "2015",
+            "event": "Accord de Minsk II.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+          },
+          {
+            "date": "2022",
+            "event": "Invasion russe à grande échelle.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+          },
+          {
+            "date": "2022-03-02",
+            "event": "L’Assemblée générale de l’ONU demande à la Russie de retirer ses forces d’Ukraine.",
+            "source": "ONU, résolution ES-11/1",
+            "url": "https://mandates.un.org/mandate/A/RES/ES-11/1"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "UA"
+        ],
+        "short": "Ukraine",
+        "extent": "Internationale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_russo-ukrainienne",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T05:37:23+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T19:54:47+00:00",
+            "event": "Guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky. Retrouvez les informations du 20 au 26 décembre.",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T18:44:12+00:00",
+            "event": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T14:38:46+00:00",
+            "event": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T11:09:25+00:00",
+            "event": "Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel An, prévient Volodymyr Zelensky",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T10:11:32+00:00",
+            "event": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\"",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T08:56:29+00:00",
+            "event": "Guerre en Ukraine : reprise des bombardements russes dès la fin de la trêve",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-reprise-des-bombardements-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T06:07:16+00:00",
+            "event": "Guerre en Ukraine : la Pologne annonce qu'un drone russe a violé son espace aérien",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T06:15:13+00:00",
+            "event": "Guerre en Ukraine: fin de la trêve de Noël, Kiev visée par une «attaque de missiles balistiques»",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T00:22:26+00:00",
+            "event": "Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour recruter",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T19:34:27+00:00",
+            "event": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T16:36:33+00:00",
+            "event": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
+            "source": "RFI · Asie-Pacifique",
+            "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T15:05:26+00:00",
+            "event": "Guerre en Ukraine: «Il y a une absence de volonté de s'engager dans une forme de cessez-le-feu»",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261224-guerre-en-ukraine-il-y-a-une-absence-de-volont%C3%A9-de-s-engager-dans-une-forme-de-cessez-le-feu"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T14:04:58+00:00",
+            "event": "Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T10:36:26+00:00",
+            "event": "Guerre en Ukraine: dans le Donbass, une trêve de Noël pour évacuer les civils sous la menace russe",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261224-guerre-en-ukraine-dans-le-donbass-une-tr%C3%AAve-de-no%C3%ABl-pour-%C3%A9vacuer-les-civils-sous-la-menace-russe"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Russia (Soviet Union) / Government of Ukraine"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Russia (Soviet Union) / Government of Ukraine"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Russia (Soviet Union) / Government of Ukraine"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Russia (Soviet Union) / Government of Ukraine"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Russia (Soviet Union) / Government of Ukraine"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Russia (Soviet Union) / Government of Ukraine"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T05:37:23+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
+            "extract": "L’appareil a terminé sa course dans un champ, dans le sud-est du pays, samedi soir, selon le ministre de la défense polonais, Wladyslaw Kosiniak-Kamysz. L’incident s’est produit au lendemain de l’expiration de la première des trêves conclues entre Moscou et Kiev pour les fêtes, la Russie ayant repris ses frappes sur l’Ukraine peu après la fin du cessez-le-feu.",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T19:54:47+00:00",
+            "event": "Guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky. Retrouvez les informations du 20 au 26 décembre.",
+            "extract": "« Les Russes n’ont aucun problème pour obtenir des missiles balistiques de leurs partenaires. Alors que nous, en Ukraine, avons malheureusement encore des problèmes d’approvisionnement en intercepteurs antibalistiques », a déploré sur X le président ukrainien.",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T18:44:12+00:00",
+            "event": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T14:38:46+00:00",
+            "event": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
+            "extract": "Claude Blanchemaison, ancien ambassadeur de France en Russie, est notre invité.",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Russia (Soviet Union) / Government of Ukraine"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "gaza",
+        "country_code": "275",
+        "country": "Palestine",
+        "title": "Gaza · Israël et Hamas",
+        "zone_label": "Bande de Gaza",
+        "lat": 31.42,
+        "lon": 34.38,
+        "type": "regional",
+        "belligerents": "Israël, Hamas et autres groupes armés palestiniens",
+        "summary": "Le conflit autour de Gaza s’inscrit dans le différend israélo-palestinien sur la souveraineté, les frontières, la sécurité et le sort des réfugiés. Après le retrait israélien de 2005 et la prise de contrôle de Gaza par le Hamas en 2007, les restrictions de circulation et les affrontements successifs ont isolé davantage le territoire. Les attaques du Hamas et d’autres groupes en Israël le 7 octobre 2023, les prises d’otages et la campagne militaire israélienne à Gaza ont profondément aggravé la crise humanitaire. Les médiations portent notamment sur les otages, les prisonniers, l’aide aux civils et les conditions d’un cessez-le-feu.",
+        "timeline": [
+          {
+            "date": "1967",
+            "event": "Israël occupe Gaza.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+          },
+          {
+            "date": "1993",
+            "event": "Signature des accords d’Oslo.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+          },
+          {
+            "date": "2005",
+            "event": "Retrait des colonies israéliennes de Gaza.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+          },
+          {
+            "date": "2006",
+            "event": "Victoire électorale du Hamas.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+          },
+          {
+            "date": "2007",
+            "event": "Le Hamas prend le contrôle de Gaza.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+          },
+          {
+            "date": "2023",
+            "event": "Attaques du 7 octobre puis guerre à Gaza.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "PS"
+        ],
+        "short": "Palestine",
+        "extent": "Régionale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_entre_Isra%C3%ABl_et_le_Hamas_(depuis_2023)",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T20:04:02+00:00",
+            "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T13:11:07+00:00",
+            "event": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile ; Israël annonce avoir tué un dirigeant du Hamas",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T08:16:47+00:00",
+            "event": "Gaza: le désarmement du Hamas toujours au cœur des tensions politiques en Israël",
+            "source": "RFI · Moyen-Orient",
+            "url": "https://www.rfi.fr/fr/moyen-orient/20261225-gaza-le-d%C3%A9sarmement-du-hamas-toujours-au-c%C5%93ur-des-tensions-politiques-en-isra%C3%ABl"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T10:28:57+00:00",
+            "event": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+            "source": "The Guardian · Moyen-Orient",
+            "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-23",
+            "published_at": "2026-12-23T16:12:28+00:00",
+            "event": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+            "source": "The Guardian · Moyen-Orient",
+            "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-21",
+            "published_at": "2026-12-21T22:44:35+00:00",
+            "event": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+            "source": "BBC · Moyen-Orient",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Israel / Hamas"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Israel / Hamas"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Israel / Hamas"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Israel / Hamas"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Israel / Hamas"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Israel / Hamas"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T20:04:02+00:00",
+            "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+            "extract": "Un dirigeant du Hamas a été tué samedi dans des frappes israéliennes à Gaza, ainsi que neuf autres personnes, dont un enfant, malgré le cessez-le-feu en vigueur. Le nouveau Premier ministre israélien, Gadi Eisenkot, rappelait mi-décembre qu’Israël ne quitterait pas dans \"un avenir proche\" la bande de Gaza.",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T13:11:07+00:00",
+            "event": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile ; Israël annonce avoir tué un dirigeant du Hamas",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T08:16:47+00:00",
+            "event": "Gaza: le désarmement du Hamas toujours au cœur des tensions politiques en Israël",
+            "extract": "Alors que le plan en 20 points de Donald Trump prévoit la fin de l'emprise militaire et civile du groupe islamiste à Gaza, les doutes s'accumulent sur le terrain. Le chef du gouvernement Gadi Eisenkot et son ministre de la Défense Avigdor Lieberman montent au créneau : le Hamas ne déposera pas les armes de son plein gré, et la force internationale envisagée risque de se révéler insuffisante, estiment-ils.",
+            "source": "RFI · Moyen-Orient",
+            "url": "https://www.rfi.fr/fr/moyen-orient/20261225-gaza-le-d%C3%A9sarmement-du-hamas-toujours-au-c%C5%93ur-des-tensions-politiques-en-isra%C3%ABl"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T10:28:57+00:00",
+            "event": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+            "extract": "Humanitarian supplies reaching territory are far below agreed minimum thresholds Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory. That 20-point agreement the US president brokered in October 2025 specifies Israel must allow a minimum of 600 trucks of aid and commercial goods into the territory each day, or an average 4,200 trucks a week. Continue ",
+            "source": "The Guardian · Moyen-Orient",
+            "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Israel / Hamas"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "sd",
+        "country_code": "729",
+        "country": "Soudan",
+        "title": "Soudan · guerre nationale",
+        "zone_label": "Darfour et Kordofan",
+        "lat": 15.5,
+        "lon": 32.5,
+        "type": "intra_national",
+        "belligerents": "Forces armées soudanaises et Forces de soutien rapide (FSR), avec leurs alliés",
+        "summary": "La chute d’Omar el-Béchir en 2019 a ouvert une transition pendant laquelle les militaires ont conservé deux centres de pouvoir armés. L’armée régulière dirigée par Abdel Fattah al-Burhan et les Forces de soutien rapide dirigées par Mohamed Hamdan Dagalo ont participé au coup d’État de 2021. Le calendrier de l’intégration des FSR à l’armée et la question du commandement ont ensuite cristallisé leur rivalité. En avril 2023, les affrontements ont gagné Khartoum et plusieurs régions. Le contrôle des ressources et les soutiens extérieurs compliquent les médiations. Dans le Darfour, les déplacements vers le Tchad et les violences visant des communautés civiles prolongent une crise régionale ouverte en 2003.",
+        "timeline": [
+          {
+            "date": "2003",
+            "event": "Début de la rébellion au Darfour.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+          },
+          {
+            "date": "2019",
+            "event": "Déposition d’Omar el-Béchir.",
+            "source": "ONU · Soudan",
+            "url": "https://www.un.org/en/spotlight-on-sudan/background"
+          },
+          {
+            "date": "2019",
+            "event": "Accord de transition entre civils et militaires.",
+            "source": "ONU · Soudan",
+            "url": "https://www.un.org/en/spotlight-on-sudan/background"
+          },
+          {
+            "date": "2020",
+            "event": "Signature de l’accord de paix de Djouba.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+          },
+          {
+            "date": "2021",
+            "event": "Coup d’État militaire.",
+            "source": "ONU · Soudan",
+            "url": "https://www.un.org/en/spotlight-on-sudan/background"
+          },
+          {
+            "date": "2023",
+            "event": "Guerre ouverte entre les deux forces.",
+            "source": "ONU · Soudan",
+            "url": "https://www.un.org/en/spotlight-on-sudan/background"
+          },
+          {
+            "date": "2023",
+            "event": "Pourparlers de Djeddah.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+          },
+          {
+            "date": "2024-06-13",
+            "event": "Le Conseil de sécurité exige que les Forces de soutien rapide lèvent le siège d’El-Fasher.",
+            "source": "ONU, résolution 2736",
+            "url": "https://mandates.un.org/mandate/S/RES/2736(2024)"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+          },
+          {
+            "source": "ONU · Soudan",
+            "url": "https://www.un.org/en/spotlight-on-sudan/background"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "SD"
+        ],
+        "short": "Soudan",
+        "extent": "Nationale et transfrontalière",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(depuis_2023)",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T08:23:42+00:00",
+            "event": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T16:54:17+00:00",
+            "event": "Soudan: l'armée accuse les paramilitaires des FSR d'avoir attaqué depuis l'Éthiopie",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261225-soudan-l-arm%C3%A9e-accuse-les-paramilitaires-des-fsr-d-avoir-attaqu%C3%A9-depuis-l-%C3%A9thiopie"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T11:09:09+00:00",
+            "event": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
+            "source": "France 24 · Afrique",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T12:00:00+00:00",
+            "event": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160065"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-21",
+            "published_at": "2026-12-21T12:00:00+00:00",
+            "event": "Conseil de sécurité : au Soudan, la guerre gagne du terrain, entre frappes de drones et déplacements de population",
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160047"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Sudan / SFA"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-27",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Sudan / SFA"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-28",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Sudan / SFA"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Sudan / SFA"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Sudan / SFA"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Sudan / SFA"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T08:23:42+00:00",
+            "event": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+            "extract": "UN migration agency says 5,000 people flee the town in a single day.",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T16:54:17+00:00",
+            "event": "Soudan: l'armée accuse les paramilitaires des FSR d'avoir attaqué depuis l'Éthiopie",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261225-soudan-l-arm%C3%A9e-accuse-les-paramilitaires-des-fsr-d-avoir-attaqu%C3%A9-depuis-l-%C3%A9thiopie"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T11:09:09+00:00",
+            "event": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
+            "extract": "Le commandement général des Forces armées soudanaises a accusé jeudi l’Éthiopie d’avoir servi de point de départ à deux attaques de drones contre des zones frontalières de l’Est du Soudan, dans un communiqué. Les frappes, survenues les 22 et 23 décembre dans l’État de Gedaref, ont visé des positions militaires et des sites civils, selon un communiqué de l’armée. Dans une publication sur X, le Premier ministre éthiopien Abiy Ahmed a sommé les FSR de s'éloigner de la frontière ",
+            "source": "France 24 · Afrique",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T12:00:00+00:00",
+            "event": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
+            "extract": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS), du Fonds des Nations unies pour l’enfance (UNICEF) et de leurs partenaires.",
+            "source": "ONU Info",
+            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160065"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Sudan / SFA"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "mm",
+        "country_code": "104",
+        "country": "Birmanie",
+        "title": "Birmanie · guerre civile",
+        "zone_label": "Ouest et centre",
+        "lat": 21,
+        "lon": 96,
+        "type": "intra_national",
+        "belligerents": "Armée birmane, forces de défense populaires et organisations armées ethniques",
+        "summary": "En Birmanie, le coup d’État de février 2021 a relié deux crises jusque-là en partie distinctes. Les mouvements armés de plusieurs minorités revendiquaient depuis des décennies une plus grande autonomie. La répression des manifestations contre la prise de pouvoir militaire a aussi poussé des opposants à former des forces de défense populaires. Certaines coopèrent avec des organisations ethniques, sans partager toutes leurs priorités. La question du partage du pouvoir entre le centre et les régions est au cœur des projets de fédération. Les déplacements de civils et le sort des Rohingyas donnent à la crise une dimension régionale, notamment au Bangladesh.",
+        "timeline": [
+          {
+            "date": "1948",
+            "event": "Indépendance et premières rébellions.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+          },
+          {
+            "date": "1962",
+            "event": "Coup d’État militaire.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+          },
+          {
+            "date": "2015",
+            "event": "Victoire électorale de la Ligue nationale pour la démocratie.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+          },
+          {
+            "date": "2017",
+            "event": "Exode massif des Rohingyas vers le Bangladesh.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+          },
+          {
+            "date": "2021",
+            "event": "Les militaires renversent le gouvernement civil.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+          },
+          {
+            "date": "2022-12-21",
+            "event": "Le Conseil de sécurité adopte la résolution 2669 pour demander la fin des violences en Birmanie.",
+            "source": "ONU, résolution 2669",
+            "url": "https://mandates.un.org/mandate/S/RES/2669(2022)"
+          },
+          {
+            "date": "2023",
+            "event": "Plusieurs groupes armés coordonnent une offensive dans le nord.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+          },
+          {
+            "source": "ONU Myanmar",
+            "url": "https://myanmar.un.org/en/309267-statement-attributable-spokesperson-secretary-general-5-year-mark-military-takeover-myanmar"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "MM"
+        ],
+        "short": "Birmanie",
+        "extent": "Nationale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_en_Birmanie_(depuis_2021)",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T14:33:34+00:00",
+            "event": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
+            "source": "France 24 · Asie-Pacifique",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Myanmar (Burma) / SCEF"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Myanmar (Burma) / SCEF"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Myanmar (Burma) / SCEF"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Myanmar (Burma) / SCEF"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Myanmar (Burma) / ULA"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Myanmar (Burma) / SCEF"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T14:33:34+00:00",
+            "event": "Noël au cœur de la junte birmane : une trêve de 36 heures pour les chrétiens",
+            "extract": "Depuis le coup d’État militaire de 2021, la Birmanie est plongée dans une profonde guerre civile. Les combats se poursuivent et les populations civiles en paient le prix. Dans ce pays majoritairement bouddhiste, les chrétiens vivent aussi au rythme de ce conflit. En ce jour de Noël, la fête prend une dimension particulière, entre joie de se retrouver et peur des violences. Reportage d'Alix Ostian.",
+            "source": "France 24 · Asie-Pacifique",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-no%C3%ABl-au-c%C5%93ur-de-la-junte-birmane-une-tr%C3%AAve-de-36-heures-pour-les-chr%C3%A9tiens"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Myanmar (Burma) / SCEF"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "cd",
+        "country_code": "180",
+        "country": "RDC",
+        "title": "RDC · conflits de l’Est",
+        "zone_label": "Kivu et Ituri",
+        "lat": -1,
+        "lon": 29,
+        "type": "regional",
+        "belligerents": "Armée congolaise, M23, groupes locaux et autres mouvements armés",
+        "summary": "Dans l’est de la République démocratique du Congo, les conflits autour de la terre, de la citoyenneté et de l’autorité locale se sont mêlés aux conséquences régionales du génocide des Tutsi au Rwanda. Les guerres congolaises ont laissé de nombreux groupes armés et des processus d’intégration militaire inachevés. Le M23 a émergé en contestant l’application d’un accord antérieur, puis a repris les armes après plusieurs années de recul. Les tensions entre Kinshasa et Kigali compliquent les médiations. En Ituri et au Kivu, d’autres groupes poursuivent leurs propres objectifs. L’accès aux ressources et les déplacements de population renforcent les rivalités locales.",
+        "timeline": [
+          {
+            "date": "1994",
+            "event": "Afflux de réfugiés après le génocide au Rwanda.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+          },
+          {
+            "date": "1996",
+            "event": "Première guerre du Congo.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+          },
+          {
+            "date": "1998",
+            "event": "Deuxième guerre du Congo.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+          },
+          {
+            "date": "2012",
+            "event": "Le M23 occupe brièvement Goma.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+          },
+          {
+            "date": "2013",
+            "event": "Défaite militaire du M23.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+          },
+          {
+            "date": "2021",
+            "event": "Reprise de l’insurrection du M23.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+          },
+          {
+            "date": "2025-02-21",
+            "event": "Le Conseil de sécurité demande au M23 de quitter Goma, Bukavu et les autres zones qu’il contrôle.",
+            "source": "ONU, résolution 2773",
+            "url": "https://mandates.un.org/mandate/S/RES/2773(2025)"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "CD"
+        ],
+        "short": "RDC",
+        "extent": "Régionale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_du_Kivu",
+        "archive": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of DR Congo (Zaire) / FRN"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of DR Congo (Zaire) / FRN"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of DR Congo (Zaire) / IS"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-20",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of DR Congo (Zaire) / CRP"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-23",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of DR Congo (Zaire) / IS"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of DR Congo (Zaire) / IS"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of DR Congo (Zaire) / FRN"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "ye",
+        "country_code": "887",
+        "country": "Yémen",
+        "title": "Yémen · guerre civile",
+        "zone_label": "Ouest et centre",
+        "lat": 15,
+        "lon": 47,
+        "type": "intra_national",
+        "belligerents": "Houthis, Conseil de direction présidentiel et forces locales dont des mouvements du Sud",
+        "summary": "La transition ouverte au Yémen par les manifestations de 2011 n’a pas résolu les désaccords sur le partage du pouvoir. Le mouvement houthi, issu du nord du pays, a pris Sanaa en 2014. L’intervention d’une coalition menée par l’Arabie saoudite en appui au gouvernement reconnu internationalement a élargi la guerre. Les aspirations autonomistes et indépendantistes dans le Sud ont également fragmenté le camp opposé aux Houthis. La trêve négociée sous l’égide de l’ONU en 2022 a réduit les affrontements à grande échelle. Les tensions en mer Rouge ont donné une dimension maritime internationale à cette crise politique et humanitaire.",
+        "timeline": [
+          {
+            "date": "1990",
+            "event": "Unification du Yémen.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          },
+          {
+            "date": "2011",
+            "event": "Manifestations contre le président Saleh.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          },
+          {
+            "date": "2012",
+            "event": "Transition présidentielle.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          },
+          {
+            "date": "2014",
+            "event": "Prise de Sanaa par les Houthis.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          },
+          {
+            "date": "2015",
+            "event": "Intervention de la coalition menée par Riyad.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          },
+          {
+            "date": "2022",
+            "event": "Trêve négociée par les Nations unies.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          },
+          {
+            "date": "2023",
+            "event": "Extension de la crise à la mer Rouge.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "YE"
+        ],
+        "short": "Yémen",
+        "extent": "Régionale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_y%C3%A9m%C3%A9nite",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T16:23:08+00:00",
+            "event": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T03:50:01+00:00",
+            "event": "Yémen: les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+            "source": "RFI · Moyen-Orient",
+            "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-22",
+            "published_at": "2026-12-22T17:11:51+00:00",
+            "event": "Houthis and Yemen government trade blame after strike kills 17",
+            "source": "BBC · Moyen-Orient",
+            "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Yemen (North Yemen) / Forces of the Presidential Leadership Council"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Yemen (North Yemen) / Forces of the Presidential Leadership Council"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Yemen (North Yemen) / Forces of the Presidential Leadership Council"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Yemen (North Yemen) / Forces of the Presidential Leadership Council"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Yemen (North Yemen) / Forces of the Presidential Leadership Council"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Yemen (North Yemen) / Forces of the Presidential Leadership Council"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-26",
+            "published_at": "2026-12-26T16:23:08+00:00",
+            "event": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+            "extract": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out “crimes against civilians in Taiz,” and that they had shelled resident",
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T03:50:01+00:00",
+            "event": "Yémen: les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+            "extract": "Les combattants pro-iraniens houthis ont pris le contrôle d'un sommet surplombant Taëz, resserrant l'étau autour de cette ville yéménite clé qu'ils assiègent depuis des mois, ont indiqué jeudi 24 décembre des sources gouvernementales.",
+            "source": "RFI · Moyen-Orient",
+            "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-22",
+            "published_at": "2026-12-22T17:11:51+00:00",
+            "event": "Houthis and Yemen government trade blame after strike kills 17",
+            "extract": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+            "source": "BBC · Moyen-Orient",
+            "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Yemen (North Yemen) / Forces of the Presidential Leadership Council"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "sy-is",
+        "country_code": "760",
+        "country": "Syrie",
+        "title": "Syrie · conflits internes et interventions étrangères",
+        "zone_label": "Nord et est",
+        "lat": 35,
+        "lon": 39,
+        "type": "regional",
+        "belligerents": "État islamique, autorités syriennes, Forces démocratiques syriennes et coalition internationale",
+        "summary": "La guerre syrienne née de la répression des manifestations de 2011 a permis à l’État islamique de s’implanter durablement dans l’est du pays et de relier ses possessions à celles d’Irak. La perte de Raqqa puis de Baghouz a mis fin à son administration territoriale continue. Des cellules ont pourtant poursuivi des violences sous une forme insurrectionnelle. Le devenir des personnes détenues et des familles vivant dans des camps lie les questions de sécurité à celles de la justice et du rapatriement. La chute du régime Assad a ensuite modifié les rapports entre les autorités centrales, les forces kurdes et leurs partenaires internationaux. Les interventions de puissances étrangères dans la guerre civile ont aussi internationalisé les différends sur la souveraineté, la sécurité des frontières et l’autonomie régionale.",
+        "timeline": [
+          {
+            "date": "2011",
+            "event": "Soulèvement contre le régime Assad.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+          },
+          {
+            "date": "2014",
+            "event": "L’EI proclame un califat.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+          },
+          {
+            "date": "2014",
+            "event": "Début de l’intervention de la coalition en Syrie.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+          },
+          {
+            "date": "2017",
+            "event": "Les Forces démocratiques syriennes reprennent Raqqa.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+          },
+          {
+            "date": "2019",
+            "event": "Perte de la dernière enclave territoriale à Baghouz.",
+            "source": "ONU · Rapport sur Daech",
+            "url": "https://documents.un.org/api/symbol/access?l=fr&s=S%2F2019%2F570&t=pdf"
+          },
+          {
+            "date": "2024",
+            "event": "Chute du régime Assad.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-syria"
+          },
+          {
+            "source": "ONU · Rapport sur Daech",
+            "url": "https://documents.un.org/api/symbol/access?l=fr&s=S%2F2019%2F570&t=pdf"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "SY"
+        ],
+        "short": "Syrie",
+        "extent": "Régionale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_syrienne",
+        "archive": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-25",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Syria / IS"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-22",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Syria / IS"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-08",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Syria / IS"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Syria / IS"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-25",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Syria / IS"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "so",
+        "country_code": "706",
+        "country": "Somalie",
+        "title": "Somalie · Al-Shabaab",
+        "zone_label": "Centre et sud",
+        "lat": 3,
+        "lon": 45,
+        "type": "insurrection",
+        "belligerents": "Gouvernement fédéral, forces régionales et partenaires africains face à Al-Shabaab",
+        "summary": "Après la chute du régime de Siad Barré en 1991, la fragmentation du pouvoir a laissé une grande place aux autorités locales et aux milices. Al-Shabaab est issu du mouvement des tribunaux islamiques et a gagné en influence pendant l’intervention éthiopienne. Le groupe, affilié à Al-Qaïda, conteste l’autorité du gouvernement fédéral et exerce des formes de contrainte économique et judiciaire dans certaines communautés. Les missions africaines ont soutenu les institutions somaliennes dans leur reconstruction. La répartition des pouvoirs entre Mogadiscio et les États fédérés, les rivalités locales et les crises alimentaires influencent les possibilités de stabilisation.",
+        "timeline": [
+          {
+            "date": "1991",
+            "event": "Chute du régime de Siad Barré.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+          },
+          {
+            "date": "2006",
+            "event": "Intervention éthiopienne.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+          },
+          {
+            "date": "2007",
+            "event": "Début de la mission africaine AMISOM.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+          },
+          {
+            "date": "2011",
+            "event": "Retrait d’Al-Shabaab de l’essentiel de Mogadiscio.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+          },
+          {
+            "date": "2012",
+            "event": "Affiliation officielle à Al-Qaïda.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+          },
+          {
+            "date": "2022",
+            "event": "La mission ATMIS succède à l’AMISOM.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "SO"
+        ],
+        "short": "Somalie",
+        "extent": "Nationale et transfrontalière",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T08:40:13+00:00",
+            "event": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
+            "source": "BBC · Afrique",
+            "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-26",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Somalia / Al-Shabaab"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Somalia / Al-Shabaab"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-27",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Somalia / Al-Shabaab"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Somalia / Al-Shabaab"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Somalia / Al-Shabaab"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Somalia / Al-Shabaab"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-24",
+            "published_at": "2026-12-24T08:40:13+00:00",
+            "event": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
+            "extract": "Boxer Ramla Ali became Somalia's first female world champion in any sport in November, but she was already a hero in her homeland.",
+            "source": "BBC · Afrique",
+            "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-26",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Somalia / Al-Shabaab"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "ml",
+        "country_code": "466",
+        "country": "Sahel",
+        "title": "Sahel · insurrections régionales",
+        "zone_label": "Mali, Burkina Faso et Niger",
+        "lat": 16,
+        "lon": -3,
+        "type": "insurrection",
+        "belligerents": "Forces du Mali, du Burkina Faso et du Niger, JNIM, État islamique au Sahel et groupes locaux",
+        "summary": "La rébellion de 2012 dans le nord du Mali a réuni temporairement des mouvements indépendantistes et des groupes djihadistes aux projets incompatibles. Les seconds ont évincé leurs anciens alliés de plusieurs villes avant l’intervention française de 2013. L’accord d’Alger a ensuite cherché à régler les rapports entre Bamako et les mouvements du Nord. Dans le centre, les conflits liés à la terre et à la protection des communautés ont favorisé d’autres mobilisations armées. Les coups d’État et le retrait des missions internationales ont changé les partenariats du Mali. Le JNIM et l’État islamique au Sahel suivent des trajectoires distinctes qui dépassent les frontières maliennes. Au Burkina Faso et au Niger, les violences se sont aussi étendues dans les espaces frontaliers. Les déplacements de population, les difficultés d’accès aux services publics et les changements de partenaires militaires lient les trajectoires des trois pays.",
+        "timeline": [
+          {
+            "date": "2012",
+            "event": "Rébellion dans le nord du Mali.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          },
+          {
+            "date": "2013",
+            "event": "Intervention française et création de la MINUSMA.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          },
+          {
+            "date": "2015",
+            "event": "Accord pour la paix issu du processus d’Alger.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          },
+          {
+            "date": "2017",
+            "event": "Constitution du JNIM.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          },
+          {
+            "date": "2020",
+            "event": "Coup d’État à Bamako.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          },
+          {
+            "date": "2021",
+            "event": "Nouveau coup d’État.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          },
+          {
+            "date": "2023",
+            "event": "Retrait de la MINUSMA.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "ML",
+          "BF",
+          "NE"
+        ],
+        "short": "Sahel",
+        "extent": "Régionale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_du_Mali",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T10:40:26+00:00",
+            "event": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post»",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Burkina Faso / JNIM"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Burkina Faso / JNIM"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Burkina Faso / JNIM"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Burkina Faso / JNIM"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Burkina Faso / JNIM"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Burkina Faso / JNIM"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-25",
+            "published_at": "2026-12-25T10:40:26+00:00",
+            "event": "L'Ukraine soutient les rebelles du nord du Mali pour combattre les forces russes, selon le «Washington Post»",
+            "extract": "La guerre entre la Russie et l'Ukraine se joue aussi à des milliers de kilomètres du front, jusque sur le continent africain. Selon une enquête du Washington Post, Kiev fournirait des drones et des formations militaires aux rebelles du nord du Mali pour combattre les forces russes déployées dans le pays. Une stratégie qui suscite toutefois le malaise chez les alliés de l'Ukraine, en raison notamment des liens entre ces rebelles et des groupes jihadistes.",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261225-l-ukraine-soutient-les-rebelles-du-nord-du-mali-pour-combattre-les-forces-russes-selon-le-washington-post"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Burkina Faso / JNIM"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "pk-is",
+        "country_code": "586",
+        "country": "Pakistan",
+        "title": "Pakistan · insurrections",
+        "zone_label": "Ouest et nord-ouest",
+        "lat": 30,
+        "lon": 69,
+        "type": "insurrection",
+        "belligerents": "État pakistanais, TTP, réseaux de l’EI et mouvements séparatistes baloutches",
+        "summary": "La branche dite du Khorassan de l’État islamique s’est constituée en 2015 autour de dissidents de plusieurs mouvements, notamment des talibans pakistanais. Son histoire relie le Pakistan à l’Afghanistan voisin. Les revendications de l’organisation dans les deux pays ont donné à la réponse des autorités une dimension transfrontalière. Les violences contre des communautés religieuses ont également un effet sur les relations entre minorités et institutions. Le Tehrik-e-Taliban Pakistan poursuit ses propres objectifs. Les talibans pakistanais contestent le pouvoir d’Islamabad, tandis que des groupes séparatistes baloutches revendiquent davantage de contrôle sur leur territoire. Ces acteurs n’ont ni le même projet politique ni un commandement commun.",
+        "timeline": [
+          {
+            "date": "2007",
+            "event": "Constitution du TTP.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+          },
+          {
+            "date": "2015",
+            "event": "Formation de l’EI au Khorassan.",
+            "source": "Conseil de sécurité · EI-K",
+            "url": "https://main.un.org/securitycouncil/en/content/islamic-state-iraq-and-levant-khorasan-isil-k"
+          },
+          {
+            "date": "2019",
+            "event": "Inscription de cette branche sur la liste des sanctions de l’ONU.",
+            "source": "Conseil de sécurité · EI-K",
+            "url": "https://main.un.org/securitycouncil/en/content/islamic-state-iraq-and-levant-khorasan-isil-k"
+          },
+          {
+            "date": "2021",
+            "event": "Retour des talibans au pouvoir en Afghanistan et changement du contexte régional.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+          },
+          {
+            "date": "2022",
+            "event": "Rupture du cessez-le-feu avec le TTP.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+          },
+          {
+            "source": "Conseil de sécurité · EI-K",
+            "url": "https://main.un.org/securitycouncil/en/content/islamic-state-iraq-and-levant-khorasan-isil-k"
+          }
+        ],
+        "parent": null,
+        "core": true,
+        "codes": [
+          "PK"
+        ],
+        "short": "Pakistan",
+        "extent": "Nationale et transfrontalière",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "",
+        "archive": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Pakistan / TTP"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Pakistan / TTP"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Pakistan / TTP"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Pakistan / TTP"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Pakistan / TTP"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Pakistan / TTP"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Pakistan / TTP"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "ng",
+        "country": "Nigeria",
+        "country_code": "566",
+        "title": "Nigeria · insurrection du Nord-Est",
+        "belligerents": "État nigérian, JAS et branche ouest-africaine de l’EI",
+        "summary": "Dans le nord-est du Nigeria, le mouvement souvent désigné sous le nom de Boko Haram s’est fragmenté en plusieurs organisations. La rupture entre le JAS et la branche ouest-africaine de l’État islamique a modifié la dynamique des violences dans le bassin du lac Tchad. Les affrontements entre ces factions se superposent à leur confrontation avec les autorités. Les populations riveraines dépendent de la pêche, de l’agriculture et des échanges transfrontaliers. Les déplacements et les restrictions de circulation ont bouleversé ces activités.",
+        "source_refs": [
+          {
+            "source": "Source du dossier",
+            "url": "https://www.un.org/peacebuilding/sites/default/files/documents/icg_-_boko_haram_splitners_march_2024.pdf"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2016",
+            "event": "Scission du mouvement Boko Haram.",
+            "source": "Source du dossier",
+            "url": "https://www.un.org/peacebuilding/sites/default/files/documents/icg_-_boko_haram_splitners_march_2024.pdf"
+          }
+        ],
+        "parent": null,
+        "core": false,
+        "codes": [
+          "NG"
+        ],
+        "short": "Nigeria",
+        "zone_label": "Bassin du lac Tchad",
+        "type": "insurrection",
+        "extent": "Régionale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "",
+        "archive": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-23",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Nigeria / IS"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Nigeria / IS"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-25",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Nigeria / IS"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Nigeria / IS"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-23",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Nigeria / IS"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Nigeria / IS"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-23",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Nigeria / IS"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "et",
+        "country": "Éthiopie",
+        "country_code": "231",
+        "title": "Éthiopie · conflits du Nord",
+        "belligerents": "Gouvernement fédéral, forces tigréennes et groupes armés amhara",
+        "summary": "Dans le nord de l’Éthiopie, la répartition des pouvoirs entre les États régionaux et le gouvernement fédéral a alimenté le conflit du Tigré. Les tensions entre Addis-Abeba et les anciens dirigeants tigréens ont dégénéré en guerre en 2020. La participation des forces érythréennes et de forces amhara a élargi la crise. L’accord de Pretoria a établi un cadre pour la cessation des hostilités et l’accès à l’aide. Le retour des personnes déplacées, le désarmement et les différends sur les territoires administrés par les régions restent des enjeux distincts.",
+        "source_refs": [
+          {
+            "source": "Source du dossier",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ethiopia"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2022",
+            "event": "Signature de l’accord de Pretoria.",
+            "source": "Source du dossier",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ethiopia"
+          }
+        ],
+        "parent": null,
+        "core": false,
+        "codes": [
+          "ET"
+        ],
+        "short": "Éthiopie",
+        "zone_label": "Tigré et Amhara",
+        "type": "intra_national",
+        "extent": "Nationale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "",
+        "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T02:30:37+00:00",
+            "event": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Ethiopia / EPFAS"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Ethiopia / EPFAS"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Ethiopia / EPFAS"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-28",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Ethiopia / TPLF"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T02:30:37+00:00",
+            "event": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+            "extract": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
+          },
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Ethiopia / EPFAS"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "mz",
+        "country": "Mozambique",
+        "country_code": "508",
+        "title": "Mozambique · insurrection",
+        "belligerents": "Autorités mozambicaines et groupes insurgés",
+        "summary": "Les violences qui ont commencé en 2017 dans le Cabo Delgado, dans le nord du Mozambique, ont entraîné des déplacements répétés de population. L’insurrection a bouleversé les conditions de vie des communautés rurales. L’arrivée de familles déplacées dans des districts jusque-là jugés plus sûrs a également accru la pression sur les ressources des collectivités d’accueil. Le suivi porte à la fois sur les confrontations entre les autorités et les groupes insurgés et sur les conditions de protection et de retour des habitants.",
+        "source_refs": [
+          {
+            "source": "Source du dossier",
+            "url": "https://www.un.org/sg/en/content/highlight/2025-12-02.html"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2017",
+            "event": "Début des violences au Cabo Delgado.",
+            "source": "Source du dossier",
+            "url": "https://www.un.org/sg/en/content/highlight/2025-12-02.html"
+          }
+        ],
+        "parent": null,
+        "core": false,
+        "codes": [
+          "MZ"
+        ],
+        "short": "Mozambique",
+        "zone_label": "Cabo Delgado",
+        "type": "insurrection",
+        "extent": "Nationale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "",
+        "archive": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Mozambique / IS"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Mozambique / IS"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-27",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Mozambique / IS"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-15",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Mozambique / IS"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-24",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Mozambique / IS"
+          },
+          {
+            "date": "2026-06",
+            "published_at": "2026-06-28",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Mozambique / IS"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Mozambique / IS"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "cm",
+        "country": "Cameroun",
+        "country_code": "120",
+        "title": "Cameroun · crise anglophone",
+        "belligerents": "Autorités camerounaises et mouvements séparatistes anglophones",
+        "summary": "Dans les régions anglophones du Nord-Ouest et du Sud-Ouest, les revendications formulées en 2016 par des avocats et des enseignants portaient notamment sur la place de l’anglais et la préservation des traditions juridiques et scolaires locales. Elles ont pris une dimension politique plus large autour de la représentation des populations anglophones. Des mouvements séparatistes ont ensuite contesté par les armes l’autorité du pouvoir central. Le dossier distingue cette crise des violences qui touchent l’Extrême-Nord du Cameroun.",
+        "source_refs": [
+          {
+            "source": "Source du dossier",
+            "url": "https://digitallibrary.un.org/record/4033521/files/A_HRC_WGAD_2023_1-EN.pdf"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2016",
+            "event": "Mobilisation des professionnels anglophones.",
+            "source": "Source du dossier",
+            "url": "https://digitallibrary.un.org/record/4033521/files/A_HRC_WGAD_2023_1-EN.pdf"
+          }
+        ],
+        "parent": null,
+        "core": false,
+        "codes": [
+          "CM"
+        ],
+        "short": "Cameroun",
+        "zone_label": "Nord-Ouest et Sud-Ouest",
+        "type": "insurrection",
+        "extent": "Nationale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "",
+        "archive": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Cameroon / Ambazonia insurgents"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-28",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Cameroon / Ambazonia insurgents"
+          },
+          {
+            "date": "2026-09",
+            "published_at": "2026-09-27",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Cameroon / Ambazonia insurgents"
+          },
+          {
+            "date": "2026-08",
+            "published_at": "2026-08-29",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Cameroon / Ambazonia insurgents"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-31",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Cameroon / Ambazonia insurgents"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-30",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of Cameroon / Ambazonia insurgents"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "ss",
+        "country": "Soudan du Sud",
+        "country_code": "728",
+        "title": "Soudan du Sud · rivalités armées",
+        "belligerents": "Forces gouvernementales et opposition armée",
+        "summary": "La guerre civile qui a éclaté en 2013 au Soudan du Sud a opposé les partisans du président Salva Kiir à ceux de son ancien vice-président Riek Machar. Les rivalités au sein du mouvement qui avait conduit le pays à l’indépendance ont pris une dimension communautaire dans plusieurs régions. L’accord de paix de 2018 prévoyait un partage du pouvoir et une réorganisation des forces de sécurité. Son application conditionne la sécurité des personnes déplacées et les perspectives d’élections. Ce dossier concerne un État distinct du Soudan voisin.",
+        "source_refs": [
+          {
+            "source": "Source du dossier",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-south-sudan"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2018",
+            "event": "Accord de paix revitalisé.",
+            "source": "Source du dossier",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-south-sudan"
+          }
+        ],
+        "parent": null,
+        "core": false,
+        "codes": [
+          "SS"
+        ],
+        "short": "Soudan du Sud",
+        "zone_label": "Nil Supérieur et Jonglei",
+        "type": "intra_national",
+        "extent": "Nationale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "",
+        "archive": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-22",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of South Sudan / SPLM/A - IO"
+          },
+          {
+            "date": "2026-10",
+            "published_at": "2026-10-04",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of South Sudan / SPLM/A - IO"
+          },
+          {
+            "date": "2026-07",
+            "published_at": "2026-07-05",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of South Sudan / SPLM/A - IO"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-11",
+            "published_at": "2026-11-22",
+            "source": "UCDP Candidate · CSV",
+            "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
+            "event": "UCDP recense une confrontation impliquant ces acteurs durant ce mois (données provisoires).",
+            "kind": "ucdp",
+            "actors": "Government of South Sudan / SPLM/A - IO"
+          }
+        ],
+        "signal_month": "2026-11",
+        "status": "Signal UCDP provisoire · 2026-11"
+      },
+      {
+        "id": "ly",
+        "country_code": "434",
+        "country": "Libye",
+        "title": "Libye · rivalités armées",
+        "zone_label": "Nord-ouest",
+        "lat": 27,
+        "lon": 17,
+        "type": "regional",
+        "belligerents": "Autorités rivales, forces de Khalifa Haftar et groupes armés de l’ouest",
+        "summary": "La chute de Mouammar Kadhafi en 2011 a laissé une multitude de groupes armés conserver des pouvoirs locaux. La division institutionnelle de 2014 a consacré la rivalité entre des autorités de l’est et de l’ouest, appuyées par des partenaires étrangers. Après l’échec de l’offensive de Khalifa Haftar contre Tripoli, le cessez-le-feu de 2020 a interrompu les grandes campagnes militaires. L’unification des forces de sécurité, le partage des revenus du pétrole et les conditions d’élections nationales restent des sujets de désaccord. Une confrontation entre milices locales ne suffit pas à conclure à une reprise générale de la guerre civile.",
+        "timeline": [
+          {
+            "date": "2011",
+            "event": "Chute du régime de Kadhafi.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+          },
+          {
+            "date": "2014",
+            "event": "Division des institutions.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+          },
+          {
+            "date": "2015",
+            "event": "Accord politique de Skhirat.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+          },
+          {
+            "date": "2019",
+            "event": "Offensive de Haftar sur Tripoli.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+          },
+          {
+            "date": "2020",
+            "event": "Accord de cessez-le-feu.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+          },
+          {
+            "date": "2021",
+            "event": "Report des élections prévues en décembre.",
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+          }
+        ],
+        "source_refs": [
+          {
+            "source": "CFR · Global Conflict Tracker",
+            "url": "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+          },
+          {
+            "source": "ONU · Rapport sur la Libye",
+            "url": "https://digitallibrary.un.org/record/4135775/files/S_2026_967-EN.pdf"
+          }
+        ],
+        "parent": null,
+        "core": false,
+        "codes": [
+          "LY"
+        ],
+        "short": "Libye",
+        "extent": "Régionale",
+        "milestones": [],
+        "geometry_kind": "country_point",
+        "wikipedia_url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_guerre_civile_libyenne",
+        "archive": [
+          {
+            "date": "2026-12-08",
+            "published_at": "2026-12-08",
+            "kind": "report",
+            "event": "Le secrétaire général de l’ONU décrit une situation fragile malgré une stabilité relative. Il signale un accord sur les étapes électorales dont l’approbation restait incomplète à la mi-novembre.",
+            "source": "ONU · Rapport sur la Libye",
+            "url": "https://digitallibrary.un.org/record/4135775/files/S_2026_967-EN.pdf"
+          }
+        ],
+        "recent_timeline": [
+          {
+            "date": "2026-12-08",
+            "published_at": "2026-12-08",
+            "kind": "report",
+            "event": "Le secrétaire général de l’ONU décrit une situation fragile malgré une stabilité relative. Il signale un accord sur les étapes électorales dont l’approbation restait incomplète à la mi-novembre.",
+            "source": "ONU · Rapport sur la Libye",
+            "url": "https://digitallibrary.un.org/record/4135775/files/S_2026_967-EN.pdf"
+          }
+        ],
+        "signal_month": null,
+        "status": "Dossier suivi · activité à confirmer"
+      }
+    ]
+  },
+  "chosen": [],
+  "scores": {
+    "ua": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "gaza": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "sd": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "mm": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "cd": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "ye": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "sy-is": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "so": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "ml": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "pk-is": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "ng": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "et": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "mz": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "cm": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "ss": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    },
+    "ly": {
+      "total": null,
+      "levels": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "sources": []
+    }
+  },
+  "streak": {}
+}
