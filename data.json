@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "27/12/2026 18:30 UTC",
+  "updated_at": "28/12/2026 07:01 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-27T18:30:10.499391+00:00",
-    "weekly_facts": "2026-12-27T18:30:10.499391+00:00",
-    "france_facts": "2026-12-27T18:30:10.499391+00:00",
+    "daily_facts": "2026-12-28T07:01:53.952421+00:00",
+    "weekly_facts": "2026-12-28T07:01:53.952421+00:00",
+    "france_facts": "2026-12-28T07:01:53.952421+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -189,6 +189,38 @@
       "editorial_mode": "fusion"
     },
     {
+      "location": "Washington",
+      "title": "Loi sur les restrictions des puces informatiques aux États-Unis",
+      "analysis": "Le président américain a refusé de signer la loi restreignant les exportations de puces informatiques tout en la laissant suivre son cours, exprimant des craintes quant aux répercussions sur les relations avec Pékin. Cette décision intervient dans un contexte de tensions technologiques persistantes.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+      "published_at": "2026-12-28T01:08:10+00:00",
+      "sources": "Le Monde International, Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+          "published_at": "2026-12-28T01:08:10+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "published_at": "2026-12-28T00:09:28+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 38.89511,
+      "lon": -77.03637,
+      "geo_precision": "ville",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "is_new": true,
+      "id": 4
+    },
+    {
       "location": "Ukraine",
       "title": "Frappe ukrainienne au moyen de missiles balistiques nationaux",
       "analysis": "L'Ukraine a qualifié d'étape majeure une attaque menée à l'aide de missiles balistiques de conception nationale contre une usine russe. Cette action s'inscrit dans les efforts constants de Kiev pour développer son propre arsenal balistique afin de réduire l'écart technologique avec Moscou dans le cadre du conflit en cours.",
@@ -217,8 +249,8 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 5
     },
     {
       "location": "Tel-Aviv",
@@ -268,7 +300,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 5
+      "id": 6
     },
     {
       "location": "Belgrade",
@@ -332,7 +364,7 @@
       "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
       "editorial_mode": "fusion",
       "is_new": false,
-      "id": 6
+      "id": 7
     },
     {
       "location": "Bangladesh",
@@ -381,7 +413,7 @@
       "primary_url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
       "editorial_mode": "fusion",
       "is_new": false,
-      "id": 7
+      "id": 8
     },
     {
       "location": "Pologne",
@@ -407,7 +439,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 8
+      "id": 9
     },
     {
       "location": "Gaza",
@@ -433,7 +465,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 9
+      "id": 10
     },
     {
       "location": "États-Unis",
@@ -462,7 +494,7 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 10
+      "id": 11
     },
     {
       "location": "Tchad",
@@ -518,41 +550,9 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 11,
+      "id": 12,
       "primary_url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
       "editorial_mode": "fusion"
-    },
-    {
-      "location": "États-Unis",
-      "title": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-      "analysis": "Le Congrès américain a voté massivement pour renverser le veto de Donald Trump concernant la loi sur la transparence des fichiers Epstein II, infligeant un camouflet à l'administration sortante. Des législateurs démocrates accentuent la pression sur le département de la justice pour obtenir la publication intégrale des documents d'enquête, promettant de poursuivre le dossier dès le début de la nouvelle mandature parlementaire.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-      "published_at": "2026-12-26T17:24:42+00:00",
-      "sources": "The Guardian World, The Guardian · Amérique du Nord",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-          "published_at": "2026-12-26T17:24:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique du Nord",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-          "published_at": "2026-12-25T12:00:54+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": false,
-      "id": 12
     },
     {
       "location": "Japon",
@@ -698,38 +698,35 @@
       "id": 16
     },
     {
-      "location": "Pékin",
-      "title": "Mises en garde de la Chine face aux restrictions américaines sur les puces",
-      "analysis": "Pékin a vivement réagi en promettant des mesures de rétorsion et un chaos international si les États-Unis venaient à durcir leurs restrictions sur l'exportation de semi-conducteurs vers la Chine. Cette escalade verbale intervient alors que le président américain Donald Trump lui-même a reconnu qu'une telle législation risquait d'engendrer une guerre commerciale à grande échelle.",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
-      "published_at": "2026-12-26T02:27:03+00:00",
-      "sources": "RFI · Asie-Pacifique, BBC · Asie-Pacifique",
+      "location": "Bangladesh",
+      "title": "Projet de retour de l'ancienne dirigeante du Bangladesh",
+      "analysis": "L'ancienne cheffe du gouvernement du Bangladesh, Sheikh Hasina, qui avait fui en Inde en 2024 après une révolution, a atteint une ville frontalière dans l'intention de rentrer. Elle fait face à une condamnation à mort et à une arrestation immédiate en cas de retour.",
+      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+      "published_at": "2026-12-28T06:39:55+00:00",
+      "sources": "NY Times, Al Jazeera",
       "source_refs": [
         {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
-          "published_at": "2026-12-26T02:27:03+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+          "published_at": "2026-12-28T06:39:55+00:00",
           "date_kind": "published"
         },
         {
-          "source": "BBC · Asie-Pacifique",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-25T14:01:20+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+          "published_at": "2026-12-28T02:00:39+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "CN",
-      "lat": 39.9075,
-      "lon": 116.39723,
-      "geo_precision": "ville",
+      "country_code": "BD",
+      "lat": 23.689149999999998,
+      "lon": 90.24924314573428,
+      "geo_precision": "pays",
       "region": "Asie-Pacifique",
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "target_location": "Washington",
-      "target_lat": 38.89511,
-      "target_lon": -77.03637,
-      "is_new": false,
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
       "id": 17
     },
     {
@@ -773,7 +770,7 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
+      "is_new": false,
       "id": 18
     },
     {
@@ -799,7 +796,7 @@
       "region": "Amérique latine",
       "domain": "Climat",
       "score": "3/5",
-      "is_new": true,
+      "is_new": false,
       "id": 19
     },
     {
@@ -851,7 +848,7 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
+      "is_new": false,
       "id": 21
     },
     {
@@ -883,29 +880,197 @@
   ],
   "france_facts": [
     {
-      "location": "Nice",
-      "title": "Incendie mortel dans une cellule à la maison d'arrêt de Nice",
-      "summary": "Un détenu âgé de ans est mort dans l'incendie de sa cellule et une enquête a été ouverte.",
-      "url": "https://www.sudouest.fr/faits-divers/un-detenu-meurt-a-la-maison-d-arret-de-nice-dans-l-incendie-de-sa-cellule-une-enquete-ouverte-32043245.php",
-      "published_at": "2026-12-27T18:14:33+00:00",
-      "sources": "Sud Ouest",
+      "location": "France",
+      "title": "Prélèvements de l'impôt sur le revenu",
+      "summary": "Près de 14 millions de contribuables français ayant un solde d'impôt sur le revenu supérieur à 300 euros doivent être prélevés d'une somme importante.",
+      "url": "https://www.midilibre.fr/2026/12/28/pres-de-14-millions-de-francais-sont-concernes-plusieurs-centaines-deuros-risquent-de-vous-etre-preleves-ce-lundi-voici-pourquoi-13722358.php",
+      "published_at": "2026-12-28T06:38:23+00:00",
+      "sources": "Midi Libre",
       "source_refs": [
         {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/faits-divers/un-detenu-meurt-a-la-maison-d-arret-de-nice-dans-l-incendie-de-sa-cellule-une-enquete-ouverte-32043245.php",
-          "published_at": "2026-12-27T18:14:33+00:00",
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/28/pres-de-14-millions-de-francais-sont-concernes-plusieurs-centaines-deuros-risquent-de-vous-etre-preleves-ce-lundi-voici-pourquoi-13722358.php",
+          "published_at": "2026-12-28T06:38:23+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "FR",
-      "lat": 43.70313,
-      "lon": 7.26608,
-      "geo_precision": "ville",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": true,
       "id": 1
+    },
+    {
+      "location": "Meurthe-et-Moselle",
+      "title": "Disparition inquiétante de Joy Valentin",
+      "summary": "D'importantes opérations de recherche, incluant la vidange partielle d'un canal, sont menées pour retrouver une adolescente de quinze ans évanouie la veille de Noël.",
+      "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-valentin-le-canal-au-c-ur-des-recherches_VN-202612280044.html",
+      "published_at": "2026-12-28T05:49:36+00:00",
+      "sources": "BFMTV Police Justice, Midi Libre, franceinfo France",
+      "source_refs": [
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-valentin-le-canal-au-c-ur-des-recherches_VN-202612280044.html",
+          "published_at": "2026-12-28T05:49:36+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/28/disparition-de-joy-15-ans-quand-elle-sortait-on-etait-toujours-au-courant-pourquoi-son-pere-est-persuade-que-ce-nest-pas-une-fugue-13721926.php",
+          "published_at": "2026-12-28T05:31:03+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-28T04:56:41+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-27T22:33:35+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.96915,
+      "lon": 5.959690785781108,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "Yonne",
+      "title": "Enquête sur le Rassemblement national rural",
+      "summary": "Une étude sociologique menée dans le département met en lumière la composition interne des instances locales du parti.",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
+      "published_at": "2026-12-28T05:30:08+00:00",
+      "sources": "Le Monde Société",
+      "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
+          "published_at": "2026-12-28T05:30:08+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 47.877250000000004,
+      "lon": 3.63835519278607,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "France",
+      "title": "Changements tarifaires et de services au 1er janvier",
+      "summary": "Plusieurs évolutions marqueront le quotidien des Français dès le début de l'année, incluant la hausse du prix du timbre et des tarifs du gaz.",
+      "url": "https://www.lindependant.fr/2026/12/28/le-timbre-a-167-euro-les-contrats-dassurance-toujours-plus-chers-des-soins-dentaires-moins-bien-rembourses-ce-qui-change-a-partir-du-1er-janvier-2027-13721642.php",
+      "published_at": "2026-12-28T05:02:02+00:00",
+      "sources": "L'Indépendant",
+      "source_refs": [
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/28/le-timbre-a-167-euro-les-contrats-dassurance-toujours-plus-chers-des-soins-dentaires-moins-bien-rembourses-ce-qui-change-a-partir-du-1er-janvier-2027-13721642.php",
+          "published_at": "2026-12-28T05:02:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "France",
+      "title": "Campagne présidentielle et modèle français",
+      "summary": "Les inquiétudes liées au déclassement et à l'état des services publics influencent profondément le climat politique et la campagne à venir.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
+      "published_at": "2026-12-28T04:29:39+00:00",
+      "sources": "Le Monde Politique",
+      "source_refs": [
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
+          "published_at": "2026-12-28T04:29:39+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "Valence",
+      "title": "Homicide par arme à feu à Valence",
+      "summary": "Un homme d'une cinquantaine d'années a été abattu par plusieurs tirs dans un quartier de la commune, motivant la mise en garde à vue de trois individus.",
+      "url": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-cinquantaine-d-annees-tue-par-balles-a-valence-trois-hommes-places-en-garde-a-vue_8346362.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2026-12-27T21:44:12+00:00",
+      "sources": "franceinfo Faits divers",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-cinquantaine-d-annees-tue-par-balles-a-valence-trois-hommes-places-en-garde-a-vue_8346362.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-27T21:44:12+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 44.9256,
+      "lon": 4.90956,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "Trappes",
+      "title": "Arrivée de la marche contre le racisme",
+      "summary": "Les participants à une marche partie de Marseille ont achevé leur périple pour exprimer leur refus des discriminations.",
+      "url": "https://www.franceinfo.fr/france/ile-de-france/yvelines/comprendre-que-le-vivre-ensemble-est-primordial-800-km-plus-tard-la-marche-contre-le-racisme-est-arrivee-a-trappes_8346356.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2026-12-27T21:40:48+00:00",
+      "sources": "franceinfo France",
+      "source_refs": [
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/france/ile-de-france/yvelines/comprendre-que-le-vivre-ensemble-est-primordial-800-km-plus-tard-la-marche-contre-le-racisme-est-arrivee-a-trappes_8346356.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-27T21:40:48+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.77413,
+      "lon": 2.01781,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
     },
     {
       "location": "Paris",
@@ -978,7 +1143,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 2
+      "id": 8
     },
     {
       "location": "Bordeaux",
@@ -1002,8 +1167,8 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "Lille",
@@ -1027,8 +1192,8 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "France",
@@ -1052,8 +1217,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "France",
@@ -1078,231 +1243,27 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Guyane",
-      "title": "Déplacement de Sébastien Lecornu en Guyane",
-      "summary": "Sébastien Lecornu doit se rendre en Guyane pour rencontrer les militaires engagés dans l'opération Harpie contre l'orpaillage illégal ainsi que les pompiers et soignants le soir du réveillon.",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
-      "published_at": "2026-12-27T12:04:40+00:00",
-      "sources": "Le Monde Politique, Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
-          "published_at": "2026-12-27T12:04:40+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
-          "published_at": "2026-12-27T11:00:22+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 3.9242,
-      "lon": -53.03850803964758,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 7
-    },
-    {
-      "location": "Guadeloupe",
-      "title": "Campagne présidentielle de Teddy Riner",
-      "summary": "Le judoka Teddy Riner tente de relancer sa campagne présidentielle lors de son premier meeting organisé en Guadeloupe, après des sondages difficiles et des faux pas.",
-      "url": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive",
-      "published_at": "2026-12-27T11:49:38+00:00",
-      "sources": "L'Humanité, France 24 France, Midi Libre, Le Figaro, L'Indépendant, Le Monde Politique",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive",
-          "published_at": "2026-12-27T11:49:38+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 France",
-          "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
-          "published_at": "2026-12-27T10:30:57+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/presidentielle-2027-teddy-riner-de-retour-dans-la-course-depuis-sa-terre-natale-en-guadeloupe-13721363.php",
-          "published_at": "2026-12-27T09:40:20+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
-          "published_at": "2026-12-27T09:29:46+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/27/presidentielle-2027-teddy-riner-prend-un-bain-de-foule-pour-son-premier-meeting-en-guadeloupe-13721308.php",
-          "published_at": "2026-12-27T08:11:04+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
-          "published_at": "2026-12-27T05:55:29+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 16.15495,
-      "lon": -61.67596017138991,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 8
-    },
-    {
-      "location": "France",
-      "title": "Classement des personnalités préférées des Français",
-      "summary": "Le Journal du Dimanche a publié son classement annuel plaçant Jean-Jacques Goldman en tête, suivi de Zinedine Zidane et Léon Marchand.",
-      "url": "https://www.lindependant.fr/2026/12/27/personnalites-preferees-des-francais-goldman-toujours-en-tete-zidane-et-marchand-sur-le-podium-le-pen-dans-le-top-5-13721435.php",
-      "published_at": "2026-12-27T11:43:13+00:00",
-      "sources": "L'Indépendant",
-      "source_refs": [
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/27/personnalites-preferees-des-francais-goldman-toujours-en-tete-zidane-et-marchand-sur-le-podium-le-pen-dans-le-top-5-13721435.php",
-          "published_at": "2026-12-27T11:43:13+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "Paris",
-      "title": "Cyberattaque contre un cabinet d'avocats à Paris",
-      "summary": "Le cabinet d'avocats Darrois Villey Maillot Brochier a subi une cyberattaque entraînant le vol de données, et une enquête a été ouverte par le parquet.",
-      "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
-      "published_at": "2026-12-27T10:52:48+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/27/le-cabinet-davocat-du-groupe-altrad-et-de-nicolas-sarkozy-victime-dune-cyberattaque-pres-de-991-go-de-donnees-derobees-13721403.php",
-          "published_at": "2026-12-27T10:52:48+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "Somme",
-      "title": "Drame lors d'une partie de chasse dans la Somme",
-      "summary": "Un jeune homme de 17 ans a perdu la vie touché par un tir lors d'une partie de chasse en famille.",
-      "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2026-12-27T10:42:00+00:00",
-      "sources": "franceinfo Faits divers, Le Monde Société",
-      "source_refs": [
-        {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-27T10:42:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/27/dans-la-somme-un-mineur-trouve-la-mort-lors-d-une-partie-de-chasse-une-enquete-a-ete-ouverte_6825866_3224.html",
-          "published_at": "2026-12-27T10:34:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 49.932050000000004,
-      "lon": 2.378447343317199,
-      "geo_precision": "région",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "La Courneuve",
-      "title": "Tragédie lors du concert de Tiakola au Cameroun",
-      "summary": "Plusieurs personnes sont décédées dans une bousculade en amont du concert du rappeur français Tiakola à Yaoundé, au Cameroun.",
-      "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
-      "published_at": "2026-12-27T09:58:06+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/culture/de-la-courneuve-aux-stades-africains-qui-est-tiakola-le-rappeur-francais-dont-le-concert-a-tourne-a-la-tragedie-samedi-au-cameroun-20261227",
-          "published_at": "2026-12-27T09:58:06+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.92805,
-      "lon": 2.39627,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Intensification des conflits et tensions régionales en Europe de l'Est et au Proche-Orient",
-      "analysis": "La semaine a été marquée par une recrudescence des opérations militaires croisées entre la Russie et l'Ukraine, Kiev revendiquant l'utilisation de missiles balistiques nationaux tandis que les attaques aériennes massives se poursuivent de part et d'autre. Simultanément, le front israélo-libanais a connu une escalade marquée par des frappes d'envergure dans la vallée de la Bekaa suite à l'élimination de cadres militaires du Hezbollah.",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-      "published_at": "2026-12-27T18:07:13+00:00",
-      "sources": "NY Times, Le Monde International, Al Jazeera",
+      "title": "Tensions géopolitiques autour des violations d'espace aérien en Europe",
+      "analysis": "Plusieurs pays européens frontaliers ont signalé des incursions russes dans leur espace aérien, illustrant une persistance des incidents sécuritaires en Europe sur fond de guerre en Ukraine.",
+      "url": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
+      "published_at": "2026-12-26T06:07:16+00:00",
+      "sources": "France 24 · Europe, RFI · Europe",
       "source_refs": [
         {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-          "published_at": "2026-12-27T18:07:13+00:00",
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl",
+          "published_at": "2026-12-26T06:07:16+00:00",
           "date_kind": "published"
         },
         {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
-          "published_at": "2026-12-27T17:51:39+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-          "published_at": "2026-12-27T16:30:35+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-          "published_at": "2026-12-27T11:24:35+00:00",
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+          "published_at": "2026-12-26T04:01:29+00:00",
           "date_kind": "published"
         }
       ],
@@ -1311,88 +1272,40 @@
       "id": 1
     },
     {
-      "title": "Crises sanitaires et sécuritaires persistantes sur le continent africain",
-      "analysis": "Plusieurs pays africains font face à des urgences majeures, illustrées par la bousculade mortelle survenue lors d'un concert au Cameroun, la propagation rapide de l'épidémie d'Ebola en République démocratique du Congo accompagnée d'attaques contre les infrastructures médicales, ainsi que par les tensions frontalières entre le Soudan et l'Éthiopie.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
-      "published_at": "2026-12-27T18:20:44+00:00",
-      "sources": "Le Monde International, Al Jazeera, RFI · Afrique",
+      "title": "Bras de fer commercial et technologique entre les États-Unis et la Chine",
+      "analysis": "Les tensions économiques persistent entre Washington et Pékin autour des restrictions sur les puces électroniques, accompagnées de poursuites judiciaires à Singapour et de menaces de représailles de la part de la Chine.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+      "published_at": "2026-12-28T03:36:30+00:00",
+      "sources": "Al Jazeera, Le Monde International, RFI · Asie-Pacifique",
       "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+          "published_at": "2026-12-28T03:36:30+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
-          "published_at": "2026-12-27T18:20:44+00:00",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+          "published_at": "2026-12-28T01:08:10+00:00",
           "date_kind": "published"
         },
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-          "published_at": "2026-12-27T18:01:45+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "published_at": "2026-12-28T00:09:28+00:00",
           "date_kind": "published"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-          "published_at": "2026-12-27T11:34:26+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261225-soudan-l-arm%C3%A9e-accuse-les-paramilitaires-des-fsr-d-avoir-attaqu%C3%A9-depuis-l-%C3%A9thiopie",
-          "published_at": "2026-12-25T16:54:17+00:00",
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+          "published_at": "2026-12-26T02:27:03+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "tag": "Securite · 3/5",
+      "tag": "Commerce/Tech · 4/5",
       "id": 2
-    },
-    {
-      "title": "Pressions géopolitiques et sanctions économiques accrues autour de Cuba",
-      "analysis": "Les relations entre Washington et La Havane continuent de se détériorer sur fond de menaces politiques américaines et d'extension des sanctions économiques ciblant notamment les importations de technologies solaires chinoises, provoquant des réactions fermes de Pékin et des répercussions psychologiques et sociales sur la population cubaine.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-      "published_at": "2026-12-27T15:23:16+00:00",
-      "sources": "Al Jazeera, RFI · Amérique latine",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-          "published_at": "2026-12-27T15:23:16+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
-          "published_at": "2026-12-25T16:48:44+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Diplomatie · 3/5",
-      "id": 3
-    },
-    {
-      "title": "Incidents transfrontaliers et répercussions collatérales du conflit ukrainien en Europe",
-      "analysis": "Les répercussions de la guerre en Ukraine continuent de se faire sentir au-delà des zones de combat direct, comme en témoignent l'interception d'un objet volant non identifié identifié comme un missile russe en Finlande et les interrogations politiques en Serbie suite à des accusations de bombardement visant une usine locale.",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-      "published_at": "2026-12-27T16:54:42+00:00",
-      "sources": "NY Times",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "published_at": "2026-12-27T16:54:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-          "published_at": "2026-12-25T17:47:16+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Securite · 3/5",
-      "id": 4
     }
   ],
   "conflict_zones": [
