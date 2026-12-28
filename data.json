@@ -1,57 +1,146 @@
 {
   "schema_version": 2,
-  "updated_at": "28/12/2026 09:46 UTC",
+  "updated_at": "28/12/2026 10:36 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-28T09:46:00.663591+00:00",
+    "daily_facts": "2026-12-28T10:36:28.255208+00:00",
     "weekly_facts": "2026-12-28T07:01:53.952421+00:00",
-    "france_facts": "2026-12-28T07:01:53.952421+00:00",
+    "france_facts": "2026-12-28T10:36:28.255208+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
     {
-      "location": "Beyrouth",
-      "title": "Frappe aérienne israélienne et mort du chef militaire du Hezbollah",
-      "analysis": "Une frappe aérienne israélienne a coûté la vie au commandant militaire du Hezbollah, identifié par le mouvement comme Bilal Abou Issa ou Mohammed Ali Charaf, dans la région au sud de Beyrouth. Cette opération constitue l'attaque la plus marquante et la plus proche de la capitale libanaise depuis la mise en place d'un cessez-le-feu par les autorités.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T12:29:32+00:00",
-      "sources": "BBC World, France 24, The Guardian World, RFI · Moyen-Orient",
+      "location": "Havana",
+      "title": "Frappes militaires américaines contre Cuba",
+      "analysis": "Les États-Unis ont mené des frappes de précision contre des installations militaires à La Havane, ciblant notamment des programmes de drones et de missiles ainsi que des arsenaux, selon les déclarations du président Donald Trump. Le gouvernement américain justifie cette action par une menace pour sa sécurité nationale, tandis que l'opération suscite des critiques d'élus et des interrogations sur les conséquences régionales de cette escalade.",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "published_at": "2026-12-28T10:29:41+00:00",
+      "sources": "NY Times, The Guardian · Amérique du Nord, France 24, The Guardian World, RFI · Amérique latine",
       "source_refs": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T12:29:32+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "published_at": "2026-12-28T10:29:41+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique du Nord",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+          "published_at": "2026-12-28T10:24:35+00:00",
           "date_kind": "published"
         },
         {
           "source": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
-          "published_at": "2026-12-27T06:10:12+00:00",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-washington-frappe-des-installations-soup%C3%A7onn%C3%A9es-d-abriter-du-mat%C3%A9riel-militaire",
+          "published_at": "2026-12-28T09:40:57+00:00",
           "date_kind": "published"
         },
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-          "published_at": "2026-12-27T05:40:00+00:00",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "published_at": "2026-12-28T09:04:27+00:00",
           "date_kind": "published"
         },
         {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
-          "published_at": "2026-12-26T23:06:45+00:00",
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261228-cuba-presque-70-ans-de-tentatives-am%C3%A9ricaines-pour-faire-tomber-le-r%C3%A9gime",
+          "published_at": "2026-12-28T08:30:11+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
+          "published_at": "2026-12-28T07:27:36+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "LB",
-      "lat": 33.89332,
-      "lon": 35.50157,
+      "country_code": "CU",
+      "lat": 23.13302,
+      "lon": -82.38304,
       "geo_precision": "ville",
-      "region": "Moyen-Orient",
+      "region": "Amérique latine",
+      "domain": "Securite",
+      "score": "5/5",
+      "target_location": "Havana",
+      "target_lat": 23.13302,
+      "target_lon": -82.38304,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "Kiev",
+      "title": "Frappes et situation humanitaire en Ukraine",
+      "analysis": "L'Ukraine a intensifié l'utilisation de ses missiles balistiques et de croisière de fabrication nationale, visant notamment une usine pour l'armée russe. En parallèle, les forces russes ont mené de nouvelles frappes aériennes, notamment à Kiev et dans le sud à Kherson, où les habitants subissent des coupures de chauffage et d'électricité et font face aux attaques de drones.",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T23:05:52+00:00",
+      "sources": "BBC World, RFI · Europe, France 24, Le Monde International, France 24 · Europe",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T23:05:52+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261227-ukraine-des-habitants-de-kherson-pris-au-pi%C3%A8ge-de-l-hiver-et-des-drones",
+          "published_at": "2026-12-27T23:00:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+          "published_at": "2026-12-27T21:16:33+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+          "published_at": "2026-12-26T19:54:47+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
+          "published_at": "2026-12-26T14:38:46+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
+          "published_at": "2026-12-26T14:33:44+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T13:05:14+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+          "published_at": "2026-12-26T11:09:25+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261226-missile-russe-en-finlande-la-russie-joue-avec-le-feu-estime-le-g%C3%A9n%C3%A9ral-dominique-trinquand",
+          "published_at": "2026-12-26T09:15:37+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "UA",
+      "lat": 50.45466,
+      "lon": 30.5238,
+      "geo_precision": "ville",
+      "region": "Europe",
       "domain": "Securite",
       "score": "5/5",
       "is_new": false,
-      "id": 1
+      "id": 2
     },
     {
       "location": "États-Unis",
@@ -128,274 +217,165 @@
       "target_lat": 23.13302,
       "target_lon": -82.38304,
       "is_new": false,
-      "id": 2
+      "id": 3
     },
     {
-      "location": "Kiev",
-      "title": "Reprise des frappes russes en Ukraine après la trêve de Noël",
-      "analysis": "La trêve de Noël de 48 heures entre la Russie et l'Ukraine a pris fin, marquant la reprise des attaques russes. Dans la nuit du vendredi au samedi, la Russie a frappé Kiev avec des missiles balistiques, faisant au moins un à deux morts ainsi que des blessés, et touchant des infrastructures selon les autorités ukrainiennes. Le président ukrainien Volodymyr Zelensky a affirmé que Moscou avait utilisé des missiles balistiques nord-coréens et a mis en garde contre de possibles frappes russes massives avant le Nouvel An, alors que les services de renseignement ukrainiens signalent des préparatifs pour de nouvelles attaques dans les jours à venir.",
-      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
-      "published_at": "2026-12-26T19:54:47+00:00",
-      "sources": "Le Monde International, France 24, France 24 · Europe, BBC World, RFI · Europe",
+      "location": "Beyrouth",
+      "title": "Explosions et tensions au Liban suite à la mort d'un haut responsable militaire du Hezbollah",
+      "analysis": "Trois puissantes explosions ont secoué la banlieue sud de Beyrouth, un bastion du Hezbollah. Le mouvement pro-iranien a attribué ces détonations à un accident industriel dans une usine de chaussures et a bloqué des axes routiers majeurs, tandis qu'Israël a démenti toute implication dans ce secteur précis. Ces événements surviennent au lendemain d'une frappe israélienne dans la région ayant entraîné la mort d'un haut responsable militaire du Hezbollah, marquant une escalade notable des tensions dans le pays.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+      "published_at": "2026-12-28T10:31:36+00:00",
+      "sources": "France 24 · Moyen-Orient, RFI · Moyen-Orient, France 24, The Guardian · Moyen-Orient, BBC World, The Guardian World",
       "source_refs": [
         {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
-          "published_at": "2026-12-26T19:54:47+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine",
-          "published_at": "2026-12-26T14:38:46+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
-          "published_at": "2026-12-26T14:33:44+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T13:05:14+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
-          "published_at": "2026-12-26T11:09:25+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261226-missile-russe-en-finlande-la-russie-joue-avec-le-feu-estime-le-g%C3%A9n%C3%A9ral-dominique-trinquand",
-          "published_at": "2026-12-26T09:15:37+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "UA",
-      "lat": 50.45466,
-      "lon": 30.5238,
-      "geo_precision": "ville",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "5/5",
-      "is_new": false,
-      "id": 3,
-      "primary_url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
-      "editorial_mode": "fusion"
-    },
-    {
-      "location": "Washington",
-      "title": "Loi sur les restrictions des puces informatiques aux États-Unis",
-      "analysis": "Le président américain a refusé de signer la loi restreignant les exportations de puces informatiques tout en la laissant suivre son cours, exprimant des craintes quant aux répercussions sur les relations avec Pékin. Cette décision intervient dans un contexte de tensions technologiques persistantes.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
-      "published_at": "2026-12-28T01:08:10+00:00",
-      "sources": "Le Monde International, Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
-          "published_at": "2026-12-28T01:08:10+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-          "published_at": "2026-12-28T00:09:28+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 38.89511,
-      "lon": -77.03637,
-      "geo_precision": "ville",
-      "region": "Amérique du Nord",
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "is_new": false,
-      "id": 4
-    },
-    {
-      "location": "Ukraine",
-      "title": "Frappe ukrainienne au moyen de missiles balistiques nationaux",
-      "analysis": "L'Ukraine a qualifié d'étape majeure une attaque menée à l'aide de missiles balistiques de conception nationale contre une usine russe. Cette action s'inscrit dans les efforts constants de Kiev pour développer son propre arsenal balistique afin de réduire l'écart technologique avec Moscou dans le cadre du conflit en cours.",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-      "published_at": "2026-12-27T18:07:13+00:00",
-      "sources": "NY Times, Al Jazeera",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-          "published_at": "2026-12-27T18:07:13+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-          "published_at": "2026-12-27T16:30:35+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "UA",
-      "lat": 48.7925184263647,
-      "lon": 30.555543103203096,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 5
-    },
-    {
-      "location": "Tel-Aviv",
-      "title": "Manifestations antigouvernementales et heurts violents à Tel-Aviv",
-      "analysis": "Des milliers de manifestants se sont rassemblés à Tel-Aviv à l'appel de l'ancien Premier ministre Benjamin Netanyahu pour protester contre le nouveau gouvernement de Gadi Eisenkot. Le rassemblement a dégénéré en affrontements violents avec la police, faisant de nombreux blessés et interpellations parmi les participants et les forces de l'ordre.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
-      "published_at": "2026-12-27T12:06:04+00:00",
-      "sources": "Le Monde International, France 24, The Guardian World, BBC World, RFI · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
-          "published_at": "2026-12-27T12:06:04+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-manifestations-contre-le-gouvernement-violents-heurts-avec-la-police",
-          "published_at": "2026-12-27T09:54:29+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-          "published_at": "2026-12-27T09:45:53+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T09:13:58+00:00",
+          "source": "France 24 · Moyen-Orient",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+          "published_at": "2026-12-28T10:31:36+00:00",
           "date_kind": "published"
         },
         {
           "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
-          "published_at": "2026-12-26T21:12:54+00:00",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+          "published_at": "2026-12-28T05:27:25+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+          "published_at": "2026-12-28T03:39:22+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat",
+          "published_at": "2026-12-27T22:27:26+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Moyen-Orient",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "published_at": "2026-12-27T18:18:58+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T12:29:32+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Moyen-Orient",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
+          "published_at": "2026-12-27T10:11:49+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
+          "published_at": "2026-12-27T06:10:12+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "published_at": "2026-12-27T05:40:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
+          "published_at": "2026-12-26T23:06:45+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "IL",
-      "lat": 32.08088,
-      "lon": 34.78057,
+      "country_code": "LB",
+      "lat": 33.89332,
+      "lon": 35.50157,
       "geo_precision": "ville",
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
+      "target_location": "Israël",
+      "target_lat": 31.44395,
+      "target_lon": 34.66453903061225,
       "is_new": false,
-      "id": 6
+      "id": 4
     },
     {
-      "location": "Belgrade",
-      "title": "Élection présidentielle en Serbie après les explosions de Baric",
-      "analysis": "Les Serbes sont appelés aux urnes pour élire un nouveau président lors d'un scrutin qui se tient sous le choc des explosions inexpliquées survenues le 12 décembre dans une usine d'armement à Baric, ayant fait au moins vingt morts. Radomir Saicic, un professeur de 65 ans adoubé par la Liste étudiante majoritaire au Parlement, fait figure de grand favori de cette élection qui constitue une étape importante dans la transition démocratique du pays après la démission d'Aleksandar Vucic.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
-      "published_at": "2026-12-27T10:28:03+00:00",
-      "sources": "France 24, RFI · Europe, Le Monde International, France 24 · Europe",
+      "location": "Serbie",
+      "title": "Élection présidentielle en Serbie",
+      "analysis": "Radomir Saicic, candidat de la Liste étudiante, a remporté l'élection présidentielle anticipée en Serbie dès le premier tour avec une large majorité des suffrages, selon des données préliminaires et officielles. Ce scrutin, marqué par une faible participation, fait suite à une période de mobilisation contre la corruption et à des explosions survenues dans une usine d'armement.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+      "published_at": "2026-12-28T10:30:17+00:00",
+      "sources": "France 24, BBC World, France 24 · Europe, RFI · Europe",
       "source_refs": [
         {
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
-          "published_at": "2026-12-27T10:28:03+00:00",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+          "published_at": "2026-12-28T10:30:17+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
-          "published_at": "2026-12-27T10:18:19+00:00",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T03:10:33+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+          "published_at": "2026-12-27T20:38:08+00:00",
           "date_kind": "published"
         },
         {
           "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-          "published_at": "2026-12-27T05:28:32+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
-          "published_at": "2026-12-26T19:31:12+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
-          "published_at": "2026-12-26T15:42:40+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/europe/20261226-serbie-le-candidat-des-%C3%A9tudiants-favori-de-la-pr%C3%A9sidentielle-apr%C3%A8s-le-choc-de-l-explosion-%C3%A0-baric",
-          "published_at": "2026-12-26T12:21:54+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
-          "published_at": "2026-12-26T09:58:19+00:00",
+          "url": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
+          "published_at": "2026-12-27T20:29:26+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "RS",
-      "lat": 44.80401,
-      "lon": 20.46513,
-      "geo_precision": "ville",
+      "lat": 44.19829415090177,
+      "lon": 19.900707742361366,
+      "geo_precision": "pays",
       "region": "Europe",
       "domain": "Diplomatie",
       "score": "4/5",
-      "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
-      "editorial_mode": "fusion",
-      "is_new": false,
-      "id": 7
+      "is_new": true,
+      "id": 5
     },
     {
       "location": "Bangladesh",
-      "title": "Tensions politiques et avertissement sur le retour de Sheikh Hasina au Bangladesh",
-      "analysis": "Des tensions et des violences éclatent au Bangladesh à l'approche du retour annoncé de l'ancienne Première ministre déchue Sheikh Hasina, exilée en Inde depuis 2024. Condamnée à mort par contumace pour crimes contre l'humanité, elle prévoit de tenter d'entrer dans le pays par le poste-frontière de Benapole. Le procureur général a averti qu'elle ferait l'objet d'une arrestation immédiate en cas de retour. Des partisans ont dressé des barricades, incendié des voitures et affronté la police dans le sud du pays.",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "published_at": "2026-12-27T07:15:17+00:00",
-      "sources": "The Guardian World, BBC World, Al Jazeera, RFI · Asie-Pacifique",
+      "title": "Tentative de retour de l'ex-Première ministre Sheikh Hasina au Bangladesh",
+      "analysis": "L'ancienne Première ministre Sheikh Hasina, exilée en Inde depuis 2024 et condamnée à mort par contumace, a tenté de rentrer au Bangladesh en se présentant au poste-frontière de Benapole. Les autorités bangladaises lui ont refusé l'accès au territoire et les forces de l'ordre ont fait face à des heurts avec ses partisans, provoquant des victimes. L'ex-dirigeante a annoncé son intention de retenter sa chance le mois prochain.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
+      "published_at": "2026-12-28T09:58:27+00:00",
+      "sources": "France 24, The Guardian World, RFI · Asie-Pacifique",
       "source_refs": [
         {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
+          "published_at": "2026-12-28T09:58:27+00:00",
+          "date_kind": "published"
+        },
+        {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-          "published_at": "2026-12-27T07:15:17+00:00",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "published_at": "2026-12-28T08:24:07+00:00",
           "date_kind": "published"
         },
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:14:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-          "published_at": "2026-12-26T15:13:38+00:00",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "published_at": "2026-12-28T06:27:01+00:00",
           "date_kind": "published"
         },
         {
           "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-bangladesh-violences-avant-le-retour-hypoth%C3%A9tique-de-l-ex-premi%C3%A8re-ministre-d%C3%A9chue-sheikh-hasina",
-          "published_at": "2026-12-26T15:09:11+00:00",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+          "published_at": "2026-12-28T03:27:58+00:00",
           "date_kind": "published"
         }
       ],
@@ -410,10 +390,98 @@
       "target_location": "Inde",
       "target_lat": 21.791249999999998,
       "target_lon": 80.23260158046696,
-      "primary_url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "editorial_mode": "fusion",
-      "is_new": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "Pékin",
+      "title": "Implantation croissante de la Chine en Antarctique",
+      "analysis": "La Chine accélère son implantation en Antarctique avec le projet d'ouvrir une sixième station de recherche d'ici 2028. Cette montée en puissance suscite l'inquiétude des Occidentaux, États-Unis en tête, en raison des convoitises stratégiques et économiques associées au continent blanc, au-delà de la simple recherche scientifique.",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-en-antarctique-les-ambitions-grandissantes-de-la-chine-inqui%C3%A8tent-les-occidentaux",
+      "published_at": "2026-12-28T09:46:22+00:00",
+      "sources": "RFI · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-en-antarctique-les-ambitions-grandissantes-de-la-chine-inqui%C3%A8tent-les-occidentaux",
+          "published_at": "2026-12-28T09:46:22+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CN",
+      "lat": 39.9075,
+      "lon": 116.39723,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "location": "États-Unis",
+      "title": "Contrôle des exportations de puces IA aux États-Unis",
+      "analysis": "Le président américain Donald Trump a indiqué qu'il ne signerait pas la législation visant à durcir les contrôles sur les exportations de puces informatiques liées à l'intelligence artificielle, tout en choisissant de ne pas y apposer son veto. Il a estimé que ce texte était inutile et risquait de nuire aux relations bilatérales avec la Chine, permettant ainsi à la mesure d'avancer sans son aval direct.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T08:29:23+00:00",
+      "sources": "BBC World, The Guardian · Amérique du Nord",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T08:29:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique du Nord",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "published_at": "2026-12-28T00:39:46+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "Chine",
+      "target_lat": 36.90565,
+      "target_lon": 91.35051014313387,
+      "is_new": true,
       "id": 8
+    },
+    {
+      "location": "Alger",
+      "title": "Algérie : consultations régionales entre le Niger et le Tchad sur fond de tensions sécuritaires",
+      "analysis": "Les ministres des Affaires étrangères du Niger et du Tchad ont achevé des consultations à Alger consacrées à la sécurité et à la stabilité du Sahel. Cette rencontre intervient après des affrontements meurtriers attribués à Boko Haram qui ont ravivé les tensions entre les deux pays voisins concernant l'origine des assaillants.",
+      "url": "https://www.rfi.fr/fr/afrique/20261228-alg%C3%A9rie-fin-des-%C3%A9changes-entre-le-niger-et-le-tchad-apr%C3%A8s-la-mort-de-soldats-tchadiens-dans-des-affrontements-avec-boko-haram",
+      "published_at": "2026-12-28T06:42:54+00:00",
+      "sources": "RFI · Afrique",
+      "source_refs": [
+        {
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261228-alg%C3%A9rie-fin-des-%C3%A9changes-entre-le-niger-et-le-tchad-apr%C3%A8s-la-mort-de-soldats-tchadiens-dans-des-affrontements-avec-boko-haram",
+          "published_at": "2026-12-28T06:42:54+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "DZ",
+      "lat": 36.73225,
+      "lon": 3.08746,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "is_new": true,
+      "id": 9
     },
     {
       "location": "Pologne",
@@ -439,7 +507,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 9
+      "id": 10
     },
     {
       "location": "Gaza",
@@ -465,7 +533,36 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 10
+      "id": 11
+    },
+    {
+      "location": "États-Unis",
+      "title": "Contrôle des exportations de puces d'intelligence artificielle",
+      "analysis": "Le président américain a annoncé son intention de signer un projet de loi visant à renforcer les contrôles à l'exportation pour limiter l'accès de la Chine aux puces d'intelligence artificielle.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "published_at": "2026-12-26T19:04:00+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+          "published_at": "2026-12-26T19:04:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "Chine",
+      "target_lat": 36.90565,
+      "target_lon": 91.35051014313387,
+      "is_new": true,
+      "id": 12
     },
     {
       "location": "Tchad",
@@ -521,8 +618,80 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 11,
+      "id": 13,
       "primary_url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
+      "editorial_mode": "fusion"
+    },
+    {
+      "location": "Iran",
+      "title": "Un pétrolier en feu après une collision dans le détroit d'Hormuz",
+      "analysis": "Un pétrolier a pris feu dans le détroit d'Hormuz après avoir heurté une mine maritime, selon les autorités navales iraniennes.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-26T16:55:29+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+          "published_at": "2026-12-26T16:55:29+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 32.4022,
+      "lon": 55.28226431313324,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 14
+    },
+    {
+      "location": "Finlande",
+      "title": "Violations de l'espace aérien en Finlande et convocation de l'ambassadeur russe",
+      "analysis": "La Finlande a convoqué l'ambassadeur de Russie par l'intermédiaire de sa ministre des Affaires étrangères, Elina Valtonen, suite à une grave violation de son espace aérien. Cet événement survient après qu'un engin volant, identifié très probablement comme un missile de croisière russe chargé d'explosifs, a été abattu au-dessus du territoire finlandais, suivi par les soupçons d'une nouvelle violation impliquant un avion militaire russe. Une enquête a été ouverte par les autorités finlandaises.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-26T16:48:08+00:00",
+      "sources": "BBC World, France 24 · Europe, RFI · Europe",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:48:08+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-a%C3%A9rien",
+          "published_at": "2026-12-26T09:03:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+          "published_at": "2026-12-26T04:01:29+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+          "published_at": "2026-12-25T14:30:33+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FI",
+      "lat": 64.93895,
+      "lon": 27.42220129478817,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 15,
+      "primary_url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
       "editorial_mode": "fusion"
     },
     {
@@ -552,7 +721,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 12
+      "id": 16
     },
     {
       "location": "Islamabad",
@@ -593,68 +762,123 @@
       "target_lat": 33.72148,
       "target_lon": 73.04329,
       "is_new": false,
-      "id": 13
+      "id": 17
     },
     {
-      "location": "La Havane",
-      "title": "Navire de guerre américain repéré au large de Cuba",
-      "analysis": "Un navire militaire américain a été observé près de Cuba sur fond de tensions accrues avec Washington. Cette situation alimente les craintes d'une intervention militaire des États-Unis dans la région.",
-      "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
-      "published_at": "2026-12-26T13:29:38+00:00",
-      "sources": "Le Monde International, France 24",
+      "location": "Dakar",
+      "title": "Sénégal : mobilisation pour une aide domestique condamnée à mort en Arabie saoudite",
+      "analysis": "Une ONG sénégalaise mène une campagne pour empêcher l'exécution de Mbayang Diop, une aide domestique condamnée à mort en Arabie saoudite pour le meurtre de sa patronne commis en 2017. L'organisation en appelle aux autorités de Dakar et à divers acteurs de la société pour provoquer un sursaut diplomatique et humanitaire.",
+      "url": "https://www.rfi.fr/fr/afrique/20261228-s%C3%A9n%C3%A9gal-mobilisation-contre-la-condamnation-%C3%A0-mort-d-une-ressortissante-pour-meurtre-en-arabie-saoudite",
+      "published_at": "2026-12-28T10:07:11+00:00",
+      "sources": "RFI · Afrique",
       "source_refs": [
         {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
-          "published_at": "2026-12-26T13:29:38+00:00",
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261228-s%C3%A9n%C3%A9gal-mobilisation-contre-la-condamnation-%C3%A0-mort-d-une-ressortissante-pour-meurtre-en-arabie-saoudite",
+          "published_at": "2026-12-28T10:07:11+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "SN",
+      "lat": 14.6937,
+      "lon": -17.44406,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "target_location": "Arabie saoudite",
+      "target_lat": 24.2275,
+      "target_lon": 45.08884777824344,
+      "is_new": true,
+      "id": 18
+    },
+    {
+      "location": "Melbourne",
+      "title": "Conditions d'incendies extrêmes prévues en Australie",
+      "analysis": "Les autorités australiennes prévoient des conditions d'incendies qualifiées d'incontrôlables et imprévisibles pour les États de Victoria et d'Australie-Méridionale, sous l'effet d'une chaleur intense faisant grimper les températures à Melbourne. Cette menace a contraint à l'annulation partielle de festivals musicaux locaux.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "published_at": "2026-12-28T09:07:05+00:00",
+      "sources": "The Guardian World, The Guardian · Océanie",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+          "published_at": "2026-12-28T09:07:05+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
-          "published_at": "2026-12-26T11:07:21+00:00",
+          "source": "The Guardian · Océanie",
+          "url": "https://www.theguardian.com/australia-news/video/2026/dec/28/uncontrollable-unpredictable-fire-conditions-expected-for-victoria-commissioner-says-video",
+          "published_at": "2026-12-28T04:27:50+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "CU",
-      "lat": 23.13302,
-      "lon": -82.38304,
+      "country_code": "AU",
+      "lat": -37.814,
+      "lon": 144.96332,
       "geo_precision": "ville",
-      "region": "Amérique latine",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Washington",
-      "target_lat": 38.89511,
-      "target_lon": -77.03637,
-      "is_new": false,
-      "id": 14
-    },
-    {
-      "location": "Singapour",
-      "title": "Enquête pour transfert illégal de puces Nvidia à Singapour",
-      "analysis": "La cité-état de Singapour est devenue la première juridiction à inculper une entreprise, Megaspeed, pour des transferts illégaux de puces Nvidia, s'inscrivant au cœur du scandale de la contrebande de composants électroniques.",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-      "published_at": "2026-12-28T03:36:30+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-          "published_at": "2026-12-28T03:36:30+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "SG",
-      "lat": 1.359,
-      "lon": 103.72218688759517,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Commerce/Tech",
+      "region": "Océanie",
+      "domain": "Climat",
       "score": "3/5",
       "is_new": true,
-      "id": 15
+      "id": 19
+    },
+    {
+      "location": "Haïti",
+      "title": "Listes provisoires des candidats aux élections en Haïti",
+      "analysis": "Le Conseil électoral provisoire d'Haïti a publié la liste préliminaire des candidats agréés pour les scrutins à venir, marquant une étape importante dans un pays appelé à voter pour la première fois depuis une décennie. Sur les candidats inscrits à la présidence, plusieurs figures de premier plan ont été écartées, dont des personnalités sanctionnées par la communauté internationale, tandis que le processus électoral poursuit son cours en vue des élections.",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-ha%C3%AFti-les-autorit%C3%A9s-publient-la-liste-des-candidats-autoris%C3%A9s-aux-%C3%A9lections-pr%C3%A9sidentielles-et-l%C3%A9gislatives",
+      "published_at": "2026-12-28T08:13:11+00:00",
+      "sources": "RFI · Amérique latine",
+      "source_refs": [
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-ha%C3%AFti-les-autorit%C3%A9s-publient-la-liste-des-candidats-autoris%C3%A9s-aux-%C3%A9lections-pr%C3%A9sidentielles-et-l%C3%A9gislatives",
+          "published_at": "2026-12-28T08:13:11+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "HT",
+      "lat": 18.98035,
+      "lon": -72.28037784598214,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 20
+    },
+    {
+      "location": "Brésil",
+      "title": "Expulsions croisées et extraditions entre la Russie et le Brésil",
+      "analysis": "Le gouvernement brésilien a confirmé le retour au pays de la footballeuse Letícia Villar et de cinq autres citoyens brésiliens expulsés par la Russie. Simultanément, les autorités brésiliennes ont mené à terme l'extradition vers la Russie d'un ressortissant russe qui était détenu sur leur territoire depuis l'année précédente.",
+      "url": "https://en.mercopress.com/2026/12/28/russia-expels-six-jailed-brazilians-including-footballer-as-brazil-extradites-russian?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published_at": "2026-12-28T04:50:00+00:00",
+      "sources": "MercoPress · Amérique latine",
+      "source_refs": [
+        {
+          "source": "MercoPress · Amérique latine",
+          "url": "https://en.mercopress.com/2026/12/28/russia-expels-six-jailed-brazilians-including-footballer-as-brazil-extradites-russian?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "published_at": "2026-12-28T04:50:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BR",
+      "lat": -14.23735,
+      "lon": -44.971711707572496,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "target_location": "Russie",
+      "target_lat": 59.464,
+      "target_lon": 87.58074202717796,
+      "is_new": true,
+      "id": 21
     },
     {
       "location": "Yaoundé",
@@ -698,184 +922,47 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 16
-    },
-    {
-      "location": "Paraguay",
-      "title": "Inondations liées à El Niño en Amérique du Sud",
-      "analysis": "De graves inondations attribuées au phénomène climatique El Niño ont entraîné l'évacuation de nombreuses familles à travers plusieurs régions du Paraguay, du Brésil et de l'Équateur, provoquant d'importants dégâts matériels.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-      "published_at": "2026-12-27T15:23:21+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-          "published_at": "2026-12-27T15:23:21+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "PY",
-      "lat": -23.43327984943391,
-      "lon": -58.754723204313805,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Climat",
-      "score": "3/5",
-      "is_new": false,
-      "id": 17
-    },
-    {
-      "location": "Nouakchott",
-      "title": "Mauritanie : tensions à Nouakchott après l'évacuation de sites d'orpaillage",
-      "analysis": "À Nouakchott, une manifestation de soutien à un représentant des orpailleurs protestant contre l'évacuation de sites situés près de la frontière algérienne a entraîné des tensions. L'opposition a dénoncé l'agression d'une députée par les forces de l'ordre, qualifiant l'incident d'atteinte aux libertés publiques.",
-      "url": "https://www.rfi.fr/fr/afrique/20261227-mauritanie-tensions-%C3%A0-nouakchott-autour-du-sit-in-d-un-orpailleur-l-opposition-d%C3%A9nonce-l-agression-d-une-d%C3%A9put%C3%A9e",
-      "published_at": "2026-12-27T11:44:59+00:00",
-      "sources": "RFI · Afrique",
-      "source_refs": [
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261227-mauritanie-tensions-%C3%A0-nouakchott-autour-du-sit-in-d-un-orpailleur-l-opposition-d%C3%A9nonce-l-agression-d-une-d%C3%A9put%C3%A9e",
-          "published_at": "2026-12-27T11:44:59+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "MR",
-      "lat": 18.08581,
-      "lon": -15.9785,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": false,
-      "id": 18
-    },
-    {
-      "location": "Bolivie",
-      "title": "Vague de chaleur mortelle en Bolivie liée au phénomène climatique El Niño",
-      "analysis": "Les températures extrêmes associées à une vague de chaleur dans le sud de la Bolivie ont causé la mort de plusieurs personnes en l'espace de trois jours. Le président a publiquement mis en cause l'intensité du phénomène climatique El Niño, désormais qualifié de « Super El Niño », illustrant les répercussions dramatiques des dérèglements climatiques dans la région.",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
-      "published_at": "2026-12-27T10:45:43+00:00",
-      "sources": "RFI · Amérique latine",
-      "source_refs": [
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
-          "published_at": "2026-12-27T10:45:43+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "BO",
-      "lat": -16.29325,
-      "lon": -64.15661522003538,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Climat",
-      "score": "3/5",
-      "is_new": true,
-      "id": 19
-    },
-    {
-      "location": "Nigeria",
-      "title": "Mouvements de foule mortels lors d'événements caritatifs au Nigéria",
-      "analysis": "Des mouvements de foule survenus lors d'événements caritatifs de Noël au Nigéria ont entraîné la mort d'au moins 39 personnes en l'espace de deux jours, selon les bilans communiqués.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-      "published_at": "2026-12-27T08:36:45+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-          "published_at": "2026-12-27T08:36:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "NG",
-      "lat": 9.0868,
-      "lon": 10.196438818565937,
-      "geo_precision": "pays",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": false,
-      "id": 20
-    },
-    {
-      "location": "Queensland",
-      "title": "Alerte cyclonique en Australie",
-      "analysis": "Les autorités du Queensland se préparent à faire face au premier cyclone de la saison, issu d'une dépression tropicale en développement au large de la péninsule du Cap York. En parallèle, des risques d'incendies de forêt catastrophiques sont annoncés dans le sud du pays.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-      "published_at": "2026-12-27T06:21:25+00:00",
-      "sources": "The Guardian World",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-          "published_at": "2026-12-27T06:21:25+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "AU",
-      "lat": -19.9237,
-      "lon": 143.0591766891892,
-      "geo_precision": "région",
-      "region": "Océanie",
-      "domain": "Climat",
-      "score": "3/5",
-      "is_new": false,
-      "id": 21
-    },
-    {
-      "location": "Massachusetts",
-      "title": "Bilan record des décès dans les centres de détention de l'ICE",
-      "analysis": "L'année a enregistré un nombre record de décès de migrants en détention sous l'égide de l'Immigration and Customs Enforcement. Parallèlement, une juge fédérale a ordonné à l'agence de cesser de dissimuler les lieux de détention des personnes sous le coup d'ordres d'expulsion.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
-      "published_at": "2026-12-26T22:44:23+00:00",
-      "sources": "The Guardian World, The Guardian · Amérique du Nord",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
-          "published_at": "2026-12-26T22:44:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique du Nord",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
-          "published_at": "2026-12-25T00:02:41+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 42.16015,
-      "lon": -72.08367073197017,
-      "geo_precision": "région",
-      "region": "Amérique du Nord",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": true,
       "id": 22
     }
   ],
   "france_facts": [
     {
+      "location": "Lyon",
+      "title": "Interpellation de deux suspects de cambriolage lors d'une escale à Lyon",
+      "summary": "Deux individus liés à une série de cambriolages dans le Rhône ont été arrêtés en transit vers l'Italie et condamnés à de la prison ferme.",
+      "url": "https://www.lefigaro.fr/lyon/un-butin-de-850-pieces-de-monnaie-de-collection-quatre-mois-de-cavale-deux-georgiens-rattrapes-lors-d-une-escale-a-lyon-20261228",
+      "published_at": "2026-12-28T10:13:54+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/lyon/un-butin-de-850-pieces-de-monnaie-de-collection-quatre-mois-de-cavale-deux-georgiens-rattrapes-lors-d-une-escale-a-lyon-20261228",
+          "published_at": "2026-12-28T10:13:54+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 45.74906,
+      "lon": 4.84789,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
       "location": "France",
-      "title": "Prélèvements de l'impôt sur le revenu",
-      "summary": "Près de 14 millions de contribuables français ayant un solde d'impôt sur le revenu supérieur à 300 euros doivent être prélevés d'une somme importante.",
-      "url": "https://www.midilibre.fr/2026/12/28/pres-de-14-millions-de-francais-sont-concernes-plusieurs-centaines-deuros-risquent-de-vous-etre-preleves-ce-lundi-voici-pourquoi-13722358.php",
-      "published_at": "2026-12-28T06:38:23+00:00",
+      "title": "Débats autour du testament de Brigitte Bardot",
+      "summary": "Un an après le décès de l'actrice, la répartition de son héritage entre ses proches et sa fondation continue de faire débat.",
+      "url": "https://www.midilibre.fr/2026/12/28/mort-de-brigitte-bardot-un-an-apres-la-mort-de-licone-ou-en-est-la-repartition-de-son-heritage-13722421.php",
+      "published_at": "2026-12-28T09:58:53+00:00",
       "sources": "Midi Libre",
       "source_refs": [
         {
           "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/28/pres-de-14-millions-de-francais-sont-concernes-plusieurs-centaines-deuros-risquent-de-vous-etre-preleves-ce-lundi-voici-pourquoi-13722358.php",
-          "published_at": "2026-12-28T06:38:23+00:00",
+          "url": "https://www.midilibre.fr/2026/12/28/mort-de-brigitte-bardot-un-an-apres-la-mort-de-licone-ou-en-est-la-repartition-de-son-heritage-13722421.php",
+          "published_at": "2026-12-28T09:58:53+00:00",
           "date_kind": "published"
         }
       ],
@@ -886,51 +973,158 @@
       "geo_precision": "pays",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": false,
-      "id": 1
+      "is_new": true,
+      "id": 2
     },
     {
-      "location": "Meurthe-et-Moselle",
-      "title": "Disparition inquiétante de Joy Valentin",
-      "summary": "D'importantes opérations de recherche, incluant la vidange partielle d'un canal, sont menées pour retrouver une adolescente de quinze ans évanouie la veille de Noël.",
-      "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-valentin-le-canal-au-c-ur-des-recherches_VN-202612280044.html",
-      "published_at": "2026-12-28T05:49:36+00:00",
-      "sources": "BFMTV Police Justice, Midi Libre, franceinfo France",
+      "location": "Lyon",
+      "title": "Réglementation des places de stationnement proches des passages piétons à Lyon",
+      "summary": "Conformément à l'obligation légale de supprimer les emplacements situés à moins de 5 mètres des passages piétons, la ville poursuit la réorganisation de son espace urbain.",
+      "url": "https://www.franceinfo.fr/societe/securite-routiere/c-est-le-pieton-qui-est-victime-a-lyon-ces-places-de-stationnement-trop-proches-des-passages-pietons-vont-bientot-devenir-illegales_8346149.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2026-12-28T09:55:06+00:00",
+      "sources": "franceinfo France",
       "source_refs": [
         {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-valentin-le-canal-au-c-ur-des-recherches_VN-202612280044.html",
-          "published_at": "2026-12-28T05:49:36+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/28/disparition-de-joy-15-ans-quand-elle-sortait-on-etait-toujours-au-courant-pourquoi-son-pere-est-persuade-que-ce-nest-pas-une-fugue-13721926.php",
-          "published_at": "2026-12-28T05:31:03+00:00",
-          "date_kind": "published"
-        },
-        {
           "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-28T04:56:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-27T22:33:35+00:00",
+          "url": "https://www.franceinfo.fr/societe/securite-routiere/c-est-le-pieton-qui-est-victime-a-lyon-ces-places-de-stationnement-trop-proches-des-passages-pietons-vont-bientot-devenir-illegales_8346149.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-28T09:55:06+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "FR",
-      "lat": 48.96915,
-      "lon": 5.959690785781108,
-      "geo_precision": "région",
+      "lat": 45.74906,
+      "lon": 4.84789,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "France",
+      "title": "Appel de la gauche française à condamner l'attaque américaine contre Cuba",
+      "summary": "Plusieurs personnalités de gauche ont exhorté le gouvernement français et l'Union européenne à condamner l'intervention militaire américaine menée à Cuba.",
+      "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+      "published_at": "2026-12-28T09:53:15+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "published_at": "2026-12-28T09:53:15+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Gien",
+      "title": "Détention provisoire prononcée après la découverte d'un corps à Gien",
+      "summary": "Deux hommes ont été placés en détention provisoire dans le cadre d'une information judiciaire ouverte pour meurtre aggravé et non-assistance à personne en danger.",
+      "url": "https://www.franceinfo.fr/faits-divers/meurtres/deux-hommes-places-en-detention-provisoire-apres-la-mort-d-un-homme-de-41-ans-retrouve-dans-une-baignoire-a-gien-dans-le-loiret_8346896.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2026-12-28T09:45:49+00:00",
+      "sources": "franceinfo Faits divers",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/meurtres/deux-hommes-places-en-detention-provisoire-apres-la-mort-d-un-homme-de-41-ans-retrouve-dans-une-baignoire-a-gien-dans-le-loiret_8346896.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-28T09:45:49+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 47.69332,
+      "lon": 2.63094,
+      "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": false,
-      "id": 2
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "Vosges",
+      "title": "Position de la France sur le soutien à l'Ukraine évoquée par le Rassemblement national",
+      "summary": "Un porte-parole de campagne du RN a affirmé qu'en cas d'élection de Marine Le Pen, la France continuerait de soutenir Kiev par des voies diplomatiques, de formation et de logistique.",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
+      "published_at": "2026-12-28T09:31:45+00:00",
+      "sources": "franceinfo Politique",
+      "source_refs": [
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-28T09:31:45+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.18795,
+      "lon": 6.403139915122582,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "France",
+      "title": "Précisions sur la future production française de paracétamol",
+      "summary": "Le gouvernement confirme le retour d'une fabrication française de paracétamol, dont les premières boîtes arriveront en pharmacie en juillet 2027 avec un ajustement des tarifs.",
+      "url": "https://www.sudouest.fr/sante/medicaments/paracetamol-les-premieres-boites-fabriquees-en-france-arriveront-en-pharmacie-en-juillet-2027-32046075.php",
+      "published_at": "2026-12-28T09:16:02+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/sante/medicaments/paracetamol-les-premieres-boites-fabriquees-en-france-arriveront-en-pharmacie-en-juillet-2027-32046075.php",
+          "published_at": "2026-12-28T09:16:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "location": "France",
+      "title": "Préparation des derniers vœux présidentiels d'Emmanuel Macron",
+      "summary": "Le président de la République doit prononcer ses ultimes vœux à la Nation le 31 décembre à l'approche de la fin de son mandat.",
+      "url": "https://www.midilibre.fr/2026/12/28/voeux-demmanuel-macron-les-sujets-que-le-president-devrait-aborder-lors-de-ses-ultimes-voeux-a-la-nation-ce-31-decembre-13722375.php",
+      "published_at": "2026-12-28T09:02:02+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/28/voeux-demmanuel-macron-les-sujets-que-le-president-devrait-aborder-lors-de-ses-ultimes-voeux-a-la-nation-ce-31-decembre-13722375.php",
+          "published_at": "2026-12-28T09:02:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
     },
     {
       "location": "Yonne",
@@ -955,32 +1149,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 3
-    },
-    {
-      "location": "France",
-      "title": "Changements tarifaires et de services au 1er janvier",
-      "summary": "Plusieurs évolutions marqueront le quotidien des Français dès le début de l'année, incluant la hausse du prix du timbre et des tarifs du gaz.",
-      "url": "https://www.lindependant.fr/2026/12/28/le-timbre-a-167-euro-les-contrats-dassurance-toujours-plus-chers-des-soins-dentaires-moins-bien-rembourses-ce-qui-change-a-partir-du-1er-janvier-2027-13721642.php",
-      "published_at": "2026-12-28T05:02:02+00:00",
-      "sources": "L'Indépendant",
-      "source_refs": [
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/28/le-timbre-a-167-euro-les-contrats-dassurance-toujours-plus-chers-des-soins-dentaires-moins-bien-rembourses-ce-qui-change-a-partir-du-1er-janvier-2027-13721642.php",
-          "published_at": "2026-12-28T05:02:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 4
+      "id": 9
     },
     {
       "location": "France",
@@ -1005,32 +1174,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 5
-    },
-    {
-      "location": "Valence",
-      "title": "Homicide par arme à feu à Valence",
-      "summary": "Un homme d'une cinquantaine d'années a été abattu par plusieurs tirs dans un quartier de la commune, motivant la mise en garde à vue de trois individus.",
-      "url": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-cinquantaine-d-annees-tue-par-balles-a-valence-trois-hommes-places-en-garde-a-vue_8346362.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2026-12-27T21:44:12+00:00",
-      "sources": "franceinfo Faits divers",
-      "source_refs": [
-        {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-cinquantaine-d-annees-tue-par-balles-a-valence-trois-hommes-places-en-garde-a-vue_8346362.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-27T21:44:12+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 44.9256,
-      "lon": 4.90956,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 6
+      "id": 10
     },
     {
       "location": "Trappes",
@@ -1055,7 +1199,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 7
+      "id": 11
     },
     {
       "location": "Paris",
@@ -1125,106 +1269,6 @@
       "lat": 48.85341,
       "lon": 2.3488,
       "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 8
-    },
-    {
-      "location": "Bordeaux",
-      "title": "Palmarès des villes idéales en France",
-      "summary": "Un nouveau palmarès établi par un cabinet spécialisé agrège les classements pour identifier les villes privilégiées par les Français.",
-      "url": "https://www.sudouest.fr/societe/bordeaux-biarritz-toulouse-quelle-est-la-ville-ideale-des-francais-le-palmares-des-palmares-devoile-32042506.php",
-      "published_at": "2026-12-27T17:11:39+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/societe/bordeaux-biarritz-toulouse-quelle-est-la-ville-ideale-des-francais-le-palmares-des-palmares-devoile-32042506.php",
-          "published_at": "2026-12-27T17:11:39+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 44.84124,
-      "lon": -0.58046,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "Lille",
-      "title": "Exposition sur William Turner à Lille",
-      "summary": "Le palais des Beaux-arts de Lille met à l'honneur les œuvres de William Turner et des artistes du Grand Tour.",
-      "url": "https://www.humanite.fr/culture-et-savoir/expositions/au-palais-des-beaux-arts-de-lille-william-turner-et-les-artistes-du-grand-tour-mis-a-lhonneur",
-      "published_at": "2026-12-27T17:03:40+00:00",
-      "sources": "L'Humanité",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/culture-et-savoir/expositions/au-palais-des-beaux-arts-de-lille-william-turner-et-les-artistes-du-grand-tour-mis-a-lhonneur",
-          "published_at": "2026-12-27T17:03:40+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 50.63391,
-      "lon": 3.05512,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Réaction politique face aux tensions géopolitiques",
-      "summary": "Raphaël Glucksmann a mis en garde contre l'attitude de certains candidats vis-à-vis de la Russie à la suite de violations de l'espace aérien en Europe.",
-      "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
-      "published_at": "2026-12-27T16:59:02+00:00",
-      "sources": "franceinfo Politique",
-      "source_refs": [
-        {
-          "source": "franceinfo Politique",
-          "url": "https://www.franceinfo.fr/elections/raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-apres-les-violations-presumees-de-l-espace-aerien-finlandais_8346086.html#xtor=RSS-3-%5Bpolitique%5D",
-          "published_at": "2026-12-27T16:59:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "France",
-      "title": "Réflexions du cycliste Paul Seixas face à la présidentielle",
-      "summary": "Le cycliste français Paul Seixas s'est exprimé sur les sollicitations politiques potentielles à l'approche de l'élection présidentielle de 2027.",
-      "url": "https://www.lefigaro.fr/sports/cyclisme/la-politique-c-est-un-sujet-complique-paul-seixas-face-au-dilemme-de-la-prise-de-position-a-l-approche-de-la-presidentielle-20261227",
-      "published_at": "2026-12-27T12:30:52+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/sports/cyclisme/la-politique-c-est-un-sujet-complique-paul-seixas-face-au-dilemme-de-la-prise-de-position-a-l-approche-de-la-presidentielle-20261227",
-          "published_at": "2026-12-27T12:30:52+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
@@ -2633,5 +2677,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-28T09:46:00.663591+00:00"
+  "globe_checked_at": "2026-12-28T10:36:28.255208+00:00"
 }
