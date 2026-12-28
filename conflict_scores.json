@@ -1,8 +1,8 @@
 {
   "registry": {
     "version": 1,
-    "week": "2026-52",
-    "checked_at": "2026-12-27T09:45:42.375873+00:00",
+    "week": "2026-53",
+    "checked_at": "2026-12-28T08:45:48.301382+00:00",
     "dossiers": [
       {
         "id": "ua",
@@ -76,6 +76,38 @@
         "geometry_kind": "country_point",
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_russo-ukrainienne",
         "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T05:44:38+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-trois-personnes-tuees-dans-une-frappe-russe-a-zaporijia-au-cours-de-la-nuit_6825724_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T23:05:52+00:00",
+            "event": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T21:16:33+00:00",
+            "event": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T10:01:00+00:00",
+            "event": "How Ukraine Is Fighting Russia Around the World",
+            "source": "NY Times",
+            "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
+          },
           {
             "kind": "press",
             "date": "2026-12-27",
@@ -262,35 +294,35 @@
         "recent_timeline": [
           {
             "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T05:44:38+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-trois-personnes-tuees-dans-une-frappe-russe-a-zaporijia-au-cours-de-la-nuit_6825724_3210.html"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-27",
-            "published_at": "2026-12-27T05:37:23+00:00",
-            "event": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
-            "source": "Le Monde International",
-            "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html"
+            "published_at": "2026-12-27T23:05:52+00:00",
+            "event": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
           },
           {
             "kind": "press",
-            "date": "2026-12-26",
-            "published_at": "2026-12-26T19:54:47+00:00",
-            "event": "Guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky. Retrouvez les informations du 20 au 26 décembre.",
-            "source": "Le Monde International",
-            "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html"
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T21:16:33+00:00",
+            "event": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
           },
           {
             "kind": "press",
-            "date": "2026-12-26",
-            "published_at": "2026-12-26T18:44:12+00:00",
-            "event": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-26",
-            "published_at": "2026-12-26T17:51:00+00:00",
-            "event": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T10:01:00+00:00",
+            "event": "How Ukraine Is Fighting Russia Around the World",
             "source": "NY Times",
-            "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+            "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
           },
           {
             "date": "2026-11",
@@ -373,10 +405,18 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T06:40:12+00:00",
+            "event": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-26",
             "published_at": "2026-12-26T20:04:02+00:00",
             "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
-            "source": "France 24",
+            "source": "France 24 · Moyen-Orient",
             "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
           },
           {
@@ -477,10 +517,18 @@
         "recent_timeline": [
           {
             "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T06:40:12+00:00",
+            "event": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+            "source": "The Guardian World",
+            "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-26",
             "published_at": "2026-12-26T20:04:02+00:00",
             "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
-            "source": "France 24",
+            "source": "France 24 · Moyen-Orient",
             "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
           },
           {
@@ -498,14 +546,6 @@
             "event": "Gaza: le désarmement du Hamas toujours au cœur des tensions politiques en Israël",
             "source": "RFI · Moyen-Orient",
             "url": "https://www.rfi.fr/fr/moyen-orient/20261225-gaza-le-d%C3%A9sarmement-du-hamas-toujours-au-c%C5%93ur-des-tensions-politiques-en-isra%C3%ABl"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-24",
-            "published_at": "2026-12-24T10:28:57+00:00",
-            "event": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
-            "source": "The Guardian · Moyen-Orient",
-            "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
           },
           {
             "date": "2026-11",
@@ -604,6 +644,14 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T06:34:34+00:00",
+            "event": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+            "source": "BBC · Afrique",
+            "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-27",
             "published_at": "2026-12-27T08:23:42+00:00",
             "event": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
@@ -700,6 +748,14 @@
         "recent_timeline": [
           {
             "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T06:34:34+00:00",
+            "event": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+            "source": "BBC · Afrique",
+            "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-27",
             "published_at": "2026-12-27T08:23:42+00:00",
             "event": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
@@ -721,14 +777,6 @@
             "event": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
             "source": "France 24 · Afrique",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-24",
-            "published_at": "2026-12-24T12:00:00+00:00",
-            "event": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
-            "source": "ONU Info",
-            "url": "https://news.un.org/feed/view/fr/story/2026/12/1160065"
           },
           {
             "date": "2026-11",
@@ -1122,7 +1170,7 @@
             "date": "2026-12-26",
             "published_at": "2026-12-26T16:23:08+00:00",
             "event": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-            "source": "The Guardian World",
+            "source": "The Guardian · Moyen-Orient",
             "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
           },
           {
@@ -1202,7 +1250,7 @@
             "date": "2026-12-26",
             "published_at": "2026-12-26T16:23:08+00:00",
             "event": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-            "source": "The Guardian World",
+            "source": "The Guardian · Moyen-Orient",
             "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
           },
           {
@@ -2550,5 +2598,5 @@
   },
   "streak": {},
   "month": "2026-12",
-  "week": "2026-52"
+  "week": "2026-53"
 }
