@@ -52,7 +52,9 @@ def global_job(name, focus, daily, archive):
     return (
         name,
         GlobalBatch,
-        ed.WORLD_PROMPT + "\n" + focus,
+        ed.WORLD_PROMPT
+        + "\nUn seul sujet pour un événement et ses réactions directes, même de domaines différents. Deux actions opposées réalisées par des acteurs différents contre des cibles différentes restent deux faits distincts.\n"
+        + focus,
         dict(
             daily=list(map(ed.public_article, daily)),
             archive=list(map(ed.public_article, archive)),
@@ -212,6 +214,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     world = [e for e in items if e["rss_id"].startswith("W") and recent(e["published_iso"], now, 168)]
     france = [e for e in items if e["rss_id"].startswith("F") and recent(e["published_iso"], now, 24)]
     enhanced = getattr(api, "globe35", False)
+    live_world = any(recent(e["published_iso"], now, 48) for e in world)
     ev = json.loads(ledger.get("proofs35") or "[]") if enhanced else []
     past = archive_world(ledger, world, now)
     # Les archives RSS encore fraîches peuvent compléter un fil indisponible.
@@ -240,6 +243,7 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
     pending_review = []
     serial = 0
     attempted = False
+    world_cached = False
     accepted_count = Counter()
     now_s = now.timestamp()
 
@@ -297,12 +301,13 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
                     cache_pending[key] = digest
 
     def generate(job, limit, *, retry=False):
-        nonlocal attempted
+        nonlocal attempted, world_cached
         name, kind, prompt, docs, allowed = job
         digest = fingerprint(["3.5" if enhanced else "3.2", prompt, docs])
         cache_key = "batch." + name
         if not (force or retry):
             if not first and ledger.get(cache_key) == digest:
+                world_cached |= kind is GlobalBatch
                 return []
             last = float(ledger.get("attempt.32." + name) or 0)
             if now_s - last < (7200 if name == "zones" else 900):
@@ -602,16 +607,37 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
         if modified:
             updated[s] = now.isoformat()
             changed_sections.append(s)
-    if changed_sections:
+    # Le contrôle d'une édition inchangée n'est pas une nouvelle publication de ses articles.
+    checked = (
+        enhanced
+        and live_world
+        and (world_cached or accepted_count["daily_facts"] > 0)
+        and not api.failed
+        and not pending_review
+    )
+    if changed_sections or checked:
         payload = dict(
             schema_version=2,
-            updated_at=now.strftime("%d/%m/%Y %H:%M UTC"),
+            updated_at=now.strftime("%d/%m/%Y %H:%M UTC") if changed_sections else obj.get("updated_at"),
             section_updated_at=updated,
             geo_attribution=CREDIT,
             **results,
         )
+        if enhanced:
+            if checked or "daily_facts" in changed_sections:
+                payload["globe_checked_at"] = now.isoformat()
+            elif obj.get("globe_checked_at"):
+                payload["globe_checked_at"] = obj["globe_checked_at"]
+        if not changed_sections:
+            # Préserver les fiches et dates originales sauf expirations.
+            unchanged = storage.previous(obj, now)
+            payload = {
+                **obj,
+                **{s: indexed(unchanged[s]) for s in SECTIONS},
+                "globe_checked_at": now.isoformat(),
+            }
         storage.publish(dest, payload, now)
-        if editor and hasattr(editor, "initial_selection"):
+        if "daily_facts" in changed_sections and editor and hasattr(editor, "initial_selection"):
             previous_urls = set().union(*(urls(f) for f in editor.initial_selection))
             selected = results["daily_facts"]
             logging.info(
@@ -622,7 +648,10 @@ def run(dest, ledger, api, items, now: datetime, *, force=False):
             )
         ledger.put("draft3", "{}")
         ledger.put("history", json.dumps(history, ensure_ascii=False))
-        logging.info("Mise à jour de %s", ", ".join(changed_sections))
+        if changed_sections:
+            logging.info("Mise à jour de %s", ", ".join(changed_sections))
+        else:
+            logging.info("Globe contrôlé · édition inchangée, dates des articles conservées")
     for k, digest in cache_pending.items():
         ledger.put(k, digest)
-    return bool(changed_sections) or maintain(dest, obj, storage.previous(obj, now), now)
+    return bool(changed_sections) or checked or maintain(dest, obj, storage.previous(obj, now), now)

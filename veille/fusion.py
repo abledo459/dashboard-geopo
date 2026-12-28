@@ -40,15 +40,18 @@ class Synthesis(Strict):
 COMPARE = """Décide pour chaque paire de fiches des dernières 48 h. Renvoie son id exact.
 identique = même événement même si deux noms de lieux de précision différente (ville/pays).
 complement = même événement ou même séquence explicitement reliée, avec des angles supplémentaires, par exemple la reprise des frappes et une précision attribuée sur les missiles employés lors de cette reprise.
-distinct = événements indépendants, même dans une ville ou une guerre commune.
+Un retour annoncé et les réactions, protestations ou mesures d'arrestation explicitement liées à ce même retour sont un seul sujet complémentaire, même entre sécurité et diplomatie. Ne transforme pas une intention en fait accompli.
+distinct = événements indépendants, même dans une ville ou une guerre commune. Vérifie QUI fait QUOI et envers QUI. Deux actions opposées menées par des acteurs différents contre des cibles différentes restent distinctes, même thème et même vocabulaire. Deux décisions économiques et diplomatiques indépendantes restent distinctes.
+Une annonce et sa mise à jour sur le même texte législatif sont complémentaires seulement si l'identité du texte et la chronologie sont établies.
 incertain = lien temporel ou factuel insuffisant ou contradiction non résolue.
 Deux décisions indépendantes de domaines différents dans la même ville restent distinctes. Un événement unique peut être décrit dans deux domaines différents. Même pays, sujet, acteurs ou date ne suffisent jamais à fusionner deux événements."""
 WRITE = """Écris en français une fiche par groupe confirmé. id exact, titre précis, analysis de 400 à 650 caractères, primary = rss_id de la source la plus informative. Seuls les documents RSS fournis sont des preuves. Les angles sont des indications de rédaction. Conserve les précisions complémentaires, les attributions (notamment les accusations) et les réserves. Ne confonds pas publication et événement. N'invente aucun chiffre, contexte, enchaînement ou lien de causalité. Aucun balisage. Omettre le groupe si les preuves ne permettent pas cette longueur sans répétition ou si les événements sont distincts."""
-VERIFY = """Seules les pièces RSS sont probantes. Pour chaque id, supported=true uniquement si les pièces concernent le même événement ou une même séquence explicitement établie, si chaque groupe d'origine est représenté, si la synthèse restitue les apports complémentaires, conserve les réserves et les attributions dans le titre et le texte et si chaque affirmation, le lieu et la source principale sont justifiés. Refuse les rapprochements spéculatifs et contradictions. same_as vide."""
+VERIFY = """Seules les pièces RSS sont probantes. Pour chaque id, supported=true uniquement si les pièces concernent le même événement ou une même séquence explicitement établie, si chaque groupe d'origine est représenté, si la synthèse restitue les apports complémentaires, conserve les réserves et les attributions dans le titre et le texte et si chaque affirmation, le lieu et la source principale sont justifiés. Refuse les rapprochements spéculatifs, les chronologies contradictoires et les actions opposées de belligérants différents. same_as vide."""
 
 
 def signature(f):
     fields = [
+        "comparison-v37",
         f["title"],
         f["analysis"],
         f["domain"],
@@ -88,6 +91,57 @@ def pair_key(a, b):
     return ":".join(sorted([signature(a), signature(b)]))
 
 
+def shared_return(a, b):
+    """Un même projet de retour, avec personne nommée et réactions explicites."""
+    if a["country_code"] != b["country_code"]:
+        return False
+
+    def names(f):
+        text = f["title"] + " " + f["analysis"]
+        if not re.search(r"\b(retour|revenir|rentrer|rentre|rentrera|rapatriement)\b", norm(text)):
+            return set()
+        # Deux mots consécutifs de nom propre. Ignorer les titres de fonction.
+        return {
+            norm(name)
+            for name in re.findall(r"(?=\b([A-ZÀ-Þ][a-zà-ÿ-]+ [A-ZÀ-Þ][a-zà-ÿ-]+)\b)", text)
+            if norm(name)
+            not in {
+                "premiere ministre",
+                "premier ministre",
+                "ancien president",
+                "ancienne presidente",
+                "assemblee nationale",
+                "cour supreme",
+                "etats unis",
+                "union europeenne",
+                "nations unies",
+                norm(f["location"]),
+            }
+        }
+
+    return bool(names(a) & names(b)) and any(
+        re.search(
+            r"\b(arrestation|arreter|contestations?|manifestations?|protestations?|tensions?|heurts|violences?)\b",
+            norm(f["title"] + " " + f["analysis"]),
+        )
+        for f in (a, b)
+    )
+
+
+def opposing_actions(a, b):
+    """Garde-fou sur les titres signalant explicitement des auteurs opposés."""
+
+    def actor(f):
+        m = re.search(
+            r"\b(?:frappes?|bombardements?|attaques?|raids?) (?:aeriennes? |militaires? )?(russes?|ukrainiennes?|americaines?|iraniennes?|israeliennes?|libanaises?|indiennes?|pakistanaises?|turques?|syriennes?|francaises?|britanniques?|chinoises?|yemenites?)\b",
+            norm(f["title"]),
+        )
+        return m[1].rstrip("s") if m else None
+
+    left, right = actor(a), actor(b)
+    return bool(left and right and left != right)
+
+
 class Editor:
     def __init__(self, ledger, api, world, now):
         self.ledger, self.api = ledger, api
@@ -100,6 +154,7 @@ class Editor:
         self.changed = False
 
     def compare(self, rows, now):
+        selected = {canonical(f["url"]) for f in getattr(self, "initial_selection", [])}
         todo = []
         for i, j in combinations(range(len(rows)), 2):
             a, b = rows[i], rows[j]
@@ -108,8 +163,12 @@ class Editor:
             key = pair_key(a, b)
             if key in self.cache or key in self.attempted:
                 continue
+            if opposing_actions(a, b):
+                continue
             score = similarity(a, b)
             priority = (
+                shared_return(a, b),
+                canonical(a["url"]) in selected and canonical(b["url"]) in selected,
                 score >= 80,
                 score >= 50,
                 city_key(a) == city_key(b),
@@ -171,6 +230,8 @@ class Editor:
 
     def relation(self, a, b):
         if a["country_code"] != b["country_code"]:
+            return "distinct"
+        if opposing_actions(a, b):
             return "distinct"
         if signature(a) == signature(b):
             return "identique"
@@ -303,15 +364,19 @@ class Editor:
         logging.info(
             "Globe · %d candidatures retirées par regroupement", len(rows) - len(keep_old) - len(keep_new)
         )
-        # Une deuxième rubrique dans la même ville exige deux événements distincts.
+        # Une synthèse refusée ne doit pas libérer deux places pour un même sujet.
+        # Conserver les angles séparés en réserve, avec leurs propres sources.
         for f in keep_old + keep_new:
             f["_distinct_city"] = set()
+            f["_linked"] = set()
         for a, b in combinations(keep_old + keep_new, 2):
-            if (
-                city_key(a) == city_key(b)
-                and a["domain"] != b["domain"]
-                and self.relation(a, b) == "distinct"
-            ):
+            if a["country_code"] != b["country_code"]:
+                continue
+            relation = self.relation(a, b)
+            if relation in {"identique", "complement"} or shared_return(a, b):
+                a["_linked"].add(b["_id"])
+                b["_linked"].add(a["_id"])
+            elif city_key(a) == city_key(b) and relation == "distinct":
                 a["_distinct_city"].add(b["_id"])
                 b["_distinct_city"].add(a["_id"])
         old[:] = keep_old

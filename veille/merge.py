@@ -210,18 +210,15 @@ def merge_news(old, new, now, france=False, *, reserve=False):
             slot = (city, f["domain"])
             if f.get("geo_precision") == "ville" and slot in cities:
                 continue
-            # Le classement décroissant présente les 5/5 en premier.
-            if (
-                f.get("geo_precision") == "ville"
-                and "_distinct_city" in f
-                and any(
-                    other.get("geo_precision") == "ville"
-                    and city_key(other) == city
-                    and other.get("_id") not in f["_distinct_city"]
-                    for other in selected
-                )
+            if any(other.get("_id") in f.get("_linked", ()) for other in selected):
+                continue
+            # Même contrôle pour les villes, régions et repères nationaux.
+            if "_distinct_city" in f and any(
+                city_key(other) == city and other.get("_id") not in f["_distinct_city"]
+                for other in selected
             ):
                 continue
+            # Le classement décroissant présente les 5/5 en premier.
             if countries[cc] >= 2 + int(cc in exceptional):
                 continue
             if parse_score(f["score"]) == 5:
