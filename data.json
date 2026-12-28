@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "28/12/2026 12:45 UTC",
+  "updated_at": "28/12/2026 18:38 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-28T12:45:16.502778+00:00",
+    "daily_facts": "2026-12-28T18:38:20.926868+00:00",
     "weekly_facts": "2026-12-28T12:45:16.502778+00:00",
-    "france_facts": "2026-12-28T12:45:16.502778+00:00",
+    "france_facts": "2026-12-28T18:38:20.926868+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -121,7 +121,7 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "5/5",
-      "is_new": true,
+      "is_new": false,
       "id": 2
     },
     {
@@ -227,17 +227,111 @@
       "target_location": "Chine",
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
-      "is_new": true,
+      "is_new": false,
       "id": 4
     },
     {
-      "location": "Beyrouth",
-      "title": "Explosions et tensions au Liban suite à la mort d'un haut responsable militaire du Hezbollah",
-      "analysis": "Trois puissantes explosions ont secoué la banlieue sud de Beyrouth, un bastion du Hezbollah. Le mouvement pro-iranien a attribué ces détonations à un accident industriel dans une usine de chaussures et a bloqué des axes routiers majeurs, tandis qu'Israël a démenti toute implication dans ce secteur précis. Ces événements surviennent au lendemain d'une frappe israélienne dans la région ayant entraîné la mort d'un haut responsable militaire du Hezbollah, marquant une escalade notable des tensions dans le pays.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-      "published_at": "2026-12-28T10:31:36+00:00",
-      "sources": "France 24 · Moyen-Orient, RFI · Moyen-Orient, France 24, The Guardian · Moyen-Orient, BBC World, The Guardian World",
+      "location": "Iran",
+      "title": "Rejet iranien d'une proposition américaine de pourparlers",
+      "analysis": "Les autorités iraniennes ont qualifié de simple propagande une proposition de pourparlers directs transmise par de hauts responsables américains, yéménites ou autres canaux, estimant qu'elle vise à préparer le terrain pour de nouvelles attaques contre l'Iran sur fond de tensions géopolitiques persistantes.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "published_at": "2026-12-28T12:06:48+00:00",
+      "sources": "The Guardian World",
       "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+          "published_at": "2026-12-28T12:06:48+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 32.4022,
+      "lon": 55.28226431313324,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "Bangladesh",
+      "title": "Le retour manqué de Sheikh Hasina au Bangladesh",
+      "analysis": "L'ancienne Première ministre du Bangladesh Sheikh Hasina a tenté de rentrer dans son pays depuis l'Inde, où elle vivait en exil. Condamnée à mort et sous la menace d'une arrestation immédiate, elle s'est vu refuser l'entrée par les autorités frontalières, tandis que des violences éclataient dans le pays. Elle a promis de retenter sa chance le mois prochain.",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T11:38:57+00:00",
+      "sources": "BBC · Asie-Pacifique, BBC World, France 24, The Guardian World, RFI · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "BBC · Asie-Pacifique",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T11:38:57+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T10:58:53+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
+          "published_at": "2026-12-28T09:58:27+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "published_at": "2026-12-28T08:24:07+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "published_at": "2026-12-28T06:27:01+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+          "published_at": "2026-12-28T03:27:58+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BD",
+      "lat": 23.689149999999998,
+      "lon": 90.24924314573428,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Inde",
+      "target_lat": 21.791249999999998,
+      "target_lon": 80.23260158046696,
+      "is_new": false,
+      "id": 6
+    },
+    {
+      "location": "Beyrouth",
+      "title": "Frappes israéliennes au Liban et riposte du Hezbollah",
+      "analysis": "L'armée israélienne a mené des raids aériens dans l'est du Liban et au sud de Beyrouth, tuant le chef militaire du Hezbollah, Mohammad Ali Charaf. Le mouvement pro-iranien a vivement condamné cette offensive, jurant de poursuivre le combat et menaçant de graves répercussions régionales alors qu'il maintient sa mobilisation contre le gouvernement.",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
+      "published_at": "2026-12-28T11:34:49+00:00",
+      "sources": "RFI · Moyen-Orient, France 24 · Moyen-Orient, France 24, The Guardian · Moyen-Orient, BBC World, The Guardian World",
+      "source_refs": [
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
+          "published_at": "2026-12-28T11:34:49+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "France 24 · Moyen-Orient",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
@@ -276,6 +370,12 @@
         },
         {
           "source": "France 24 · Moyen-Orient",
+          "url": "https://www.france24.com/fr/moyen-orient/20261227-au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apr%C3%A8s-la-mort-de-son-commandant",
+          "published_at": "2026-12-27T10:29:52+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Moyen-Orient",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
           "published_at": "2026-12-27T10:11:49+00:00",
           "date_kind": "published"
@@ -307,11 +407,11 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "target_location": "Israël",
-      "target_lat": 31.44395,
-      "target_lon": 34.66453903061225,
+      "target_location": "Beyrouth",
+      "target_lat": 33.89332,
+      "target_lon": 35.50157,
       "is_new": false,
-      "id": 5
+      "id": 7
     },
     {
       "location": "Serbie",
@@ -355,54 +455,7 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Bangladesh",
-      "title": "Tentative de retour de l'ex-Première ministre Sheikh Hasina au Bangladesh",
-      "analysis": "L'ancienne Première ministre Sheikh Hasina, exilée en Inde depuis 2024 et condamnée à mort par contumace, a tenté de rentrer au Bangladesh en se présentant au poste-frontière de Benapole. Les autorités bangladaises lui ont refusé l'accès au territoire et les forces de l'ordre ont fait face à des heurts avec ses partisans, provoquant des victimes. L'ex-dirigeante a annoncé son intention de retenter sa chance le mois prochain.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
-      "published_at": "2026-12-28T09:58:27+00:00",
-      "sources": "France 24, The Guardian World, RFI · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
-          "published_at": "2026-12-28T09:58:27+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-          "published_at": "2026-12-28T08:24:07+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-          "published_at": "2026-12-28T06:27:01+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
-          "published_at": "2026-12-28T03:27:58+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "BD",
-      "lat": 23.689149999999998,
-      "lon": 90.24924314573428,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Inde",
-      "target_lat": 21.791249999999998,
-      "target_lon": 80.23260158046696,
-      "is_new": false,
-      "id": 7
+      "id": 8
     },
     {
       "location": "Pékin",
@@ -431,7 +484,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 8
+      "id": 9
     },
     {
       "location": "Alger",
@@ -457,7 +510,36 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 9
+      "id": 10
+    },
+    {
+      "location": "États-Unis",
+      "title": "Projet d'interdiction des transferts d'argent vers la Somalie",
+      "analysis": "Le président américain a annoncé son intention de signer un décret présidentiel visant à interdire les transferts de fonds depuis les États-Unis vers la Somalie. Cette mesure pourrait lourdement impacter l'économie somalienne, le pays recevant des milliards de dollars par an provenant de sa diaspora à l'étranger.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T21:44:15+00:00",
+      "sources": "BBC · Afrique",
+      "source_refs": [
+        {
+          "source": "BBC · Afrique",
+          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T21:44:15+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "Somalia",
+      "target_lat": 5.2170000000000005,
+      "target_lon": 46.82740421760525,
+      "is_new": true,
+      "id": 11
     },
     {
       "location": "Pologne",
@@ -483,7 +565,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 10
+      "id": 12
     },
     {
       "location": "Gaza",
@@ -509,7 +591,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 11
+      "id": 13
     },
     {
       "location": "États-Unis",
@@ -538,7 +620,7 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 12
+      "id": 14
     },
     {
       "location": "Tchad",
@@ -594,137 +676,9 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 13,
+      "id": 15,
       "primary_url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
       "editorial_mode": "fusion"
-    },
-    {
-      "location": "États-Unis",
-      "title": "Le Congrès américain passe outre le veto présidentiel sur le dossier Epstein",
-      "analysis": "Le Congrès américain a voté massivement pour renverser le veto de Donald Trump concernant la loi sur la transparence des fichiers Epstein II, infligeant un camouflet à l'administration sortante. Des législateurs démocrates accentuent la pression sur le département de la justice pour obtenir la publication intégrale des documents d'enquête, promettant de poursuivre le dossier dès le début de la nouvelle mandature parlementaire.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-      "published_at": "2026-12-26T17:24:42+00:00",
-      "sources": "The Guardian World, The Guardian · Amérique du Nord",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-          "published_at": "2026-12-26T17:24:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique du Nord",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-          "published_at": "2026-12-25T12:00:54+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": true,
-      "id": 14
-    },
-    {
-      "location": "Iran",
-      "title": "Un pétrolier en feu après une collision dans le détroit d'Hormuz",
-      "analysis": "Un pétrolier a pris feu dans le détroit d'Hormuz après avoir heurté une mine maritime, selon les autorités navales iraniennes.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "published_at": "2026-12-26T16:55:29+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-          "published_at": "2026-12-26T16:55:29+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IR",
-      "lat": 32.4022,
-      "lon": 55.28226431313324,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 15
-    },
-    {
-      "location": "Japon",
-      "title": "Hausse du financement des troupes américaines par le Japon",
-      "analysis": "Sous la pression de l'administration américaine, le Japon a accepté d'augmenter significativement sa contribution financière pour la présence des troupes américaines sur son territoire pour les prochaines années.",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-      "published_at": "2026-12-26T15:50:13+00:00",
-      "sources": "NY Times",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-          "published_at": "2026-12-26T15:50:13+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "JP",
-      "lat": 37.47045,
-      "lon": 139.8350005214797,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "target_location": "États-Unis",
-      "target_lat": 37.2472,
-      "target_lon": -104.32884017577709,
-      "is_new": false,
-      "id": 16
-    },
-    {
-      "location": "Islamabad",
-      "title": "Fermeture du bureau d'Al Jazeera au Pakistan",
-      "analysis": "Le gouvernement pakistanais a ordonné la fermeture du bureau de la chaîne Al Jazeera à Islamabad et a invalidé ses licences de reportage. Cette décision fait suite aux critiques des autorités concernant la couverture médiatique par le réseau qatari d'une attaque séparatiste contre un projet minier qui a causé la mort de plusieurs personnes. La chaîne dénonce une grave escalade portant atteinte à la liberté de la presse.",
-      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-      "published_at": "2026-12-26T13:45:26+00:00",
-      "sources": "The Guardian · Asie-Pacifique, BBC World, France 24 · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "The Guardian · Asie-Pacifique",
-          "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-          "published_at": "2026-12-26T13:45:26+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T07:05:51+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Asie-Pacifique",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse",
-          "published_at": "2026-12-25T16:49:50+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "PK",
-      "lat": 33.72148,
-      "lon": 73.04329,
-      "geo_precision": "ville",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Islamabad",
-      "target_lat": 33.72148,
-      "target_lon": 73.04329,
-      "is_new": false,
-      "id": 17
     },
     {
       "location": "Maurice",
@@ -755,8 +709,8 @@
       "region": "Afrique",
       "domain": "Climat",
       "score": "3/5",
-      "is_new": true,
-      "id": 18
+      "is_new": false,
+      "id": 16
     },
     {
       "location": "Dakar",
@@ -785,12 +739,44 @@
       "target_lat": 24.2275,
       "target_lon": 45.08884777824344,
       "is_new": false,
-      "id": 19
+      "id": 17
+    },
+    {
+      "location": "Japon",
+      "title": "Tempête de neige extrême dans la région du Cachemire et au Japon",
+      "analysis": "Des chutes de neige exceptionnelles provoquées par une perturbation occidentale ont frappé la région du Cachemire, entraînant des avalanches et causant plusieurs morts. Simultanément, le nord et l'ouest du Japon subissent une tempête de neige majeure qui a conduit à l'annulation de plus de 200 vols et à la suspension de nombreuses liaisons ferroviaires.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+      "published_at": "2026-12-28T09:36:50+00:00",
+      "sources": "The Guardian World, RFI · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+          "published_at": "2026-12-28T09:36:50+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-le-japon-paralys%C3%A9-par-une-temp%C3%AAte-de-neige-plus-de-200-vols-annul%C3%A9s",
+          "published_at": "2026-12-27T05:42:29+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "JP",
+      "lat": 37.47045,
+      "lon": 139.8350005214797,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Climat",
+      "score": "3/5",
+      "is_new": true,
+      "id": 18
     },
     {
       "location": "Melbourne",
-      "title": "Conditions d'incendies extrêmes prévues en Australie",
-      "analysis": "Les autorités australiennes prévoient des conditions d'incendies qualifiées d'incontrôlables et imprévisibles pour les États de Victoria et d'Australie-Méridionale, sous l'effet d'une chaleur intense faisant grimper les températures à Melbourne. Cette menace a contraint à l'annulation partielle de festivals musicaux locaux.",
+      "title": "Risques d'incendies extrêmes en Australie",
+      "analysis": "Une vague de chaleur extrême entraîne des prévisions de risques d'incendies de forêt catastrophiques dans les États de Victoria et d'Australie-Méridionale. Les autorités locales alertent sur des conditions météorologiques ingérables, conduisant à l'annulation partielle de festivals de musique et à des appels pressants à l'évacuation.",
       "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
       "published_at": "2026-12-28T09:07:05+00:00",
       "sources": "The Guardian World, The Guardian · Océanie",
@@ -817,7 +803,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 20
+      "id": 19
     },
     {
       "location": "Haïti",
@@ -843,7 +829,7 @@
       "domain": "Diplomatie",
       "score": "3/5",
       "is_new": false,
-      "id": 21
+      "id": 20
     },
     {
       "location": "Brésil",
@@ -872,10 +858,223 @@
       "target_lat": 59.464,
       "target_lon": 87.58074202717796,
       "is_new": false,
+      "id": 21
+    },
+    {
+      "location": "Singapour",
+      "title": "Inculpation de Megaspeed à Singapour dans un scandale de puces électroniques",
+      "analysis": "Singapour est devenu le premier pays à inculper la firme Megaspeed dans le cadre d'un scandale de trafic présumé de puces électroniques impliquant Nvidia, marquant une étape judiciaire importante dans ce dossier de contrebande technologique.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T03:37:58+00:00",
+      "sources": "BBC World",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T03:37:58+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "SG",
+      "lat": 1.359,
+      "lon": 103.72218688759517,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Commerce/Tech",
+      "score": "3/5",
+      "is_new": true,
       "id": 22
     }
   ],
   "france_facts": [
+    {
+      "location": "Nancy",
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle",
+      "summary": "Un corps très probablement identifié comme celui de l'adolescente disparue Joy Valentin a été repêché dans le canal de la Marne au Rhin, la piste accidentelle étant privilégiée.",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2026-12-28T18:30:59+00:00",
+      "sources": "franceinfo Faits divers, BFMTV Police Justice",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-28T18:30:59+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-en-meurthe-et-moselle-ou-en-est-l-enquete-sur-la-disparition-de-joy-valentin_VN-202612280391.html",
+          "published_at": "2026-12-28T17:01:26+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.68439,
+      "lon": 6.18496,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "France",
+      "title": "Décès de la doyenne des Français Madeleine Della Monica",
+      "summary": "Madeleine Della Monica, qui était la doyenne des Français depuis le mois de février, est décédée à l'âge de 114 ans.",
+      "url": "https://www.midilibre.fr/2026/12/28/mort-de-madeleine-della-monica-une-memoire-vivante-de-notre-histoire-la-doyenne-des-francais-est-decedee-a-114-ans-13723088.php",
+      "published_at": "2026-12-28T18:24:57+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/28/mort-de-madeleine-della-monica-une-memoire-vivante-de-notre-histoire-la-doyenne-des-francais-est-decedee-a-114-ans-13723088.php",
+          "published_at": "2026-12-28T18:24:57+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "France",
+      "title": "Emmanuel Macron déplore des frappes menées en violation du droit international",
+      "summary": "Emmanuel Macron a déploré les frappes américaines menées contre Cuba, qualifiant l'action militaire de violation du droit international tout en appelant à la retenue.",
+      "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
+      "published_at": "2026-12-28T18:03:06+00:00",
+      "sources": "L'Humanité",
+      "source_refs": [
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
+          "published_at": "2026-12-28T18:03:06+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/politique/cuba/agression-etats-unienne-a-cuba-en-france-la-gauche-condamne-macron-deplore",
+          "published_at": "2026-12-28T16:48:14+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "France",
+      "title": "Versement des intérêts des livrets d'épargne",
+      "summary": "Les intérêts des livrets d'épargne en France sont versés à partir de fin décembre jusqu'au début du mois de janvier selon les banques.",
+      "url": "https://www.midilibre.fr/2026/12/28/la-date-varie-en-fonction-de-chaque-banque-voici-a-quel-moment-vous-allez-pouvoir-toucher-les-interets-de-votre-epargne-13721685.php",
+      "published_at": "2026-12-28T18:02:02+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/28/la-date-varie-en-fonction-de-chaque-banque-voici-a-quel-moment-vous-allez-pouvoir-toucher-les-interets-de-votre-epargne-13721685.php",
+          "published_at": "2026-12-28T18:02:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "France",
+      "title": "Retour du paracétamol fabriqué en France prévu pour 2027",
+      "summary": "Le gouvernement a annoncé un accord avec des laboratoires pour le retour en pharmacie, dès juillet 2027, de paracétamol fabriqué sur le territoire.",
+      "url": "https://www.humanite.fr/social-et-economie/laboratoires-pharmaceutiqu-es/le-retour-du-paracetamol-made-in-france-en-pharmacie-acte-pour-2027",
+      "published_at": "2026-12-28T17:43:57+00:00",
+      "sources": "L'Humanité",
+      "source_refs": [
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/social-et-economie/laboratoires-pharmaceutiqu-es/le-retour-du-paracetamol-made-in-france-en-pharmacie-acte-pour-2027",
+          "published_at": "2026-12-28T17:43:57+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "Carcassonne",
+      "title": "Dégradation de la permanence d'un député à Carcassonne",
+      "summary": "La permanence parlementaire du député Rassemblement national Edouard Jordan a été la cible de tags.",
+      "url": "https://www.lindependant.fr/2026/12/28/la-permanence-parlementaire-du-depute-rassemblement-national-edouard-jordan-taguee-a-carcassonne-13723049.php",
+      "published_at": "2026-12-28T17:30:32+00:00",
+      "sources": "L'Indépendant",
+      "source_refs": [
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/28/la-permanence-parlementaire-du-depute-rassemblement-national-edouard-jordan-taguee-a-carcassonne-13723049.php",
+          "published_at": "2026-12-28T17:30:32+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.21649,
+      "lon": 2.34863,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "Eure",
+      "title": "Amende pour non-respect de la parité dans l'Eure",
+      "summary": "Le président du conseil départemental de l'Eure a été mis à l'amende pour avoir nommé trop de femmes à des postes d'encadrement, dénonçant une décision contestée.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
+      "published_at": "2026-12-28T17:27:29+00:00",
+      "sources": "Le Monde Politique",
+      "source_refs": [
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
+          "published_at": "2026-12-28T17:27:29+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.07945,
+      "lon": 1.0107004839965013,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
+    },
     {
       "location": "France",
       "title": "Frappes américaines à Cuba et réaction de la France",
@@ -910,8 +1109,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 1
+      "is_new": false,
+      "id": 8
     },
     {
       "location": "France",
@@ -935,33 +1134,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 2
-    },
-    {
-      "location": "Dordogne",
-      "title": "Projet de reconversion des anciennes papeteries de Condat",
-      "summary": "Des travaux de nettoyage et de sécurisation se poursuivent sur le site des anciennes papeteries en vue de leur transformation.",
-      "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/ils-font-des-travaux-de-nettoyage-et-de-securisation-du-site-en-dordogne-ou-en-est-le-projet-qui-divise-aux-anciennes-papeteries-de-condat-31834408.php",
-      "published_at": "2026-12-28T12:30:00+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/ils-font-des-travaux-de-nettoyage-et-de-securisation-du-site-en-dordogne-ou-en-est-le-projet-qui-divise-aux-anciennes-papeteries-de-condat-31834408.php",
-          "published_at": "2026-12-28T12:30:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 45.139300000000006,
-      "lon": 0.664593037974674,
-      "geo_precision": "région",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "France",
@@ -992,32 +1166,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 4
-    },
-    {
-      "location": "France",
-      "title": "Revalorisation des plafonds de revenus pour le logement social",
-      "summary": "Les plafonds de revenus permettant d'accéder à un logement social en France seront revalorisés en 2027 selon un arrêté publié.",
-      "url": "https://www.lindependant.fr/2026/12/28/davantage-de-personnes-pourront-etre-eligibles-les-nouveaux-plafonds-de-revenus-a-ne-pas-depasser-pour-obtenir-un-logement-social-en-2027-13722535.php",
-      "published_at": "2026-12-28T11:01:17+00:00",
-      "sources": "L'Indépendant",
-      "source_refs": [
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/28/davantage-de-personnes-pourront-etre-eligibles-les-nouveaux-plafonds-de-revenus-a-ne-pas-depasser-pour-obtenir-un-logement-social-en-2027-13722535.php",
-          "published_at": "2026-12-28T11:01:17+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 5
+      "id": 10
     },
     {
       "location": "Deux-Sèvres",
@@ -1047,58 +1196,8 @@
       "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 6
-    },
-    {
-      "location": "Lyon",
-      "title": "Interpellation de deux suspects de cambriolage lors d'une escale à Lyon",
-      "summary": "Deux individus liés à une série de cambriolages dans le Rhône ont été arrêtés en transit vers l'Italie et condamnés à de la prison ferme.",
-      "url": "https://www.lefigaro.fr/lyon/un-butin-de-850-pieces-de-monnaie-de-collection-quatre-mois-de-cavale-deux-georgiens-rattrapes-lors-d-une-escale-a-lyon-20261228",
-      "published_at": "2026-12-28T10:13:54+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/lyon/un-butin-de-850-pieces-de-monnaie-de-collection-quatre-mois-de-cavale-deux-georgiens-rattrapes-lors-d-une-escale-a-lyon-20261228",
-          "published_at": "2026-12-28T10:13:54+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 45.74906,
-      "lon": 4.84789,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
       "is_new": false,
-      "id": 7
-    },
-    {
-      "location": "France",
-      "title": "Débats autour du testament de Brigitte Bardot",
-      "summary": "Un an après le décès de l'actrice, la répartition de son héritage entre ses proches et sa fondation continue de faire débat.",
-      "url": "https://www.midilibre.fr/2026/12/28/mort-de-brigitte-bardot-un-an-apres-la-mort-de-licone-ou-en-est-la-repartition-de-son-heritage-13722421.php",
-      "published_at": "2026-12-28T09:58:53+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/28/mort-de-brigitte-bardot-un-an-apres-la-mort-de-licone-ou-en-est-la-repartition-de-son-heritage-13722421.php",
-          "published_at": "2026-12-28T09:58:53+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 8
+      "id": 11
     },
     {
       "location": "Lyon",
@@ -1120,81 +1219,6 @@
       "lat": 45.74906,
       "lon": 4.84789,
       "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "Vosges",
-      "title": "Position de la France sur le soutien à l'Ukraine évoquée par le Rassemblement national",
-      "summary": "Un porte-parole de campagne du RN a affirmé qu'en cas d'élection de Marine Le Pen, la France continuerait de soutenir Kiev par des voies diplomatiques, de formation et de logistique.",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
-      "published_at": "2026-12-28T09:31:45+00:00",
-      "sources": "franceinfo Politique",
-      "source_refs": [
-        {
-          "source": "franceinfo Politique",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html#xtor=RSS-3-%5Bpolitique%5D",
-          "published_at": "2026-12-28T09:31:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.18795,
-      "lon": 6.403139915122582,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Précisions sur la future production française de paracétamol",
-      "summary": "Le gouvernement confirme le retour d'une fabrication française de paracétamol, dont les premières boîtes arriveront en pharmacie en juillet 2027 avec un ajustement des tarifs.",
-      "url": "https://www.sudouest.fr/sante/medicaments/paracetamol-les-premieres-boites-fabriquees-en-france-arriveront-en-pharmacie-en-juillet-2027-32046075.php",
-      "published_at": "2026-12-28T09:16:02+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/sante/medicaments/paracetamol-les-premieres-boites-fabriquees-en-france-arriveront-en-pharmacie-en-juillet-2027-32046075.php",
-          "published_at": "2026-12-28T09:16:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Yonne",
-      "title": "Enquête sur le Rassemblement national rural",
-      "summary": "Une étude sociologique menée dans le département met en lumière la composition interne des instances locales du parti.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
-      "published_at": "2026-12-28T05:30:08+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
-          "published_at": "2026-12-28T05:30:08+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 47.877250000000004,
-      "lon": 3.63835519278607,
-      "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
@@ -2675,5 +2699,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-28T12:45:16.502778+00:00"
+  "globe_checked_at": "2026-12-28T18:38:20.926868+00:00"
 }
