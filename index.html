@@ -22,6 +22,7 @@
       font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       overflow: hidden;
     }
+    .geopo-anchor:has(.geopo-pin:hover) { z-index: 9999 !important; }
     .geopo-pin {
       position: relative;
       display: flex;
@@ -30,6 +31,7 @@
       cursor: pointer;
       pointer-events: auto;
     }
+    .geopo-pin .geopo-pin-label { pointer-events: auto; }
     .geopo-pin:hover { z-index: 30 !important; }
     .geopo-pin:hover .geopo-pin-dot { transform: scale(1.3); }
     .geopo-pin-dot {
@@ -47,10 +49,9 @@
     }
     .geopo-pin-label {
       position: absolute;
-      top: 100%;
+      top: 50%;
       left: 50%;
-      transform: translateX(-50%);
-      margin-top: 3px;
+      width: max-content;
       padding: 1px 5px;
       border-radius: 4px;
       background: rgba(2, 6, 23, 0.78);
@@ -323,7 +324,7 @@
       <!-- Onglets Globe 3D -->
       <div id="globeTabsBar" class="flex border-b border-slate-800/80 text-xs font-medium shrink-0">
         <button id="tabDailyBtn" type="button" class="flex-1 py-2.5 text-sky-400 border-b-2 border-sky-400 transition">
-          Dernières 48 h (<span id="dailyCountBadge">0</span>)
+          Sélection 48 h (<span id="dailyCountBadge">0</span>)
         </button>
         <button id="tabWeeklyBtn" type="button" class="flex-1 py-2.5 text-slate-400 hover:text-slate-200 border-b-2 border-transparent transition">
           Semaine (<span id="weeklyCountBadge">0</span>)
@@ -359,7 +360,7 @@
 
       <!-- Pied de panneau -->
       <div class="p-2.5 border-t border-slate-800/80 flex items-center justify-between gap-2 text-[10px] font-mono text-slate-500 shrink-0">
-        <span id="lastUpdatedLabel" class="truncate">Dernière mise à jour : —</span>
+        <span id="lastUpdatedLabel" class="min-w-0 leading-snug">Dernière mise à jour : —</span>
         <button id="openMethodFooterBtn" type="button" class="text-slate-400 hover:text-sky-400 transition shrink-0">Méthode</button>
       </div>
     </aside>
@@ -375,7 +376,8 @@
       <div class="p-5 space-y-3 text-xs text-slate-300 leading-relaxed">
         <p><strong class="text-white">Monde (48h) :</strong> BBC World, France 24, Le Monde International, The Guardian World, NY Times, Al Jazeera, RFI, MercoPress et Buenos Aires Times. Les flux disponibles varient selon les éditions.</p>
         <p>21 faits répartis entre six régions, plus un sujet en Océanie si son importance atteint 3/5. Les sujets sont classés par importance puis par date dans chaque thème. Les dates correspondent aux publications des sources. Les tendances couvrent sept jours.</p>
-        <p>Une ville peut apparaître dans plusieurs domaines pour des événements distincts. Dans chaque domaine, la priorité va au sujet le plus important puis au plus récent. La sélection retient deux sujets par pays au maximum, avec une place supplémentaire si un sujet atteint 5/5. Les points d’une même ville sont espacés à l’écran pour faciliter la sélection.</p>
+        <p>Une ville peut apparaître dans plusieurs domaines pour des événements distincts. Dans chaque domaine, la priorité va au sujet le plus important puis au plus récent. La sélection retient deux sujets par pays au maximum, avec une place supplémentaire si un sujet atteint 5/5. Quand des repères sont proches, les points se déplacent de 12 pixels au maximum. Les noms prioritaires restent visibles en premier. Survolez un point, touchez-le ou zoomez pour retrouver son nom. Les coordonnées indiquées dans les fiches restent celles des lieux de référence.</p>
+        <p>Les articles sont sélectionnés sur les 48 heures précédant chaque actualisation. Ils restent visibles jusqu’à la prochaine édition. L’heure de mise à jour indique le dernier contrôle réussi du globe. Un avertissement apparaît après 24 heures sans contrôle réussi et l’édition est signalée comme archivée après 48 heures.</p>
         <p>Les articles décrivant le même événement peuvent être réunis dans une synthèse après vérification. La fiche mentionne les médias utilisés et propose un lien vers la source principale. La date affichée correspond à la publication la plus récente retenue.</p>
         <p><strong class="text-white">France (24h) :</strong> Le Monde Politique, France 24 France, Le Parisien, Midi Libre, L'Indépendant, L'Humanité, Le Figaro, Sud Ouest, franceinfo, RFI, BFMTV et les rubriques Société et Police Justice du Monde.</p>
         <h3 class="font-semibold text-base text-white">Comment lire la carte des conflits</h3>
@@ -544,6 +546,7 @@
 
       function showDate(key, target = 'lastUpdatedLabel') {
         const node = byId(target);
+        node.classList.remove('text-red-400');
         if (key === 'conflict_zones' && registryStamp) {
           const time = new Date(registryStamp);
           node.textContent = 'Collecte des dossiers · ' + time.toLocaleString('fr-FR',{timeZone:'Europe/Paris',dateStyle:'short',timeStyle:'short'}) + ' (Paris)';
@@ -554,12 +557,24 @@
           node.textContent = 'Données indisponibles · réessaie plus tard';
           return;
         }
-        const stamp = loadedData.section_updated_at?.[key];
+        const stamp = (key === 'daily_facts' && loadedData.globe_checked_at) || loadedData.section_updated_at?.[key];
         const time = stamp ? new Date(stamp) : null;
         node.textContent = time && Number.isFinite(time.getTime())
           ? 'Mise à jour · ' + time.toLocaleString('fr-FR', { timeZone:'Europe/Paris', dateStyle:'short', timeStyle:'short' }) + ' (Paris)'
           : loadedData.section_updated_at ? 'Aucune publication pour cette rubrique'
           : 'Mise à jour globale · ' + (loadedData.updated_at || '—');
+        if (key === 'daily_facts') {
+          const age = Date.now() - (time?.getTime() ?? NaN);
+          const valid = Number.isFinite(age) && age >= -300000;
+          const archived = valid && age >= 48*3600000;
+          const late = valid && !archived && age >= 24*3600000;
+          if (!valid) node.textContent = 'Date de mise à jour indisponible';
+          if (archived) node.textContent = 'Édition archivée · ' + node.textContent;
+          if (late) node.textContent = 'Actualisation retardée · ' + node.textContent;
+          node.classList.toggle('text-amber-300', late || !valid);
+          node.classList.toggle('text-red-400', archived);
+          return;
+        }
         const hours = {daily_facts:48, france_facts:24, weekly_facts:168, conflict_zones:168}[key];
         const stale = (loadedData[key] || []).some(f => Date.now() - Date.parse(f.published_at) > hours * 3600000);
         if (stale) node.textContent = 'Édition archivée · ' + node.textContent;
@@ -1634,18 +1649,118 @@
       }
 
       function getSpreadFacts(facts) {
-        const groups = new Map();
-        for (const f of facts) {
-          const key = [f.country_code, cityLabel(f.location) || f.lat + ',' + f.lon].join('|');
-          if (!groups.has(key)) groups.set(key, []);
-          groups.get(key).push(f);
+        return facts.map(f => ({...f, renderLat: Number(f.lat), renderLon: Number(f.lon)}));
+      }
+
+      // Les coordonnées de la carte restent fixes. L'écartement est calculé en pixels CSS.
+      function pinAnchor(pin, fact) {
+        const anchor = document.createElement('div');
+        anchor.className = 'geopo-anchor';
+        anchor.style.pointerEvents = 'none';
+        anchor.fact = fact;
+        anchor.appendChild(pin);
+        return anchor;
+      }
+
+      function separateDots(pins) {
+        const separation = 17, limit = 11.95;
+        function push(p, dx, dy) {
+          const u = p.x + dx - p.ax, v = p.y + dy - p.ay;
+          const scale = Math.min(1, limit / (Math.hypot(u,v) || 1));
+          p.x = p.ax + u * scale;
+          p.y = p.ay + v * scale;
         }
-        // Un même ancrage géographique, des cibles de clic séparées à tout niveau de zoom.
-        return Array.from(groups.values()).flatMap(group => group.map((f,i) => ({
-          ...f, renderLat: Number(group[0].lat), renderLon: Number(group[0].lon),
-          pinOffset: (i - (group.length - 1) / 2) * 44,
-          sharedCity: group.length > 1
-        })));
+        // Répartir l'effort entre les deux points. Aucun décalage quand le zoom suffit.
+        for (let pass=0; pass<10; pass++) {
+          let moved = false;
+          for (let i=0; i<pins.length; i++) {
+            for (let j=i+1; j<pins.length; j++) {
+              const a = pins[i], b = pins[j];
+              const dx = b.x-a.x, dy = b.y-a.y, dist = Math.hypot(dx,dy);
+              if (dist >= separation - 0.05) continue;
+              const angle = dist < 0.01 ? (j-i-1)*2.4 : Math.atan2(dy,dx);
+              const step = (separation-dist)/2;
+              const u = Math.cos(angle)*step, v = Math.sin(angle)*step;
+              push(a,-u,-v);
+              push(b,u,v);
+              moved = true;
+            }
+          }
+          if (!moved) break;
+        }
+      }
+
+      function positionNames(pins, bounds) {
+        const occupied = [];
+        const overlap = (a,b,pad) => a.l < b.r+pad && a.r > b.l-pad && a.t < b.b+pad && a.b > b.t-pad;
+        // Réserver d'abord tous les points, y compris ceux dont le nom sera masqué.
+        const dots = pins.map(p => ({l:p.x-8, r:p.x+8, t:p.y-8, b:p.y+8}));
+        const order = pins.slice().sort((a,b) => b.priority-a.priority || b.score-a.score);
+        for (const p of order) {
+          if (!p.label) continue;
+          const {x,y,w,h} = p;
+          const gap = 11;
+          const candidates = [
+            [-w/2,gap],[-w/2,-gap-h],[gap,-h/2],[-gap-w,-h/2],
+            [gap,gap],[-gap-w,gap],[gap,-gap-h],[-gap-w,-gap-h]
+          ];
+          // Au survol ou à la sélection, chercher au-delà des points voisins si nécessaire.
+          if (p.priority) {
+            for (const d of [20,30,40,52]) {
+              candidates.push([-w/2,d],[-w/2,-d-h],[d,-h/2],[-d-w,-h/2]);
+            }
+          }
+          let best = null, cost = Infinity;
+          for (const [i,[ox,oy]] of candidates.entries()) {
+            const l = Math.max(bounds.left+3,Math.min(x+ox,bounds.right-w-3));
+            const t = Math.max(bounds.top+3,Math.min(y+oy,bounds.bottom-h-3));
+            const box = {l,t,r:l+w,b:t+h};
+            if (occupied.some(q => overlap(box,q,4))) continue;
+            if (dots.some(q => overlap(box,q,1))) continue;
+            let value = (i >= 8 ? i*4 : 0) + Math.abs(l-x-ox) + Math.abs(t-y-oy) + (i>=4 ? 8 : i*0.2);
+            // Préférer le côté qui s'éloigne des autres points du groupe.
+            for (const q of pins) {
+              if (q===p || Math.hypot(q.x-x,q.y-y)>44) continue;
+              const vx=l+w/2-x, vy=t+h/2-y;
+              value += ((q.x-x)*vx+(q.y-y)*vy) / (Math.hypot(vx,vy)||1) * 0.18;
+            }
+            if (value < cost) { cost=value; best=box; }
+          }
+          if (best) occupied.push(best);
+          p.box=best;
+        }
+      }
+
+      let placementFrame = 0;
+      function requestPlacement() {
+        if (placementFrame) return;
+        placementFrame = requestAnimationFrame(() => {
+          placementFrame = 0;
+          if (viewMode !== 'globe') return;
+          const root = byId('globeViz');
+          const bounds = root.getBoundingClientRect();
+          if (!bounds.width || !bounds.height) return;
+          const pins = [];
+          for (const anchor of root.querySelectorAll('.geopo-anchor')) {
+            const rect = anchor.getBoundingClientRect();
+            const x = rect.left + rect.width/2, y = rect.top + rect.height/2;
+            if (!rect.width || !rect.height || getComputedStyle(anchor).visibility !== 'visible' ||
+                x < bounds.left || x > bounds.right || y < bounds.top || y > bounds.bottom) continue;
+            const pin = anchor.firstElementChild, fact = anchor.fact;
+            const label = pin.querySelector('.geopo-pin-label');
+            const priority = fact.id === hoveredFactId ? 2 : fact.id === selectedFactId ? 1 : 0;
+            pins.push({pin,label,ax:x,ay:y,x,y,priority,score:parseInt(fact.score,10)||0,
+              w:label?.offsetWidth||0, h:label?.offsetHeight||0});
+          }
+          separateDots(pins);
+          positionNames(pins,bounds);
+          for (const {pin,label,box,x,y,ax,ay} of pins) {
+            pin.style.transform = 'translate('+(x-ax).toFixed(2)+'px,'+(y-ay).toFixed(2)+'px)';
+            if (!label) continue;
+            label.style.visibility = box ? '' : 'hidden';
+            if (box) label.style.transform = 'translate('+(box.l-x).toFixed(2)+'px,'+(box.t-y).toFixed(2)+'px)';
+          }
+        });
       }
 
       function getRingData(spreadFacts) {
@@ -1779,6 +1894,7 @@
         const spread = getSpreadFacts(getFilteredFacts());
         const arcs = getArcData(spread);
         if (onlyArcs) {
+          requestPlacement();
           globeInstance.arcsData(arcs);
           return;
         }
@@ -1791,6 +1907,7 @@
           color: a.color[1]
         }));
         globeInstance.htmlElementsData([...spread, ...targetPins]);
+        requestPlacement();
         globeInstance.ringsData(getRingData(spread));
         globeInstance.arcsData(arcs);
       }
@@ -2352,37 +2469,26 @@
                   lbl.textContent = d.location;
                   el.appendChild(lbl);
                 }
-                return el;
+                return pinAnchor(el, d);
               }
               const cfg = DOMAIN_CONFIG[d.domain] || DOMAIN_CONFIG.Diplomatie;
               const isSelected = d.id === selectedFactId;
               const el = document.createElement('div');
               el.className = `geopo-pin${isSelected ? ' is-selected' : ''}`;
               el.style.setProperty('--pin-glow', cfg.color);
-              if (d.sharedCity) {
-                el.style.top = d.pinOffset + 'px';
-                el.style.width = '22px';
-                el.style.height = '22px';
-                el.title = cfg.label + ' — ' + d.title;
-              }
+              el.setAttribute('aria-label', [d.location, cfg.label, d.title].join(' — '));
               const dot = document.createElement('span');
               dot.className = 'geopo-pin-dot';
               dot.style.background = cfg.color;
               const lbl = document.createElement('span');
               lbl.className = 'geopo-pin-label';
               lbl.textContent = d.location || '';
-              if (d.sharedCity) {
-                lbl.style.top = '16px';
-                lbl.style.borderColor = cfg.color;
-                lbl.style.pointerEvents = 'auto';
-                lbl.style.lineHeight = '13px';
-              }
               el.appendChild(dot);
               el.appendChild(lbl);
               el.addEventListener('click', (e) => { e.stopPropagation(); selectFact(d); });
               el.addEventListener('mouseenter', () => { hoveredFactId = d.id; refreshGlobeData(true); });
               el.addEventListener('mouseleave', () => { hoveredFactId = null; refreshGlobeData(true); });
-              return el;
+              return pinAnchor(el, d);
             })
             .arcStartLat('startLat').arcStartLng('startLng').arcEndLat('endLat').arcEndLng('endLng')
             .arcColor('color').arcStroke(0.55).arcDashLength(0.45).arcDashGap(0.25).arcDashAnimateTime(1800).arcAltitudeAutoScale(0.35)
@@ -2431,6 +2537,14 @@
           globeInstance.width(container.clientWidth);
           globeInstance.height(container.clientHeight);
           globeInstance.pointOfView({ lat: 24, lng: 14, altitude: 2.35 }, 0);
+          globeInstance.controls().addEventListener('change', requestPlacement);
+          new ResizeObserver(requestPlacement).observe(container);
+          // Les coordonnées de projection évoluent aussi pendant les transitions de Globe.gl.
+          new MutationObserver(records => {
+            if (records.some(r => r.type === 'childList' || r.target.classList.contains('geopo-anchor'))) requestPlacement();
+          }).observe(container, {childList:true, subtree:true, attributes:true, attributeFilter:['style']});
+          document.fonts?.ready.then(requestPlacement);
+          requestPlacement();
           globeInitialized = true;
         } catch (err) {
           console.error('[Globe] Erreur d\'initialisation :', err);
@@ -2646,6 +2760,11 @@
         renderDailyList();
         renderWeeklyList();
         await setViewMode('globe');
+        const updateStatus = () => {
+          if (!document.hidden && viewMode === 'globe' && !byId('dailyPanel').classList.contains('hidden')) showDate('daily_facts');
+        };
+        setInterval(updateStatus, 60000);
+        document.addEventListener('visibilitychange', updateStatus);
       });
     })();
   </script>
