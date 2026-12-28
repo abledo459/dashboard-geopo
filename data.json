@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "updated_at": "28/12/2026 07:01 UTC",
+  "updated_at": "28/12/2026 09:46 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-28T07:01:53.952421+00:00",
+    "daily_facts": "2026-12-28T09:46:00.663591+00:00",
     "weekly_facts": "2026-12-28T07:01:53.952421+00:00",
     "france_facts": "2026-12-28T07:01:53.952421+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
@@ -217,7 +217,7 @@
       "region": "Amérique du Nord",
       "domain": "Commerce/Tech",
       "score": "4/5",
-      "is_new": true,
+      "is_new": false,
       "id": 4
     },
     {
@@ -468,35 +468,6 @@
       "id": 10
     },
     {
-      "location": "États-Unis",
-      "title": "Contrôle des exportations de puces d'intelligence artificielle",
-      "analysis": "Le président américain a annoncé son intention de signer un projet de loi visant à renforcer les contrôles à l'exportation pour limiter l'accès de la Chine aux puces d'intelligence artificielle.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "published_at": "2026-12-26T19:04:00+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-          "published_at": "2026-12-26T19:04:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "target_location": "Chine",
-      "target_lat": 36.90565,
-      "target_lon": 91.35051014313387,
-      "is_new": false,
-      "id": 11
-    },
-    {
       "location": "Tchad",
       "title": "Affrontements meurtriers entre l'armée et Boko Haram au Tchad",
       "analysis": "Au moins 56 soldats tchadiens ont été tués et 145 autres ont été blessés lors d'une attaque du groupe jihadiste Boko Haram menée le 24 décembre dans la région du lac Tchad, suivie de violents combats. Face à cette recrudescence des attaques jihadistes dans la région frontalière, l'armée tchadienne affirme de son côté avoir tué plus de 200 jihadistes au cours des affrontements. Le président tchadien Mahamat Idriss Déby a publiquement honoré les victimes et promis de poursuivre les opérations militaires contre le groupe, tandis qu'une vive émotion traverse le pays suite à ce lourd bilan humain.",
@@ -550,7 +521,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 12,
+      "id": 11,
       "primary_url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
       "editorial_mode": "fusion"
     },
@@ -581,7 +552,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 13
+      "id": 12
     },
     {
       "location": "Islamabad",
@@ -622,7 +593,7 @@
       "target_lat": 33.72148,
       "target_lon": 73.04329,
       "is_new": false,
-      "id": 14
+      "id": 13
     },
     {
       "location": "La Havane",
@@ -657,77 +628,33 @@
       "target_lat": 38.89511,
       "target_lon": -77.03637,
       "is_new": false,
-      "id": 15
+      "id": 14
     },
     {
-      "location": "Esmeraldas",
-      "title": "Intempéries et glissements de terrain dévastateurs en Équateur",
-      "analysis": "Des pluies diluviennes et des inondations ont frappé la province côtière d'Esmeraldas en Équateur, provoquant des glissements de terrain qui ont fait au moins dix-sept morts selon un bilan provisoire. Cette catastrophe s'inscrit dans un contexte d'intempéries aggravées par le phénomène climatique El Niño dans la région.",
-      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-      "published_at": "2026-12-26T07:27:33+00:00",
-      "sources": "The Guardian · Amérique latine, BBC · Amérique latine, RFI · Amérique latine",
+      "location": "Singapour",
+      "title": "Enquête pour transfert illégal de puces Nvidia à Singapour",
+      "analysis": "La cité-état de Singapour est devenue la première juridiction à inculper une entreprise, Megaspeed, pour des transferts illégaux de puces Nvidia, s'inscrivant au cœur du scandale de la contrebande de composants électroniques.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+      "published_at": "2026-12-28T03:36:30+00:00",
+      "sources": "Al Jazeera",
       "source_refs": [
-        {
-          "source": "The Guardian · Amérique latine",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "published_at": "2026-12-26T07:27:33+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC · Amérique latine",
-          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T03:50:18+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
-          "published_at": "2026-12-26T03:26:22+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "EC",
-      "lat": 0.9592,
-      "lon": -79.65397,
-      "geo_precision": "ville",
-      "region": "Amérique latine",
-      "domain": "Climat",
-      "score": "4/5",
-      "is_new": false,
-      "id": 16
-    },
-    {
-      "location": "Bangladesh",
-      "title": "Projet de retour de l'ancienne dirigeante du Bangladesh",
-      "analysis": "L'ancienne cheffe du gouvernement du Bangladesh, Sheikh Hasina, qui avait fui en Inde en 2024 après une révolution, a atteint une ville frontalière dans l'intention de rentrer. Elle fait face à une condamnation à mort et à une arrestation immédiate en cas de retour.",
-      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-      "published_at": "2026-12-28T06:39:55+00:00",
-      "sources": "NY Times, Al Jazeera",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-          "published_at": "2026-12-28T06:39:55+00:00",
-          "date_kind": "published"
-        },
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-          "published_at": "2026-12-28T02:00:39+00:00",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+          "published_at": "2026-12-28T03:36:30+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "BD",
-      "lat": 23.689149999999998,
-      "lon": 90.24924314573428,
+      "country_code": "SG",
+      "lat": 1.359,
+      "lon": 103.72218688759517,
       "geo_precision": "pays",
       "region": "Asie-Pacifique",
-      "domain": "Diplomatie",
+      "domain": "Commerce/Tech",
       "score": "3/5",
       "is_new": true,
-      "id": 17
+      "id": 15
     },
     {
       "location": "Yaoundé",
@@ -771,7 +698,7 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 18
+      "id": 16
     },
     {
       "location": "Paraguay",
@@ -797,7 +724,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 19
+      "id": 17
     },
     {
       "location": "Nouakchott",
@@ -823,7 +750,33 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 20
+      "id": 18
+    },
+    {
+      "location": "Bolivie",
+      "title": "Vague de chaleur mortelle en Bolivie liée au phénomène climatique El Niño",
+      "analysis": "Les températures extrêmes associées à une vague de chaleur dans le sud de la Bolivie ont causé la mort de plusieurs personnes en l'espace de trois jours. Le président a publiquement mis en cause l'intensité du phénomène climatique El Niño, désormais qualifié de « Super El Niño », illustrant les répercussions dramatiques des dérèglements climatiques dans la région.",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
+      "published_at": "2026-12-27T10:45:43+00:00",
+      "sources": "RFI · Amérique latine",
+      "source_refs": [
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-bolivie-la-vague-de-chaleur-li%C3%A9e-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-fait-au-moins-13-morts-en-trois-jours",
+          "published_at": "2026-12-27T10:45:43+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BO",
+      "lat": -16.29325,
+      "lon": -64.15661522003538,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Climat",
+      "score": "3/5",
+      "is_new": true,
+      "id": 19
     },
     {
       "location": "Nigeria",
@@ -849,7 +802,7 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 21
+      "id": 20
     },
     {
       "location": "Queensland",
@@ -875,6 +828,38 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
+      "id": 21
+    },
+    {
+      "location": "Massachusetts",
+      "title": "Bilan record des décès dans les centres de détention de l'ICE",
+      "analysis": "L'année a enregistré un nombre record de décès de migrants en détention sous l'égide de l'Immigration and Customs Enforcement. Parallèlement, une juge fédérale a ordonné à l'agence de cesser de dissimuler les lieux de détention des personnes sous le coup d'ordres d'expulsion.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "published_at": "2026-12-26T22:44:23+00:00",
+      "sources": "The Guardian World, The Guardian · Amérique du Nord",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+          "published_at": "2026-12-26T22:44:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique du Nord",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+          "published_at": "2026-12-25T00:02:41+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 42.16015,
+      "lon": -72.08367073197017,
+      "geo_precision": "région",
+      "region": "Amérique du Nord",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
       "id": 22
     }
   ],
@@ -901,7 +886,7 @@
       "geo_precision": "pays",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
@@ -944,7 +929,7 @@
       "geo_precision": "région",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 2
     },
     {
@@ -969,7 +954,7 @@
       "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 3
     },
     {
@@ -994,7 +979,7 @@
       "geo_precision": "pays",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 4
     },
     {
@@ -1019,7 +1004,7 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 5
     },
     {
@@ -1044,7 +1029,7 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 6
     },
     {
@@ -1069,7 +1054,7 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 7
     },
     {
@@ -2647,5 +2632,6 @@
       "timeline": [],
       "id": 7
     }
-  ]
+  ],
+  "globe_checked_at": "2026-12-28T09:46:00.663591+00:00"
 }
