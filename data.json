@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "28/12/2026 18:38 UTC",
+  "updated_at": "29/12/2026 07:04 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-28T18:38:20.926868+00:00",
+    "daily_facts": "2026-12-29T07:04:10.058803+00:00",
     "weekly_facts": "2026-12-28T12:45:16.502778+00:00",
-    "france_facts": "2026-12-28T18:38:20.926868+00:00",
+    "france_facts": "2026-12-29T07:04:10.058803+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -256,7 +256,7 @@
       "target_location": "États-Unis",
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
-      "is_new": true,
+      "is_new": false,
       "id": 5
     },
     {
@@ -538,147 +538,8 @@
       "target_location": "Somalia",
       "target_lat": 5.2170000000000005,
       "target_lon": 46.82740421760525,
-      "is_new": true,
+      "is_new": false,
       "id": 11
-    },
-    {
-      "location": "Pologne",
-      "title": "Un drone très probablement russe s'est écrasé en Pologne",
-      "analysis": "Un appareil sans pilote qualifié de très probablement russe est tombé dans le sud-est de la Pologne, sur fond de reprise des frappes russes en Ukraine après une trêve de courte durée.",
-      "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
-      "published_at": "2026-12-27T05:37:23+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
-          "published_at": "2026-12-27T05:37:23+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "PL",
-      "lat": 51.929100000000005,
-      "lon": 19.156333212556312,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 12
-    },
-    {
-      "location": "Gaza",
-      "title": "Frappes israéliennes à Gaza et décès d'un dirigeant du Hamas",
-      "analysis": "Malgré le cessez-le-feu en vigueur, des frappes israéliennes dans la bande de Gaza ont fait plusieurs morts, dont un dirigeant du Hamas. Le nouveau Premier ministre israélien, Gadi Eisenkot, a indiqué qu'Israël ne se retirerait pas de la zone à court terme.",
-      "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
-      "published_at": "2026-12-26T20:04:02+00:00",
-      "sources": "France 24",
-      "source_refs": [
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
-          "published_at": "2026-12-26T20:04:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "PS",
-      "lat": 31.50161,
-      "lon": 34.46672,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 13
-    },
-    {
-      "location": "États-Unis",
-      "title": "Contrôle des exportations de puces d'intelligence artificielle",
-      "analysis": "Le président américain a annoncé son intention de signer un projet de loi visant à renforcer les contrôles à l'exportation pour limiter l'accès de la Chine aux puces d'intelligence artificielle.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "published_at": "2026-12-26T19:04:00+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-          "published_at": "2026-12-26T19:04:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "target_location": "Chine",
-      "target_lat": 36.90565,
-      "target_lon": 91.35051014313387,
-      "is_new": false,
-      "id": 14
-    },
-    {
-      "location": "Tchad",
-      "title": "Affrontements meurtriers entre l'armée et Boko Haram au Tchad",
-      "analysis": "Au moins 56 soldats tchadiens ont été tués et 145 autres ont été blessés lors d'une attaque du groupe jihadiste Boko Haram menée le 24 décembre dans la région du lac Tchad, suivie de violents combats. Face à cette recrudescence des attaques jihadistes dans la région frontalière, l'armée tchadienne affirme de son côté avoir tué plus de 200 jihadistes au cours des affrontements. Le président tchadien Mahamat Idriss Déby a publiquement honoré les victimes et promis de poursuivre les opérations militaires contre le groupe, tandis qu'une vive émotion traverse le pays suite à ce lourd bilan humain.",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
-      "published_at": "2026-12-26T18:53:04+00:00",
-      "sources": "RFI · Afrique, France 24 · Afrique, BBC World",
-      "source_refs": [
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
-          "published_at": "2026-12-26T18:53:04+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
-          "published_at": "2026-12-26T15:54:50+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
-          "published_at": "2026-12-26T15:50:08+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:19:58+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-dans-des-combats-avec-boko-haram-selon-l-arm%C3%A9e",
-          "published_at": "2026-12-26T14:09:53+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
-          "published_at": "2026-12-26T07:31:21+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "TD",
-      "lat": 15.453411616302589,
-      "lon": 20.57743088398094,
-      "geo_precision": "pays",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 15,
-      "primary_url": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
-      "editorial_mode": "fusion"
     },
     {
       "location": "Maurice",
@@ -710,7 +571,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 16
+      "id": 12
     },
     {
       "location": "Dakar",
@@ -739,7 +600,33 @@
       "target_lat": 24.2275,
       "target_lon": 45.08884777824344,
       "is_new": false,
-      "id": 17
+      "id": 13
+    },
+    {
+      "location": "Iran",
+      "title": "Suspension des exportations pétrolières par l'Iran face au blocus",
+      "analysis": "En réaction au blocus de ses ports et aux restrictions sur ses ventes de brut, l'Iran a pris la décision de cesser l'ensemble de ses exportations de pétrole brut. Le pays entend réorienter sa stratégie économique en se consacrant exclusivement à la transformation locale du pétrole pour produire et exporter des produits dérivés à plus forte valeur ajoutée.",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261228-face-au-blocus-l-iran-cesse-ses-exportations-p%C3%A9troli%C3%A8res-pour-se-concentrer-sur-les-produits-transform%C3%A9s",
+      "published_at": "2026-12-28T10:00:23+00:00",
+      "sources": "RFI · Moyen-Orient",
+      "source_refs": [
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-face-au-blocus-l-iran-cesse-ses-exportations-p%C3%A9troli%C3%A8res-pour-se-concentrer-sur-les-produits-transform%C3%A9s",
+          "published_at": "2026-12-28T10:00:23+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 32.4022,
+      "lon": 55.28226431313324,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Commerce/Tech",
+      "score": "3/5",
+      "is_new": true,
+      "id": 14
     },
     {
       "location": "Japon",
@@ -770,8 +657,34 @@
       "region": "Asie-Pacifique",
       "domain": "Climat",
       "score": "3/5",
+      "is_new": false,
+      "id": 15
+    },
+    {
+      "location": "Leverkusen",
+      "title": "Effondrement d'un immeuble à Leverkusen",
+      "analysis": "Un immeuble s'est effondré tôt dans la matinée à Leverkusen, faisant au moins un mort et de nombreuses personnes portées disparues. Les services de secours ont pu extraire trois personnes des décombres, tandis que les autorités locales indiquent qu'aucune précision n'est pour l'instant disponible sur les causes exactes du drame.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+      "published_at": "2026-12-28T09:21:54+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+          "published_at": "2026-12-28T09:21:54+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "DE",
+      "lat": 51.0303,
+      "lon": 6.98432,
+      "geo_precision": "ville",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "3/5",
       "is_new": true,
-      "id": 18
+      "id": 16
     },
     {
       "location": "Melbourne",
@@ -803,7 +716,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 19
+      "id": 17
     },
     {
       "location": "Haïti",
@@ -829,7 +742,33 @@
       "domain": "Diplomatie",
       "score": "3/5",
       "is_new": false,
-      "id": 20
+      "id": 18
+    },
+    {
+      "location": "États-Unis",
+      "title": "Promulgation du Farm Bill aux États-Unis",
+      "analysis": "Les États-Unis ont promulgué un Farm Bill qui encourage l'exportation de produits américains, notamment des fromages, sous des appellations protégées en Europe telles que le brie, le camembert ou le parmesan, ravivant les tensions commerciales.",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+      "published_at": "2026-12-28T05:00:20+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+          "published_at": "2026-12-28T05:00:20+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "3/5",
+      "is_new": true,
+      "id": 19
     },
     {
       "location": "Brésil",
@@ -858,6 +797,32 @@
       "target_lat": 59.464,
       "target_lon": 87.58074202717796,
       "is_new": false,
+      "id": 20
+    },
+    {
+      "location": "Laâyoune",
+      "title": "Inquiétudes au Sahara occidental après la fin de la Minurso",
+      "analysis": "À Laâyoune, la fin du mandat de la mission de maintien de la paix de l'ONU au Sahara occidental suscite de vives inquiétudes quant à la surveillance de la zone de démarcation. Alors que le conflit persiste depuis des décennies entre le Maroc et le Front Polisario, l'absence de ce garant du cessez-le-feu intervient dans un contexte marqué par la persistance d'affrontements de faible intensité.",
+      "url": "https://www.rfi.fr/fr/afrique/20261228-sahara-occidental-%C3%A0-la%C3%A2youne-la-fin-du-mandat-de-la-minurso-suscite-des-inqui%C3%A9tudes",
+      "published_at": "2026-12-28T03:45:42+00:00",
+      "sources": "RFI · Afrique",
+      "source_refs": [
+        {
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20261228-sahara-occidental-%C3%A0-la%C3%A2youne-la-fin-du-mandat-de-la-minurso-suscite-des-inqui%C3%A9tudes",
+          "published_at": "2026-12-28T03:45:42+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "EH",
+      "lat": 27.1418,
+      "lon": -13.18797,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
       "id": 21
     },
     {
@@ -883,23 +848,29 @@
       "region": "Asie-Pacifique",
       "domain": "Commerce/Tech",
       "score": "3/5",
-      "is_new": true,
+      "is_new": false,
       "id": 22
     }
   ],
   "france_facts": [
     {
       "location": "Nancy",
-      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle",
-      "summary": "Un corps très probablement identifié comme celui de l'adolescente disparue Joy Valentin a été repêché dans le canal de la Marne au Rhin, la piste accidentelle étant privilégiée.",
+      "title": "Disparition et découverte probable du corps de l'adolescente Joy Valentin",
+      "summary": "Le corps repêché est très probablement celui de l'adolescente portée disparue depuis son départ de Bauzemont, la piste accidentelle étant privilégiée.",
       "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2026-12-28T18:30:59+00:00",
-      "sources": "franceinfo Faits divers, BFMTV Police Justice",
+      "published_at": "2026-12-29T06:54:59+00:00",
+      "sources": "franceinfo Faits divers, Le Figaro, BFMTV Police Justice",
       "source_refs": [
         {
           "source": "franceinfo Faits divers",
           "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-28T18:30:59+00:00",
+          "published_at": "2026-12-29T06:54:59+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/notre-fille-avait-tant-de-reves-a-realiser-apres-la-tres-probable-decouverte-du-corps-de-joy-valentin-l-hommage-poignant-de-sa-famille-20261228",
+          "published_at": "2026-12-28T22:26:06+00:00",
           "date_kind": "published"
         },
         {
@@ -916,8 +887,207 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 1
+    },
+    {
+      "location": "Paris",
+      "title": "Frappes américaines à Cuba : réactions politiques en France",
+      "summary": "Après les frappes américaines à La Havane, des élus et militants se sont rassemblés à Paris pour protester et critiquer la position du gouvernement français.",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html#xtor=RSS-3-%5Bpolitique%5D",
+      "published_at": "2026-12-29T06:48:18+00:00",
+      "sources": "franceinfo Politique, Le Monde Politique, franceinfo France, L'Humanité, Le Figaro",
+      "source_refs": [
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-29T06:48:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html",
+          "published_at": "2026-12-29T04:00:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-28T22:01:14+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/-/-/des-rassemblements-dans-toute-la-france",
+          "published_at": "2026-12-28T12:11:45+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
+          "published_at": "2026-12-28T09:53:15+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 2
+    },
+    {
+      "location": "Montpellier",
+      "title": "Interpellations dans une supérette à Montpellier",
+      "summary": "Un homme a été interpellé après avoir volé des marchandises dans une supérette du boulevard de Strasbourg et a été remis à la police.",
+      "url": "https://www.midilibre.fr/2026/12/29/alcoolise-et-avec-une-veste-encore-sous-antivol-un-homme-surpris-la-main-dans-le-sac-dans-une-superette-de-montpellier-13722849.php",
+      "published_at": "2026-12-29T05:31:04+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/29/alcoolise-et-avec-une-veste-encore-sous-antivol-un-homme-surpris-la-main-dans-le-sac-dans-une-superette-de-montpellier-13722849.php",
+          "published_at": "2026-12-29T05:31:04+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.61093,
+      "lon": 3.87635,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "France",
+      "title": "Trafic routier anticipé pour la fin des vacances scolaires",
+      "summary": "Vinci Autoroutes prévoit un trafic dense sur les axes routiers français dans le sens des retours à l'occasion de la fin des vacances scolaires.",
+      "url": "https://www.lindependant.fr/2026/12/29/fin-des-vacances-scolaires-un-trafic-dense-attendu-sur-les-autoroutes-francaises-dans-le-sens-des-retours-13722675.php",
+      "published_at": "2026-12-29T05:02:02+00:00",
+      "sources": "L'Indépendant",
+      "source_refs": [
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/29/fin-des-vacances-scolaires-un-trafic-dense-attendu-sur-les-autoroutes-francaises-dans-le-sens-des-retours-13722675.php",
+          "published_at": "2026-12-29T05:02:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Trappes",
+      "title": "Débats sur l'antiracisme à gauche après un attentat",
+      "summary": "L'attentat de Trappes met en lumière des divergences au sein de la gauche concernant la conception de la lutte contre le antiracisme.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
+      "published_at": "2026-12-29T05:00:40+00:00",
+      "sources": "Le Monde Société",
+      "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
+          "published_at": "2026-12-29T05:00:40+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.77413,
+      "lon": 2.01781,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "France",
+      "title": "Défis du modèle social face au vieillissement de la population",
+      "summary": "Le vieillissement de la population et un nombre de décès supérieur aux naissances font peser une menace sur le financement de la protection sociale française.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+      "published_at": "2026-12-29T05:00:23+00:00",
+      "sources": "Le Monde Société",
+      "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+          "published_at": "2026-12-29T05:00:23+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "France",
+      "title": "Baisse du remboursement des soins dentaires",
+      "summary": "Le remboursement de certains soins dentaires par l'Assurance-maladie diminue, ce qui accentue le renoncement aux soins pour des raisons de pouvoir d'achat.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/29/les-besoins-de-soins-dentaires-sont-la-mais-la-baisse-du-pouvoir-d-achat-guide-les-choix-ces-francais-obliges-de-renoncer-a-soigner-leurs-dents_6826193_1651302.html",
+      "published_at": "2026-12-29T05:00:15+00:00",
+      "sources": "Le Monde Société",
+      "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/sante/article/2026/12/29/les-besoins-de-soins-dentaires-sont-la-mais-la-baisse-du-pouvoir-d-achat-guide-les-choix-ces-francais-obliges-de-renoncer-a-soigner-leurs-dents_6826193_1651302.html",
+          "published_at": "2026-12-29T05:00:15+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "location": "France",
+      "title": "Bilan des cyberattaques en France",
+      "summary": "Les intrusions informatiques se sont multipliées en France, facilitées notamment par l'usage croissant de l'intelligence artificielle par les pirates.",
+      "url": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
+      "published_at": "2026-12-29T03:56:37+00:00",
+      "sources": "RFI France",
+      "source_refs": [
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
+          "published_at": "2026-12-29T03:56:37+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
     },
     {
       "location": "France",
@@ -941,8 +1111,8 @@
       "geo_precision": "pays",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 2
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "France",
@@ -972,33 +1142,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 3
-    },
-    {
-      "location": "France",
-      "title": "Versement des intérêts des livrets d'épargne",
-      "summary": "Les intérêts des livrets d'épargne en France sont versés à partir de fin décembre jusqu'au début du mois de janvier selon les banques.",
-      "url": "https://www.midilibre.fr/2026/12/28/la-date-varie-en-fonction-de-chaque-banque-voici-a-quel-moment-vous-allez-pouvoir-toucher-les-interets-de-votre-epargne-13721685.php",
-      "published_at": "2026-12-28T18:02:02+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/28/la-date-varie-en-fonction-de-chaque-banque-voici-a-quel-moment-vous-allez-pouvoir-toucher-les-interets-de-votre-epargne-13721685.php",
-          "published_at": "2026-12-28T18:02:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "France",
@@ -1022,33 +1167,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 5
-    },
-    {
-      "location": "Carcassonne",
-      "title": "Dégradation de la permanence d'un député à Carcassonne",
-      "summary": "La permanence parlementaire du député Rassemblement national Edouard Jordan a été la cible de tags.",
-      "url": "https://www.lindependant.fr/2026/12/28/la-permanence-parlementaire-du-depute-rassemblement-national-edouard-jordan-taguee-a-carcassonne-13723049.php",
-      "published_at": "2026-12-28T17:30:32+00:00",
-      "sources": "L'Indépendant",
-      "source_refs": [
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/28/la-permanence-parlementaire-du-depute-rassemblement-national-edouard-jordan-taguee-a-carcassonne-13723049.php",
-          "published_at": "2026-12-28T17:30:32+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.21649,
-      "lon": 2.34863,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "Eure",
@@ -1070,155 +1190,6 @@
       "lat": 49.07945,
       "lon": 1.0107004839965013,
       "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 7
-    },
-    {
-      "location": "France",
-      "title": "Frappes américaines à Cuba et réaction de la France",
-      "summary": "Le président français Emmanuel Macron a déploré une violation du droit international après des frappes aériennes menées par les États-Unis contre une installation militaire à Cuba.",
-      "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
-      "published_at": "2026-12-28T12:41:10+00:00",
-      "sources": "Le Figaro, L'Humanité",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
-          "published_at": "2026-12-28T12:41:10+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
-          "published_at": "2026-12-28T12:28:58+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba",
-          "published_at": "2026-12-28T11:58:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 8
-    },
-    {
-      "location": "France",
-      "title": "Débats sur la déchéance de nationalité pour les binationaux",
-      "summary": "Le thème de la déchéance de nationalité ressurgit dans le débat public à l'approche de la campagne présidentielle.",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html",
-      "published_at": "2026-12-28T12:30:02+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html",
-          "published_at": "2026-12-28T12:30:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "France",
-      "title": "Rassemblements en France suite aux événements à Cuba",
-      "summary": "Des organisations politiques ont appelé à la mobilisation partout en France pour réagir à l'intervention américaine sur le territoire cubain.",
-      "url": "https://www.humanite.fr/-/-/des-rassemblements-dans-toute-la-france",
-      "published_at": "2026-12-28T12:11:45+00:00",
-      "sources": "L'Humanité, Le Figaro",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/-/-/des-rassemblements-dans-toute-la-france",
-          "published_at": "2026-12-28T12:11:45+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
-          "published_at": "2026-12-28T09:53:15+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "Deux-Sèvres",
-      "title": "Perte du statut indemne de grippe aviaire pour la France",
-      "summary": "Un nouveau foyer de grippe aviaire détecté dans un élevage des Deux-Sèvres a conduit à l'euthanasie de volailles et à la perte du statut indemne pour le pays.",
-      "url": "https://www.sudouest.fr/sante/grippe-aviaire/grippe-aviaire-un-nouveau-foyer-detecte-en-nouvelle-aquitaine-la-france-perd-son-statut-indemne-32046837.php",
-      "published_at": "2026-12-28T10:58:13+00:00",
-      "sources": "Sud Ouest, franceinfo France",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/sante/grippe-aviaire/grippe-aviaire-un-nouveau-foyer-detecte-en-nouvelle-aquitaine-la-france-perd-son-statut-indemne-32046837.php",
-          "published_at": "2026-12-28T10:58:13+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-28T10:56:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.5537,
-      "lon": -0.3183732716650438,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Lyon",
-      "title": "Réglementation des places de stationnement proches des passages piétons à Lyon",
-      "summary": "Conformément à l'obligation légale de supprimer les emplacements situés à moins de 5 mètres des passages piétons, la ville poursuit la réorganisation de son espace urbain.",
-      "url": "https://www.franceinfo.fr/societe/securite-routiere/c-est-le-pieton-qui-est-victime-a-lyon-ces-places-de-stationnement-trop-proches-des-passages-pietons-vont-bientot-devenir-illegales_8346149.html#xtor=RSS-3-%5Bfrance%5D",
-      "published_at": "2026-12-28T09:55:06+00:00",
-      "sources": "franceinfo France",
-      "source_refs": [
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/societe/securite-routiere/c-est-le-pieton-qui-est-victime-a-lyon-ces-places-de-stationnement-trop-proches-des-passages-pietons-vont-bientot-devenir-illegales_8346149.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-28T09:55:06+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 45.74906,
-      "lon": 4.84789,
-      "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
@@ -2699,5 +2670,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-28T18:38:20.926868+00:00"
+  "globe_checked_at": "2026-12-29T07:04:10.058803+00:00"
 }
