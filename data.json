@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "updated_at": "29/12/2026 12:45 UTC",
+  "updated_at": "29/12/2026 18:40 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-29T12:45:34.499308+00:00",
+    "daily_facts": "2026-12-29T18:40:16.179419+00:00",
     "weekly_facts": "2026-12-28T12:45:16.502778+00:00",
     "france_facts": "2026-12-29T12:45:34.499308+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
@@ -125,6 +125,126 @@
       "id": 2
     },
     {
+      "location": "Yaoundé",
+      "title": "Cameroun : arrestation des organisateurs après une bousculade mortelle lors d'un concert",
+      "analysis": "Suite à une bousculade survenue lors d'un concert de l'artiste Tiakola ayant fait au moins 21 morts et des dizaines de blessés, les organisateurs ont été interpellés pour les besoins de l'enquête menée par le gouvernement camerounais. Des défaillances d'organisation ont été publiquement dénoncées face à l'affluence dépassant la capacité du site, plongeant le pays dans le deuil et conduisant l'artiste à annuler la suite de sa tournée en Afrique.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
+      "published_at": "2026-12-29T18:24:09+00:00",
+      "sources": "France 24 · Afrique, BBC World",
+      "source_refs": [
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
+          "published_at": "2026-12-29T18:24:09+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
+          "published_at": "2026-12-29T12:25:22+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
+          "published_at": "2026-12-28T13:16:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T01:13:42+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CM",
+      "lat": 3.86667,
+      "lon": 11.51667,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Côte d'Ivoire",
+      "title": "Déploiement de soldats ivoiriens en Haïti pour la lutte anti-gang",
+      "analysis": "Plus de 700 soldats ivoiriens s'apprêtent à être déployés en Haïti afin de participer à la lutte contre les gangs armés. Cette opération représente le premier engagement militaire d'une telle envergure mené par l'armée ivoirienne en dehors du continent africain, marquant une nouvelle étape dans sa participation aux efforts internationaux de sécurité.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
+      "published_at": "2026-12-29T18:15:46+00:00",
+      "sources": "France 24 · Afrique",
+      "source_refs": [
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
+          "published_at": "2026-12-29T18:15:46+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CI",
+      "lat": 7.5318000000000005,
+      "lon": -4.336959887568147,
+      "geo_precision": "pays",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Haïti",
+      "target_lat": 18.98035,
+      "target_lon": -72.28037784598214,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Dacca",
+      "title": "Le retour de Sheikh Hasina au Bangladesh bloqué à la frontière et contesté",
+      "analysis": "L'ancienne Première ministre Sheikh Hasina, condamnée à mort par contumace, a tenté de regagner le Bangladesh depuis l'Inde mais s'est vu refuser l'entrée au poste-frontière. Dacca a accusé New Delhi d'avoir facilité sa venue, ce que l'Inde a démenti tout en évoquant des précautions de protection. Cet épisode a provoqué des affrontements et ravivé les tensions politiques dans le pays.",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment",
+      "published_at": "2026-12-29T16:38:34+00:00",
+      "sources": "RFI · Asie-Pacifique, France 24 · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment",
+          "published_at": "2026-12-29T16:38:34+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
+          "published_at": "2026-12-29T11:34:15+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Asie-Pacifique",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
+          "published_at": "2026-12-29T06:43:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle",
+          "published_at": "2026-12-28T16:31:16+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BD",
+      "lat": 23.7104,
+      "lon": 90.40744,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "New Delhi",
+      "target_lat": 28.62137,
+      "target_lon": 77.2148,
+      "is_new": true,
+      "id": 5
+    },
+    {
       "location": "Finlande",
       "title": "Regret du président russe suite à l'incursion d'un missile en Finlande",
       "analysis": "Le président russe s'est entretenu par téléphone avec son homologue finlandais pour exprimer ses regrets après qu'un missile de croisière russe a pénétré dans l'espace aérien de la Finlande. Cet incident, attribué par Moscou à un dysfonctionnement technique rarissime, concerne un pays membre de l'OTAN et fait l'objet d'attentions diplomatiques particulières.",
@@ -150,8 +270,136 @@
       "target_location": "Finlande",
       "target_lat": 64.93895,
       "target_lon": 27.42220129478817,
+      "is_new": false,
+      "id": 6
+    },
+    {
+      "location": "Khartoum",
+      "title": "Tensions diplomatiques accrues entre le Soudan et l'Éthiopie",
+      "analysis": "Le Soudan accuse l'Éthiopie de servir de base arrière et de soutenir les paramilitaires des Forces de soutien rapide dans le cadre du conflit civil. Alors que des milliers de personnes fuient les combats près de la frontière, le Conseil de sécurité de l'ONU s'est réuni d'urgence face aux risques d'embrasement régional.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T11:22:35+00:00",
+      "sources": "BBC World, France 24 · Afrique, BBC · Afrique",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T11:22:35+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
+          "published_at": "2026-12-29T06:09:20+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC · Afrique",
+          "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T06:34:34+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "SD",
+      "lat": 15.55177,
+      "lon": 32.53241,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "Éthiopie",
+      "target_lat": 9.16385,
+      "target_lon": 36.94892803677328,
       "is_new": true,
-      "id": 3
+      "id": 7
+    },
+    {
+      "location": "Israël",
+      "title": "Demande d'enquête contre Benyamin Netanyahu en Israël",
+      "analysis": "Le ministre de la Défense Avigdor Liberman demande une enquête pénale contre l'ancien Premier ministre Benyamin Netanyahu, l'accusant d'avoir ordonné des préparatifs de frappes contre l'Iran sans l'aval du gouvernement. Netanyahu rejette ces accusations, affirmant que ses successeurs ont annulé l'opération.",
+      "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261229-isra%C3%ABl-netanyahu-a-t-il-pr%C3%A9par%C3%A9-une-attaque-contre-l-iran-avant-son-d%C3%A9part",
+      "published_at": "2026-12-29T09:05:55+00:00",
+      "sources": "RFI · Moyen-Orient",
+      "source_refs": [
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261229-isra%C3%ABl-netanyahu-a-t-il-pr%C3%A9par%C3%A9-une-attaque-contre-l-iran-avant-son-d%C3%A9part",
+          "published_at": "2026-12-29T09:05:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IL",
+      "lat": 31.44395,
+      "lon": 34.66453903061225,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "location": "Benghazi",
+      "title": "Libye : Saddam Haftar prend officiellement le commandement de l'Armée nationale libyenne",
+      "analysis": "Saddam Haftar a prêté serment devant la Chambre des représentants à Benghazi pour succéder à son père Khalifa Haftar à la tête de l'Armée nationale libyenne. Cette transition intervient dans un contexte de division institutionnelle persistante entre les factions de l'Est et le gouvernement reconnu de l'Ouest.",
+      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261229-libye-saddam-haftar-un-h%C3%A9ritier-associ%C3%A9-%C3%A0-de-nombreuses-exactions-selon-la-chercheuse-virginie-collombier",
+      "published_at": "2026-12-29T06:30:43+00:00",
+      "sources": "RFI · Afrique",
+      "source_refs": [
+        {
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261229-libye-saddam-haftar-un-h%C3%A9ritier-associ%C3%A9-%C3%A0-de-nombreuses-exactions-selon-la-chercheuse-virginie-collombier",
+          "published_at": "2026-12-29T06:30:43+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "LY",
+      "lat": 32.11486,
+      "lon": 20.06859,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 9
+    },
+    {
+      "location": "Téhéran",
+      "title": "Réaction de l'Iran à une proposition de dialogue direct des États-Unis",
+      "analysis": "L'Iran a qualifié de « propagande » une proposition de dialogue direct transmise début décembre par les États-Unis. Téhéran accueille froidement cette initiative et y voit une préparation en vue d'une nouvelle attaque, rappelant de précédentes offensives en pleines négociations.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "published_at": "2026-12-28T17:16:46+00:00",
+      "sources": "The Guardian · Moyen-Orient, RFI · Moyen-Orient",
+      "source_refs": [
+        {
+          "source": "The Guardian · Moyen-Orient",
+          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+          "published_at": "2026-12-28T17:16:46+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-washington-propose-un-dialogue-direct-t%C3%A9h%C3%A9ran-d%C3%A9nonce-une-guerre-psychologique",
+          "published_at": "2026-12-28T15:39:39+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 35.69439,
+      "lon": 51.42151,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "Washington",
+      "target_lat": 38.89511,
+      "target_lon": -77.03637,
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "Schwäbisch Gmünd",
@@ -180,190 +428,7 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 4
-    },
-    {
-      "location": "Iran",
-      "title": "Rejet iranien d'une proposition américaine de pourparlers",
-      "analysis": "Les autorités iraniennes ont qualifié de simple propagande une proposition de pourparlers directs transmise par de hauts responsables américains, yéménites ou autres canaux, estimant qu'elle vise à préparer le terrain pour de nouvelles attaques contre l'Iran sur fond de tensions géopolitiques persistantes.",
-      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-      "published_at": "2026-12-28T12:06:48+00:00",
-      "sources": "The Guardian World",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-          "published_at": "2026-12-28T12:06:48+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IR",
-      "lat": 32.4022,
-      "lon": 55.28226431313324,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "target_location": "États-Unis",
-      "target_lat": 37.2472,
-      "target_lon": -104.32884017577709,
-      "is_new": false,
-      "id": 5
-    },
-    {
-      "location": "Bangladesh",
-      "title": "Le retour manqué de Sheikh Hasina au Bangladesh",
-      "analysis": "L'ancienne Première ministre du Bangladesh Sheikh Hasina a tenté de rentrer dans son pays depuis l'Inde, où elle vivait en exil. Condamnée à mort et sous la menace d'une arrestation immédiate, elle s'est vu refuser l'entrée par les autorités frontalières, tandis que des violences éclataient dans le pays. Elle a promis de retenter sa chance le mois prochain.",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T11:38:57+00:00",
-      "sources": "BBC · Asie-Pacifique, BBC World, France 24, The Guardian World, RFI · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "BBC · Asie-Pacifique",
-          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T11:38:57+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T10:58:53+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-bangladesh-le-retour-impossible-de-l-ex-dirigeante-sheikh-hasina",
-          "published_at": "2026-12-28T09:58:27+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-          "published_at": "2026-12-28T08:24:07+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-          "published_at": "2026-12-28T06:27:01+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
-          "published_at": "2026-12-28T03:27:58+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "BD",
-      "lat": 23.689149999999998,
-      "lon": 90.24924314573428,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Inde",
-      "target_lat": 21.791249999999998,
-      "target_lon": 80.23260158046696,
-      "is_new": true,
-      "id": 6
-    },
-    {
-      "location": "Beyrouth",
-      "title": "Frappes israéliennes au Liban et riposte du Hezbollah",
-      "analysis": "L'armée israélienne a mené des raids aériens dans l'est du Liban et au sud de Beyrouth, tuant le chef militaire du Hezbollah, Mohammad Ali Charaf. Le mouvement pro-iranien a vivement condamné cette offensive, jurant de poursuivre le combat et menaçant de graves répercussions régionales alors qu'il maintient sa mobilisation contre le gouvernement.",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
-      "published_at": "2026-12-28T11:34:49+00:00",
-      "sources": "RFI · Moyen-Orient, France 24 · Moyen-Orient, France 24, The Guardian · Moyen-Orient, BBC World, The Guardian World",
-      "source_refs": [
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
-          "published_at": "2026-12-28T11:34:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Moyen-Orient",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-liban-explosions-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-          "published_at": "2026-12-28T10:31:36+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-          "published_at": "2026-12-28T05:27:25+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
-          "published_at": "2026-12-28T03:39:22+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat",
-          "published_at": "2026-12-27T22:27:26+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Moyen-Orient",
-          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-          "published_at": "2026-12-27T18:18:58+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T12:29:32+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Moyen-Orient",
-          "url": "https://www.france24.com/fr/moyen-orient/20261227-au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apr%C3%A8s-la-mort-de-son-commandant",
-          "published_at": "2026-12-27T10:29:52+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Moyen-Orient",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
-          "published_at": "2026-12-27T10:11:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261227-en-direct-un-haut-responsable-du-hezbollah-tu%C3%A9-par-une-frappe-isra%C3%A9lienne-au-sud-de-beyrouth",
-          "published_at": "2026-12-27T06:10:12+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-          "published_at": "2026-12-27T05:40:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9",
-          "published_at": "2026-12-26T23:06:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "LB",
-      "lat": 33.89332,
-      "lon": 35.50157,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Beyrouth",
-      "target_lat": 33.89332,
-      "target_lon": 35.50157,
-      "is_new": false,
-      "id": 7
+      "id": 11
     },
     {
       "location": "Serbie",
@@ -407,7 +472,7 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 8
+      "id": 12
     },
     {
       "location": "Pékin",
@@ -436,7 +501,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 9
+      "id": 13
     },
     {
       "location": "États-Unis",
@@ -470,34 +535,8 @@
       "target_location": "China",
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
-      "is_new": true,
-      "id": 10
-    },
-    {
-      "location": "Alger",
-      "title": "Algérie : consultations régionales entre le Niger et le Tchad sur fond de tensions sécuritaires",
-      "analysis": "Les ministres des Affaires étrangères du Niger et du Tchad ont achevé des consultations à Alger consacrées à la sécurité et à la stabilité du Sahel. Cette rencontre intervient après des affrontements meurtriers attribués à Boko Haram qui ont ravivé les tensions entre les deux pays voisins concernant l'origine des assaillants.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-alg%C3%A9rie-fin-des-%C3%A9changes-entre-le-niger-et-le-tchad-apr%C3%A8s-la-mort-de-soldats-tchadiens-dans-des-affrontements-avec-boko-haram",
-      "published_at": "2026-12-28T06:42:54+00:00",
-      "sources": "RFI · Afrique",
-      "source_refs": [
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261228-alg%C3%A9rie-fin-des-%C3%A9changes-entre-le-niger-et-le-tchad-apr%C3%A8s-la-mort-de-soldats-tchadiens-dans-des-affrontements-avec-boko-haram",
-          "published_at": "2026-12-28T06:42:54+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "DZ",
-      "lat": 36.73225,
-      "lon": 3.08746,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Diplomatie",
-      "score": "4/5",
       "is_new": false,
-      "id": 11
+      "id": 14
     },
     {
       "location": "États-Unis",
@@ -526,33 +565,62 @@
       "target_lat": 5.2170000000000005,
       "target_lon": 46.82740421760525,
       "is_new": false,
-      "id": 12
+      "id": 15
     },
     {
-      "location": "Lapai",
-      "title": "Accident de la route meurtrier au Nigeria",
-      "analysis": "Un camion surchargé transportant de nombreux passagers s'est renversé sur l'axe routier reliant Lapai à Lambata, dans le centre du Nigeria. Le drame a causé la mort de nombreuses personnes et fait de nombreux blessés, soulignant les risques persistants liés aux conditions de transport dans la région.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/29/au-nigeria-un-camion-surcharge-se-renverse-41-morts-et-71-blesses_6826251_3212.html",
-      "published_at": "2026-12-29T12:23:48+00:00",
-      "sources": "Le Monde International",
+      "location": "Mokha",
+      "title": "Frappes aériennes saoudiennes à Mokha au Yémen",
+      "analysis": "Des frappes attribuées à l'Arabie saoudite ont touché la ville portuaire de Mokha au Yémen, faisant des dizaines de morts selon les Houthis. L'Arabie saoudite n'a pas commenté ces affirmations dans un contexte d'opérations soutenues par Riyad.",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+      "published_at": "2026-12-29T16:47:42+00:00",
+      "sources": "NY Times",
       "source_refs": [
         {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/29/au-nigeria-un-camion-surcharge-se-renverse-41-morts-et-71-blesses_6826251_3212.html",
-          "published_at": "2026-12-29T12:23:48+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+          "published_at": "2026-12-29T16:47:42+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "NG",
-      "lat": 9.04439,
-      "lon": 6.57089,
+      "country_code": "YE",
+      "lat": 13.31814,
+      "lon": 43.24991,
       "geo_precision": "ville",
-      "region": "Afrique",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "3/5",
+      "target_location": "Mokha",
+      "target_lat": 13.31814,
+      "target_lon": 43.24991,
+      "is_new": true,
+      "id": 16
+    },
+    {
+      "location": "Naypyidaw",
+      "title": "Consultations de paix en Birmanie sur fond de boycott et d'offensives",
+      "analysis": "À l'approche d'une conférence nationale de paix, le régime militaire birman multiplie des consultations locales dans plusieurs villes. Cette démarche du dirigeant Min Aung Hlaing se heurte toutefois au boycott de puissants groupes armés ethniques et à la poursuite des combats sur le terrain.",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
+      "published_at": "2026-12-29T16:08:00+00:00",
+      "sources": "RFI · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
+          "published_at": "2026-12-29T16:08:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "MM",
+      "lat": 19.745,
+      "lon": 96.12972,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
       "domain": "Securite",
       "score": "3/5",
       "is_new": true,
-      "id": 13
+      "id": 17
     },
     {
       "location": "Mongolie",
@@ -577,8 +645,8 @@
       "region": "Asie-Pacifique",
       "domain": "Diplomatie",
       "score": "3/5",
-      "is_new": true,
-      "id": 14
+      "is_new": false,
+      "id": 18
     },
     {
       "location": "Canada",
@@ -604,125 +672,6 @@
       "domain": "Securite",
       "score": "3/5",
       "editorial_mode": "rss_excerpt",
-      "is_new": true,
-      "id": 15
-    },
-    {
-      "location": "Maurice",
-      "title": "Menaces climatiques sur la production de cacao en Côte d'Ivoire",
-      "analysis": "Les dérèglements climatiques pèsent lourdement sur les économies insulaires et agricoles de la zone, à l'instar de Maurice confrontée à une chaleur inédite et un déficit de pluviométrie, ou de la Côte d'Ivoire où les planteurs de cacao font face à des conditions météorologiques imprévisibles et des virus menaçant leurs récoltes sans aide étatique suffisante.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-cette-ann%C3%A9e-c-est-une-chaleur-extraordinaire-%C3%A0-maurice-une-qu%C3%AAte-de-fraicheur-face-%C3%A0-un-climat-pesant",
-      "published_at": "2026-12-28T11:38:26+00:00",
-      "sources": "RFI · Afrique, Le Monde International",
-      "source_refs": [
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261228-cette-ann%C3%A9e-c-est-une-chaleur-extraordinaire-%C3%A0-maurice-une-qu%C3%AAte-de-fraicheur-face-%C3%A0-un-climat-pesant",
-          "published_at": "2026-12-28T11:38:26+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
-          "published_at": "2026-12-28T11:30:08+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "MU",
-      "lat": -20.256772205753137,
-      "lon": 57.66048644978832,
-      "geo_precision": "pays",
-      "region": "Afrique",
-      "domain": "Climat",
-      "score": "3/5",
-      "is_new": false,
-      "id": 16
-    },
-    {
-      "location": "Dakar",
-      "title": "Sénégal : mobilisation pour une aide domestique condamnée à mort en Arabie saoudite",
-      "analysis": "Une ONG sénégalaise mène une campagne pour empêcher l'exécution de Mbayang Diop, une aide domestique condamnée à mort en Arabie saoudite pour le meurtre de sa patronne commis en 2017. L'organisation en appelle aux autorités de Dakar et à divers acteurs de la société pour provoquer un sursaut diplomatique et humanitaire.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-s%C3%A9n%C3%A9gal-mobilisation-contre-la-condamnation-%C3%A0-mort-d-une-ressortissante-pour-meurtre-en-arabie-saoudite",
-      "published_at": "2026-12-28T10:07:11+00:00",
-      "sources": "RFI · Afrique",
-      "source_refs": [
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261228-s%C3%A9n%C3%A9gal-mobilisation-contre-la-condamnation-%C3%A0-mort-d-une-ressortissante-pour-meurtre-en-arabie-saoudite",
-          "published_at": "2026-12-28T10:07:11+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "SN",
-      "lat": 14.6937,
-      "lon": -17.44406,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "target_location": "Arabie saoudite",
-      "target_lat": 24.2275,
-      "target_lon": 45.08884777824344,
-      "is_new": false,
-      "id": 17
-    },
-    {
-      "location": "Iran",
-      "title": "Suspension des exportations pétrolières par l'Iran face au blocus",
-      "analysis": "En réaction au blocus de ses ports et aux restrictions sur ses ventes de brut, l'Iran a pris la décision de cesser l'ensemble de ses exportations de pétrole brut. Le pays entend réorienter sa stratégie économique en se consacrant exclusivement à la transformation locale du pétrole pour produire et exporter des produits dérivés à plus forte valeur ajoutée.",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261228-face-au-blocus-l-iran-cesse-ses-exportations-p%C3%A9troli%C3%A8res-pour-se-concentrer-sur-les-produits-transform%C3%A9s",
-      "published_at": "2026-12-28T10:00:23+00:00",
-      "sources": "RFI · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-face-au-blocus-l-iran-cesse-ses-exportations-p%C3%A9troli%C3%A8res-pour-se-concentrer-sur-les-produits-transform%C3%A9s",
-          "published_at": "2026-12-28T10:00:23+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IR",
-      "lat": 32.4022,
-      "lon": 55.28226431313324,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "is_new": false,
-      "id": 18
-    },
-    {
-      "location": "Japon",
-      "title": "Tempête de neige extrême dans la région du Cachemire et au Japon",
-      "analysis": "Des chutes de neige exceptionnelles provoquées par une perturbation occidentale ont frappé la région du Cachemire, entraînant des avalanches et causant plusieurs morts. Simultanément, le nord et l'ouest du Japon subissent une tempête de neige majeure qui a conduit à l'annulation de plus de 200 vols et à la suspension de nombreuses liaisons ferroviaires.",
-      "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-      "published_at": "2026-12-28T09:36:50+00:00",
-      "sources": "The Guardian World, RFI · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
-          "published_at": "2026-12-28T09:36:50+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-le-japon-paralys%C3%A9-par-une-temp%C3%AAte-de-neige-plus-de-200-vols-annul%C3%A9s",
-          "published_at": "2026-12-27T05:42:29+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "JP",
-      "lat": 37.47045,
-      "lon": 139.8350005214797,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Climat",
-      "score": "3/5",
       "is_new": false,
       "id": 19
     },
@@ -843,7 +792,7 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
@@ -868,7 +817,7 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 2
     },
     {
@@ -899,7 +848,7 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 3
     },
     {
@@ -924,7 +873,7 @@
       "geo_precision": "région",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 4
     },
     {
@@ -949,7 +898,7 @@
       "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 5
     },
     {
@@ -986,7 +935,7 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 6
     },
     {
@@ -2650,5 +2599,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-29T12:45:34.499308+00:00"
+  "globe_checked_at": "2026-12-29T18:40:16.179419+00:00"
 }
