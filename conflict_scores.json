@@ -2,7 +2,7 @@
   "registry": {
     "version": 1,
     "week": "2026-53",
-    "checked_at": "2026-12-28T08:45:48.301382+00:00",
+    "checked_at": "2026-12-29T08:33:00.858030+00:00",
     "dossiers": [
       {
         "id": "ua",
@@ -78,6 +78,38 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T05:56:51+00:00",
+            "event": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T05:20:37+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T05:00:03+00:00",
+            "event": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T17:26:27+00:00",
+            "event": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-28",
             "published_at": "2026-12-28T05:44:38+00:00",
             "event": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit",
@@ -89,7 +121,7 @@
             "date": "2026-12-27",
             "published_at": "2026-12-27T23:05:52+00:00",
             "event": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-            "source": "BBC World",
+            "source": "BBC · Europe",
             "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -97,8 +129,16 @@
             "date": "2026-12-27",
             "published_at": "2026-12-27T21:16:33+00:00",
             "event": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
-            "source": "France 24",
+            "source": "France 24 · Europe",
             "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-27",
+            "published_at": "2026-12-27T10:35:34+00:00",
+            "event": "Guerre en Ukraine : le pont de Crimée, ou enjeu stratégique de la guerre",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-guerre-en-ukraine-le-pont-de-crim%C3%A9e-ou-enjeu-strat%C3%A9gique-de-la-guerre"
           },
           {
             "kind": "press",
@@ -145,7 +185,7 @@
             "date": "2026-12-26",
             "published_at": "2026-12-26T14:38:46+00:00",
             "event": "Fin de la trêve de Noël de 48 heures entre la Russie et l'Ukraine",
-            "source": "France 24",
+            "source": "France 24 · Europe",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-fin-de-la-tr%C3%AAve-de-no%C3%ABl-de-48-heures-entre-la-russie-et-l-ukraine"
           },
           {
@@ -294,35 +334,35 @@
         "recent_timeline": [
           {
             "kind": "press",
-            "date": "2026-12-28",
-            "published_at": "2026-12-28T05:44:38+00:00",
-            "event": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T05:56:51+00:00",
+            "event": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T05:20:37+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
             "source": "Le Monde International",
-            "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-trois-personnes-tuees-dans-une-frappe-russe-a-zaporijia-au-cours-de-la-nuit_6825724_3210.html"
+            "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html"
           },
           {
             "kind": "press",
-            "date": "2026-12-27",
-            "published_at": "2026-12-27T23:05:52+00:00",
-            "event": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T05:00:03+00:00",
+            "event": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html"
           },
           {
             "kind": "press",
-            "date": "2026-12-27",
-            "published_at": "2026-12-27T21:16:33+00:00",
-            "event": "Guerre en Ukraine : la Russie frappe Kiev en plein jour, au moins un mort",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T17:26:27+00:00",
+            "event": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
             "source": "France 24",
-            "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-27",
-            "published_at": "2026-12-27T10:01:00+00:00",
-            "event": "How Ukraine Is Fighting Russia Around the World",
-            "source": "NY Times",
-            "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
+            "url": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv"
           },
           {
             "date": "2026-11",
@@ -405,10 +445,26 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T07:47:15+00:00",
+            "event": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T00:11:14+00:00",
+            "event": "Morocco’s Israel ties face public opposition over Gaza war",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-28",
             "published_at": "2026-12-28T06:40:12+00:00",
             "event": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-            "source": "The Guardian World",
+            "source": "The Guardian · Moyen-Orient",
             "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
           },
           {
@@ -517,10 +573,26 @@
         "recent_timeline": [
           {
             "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T07:47:15+00:00",
+            "event": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T00:11:14+00:00",
+            "event": "Morocco’s Israel ties face public opposition over Gaza war",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-28",
             "published_at": "2026-12-28T06:40:12+00:00",
             "event": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-            "source": "The Guardian World",
+            "source": "The Guardian · Moyen-Orient",
             "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
           },
           {
@@ -530,22 +602,6 @@
             "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
             "source": "France 24 · Moyen-Orient",
             "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-26",
-            "published_at": "2026-12-26T13:11:07+00:00",
-            "event": "A Gaza, des bombardements israéliens tuent onze Palestiniens, selon la défense civile ; Israël annonce avoir tué un dirigeant du Hamas",
-            "source": "Le Monde International",
-            "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-25",
-            "published_at": "2026-12-25T08:16:47+00:00",
-            "event": "Gaza: le désarmement du Hamas toujours au cœur des tensions politiques en Israël",
-            "source": "RFI · Moyen-Orient",
-            "url": "https://www.rfi.fr/fr/moyen-orient/20261225-gaza-le-d%C3%A9sarmement-du-hamas-toujours-au-c%C5%93ur-des-tensions-politiques-en-isra%C3%ABl"
           },
           {
             "date": "2026-11",
@@ -642,6 +698,30 @@
         "geometry_kind": "country_point",
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(depuis_2023)",
         "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T06:09:20+00:00",
+            "event": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T02:11:39+00:00",
+            "event": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T14:24:26+00:00",
+            "event": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
+          },
           {
             "kind": "press",
             "date": "2026-12-28",
@@ -748,35 +828,35 @@
         "recent_timeline": [
           {
             "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T06:09:20+00:00",
+            "event": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T02:11:39+00:00",
+            "event": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T14:24:26+00:00",
+            "event": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-28",
             "published_at": "2026-12-28T06:34:34+00:00",
             "event": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
             "source": "BBC · Afrique",
             "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-27",
-            "published_at": "2026-12-27T08:23:42+00:00",
-            "event": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-25",
-            "published_at": "2026-12-25T16:54:17+00:00",
-            "event": "Soudan: l'armée accuse les paramilitaires des FSR d'avoir attaqué depuis l'Éthiopie",
-            "source": "RFI · Afrique",
-            "url": "https://www.rfi.fr/fr/afrique/20261225-soudan-l-arm%C3%A9e-accuse-les-paramilitaires-des-fsr-d-avoir-attaqu%C3%A9-depuis-l-%C3%A9thiopie"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-25",
-            "published_at": "2026-12-25T11:09:09+00:00",
-            "event": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
-            "source": "France 24 · Afrique",
-            "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan"
           },
           {
             "date": "2026-11",
@@ -1985,6 +2065,22 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T02:11:39+00:00",
+            "event": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T14:24:26+00:00",
+            "event": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-27",
             "published_at": "2026-12-27T02:30:37+00:00",
             "event": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
@@ -2029,6 +2125,22 @@
           }
         ],
         "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T02:11:39+00:00",
+            "event": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T14:24:26+00:00",
+            "event": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
+          },
           {
             "kind": "press",
             "date": "2026-12-27",
@@ -2394,6 +2506,30 @@
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_guerre_civile_libyenne",
         "archive": [
           {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T06:30:43+00:00",
+            "event": "Libye: Saddam Haftar, un héritier «associé à de nombreuses exactions», selon la chercheuse Virginie Collombier",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261229-libye-saddam-haftar-un-h%C3%A9ritier-associ%C3%A9-%C3%A0-de-nombreuses-exactions-selon-la-chercheuse-virginie-collombier"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T01:57:06+00:00",
+            "event": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T19:01:09+00:00",
+            "event": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261228-l-investiture-de-saddam-haftar-au-commandement-de-l-anl-annonce-une-nouvelle-p%C3%A9riode-en-libye"
+          },
+          {
             "date": "2026-12-08",
             "published_at": "2026-12-08",
             "kind": "report",
@@ -2403,6 +2539,30 @@
           }
         ],
         "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T06:30:43+00:00",
+            "event": "Libye: Saddam Haftar, un héritier «associé à de nombreuses exactions», selon la chercheuse Virginie Collombier",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261229-libye-saddam-haftar-un-h%C3%A9ritier-associ%C3%A9-%C3%A0-de-nombreuses-exactions-selon-la-chercheuse-virginie-collombier"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-29",
+            "published_at": "2026-12-29T01:57:06+00:00",
+            "event": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-28",
+            "published_at": "2026-12-28T19:01:09+00:00",
+            "event": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261228-l-investiture-de-saddam-haftar-au-commandement-de-l-anl-annonce-une-nouvelle-p%C3%A9riode-en-libye"
+          },
           {
             "date": "2026-12-08",
             "published_at": "2026-12-08",
