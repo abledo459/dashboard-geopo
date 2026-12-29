@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "29/12/2026 07:04 UTC",
+  "updated_at": "29/12/2026 12:45 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-29T07:04:10.058803+00:00",
+    "daily_facts": "2026-12-29T12:45:34.499308+00:00",
     "weekly_facts": "2026-12-28T12:45:16.502778+00:00",
-    "france_facts": "2026-12-29T07:04:10.058803+00:00",
+    "france_facts": "2026-12-29T12:45:34.499308+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -125,80 +125,32 @@
       "id": 2
     },
     {
-      "location": "États-Unis",
-      "title": "Tensions accrues entre les États-Unis et Cuba sur fond de mouvements militaires",
-      "analysis": "Les tensions géopolitiques s'intensifient entre Washington et Cuba alors que l'ambassadeur américain auprès de l'ONU qualifie le régime cubain de fragile. Des observateurs et des passagers ont signalé la présence de navires et d'activités militaires américains à proximité des côtes cubaines, tandis que des avions ravitailleurs ont été déployés en Floride. Ces mouvements font craindre une intervention imminente, provoquant des avertissements de parlementaires américains sur la légalité d'un conflit sans accord du Congrès, alors que La Havane exclut toute reddition face au blocus.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
-      "published_at": "2026-12-27T10:53:44+00:00",
-      "sources": "France 24, BBC World, NY Times, Al Jazeera, The Guardian · Amérique latine, Le Monde International, RFI · Amérique latine",
+      "location": "Finlande",
+      "title": "Regret du président russe suite à l'incursion d'un missile en Finlande",
+      "analysis": "Le président russe s'est entretenu par téléphone avec son homologue finlandais pour exprimer ses regrets après qu'un missile de croisière russe a pénétré dans l'espace aérien de la Finlande. Cet incident, attribué par Moscou à un dysfonctionnement technique rarissime, concerne un pays membre de l'OTAN et fait l'objet d'attentions diplomatiques particulières.",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "published_at": "2026-12-29T12:08:45+00:00",
+      "sources": "The Guardian World",
       "source_refs": [
         {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
-          "published_at": "2026-12-27T10:53:44+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T08:33:11+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-          "published_at": "2026-12-27T08:03:35+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-          "published_at": "2026-12-27T05:06:12+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261227-les-%C3%A9tats-unis-d%C3%A9ploient-des-avions-pr%C3%A8s-de-cuba-accentuant-la-menace-d-une-intervention-militaire",
-          "published_at": "2026-12-27T03:15:54+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique latine",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-          "published_at": "2026-12-26T22:47:40+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
-          "published_at": "2026-12-26T21:50:27+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride",
-          "published_at": "2026-12-26T20:45:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
-          "published_at": "2026-12-25T16:48:44+00:00",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+          "published_at": "2026-12-29T12:08:45+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
+      "country_code": "FI",
+      "lat": 64.93895,
+      "lon": 27.42220129478817,
       "geo_precision": "pays",
-      "region": "Amérique du Nord",
+      "region": "Europe",
       "domain": "Securite",
-      "score": "5/5",
-      "target_location": "La Havane",
-      "target_lat": 23.13302,
-      "target_lon": -82.38304,
-      "is_new": false,
+      "score": "4/5",
+      "target_location": "Finlande",
+      "target_lat": 64.93895,
+      "target_lon": 27.42220129478817,
+      "is_new": true,
       "id": 3
     },
     {
@@ -315,7 +267,7 @@
       "target_location": "Inde",
       "target_lat": 21.791249999999998,
       "target_lon": 80.23260158046696,
-      "is_new": false,
+      "is_new": true,
       "id": 6
     },
     {
@@ -487,6 +439,41 @@
       "id": 9
     },
     {
+      "location": "États-Unis",
+      "title": "Le président américain refuse de signer la loi sur les puces électroniques tout en la laissant avancer",
+      "analysis": "Le président américain a annoncé qu'il ne signerait pas la loi de modernisation des contrôles à l'exportation de 2026, qu'il juge inutile et dommageable pour les relations avec la Chine. Toutefois, il a choisi de ne pas y apposer son veto, permettant ainsi à cette législation visant à durcir les contrôles sur les exportations de puces d'entrer en vigueur.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T08:29:23+00:00",
+      "sources": "BBC World, The Guardian · Amérique du Nord",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T08:29:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique du Nord",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "published_at": "2026-12-28T00:39:46+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "China",
+      "target_lat": 36.90565,
+      "target_lon": 91.35051014313387,
+      "is_new": true,
+      "id": 10
+    },
+    {
       "location": "Alger",
       "title": "Algérie : consultations régionales entre le Niger et le Tchad sur fond de tensions sécuritaires",
       "analysis": "Les ministres des Affaires étrangères du Niger et du Tchad ont achevé des consultations à Alger consacrées à la sécurité et à la stabilité du Sahel. Cette rencontre intervient après des affrontements meurtriers attribués à Boko Haram qui ont ravivé les tensions entre les deux pays voisins concernant l'origine des assaillants.",
@@ -510,7 +497,7 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 10
+      "id": 11
     },
     {
       "location": "États-Unis",
@@ -539,7 +526,86 @@
       "target_lat": 5.2170000000000005,
       "target_lon": 46.82740421760525,
       "is_new": false,
-      "id": 11
+      "id": 12
+    },
+    {
+      "location": "Lapai",
+      "title": "Accident de la route meurtrier au Nigeria",
+      "analysis": "Un camion surchargé transportant de nombreux passagers s'est renversé sur l'axe routier reliant Lapai à Lambata, dans le centre du Nigeria. Le drame a causé la mort de nombreuses personnes et fait de nombreux blessés, soulignant les risques persistants liés aux conditions de transport dans la région.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/29/au-nigeria-un-camion-surcharge-se-renverse-41-morts-et-71-blesses_6826251_3212.html",
+      "published_at": "2026-12-29T12:23:48+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/29/au-nigeria-un-camion-surcharge-se-renverse-41-morts-et-71-blesses_6826251_3212.html",
+          "published_at": "2026-12-29T12:23:48+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "NG",
+      "lat": 9.04439,
+      "lon": 6.57089,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 13
+    },
+    {
+      "location": "Mongolie",
+      "title": "Intronisation d'un chef spirituel bouddhiste en Mongolie",
+      "analysis": "La Mongolie a intronisé un jeune garçon comme chef spirituel de la branche locale du bouddhisme, une décision reconnue par le dalaï-lama qui risque d'irriter Pékin, la réincarnation ayant précédemment provoqué de fortes tensions diplomatiques avec la Chine.",
+      "url": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html",
+      "published_at": "2026-12-29T11:18:55+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html",
+          "published_at": "2026-12-29T11:18:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "MN",
+      "lat": 46.85514557621003,
+      "lon": 114.2938141458497,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 14
+    },
+    {
+      "location": "Canada",
+      "title": "Pourquoi le Canada est l’autre victime des frappes américaines sur Cuba",
+      "analysis": "Extrait RSS dans sa langue originale : Les frappes américaines sur Cuba ajoutent à l'incertitude pour des centaines de travailleurs canadiens. Contrairement aux États-Unis, le Canada n'a…",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
+      "published_at": "2026-12-29T08:31:01+00:00",
+      "sources": "RFI · Amérique latine",
+      "source_refs": [
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
+          "published_at": "2026-12-29T08:31:01+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CA",
+      "lat": 56.83665,
+      "lon": -110.44116172824923,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Securite",
+      "score": "3/5",
+      "editorial_mode": "rss_excerpt",
+      "is_new": true,
+      "id": 15
     },
     {
       "location": "Maurice",
@@ -571,7 +637,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 12
+      "id": 16
     },
     {
       "location": "Dakar",
@@ -600,7 +666,7 @@
       "target_lat": 24.2275,
       "target_lon": 45.08884777824344,
       "is_new": false,
-      "id": 13
+      "id": 17
     },
     {
       "location": "Iran",
@@ -625,8 +691,8 @@
       "region": "Moyen-Orient",
       "domain": "Commerce/Tech",
       "score": "3/5",
-      "is_new": true,
-      "id": 14
+      "is_new": false,
+      "id": 18
     },
     {
       "location": "Japon",
@@ -658,33 +724,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 15
-    },
-    {
-      "location": "Leverkusen",
-      "title": "Effondrement d'un immeuble à Leverkusen",
-      "analysis": "Un immeuble s'est effondré tôt dans la matinée à Leverkusen, faisant au moins un mort et de nombreuses personnes portées disparues. Les services de secours ont pu extraire trois personnes des décombres, tandis que les autorités locales indiquent qu'aucune précision n'est pour l'instant disponible sur les causes exactes du drame.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
-      "published_at": "2026-12-28T09:21:54+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
-          "published_at": "2026-12-28T09:21:54+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "DE",
-      "lat": 51.0303,
-      "lon": 6.98432,
-      "geo_precision": "ville",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": true,
-      "id": 16
+      "id": 19
     },
     {
       "location": "Melbourne",
@@ -716,7 +756,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 17
+      "id": 20
     },
     {
       "location": "Haïti",
@@ -742,33 +782,7 @@
       "domain": "Diplomatie",
       "score": "3/5",
       "is_new": false,
-      "id": 18
-    },
-    {
-      "location": "États-Unis",
-      "title": "Promulgation du Farm Bill aux États-Unis",
-      "analysis": "Les États-Unis ont promulgué un Farm Bill qui encourage l'exportation de produits américains, notamment des fromages, sous des appellations protégées en Europe telles que le brie, le camembert ou le parmesan, ravivant les tensions commerciales.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
-      "published_at": "2026-12-28T05:00:20+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
-          "published_at": "2026-12-28T05:00:20+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "is_new": true,
-      "id": 19
+      "id": 21
     },
     {
       "location": "Brésil",
@@ -797,62 +811,184 @@
       "target_lat": 59.464,
       "target_lon": 87.58074202717796,
       "is_new": false,
-      "id": 20
-    },
-    {
-      "location": "Laâyoune",
-      "title": "Inquiétudes au Sahara occidental après la fin de la Minurso",
-      "analysis": "À Laâyoune, la fin du mandat de la mission de maintien de la paix de l'ONU au Sahara occidental suscite de vives inquiétudes quant à la surveillance de la zone de démarcation. Alors que le conflit persiste depuis des décennies entre le Maroc et le Front Polisario, l'absence de ce garant du cessez-le-feu intervient dans un contexte marqué par la persistance d'affrontements de faible intensité.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-sahara-occidental-%C3%A0-la%C3%A2youne-la-fin-du-mandat-de-la-minurso-suscite-des-inqui%C3%A9tudes",
-      "published_at": "2026-12-28T03:45:42+00:00",
-      "sources": "RFI · Afrique",
-      "source_refs": [
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261228-sahara-occidental-%C3%A0-la%C3%A2youne-la-fin-du-mandat-de-la-minurso-suscite-des-inqui%C3%A9tudes",
-          "published_at": "2026-12-28T03:45:42+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "EH",
-      "lat": 27.1418,
-      "lon": -13.18797,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": true,
-      "id": 21
-    },
-    {
-      "location": "Singapour",
-      "title": "Inculpation de Megaspeed à Singapour dans un scandale de puces électroniques",
-      "analysis": "Singapour est devenu le premier pays à inculper la firme Megaspeed dans le cadre d'un scandale de trafic présumé de puces électroniques impliquant Nvidia, marquant une étape judiciaire importante dans ce dossier de contrebande technologique.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T03:37:58+00:00",
-      "sources": "BBC World",
-      "source_refs": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T03:37:58+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "SG",
-      "lat": 1.359,
-      "lon": 103.72218688759517,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "is_new": false,
       "id": 22
     }
   ],
   "france_facts": [
+    {
+      "location": "Caen",
+      "title": "Renvoi aux assises dans l'affaire de la disparition de Mathis Jouanneau",
+      "summary": "La cour d'appel de Caen a confirmé le renvoi aux assises de Sylvain Jouanneau pour le meurtre de son fils Mathis, disparu en 2011.",
+      "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
+      "published_at": "2026-12-29T12:12:43+00:00",
+      "sources": "Le Figaro, Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
+          "published_at": "2026-12-29T12:12:43+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/faits-divers/disparition-de-mathis-jouanneau-son-pere-sera-juge-pour-le-meurtre-de-son-fils-disparu-depuis-2011-32055617.php",
+          "published_at": "2026-12-29T12:03:04+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.18585,
+      "lon": -0.35912,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "France",
+      "title": "Nouvelles mesures de sécurité incendie en France",
+      "summary": "Le ministère de l'Intérieur envisage un nouvel affichage pour la sécurité incendie des lieux de fête dans quatre départements français.",
+      "url": "https://www.lefigaro.fr/actualite-france/un-an-apres-le-drame-de-crans-montana-de-nouvelles-mesures-envisagees-en-france-pour-la-securite-incendie-des-lieux-de-fete-20261229",
+      "published_at": "2026-12-29T11:29:53+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/un-an-apres-le-drame-de-crans-montana-de-nouvelles-mesures-envisagees-en-france-pour-la-securite-incendie-des-lieux-de-fete-20261229",
+          "published_at": "2026-12-29T11:29:53+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "France",
+      "title": "Alerte du Quai d'Orsay suite aux frappes américaines à Cuba",
+      "summary": "Le Quai d'Orsay a invité les ressortissants français présents à Cuba à rester joignables après les frappes américaines menées sur l'île.",
+      "url": "https://www.humanite.fr/-/-/une-politique-hegemonique-en-amerique-du-nord",
+      "published_at": "2026-12-29T11:20:00+00:00",
+      "sources": "L'Humanité, Midi Libre",
+      "source_refs": [
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/-/-/une-politique-hegemonique-en-amerique-du-nord",
+          "published_at": "2026-12-29T11:20:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/29/en-direct-frappes-americaines-a-cuba-lile-refuse-de-se-rendre-le-conseil-de-securite-de-lonu-convoque-une-reunion-durgence-les-dernieres-infos-13723610.php",
+          "published_at": "2026-12-29T10:54:58+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Yvelines",
+      "title": "Cambriolage au domicile du footballeur Marquinhos",
+      "summary": "Le domicile du capitaine du PSG Marquinhos a été visé par un cambriolage dans la nuit du 25 au 26 décembre.",
+      "url": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2026-12-29T11:13:55+00:00",
+      "sources": "franceinfo Faits divers",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-29T11:13:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.76445,
+      "lon": 1.8740081813156388,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Martinique",
+      "title": "Campagne présidentielle de Teddy Riner en Martinique",
+      "summary": "Le candidat à l'élection présidentielle Teddy Riner a rencontré des élus locaux en Martinique afin de relancer sa campagne.",
+      "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
+      "published_at": "2026-12-29T11:08:55+00:00",
+      "sources": "RFI France",
+      "source_refs": [
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
+          "published_at": "2026-12-29T11:08:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 14.649550000000001,
+      "lon": -61.01707950819672,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "France",
+      "title": "Maintien du plan Vigipirate pour la période hiver-printemps",
+      "summary": "Le gouvernement a annoncé le maintien du plan Vigipirate au niveau \"vigilance renforcée\" pour la période hiver-printemps, couvrant notamment les échéances électorales.",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
+      "published_at": "2026-12-29T11:07:34+00:00",
+      "sources": "Le Monde Société, BFMTV Police Justice, Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
+          "published_at": "2026-12-29T11:07:34+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/presidentielle-fetes-religieuses-le-plan-vigipirate-maintenu-en-2027-au-niveau-intermediaire-vigilance-renforcee-pour-la-periode-hiver-printemps_AD-202612290254.html",
+          "published_at": "2026-12-29T11:06:45+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/justice/securite-les-niveaux-d-alerte-actuels-seront-maintenus-jusqu-a-l-election-presidentielle-annonce-matignon-32054862.php",
+          "published_at": "2026-12-29T10:58:40+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
     {
       "location": "Nancy",
       "title": "Disparition et découverte probable du corps de l'adolescente Joy Valentin",
@@ -888,7 +1024,7 @@
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
-      "id": 1
+      "id": 7
     },
     {
       "location": "Paris",
@@ -937,7 +1073,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 2
+      "id": 8
     },
     {
       "location": "Montpellier",
@@ -961,33 +1097,8 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 3
-    },
-    {
-      "location": "France",
-      "title": "Trafic routier anticipé pour la fin des vacances scolaires",
-      "summary": "Vinci Autoroutes prévoit un trafic dense sur les axes routiers français dans le sens des retours à l'occasion de la fin des vacances scolaires.",
-      "url": "https://www.lindependant.fr/2026/12/29/fin-des-vacances-scolaires-un-trafic-dense-attendu-sur-les-autoroutes-francaises-dans-le-sens-des-retours-13722675.php",
-      "published_at": "2026-12-29T05:02:02+00:00",
-      "sources": "L'Indépendant",
-      "source_refs": [
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/29/fin-des-vacances-scolaires-un-trafic-dense-attendu-sur-les-autoroutes-francaises-dans-le-sens-des-retours-13722675.php",
-          "published_at": "2026-12-29T05:02:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "Trappes",
@@ -1011,8 +1122,8 @@
       "geo_precision": "ville",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "France",
@@ -1036,8 +1147,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "France",
@@ -1059,137 +1170,6 @@
       "lat": 46.707908051514636,
       "lon": 4.872993640960336,
       "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 7
-    },
-    {
-      "location": "France",
-      "title": "Bilan des cyberattaques en France",
-      "summary": "Les intrusions informatiques se sont multipliées en France, facilitées notamment par l'usage croissant de l'intelligence artificielle par les pirates.",
-      "url": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
-      "published_at": "2026-12-29T03:56:37+00:00",
-      "sources": "RFI France",
-      "source_refs": [
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
-          "published_at": "2026-12-29T03:56:37+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 8
-    },
-    {
-      "location": "France",
-      "title": "Décès de la doyenne des Français Madeleine Della Monica",
-      "summary": "Madeleine Della Monica, qui était la doyenne des Français depuis le mois de février, est décédée à l'âge de 114 ans.",
-      "url": "https://www.midilibre.fr/2026/12/28/mort-de-madeleine-della-monica-une-memoire-vivante-de-notre-histoire-la-doyenne-des-francais-est-decedee-a-114-ans-13723088.php",
-      "published_at": "2026-12-28T18:24:57+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/28/mort-de-madeleine-della-monica-une-memoire-vivante-de-notre-histoire-la-doyenne-des-francais-est-decedee-a-114-ans-13723088.php",
-          "published_at": "2026-12-28T18:24:57+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "France",
-      "title": "Emmanuel Macron déplore des frappes menées en violation du droit international",
-      "summary": "Emmanuel Macron a déploré les frappes américaines menées contre Cuba, qualifiant l'action militaire de violation du droit international tout en appelant à la retenue.",
-      "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
-      "published_at": "2026-12-28T18:03:06+00:00",
-      "sources": "L'Humanité",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
-          "published_at": "2026-12-28T18:03:06+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/politique/cuba/agression-etats-unienne-a-cuba-en-france-la-gauche-condamne-macron-deplore",
-          "published_at": "2026-12-28T16:48:14+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Retour du paracétamol fabriqué en France prévu pour 2027",
-      "summary": "Le gouvernement a annoncé un accord avec des laboratoires pour le retour en pharmacie, dès juillet 2027, de paracétamol fabriqué sur le territoire.",
-      "url": "https://www.humanite.fr/social-et-economie/laboratoires-pharmaceutiqu-es/le-retour-du-paracetamol-made-in-france-en-pharmacie-acte-pour-2027",
-      "published_at": "2026-12-28T17:43:57+00:00",
-      "sources": "L'Humanité",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/social-et-economie/laboratoires-pharmaceutiqu-es/le-retour-du-paracetamol-made-in-france-en-pharmacie-acte-pour-2027",
-          "published_at": "2026-12-28T17:43:57+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Eure",
-      "title": "Amende pour non-respect de la parité dans l'Eure",
-      "summary": "Le président du conseil départemental de l'Eure a été mis à l'amende pour avoir nommé trop de femmes à des postes d'encadrement, dénonçant une décision contestée.",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
-      "published_at": "2026-12-28T17:27:29+00:00",
-      "sources": "Le Monde Politique",
-      "source_refs": [
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
-          "published_at": "2026-12-28T17:27:29+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 49.07945,
-      "lon": 1.0107004839965013,
-      "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
@@ -2670,5 +2650,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-29T07:04:10.058803+00:00"
+  "globe_checked_at": "2026-12-29T12:45:34.499308+00:00"
 }
