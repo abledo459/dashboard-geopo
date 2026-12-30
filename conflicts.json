@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "checked_at": "2026-12-29T08:33:00.858030+00:00",
+  "checked_at": "2026-12-30T08:29:29.904242+00:00",
   "dossiers": [
     {
       "id": "ua",
@@ -80,35 +80,35 @@
         },
         {
           "kind": "press",
+          "date": "2026-12-30",
+          "event": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html",
+          "published_at": "2026-12-30T04:15:25+00:00"
+        },
+        {
+          "kind": "press",
           "date": "2026-12-29",
-          "event": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts",
+          "event": "DIRECT - Guerre en Ukraine: plus de 200 mineurs bloqués sous terre après des frappes russes, au moins un mort",
           "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts",
-          "published_at": "2026-12-29T05:56:51+00:00"
+          "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+          "published_at": "2026-12-29T22:46:36+00:00"
         },
         {
           "kind": "press",
           "date": "2026-12-29",
-          "event": "EN DIRECT, guerre en Ukraine : Kiev et la Russie annoncent un échange de 700 prisonniers cette semaine",
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
-          "published_at": "2026-12-29T05:20:37+00:00"
+          "event": "Ukraine: la guerre brûle les livres et tue leurs auteurs",
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/podcasts/accents-d-europe/20261229-ukraine-la-guerre-br%C3%BBle-les-livres-et-tue-leurs-auteurs",
+          "published_at": "2026-12-29T20:10:54+00:00"
         },
         {
           "kind": "press",
           "date": "2026-12-29",
-          "event": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html",
-          "published_at": "2026-12-29T05:00:03+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-28",
-          "event": "Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la région de Kharkiv",
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
-          "published_at": "2026-12-28T17:26:27+00:00"
+          "event": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins cinq morts",
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts",
+          "published_at": "2026-12-29T14:31:38+00:00"
         }
       ],
       "signal_month": "2026-11",
@@ -263,6 +263,14 @@
         },
         {
           "kind": "press",
+          "date": "2026-12-30",
+          "event": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+          "published_at": "2026-12-30T07:24:08+00:00"
+        },
+        {
+          "kind": "press",
           "date": "2026-12-29",
           "event": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
           "source": "Le Monde International",
@@ -284,14 +292,6 @@
           "source": "The Guardian · Moyen-Orient",
           "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
           "published_at": "2026-12-28T06:40:12+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-26",
-          "event": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
-          "source": "France 24 · Moyen-Orient",
-          "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
-          "published_at": "2026-12-26T20:04:02+00:00"
         }
       ],
       "signal_month": "2026-11",
@@ -462,9 +462,17 @@
         },
         {
           "kind": "press",
+          "date": "2026-12-30",
+          "event": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+          "published_at": "2026-12-30T05:46:39+00:00"
+        },
+        {
+          "kind": "press",
           "date": "2026-12-29",
           "event": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
-          "source": "France 24",
+          "source": "France 24 · Afrique",
           "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
           "published_at": "2026-12-29T06:09:20+00:00"
         },
@@ -483,14 +491,6 @@
           "source": "RFI · Afrique",
           "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence",
           "published_at": "2026-12-28T14:24:26+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-28",
-          "event": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
-          "source": "BBC · Afrique",
-          "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T06:34:34+00:00"
         }
       ],
       "signal_month": "2026-11",
@@ -652,6 +652,14 @@
           "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
           "published_at": "2026-11-29",
           "actors": "Government of Myanmar (Burma) / SCEF"
+        },
+        {
+          "kind": "press",
+          "date": "2026-12-29",
+          "event": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques",
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
+          "published_at": "2026-12-29T16:08:00+00:00"
         },
         {
           "kind": "press",
