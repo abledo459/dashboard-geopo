@@ -1,14 +1,55 @@
 {
   "schema_version": 2,
-  "updated_at": "29/12/2026 18:40 UTC",
+  "updated_at": "30/12/2026 06:51 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-29T18:40:16.179419+00:00",
-    "weekly_facts": "2026-12-28T12:45:16.502778+00:00",
-    "france_facts": "2026-12-29T12:45:34.499308+00:00",
+    "daily_facts": "2026-12-30T06:51:36.668799+00:00",
+    "weekly_facts": "2026-12-30T06:51:36.668799+00:00",
+    "france_facts": "2026-12-30T06:51:36.668799+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
+    {
+      "location": "New York",
+      "title": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
+      "analysis": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. Washington a justifié son intervention par la nécessité de protéger son territoire face à une menace militaire, tandis que les représentants cubains, russes et chinois ont vivement contesté cette agression jugée contraire au droit international.",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "published_at": "2026-12-30T05:12:18+00:00",
+      "sources": "NY Times, France 24, Le Monde International",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+          "published_at": "2026-12-30T05:12:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+          "published_at": "2026-12-30T05:05:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
+          "published_at": "2026-12-30T05:00:20+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 40.71427,
+      "lon": -74.00597,
+      "geo_precision": "ville",
+      "region": "Amérique du Nord",
+      "domain": "Diplomatie",
+      "score": "5/5",
+      "target_location": "La Havane",
+      "target_lat": 23.13302,
+      "target_lon": -82.38304,
+      "is_new": true,
+      "id": 1
+    },
     {
       "location": "Havana",
       "title": "Frappes militaires américaines contre Cuba",
@@ -78,7 +119,7 @@
       "target_lat": 23.13302,
       "target_lon": -82.38304,
       "is_new": false,
-      "id": 1
+      "id": 2
     },
     {
       "location": "Kherson",
@@ -122,7 +163,71 @@
       "domain": "Securite",
       "score": "5/5",
       "is_new": false,
-      "id": 2
+      "id": 3
+    },
+    {
+      "location": "Séoul",
+      "title": "Vol record de cryptomonnaies par la Corée du Nord en 2026",
+      "analysis": "Les services de renseignement sud-coréens accusent la Corée du Nord d'avoir volé un montant record de milliards de dollars en cryptomonnaies au cours de l'année, incluant le piratage de la plateforme Binance et des attaques ciblées via des techniques d'ingénierie sociale.",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+      "published_at": "2026-12-30T05:04:35+00:00",
+      "sources": "Le Monde International, Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+          "published_at": "2026-12-30T05:04:35+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+          "published_at": "2026-12-30T04:59:25+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "KR",
+      "lat": 37.566,
+      "lon": 126.9784,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "Pyongyang",
+      "target_lat": 39.03385,
+      "target_lon": 125.75432,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Corée du Nord",
+      "title": "Réaction du dirigeant nord-coréen après l'attaque américaine contre Cuba",
+      "analysis": "Le dirigeant nord-coréen Kim Jong-un a affirmé que l'attaque américaine contre Cuba incitait son pays à déployer davantage de missiles à longue portée pour renforcer son arsenal nucléaire face à ce qu'il qualifie de sauvagerie américaine.",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "published_at": "2026-12-30T03:59:05+00:00",
+      "sources": "NY Times",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+          "published_at": "2026-12-30T03:59:05+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "KP",
+      "lat": 40.352407082341934,
+      "lon": 125.819328971618,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "is_new": true,
+      "id": 5
     },
     {
       "location": "Yaoundé",
@@ -165,8 +270,8 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Côte d'Ivoire",
@@ -194,8 +299,8 @@
       "target_location": "Haïti",
       "target_lat": 18.98035,
       "target_lon": -72.28037784598214,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Dacca",
@@ -241,8 +346,8 @@
       "target_location": "New Delhi",
       "target_lat": 28.62137,
       "target_lon": 77.2148,
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 8
     },
     {
       "location": "Finlande",
@@ -271,7 +376,7 @@
       "target_lat": 64.93895,
       "target_lon": 27.42220129478817,
       "is_new": false,
-      "id": 6
+      "id": 9
     },
     {
       "location": "Khartoum",
@@ -311,8 +416,8 @@
       "target_location": "Éthiopie",
       "target_lat": 9.16385,
       "target_lon": 36.94892803677328,
-      "is_new": true,
-      "id": 7
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "Israël",
@@ -337,8 +442,8 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 8
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "Benghazi",
@@ -363,8 +468,8 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 9
+      "is_new": false,
+      "id": 12
     },
     {
       "location": "Téhéran",
@@ -399,7 +504,7 @@
       "target_lat": 38.89511,
       "target_lon": -77.03637,
       "is_new": false,
-      "id": 10
+      "id": 13
     },
     {
       "location": "Schwäbisch Gmünd",
@@ -428,7 +533,7 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 11
+      "id": 14
     },
     {
       "location": "Serbie",
@@ -472,7 +577,7 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 12
+      "id": 15
     },
     {
       "location": "Pékin",
@@ -501,7 +606,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 13
+      "id": 16
     },
     {
       "location": "États-Unis",
@@ -536,36 +641,34 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": false,
-      "id": 14
+      "id": 17
     },
     {
-      "location": "États-Unis",
-      "title": "Projet d'interdiction des transferts d'argent vers la Somalie",
-      "analysis": "Le président américain a annoncé son intention de signer un décret présidentiel visant à interdire les transferts de fonds depuis les États-Unis vers la Somalie. Cette mesure pourrait lourdement impacter l'économie somalienne, le pays recevant des milliards de dollars par an provenant de sa diaspora à l'étranger.",
-      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-27T21:44:15+00:00",
-      "sources": "BBC · Afrique",
+      "location": "Cuba",
+      "title": "EN DIRECT, Cuba : « Le peuple cubain mérite de pouvoir déterminer qui le dirige », selon Marco Rubio",
+      "analysis": "Extrait RSS dans sa langue originale : « Nous ne voulons pas de mainmise. Nous ne voulons pas de domination », a déclaré le chef de la…",
+      "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html",
+      "published_at": "2026-12-30T06:47:12+00:00",
+      "sources": "Le Monde International",
       "source_refs": [
         {
-          "source": "BBC · Afrique",
-          "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T21:44:15+00:00",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html",
+          "published_at": "2026-12-30T06:47:12+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
+      "country_code": "CU",
+      "lat": 21.5262,
+      "lon": -77.95520495839112,
       "geo_precision": "pays",
-      "region": "Amérique du Nord",
+      "region": "Amérique latine",
       "domain": "Diplomatie",
-      "score": "4/5",
-      "target_location": "Somalia",
-      "target_lat": 5.2170000000000005,
-      "target_lon": 46.82740421760525,
-      "is_new": false,
-      "id": 15
+      "score": "3/5",
+      "editorial_mode": "rss_excerpt",
+      "is_new": true,
+      "id": 18
     },
     {
       "location": "Mokha",
@@ -593,87 +696,35 @@
       "target_location": "Mokha",
       "target_lat": 13.31814,
       "target_lon": 43.24991,
-      "is_new": true,
-      "id": 16
-    },
-    {
-      "location": "Naypyidaw",
-      "title": "Consultations de paix en Birmanie sur fond de boycott et d'offensives",
-      "analysis": "À l'approche d'une conférence nationale de paix, le régime militaire birman multiplie des consultations locales dans plusieurs villes. Cette démarche du dirigeant Min Aung Hlaing se heurte toutefois au boycott de puissants groupes armés ethniques et à la poursuite des combats sur le terrain.",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
-      "published_at": "2026-12-29T16:08:00+00:00",
-      "sources": "RFI · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
-          "published_at": "2026-12-29T16:08:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "MM",
-      "lat": 19.745,
-      "lon": 96.12972,
-      "geo_precision": "ville",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": true,
-      "id": 17
-    },
-    {
-      "location": "Mongolie",
-      "title": "Intronisation d'un chef spirituel bouddhiste en Mongolie",
-      "analysis": "La Mongolie a intronisé un jeune garçon comme chef spirituel de la branche locale du bouddhisme, une décision reconnue par le dalaï-lama qui risque d'irriter Pékin, la réincarnation ayant précédemment provoqué de fortes tensions diplomatiques avec la Chine.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html",
-      "published_at": "2026-12-29T11:18:55+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/la-mongolie-intronise-un-garcon-de-11-ans-comme-chef-spirituel-de-la-branche-locale-du-bouddhisme-principale-religion-du-pays-au-risque-d-irriter-la-chine_6826242_3210.html",
-          "published_at": "2026-12-29T11:18:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "MN",
-      "lat": 46.85514557621003,
-      "lon": 114.2938141458497,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "is_new": false,
-      "id": 18
-    },
-    {
-      "location": "Canada",
-      "title": "Pourquoi le Canada est l’autre victime des frappes américaines sur Cuba",
-      "analysis": "Extrait RSS dans sa langue originale : Les frappes américaines sur Cuba ajoutent à l'incertitude pour des centaines de travailleurs canadiens. Contrairement aux États-Unis, le Canada n'a…",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
-      "published_at": "2026-12-29T08:31:01+00:00",
-      "sources": "RFI · Amérique latine",
-      "source_refs": [
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
-          "published_at": "2026-12-29T08:31:01+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CA",
-      "lat": 56.83665,
-      "lon": -110.44116172824923,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Securite",
-      "score": "3/5",
-      "editorial_mode": "rss_excerpt",
       "is_new": false,
       "id": 19
+    },
+    {
+      "location": "États-Unis",
+      "title": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
+      "analysis": "Extrait RSS dans sa langue originale : 🇨🇺 Quelques heures après les frappes américaines sur Cuba, le président Miguel Diaz-Canel a pris la parole lors d’un rassemblement…",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
+      "published_at": "2026-12-29T11:02:25+00:00",
+      "sources": "France 24",
+      "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
+          "published_at": "2026-12-29T11:02:25+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "editorial_mode": "rss_excerpt",
+      "is_new": true,
+      "id": 20
     },
     {
       "location": "Melbourne",
@@ -705,7 +756,7 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 20
+      "id": 21
     },
     {
       "location": "Haïti",
@@ -731,69 +782,257 @@
       "domain": "Diplomatie",
       "score": "3/5",
       "is_new": false,
-      "id": 21
-    },
-    {
-      "location": "Brésil",
-      "title": "Expulsions croisées et extraditions entre la Russie et le Brésil",
-      "analysis": "Le gouvernement brésilien a confirmé le retour au pays de la footballeuse Letícia Villar et de cinq autres citoyens brésiliens expulsés par la Russie. Simultanément, les autorités brésiliennes ont mené à terme l'extradition vers la Russie d'un ressortissant russe qui était détenu sur leur territoire depuis l'année précédente.",
-      "url": "https://en.mercopress.com/2026/12/28/russia-expels-six-jailed-brazilians-including-footballer-as-brazil-extradites-russian?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "published_at": "2026-12-28T04:50:00+00:00",
-      "sources": "MercoPress · Amérique latine",
-      "source_refs": [
-        {
-          "source": "MercoPress · Amérique latine",
-          "url": "https://en.mercopress.com/2026/12/28/russia-expels-six-jailed-brazilians-including-footballer-as-brazil-extradites-russian?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "published_at": "2026-12-28T04:50:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "BR",
-      "lat": -14.23735,
-      "lon": -44.971711707572496,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "target_location": "Russie",
-      "target_lat": 59.464,
-      "target_lon": 87.58074202717796,
-      "is_new": false,
       "id": 22
     }
   ],
   "france_facts": [
     {
-      "location": "Caen",
-      "title": "Renvoi aux assises dans l'affaire de la disparition de Mathis Jouanneau",
-      "summary": "La cour d'appel de Caen a confirmé le renvoi aux assises de Sylvain Jouanneau pour le meurtre de son fils Mathis, disparu en 2011.",
-      "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
-      "published_at": "2026-12-29T12:12:43+00:00",
-      "sources": "Le Figaro, Sud Ouest",
+      "location": "France",
+      "title": "Cyril Hanouna élu animateur préféré des Français",
+      "summary": "L'animateur Cyril Hanouna a été élu animateur préféré des Français dans le cadre d'un sondage de référence. Il apparaît également aux côtés de Karine Le Marchand à la suite d'une réconciliation saluée.",
+      "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-elu-animateur-prefere-j-aime-la-france-et-les-francais-20261230",
+      "published_at": "2026-12-30T06:49:16+00:00",
+      "sources": "Le Figaro",
       "source_refs": [
         {
           "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229",
-          "published_at": "2026-12-29T12:12:43+00:00",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-elu-animateur-prefere-j-aime-la-france-et-les-francais-20261230",
+          "published_at": "2026-12-30T06:49:16+00:00",
           "date_kind": "published"
         },
         {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/faits-divers/disparition-de-mathis-jouanneau-son-pere-sera-juge-pour-le-meurtre-de-son-fils-disparu-depuis-2011-32055617.php",
-          "published_at": "2026-12-29T12:03:04+00:00",
+          "source": "Le Figaro",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-et-karine-le-marchand-on-s-est-faches-tres-fort-et-on-a-eu-du-mal-a-revenir-en-arriere-20261230",
+          "published_at": "2026-12-30T06:45:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-karine-le-marchand-du-triomphe-a-la-reconciliation-20261230",
+          "published_at": "2026-12-30T06:33:10+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/sondage-tv-magazine-decouvrez-le-classement-complet-des-personnalites-tele-preferees-des-francais-en-2026-20261230",
+          "published_at": "2026-12-30T06:32:47+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "FR",
-      "lat": 49.18585,
-      "lon": -0.35912,
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "France",
+      "title": "La rentrée littéraire de janvier sous le signe de la fiction",
+      "summary": "Plus de 550 romans sont publiés pour la rentrée littéraire d'hiver afin de distraire des lecteurs engagés dans la campagne présidentielle. Cette offre vise à offrir une parenthèse de déconnexion.",
+      "url": "https://www.sudouest.fr/culture/litterature/rentree-litteraire-de-janvier-550-romans-pour-se-deconnecter-de-l-actualite-en-se-plongeant-dans-la-fiction-32061737.php",
+      "published_at": "2026-12-30T06:36:16+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/culture/litterature/rentree-litteraire-de-janvier-550-romans-pour-se-deconnecter-de-l-actualite-en-se-plongeant-dans-la-fiction-32061737.php",
+          "published_at": "2026-12-30T06:36:16+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "France",
+      "title": "Cyberattaque des sites de l'Assemblée nationale et du cadastre",
+      "summary": "Les sites de l'Assemblée nationale et des élections législatives ont été victimes d'une cyberattaque. Par ailleurs, des millions de propriétaires pourraient être concernés par le piratage des services du cadastre.",
+      "url": "https://www.midilibre.fr/2026/12/30/un-ecran-noir-et-un-etrange-message-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dune-cyberattaque-en-pleine-nuit-13724859.php",
+      "published_at": "2026-12-30T06:28:22+00:00",
+      "sources": "Midi Libre, Le Figaro, franceinfo Politique",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/30/un-ecran-noir-et-un-etrange-message-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dune-cyberattaque-en-pleine-nuit-13724859.php",
+          "published_at": "2026-12-30T06:28:22+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229",
+          "published_at": "2026-12-30T06:24:15+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-30T05:21:43+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "France",
+      "title": "Débat sur la raréfaction des distributeurs de billets dans les communes",
+      "summary": "La diminution du nombre de distributeurs de billets en métropole inquiète les commerçants et les habitants des zones rurales. Le Sénat a récemment rejeté une proposition de loi garantissant l'accès aux espèces.",
+      "url": "https://www.midilibre.fr/2026/12/30/disparition-des-distributeurs-de-billets-sils-nous-lenlevent-tous-les-commercants-sont-morts-pourquoi-les-villages-ne-sont-pas-prets-a-se-passer-des-13703090.php",
+      "published_at": "2026-12-30T06:02:02+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/30/disparition-des-distributeurs-de-billets-sils-nous-lenlevent-tous-les-commercants-sont-morts-pourquoi-les-villages-ne-sont-pas-prets-a-se-passer-des-13703090.php",
+          "published_at": "2026-12-30T06:02:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Cannes",
+      "title": "Assassinat de Joseph Menconi à Cannes",
+      "summary": "Joseph Menconi, figure du grand banditisme corse, a été assassiné par balles en plein centre-ville de Cannes au volant de son véhicule. Son passager a été hospitalisé sous escorte et un suspect a été interpellé.",
+      "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+      "published_at": "2026-12-30T05:20:46+00:00",
+      "sources": "Le Figaro, Le Monde Société",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+          "published_at": "2026-12-30T05:20:46+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
+          "published_at": "2026-12-30T04:00:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229",
+          "published_at": "2026-12-29T23:33:49+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.55135,
+      "lon": 7.01275,
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": false,
-      "id": 1
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "France",
+      "title": "Hausse des prix du tabac et nouvelles règles de stationnement",
+      "summary": "Plusieurs mesures entrent en vigueur, incluant l'augmentation du prix de certaines marques de cigarettes ainsi qu'une contravention pour les stationnements à proximité des passages piétons.",
+      "url": "https://www.lindependant.fr/2026/12/30/stationnement-a-partir-du-1er-janvier-2027-vous-risquez-une-amende-de-135-euros-si-vous-vous-garez-sur-ces-places-pourtant-tracees-au-sol-13724087.php",
+      "published_at": "2026-12-30T05:05:02+00:00",
+      "sources": "L'Indépendant",
+      "source_refs": [
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/30/stationnement-a-partir-du-1er-janvier-2027-vous-risquez-une-amende-de-135-euros-si-vous-vous-garez-sur-ces-places-pourtant-tracees-au-sol-13724087.php",
+          "published_at": "2026-12-30T05:05:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/30/jusqua-140-euro-en-plus-marlboro-philip-morris-camelle-prix-de-ces-marques-de-cigarettes-augmente-au-1er-janvier-2027-13724038.php",
+          "published_at": "2026-12-30T05:04:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "France",
+      "title": "Prévisions de la tempête Eric et perturbations climatiques",
+      "summary": "Une tempête nommée Eric est annoncée avec des vents violents attendus sur les côtes atlantiques. Cette perturbation marque une fin de semaine très agitée sur le territoire.",
+      "url": "https://www.lindependant.fr/2026/12/30/une-tempete-eric-en-preparation-pour-le-nouvel-an-vents-a-250-kmh-neige-en-plaine-le-1er-janvier-prevoit-detre-la-journee-la-plus-agitee-de-la-semaine-13723944.php",
+      "published_at": "2026-12-30T05:02:02+00:00",
+      "sources": "L'Indépendant",
+      "source_refs": [
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/30/une-tempete-eric-en-preparation-pour-le-nouvel-an-vents-a-250-kmh-neige-en-plaine-le-1er-janvier-prevoit-detre-la-journee-la-plus-agitee-de-la-semaine-13723944.php",
+          "published_at": "2026-12-30T05:02:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "location": "France",
+      "title": "Vœux d'Emmanuel Macron pour la nouvelle année",
+      "summary": "Le président Emmanuel Macron s'apprête à présenter ses vœux aux Français dans un exercice sans promesse directe. Cette allocution s'inscrit dans la lignée des traditions observées par ses prédécesseurs.",
+      "url": "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php",
+          "published_at": "2026-12-30T05:00:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
     },
     {
       "location": "France",
@@ -818,7 +1057,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 2
+      "id": 9
     },
     {
       "location": "France",
@@ -849,32 +1088,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 3
-    },
-    {
-      "location": "Yvelines",
-      "title": "Cambriolage au domicile du footballeur Marquinhos",
-      "summary": "Le domicile du capitaine du PSG Marquinhos a été visé par un cambriolage dans la nuit du 25 au 26 décembre.",
-      "url": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2026-12-29T11:13:55+00:00",
-      "sources": "franceinfo Faits divers",
-      "source_refs": [
-        {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-29T11:13:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.76445,
-      "lon": 1.8740081813156388,
-      "geo_precision": "région",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 4
+      "id": 10
     },
     {
       "location": "Martinique",
@@ -899,7 +1113,7 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 5
+      "id": 11
     },
     {
       "location": "France",
@@ -936,225 +1150,39 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Nancy",
-      "title": "Disparition et découverte probable du corps de l'adolescente Joy Valentin",
-      "summary": "Le corps repêché est très probablement celui de l'adolescente portée disparue depuis son départ de Bauzemont, la piste accidentelle étant privilégiée.",
-      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2026-12-29T06:54:59+00:00",
-      "sources": "franceinfo Faits divers, Le Figaro, BFMTV Police Justice",
-      "source_refs": [
-        {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/direct-disparition-de-joy-valentin-le-corps-repeche-est-tres-probablement-celui-de-l-adolescente-selon-le-procureur-adjoint-de-nancy-l-autopsie-realisee-mardi_8347175.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-29T06:54:59+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/notre-fille-avait-tant-de-reves-a-realiser-apres-la-tres-probable-decouverte-du-corps-de-joy-valentin-l-hommage-poignant-de-sa-famille-20261228",
-          "published_at": "2026-12-28T22:26:06+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/video-en-meurthe-et-moselle-ou-en-est-l-enquete-sur-la-disparition-de-joy-valentin_VN-202612280391.html",
-          "published_at": "2026-12-28T17:01:26+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.68439,
-      "lon": 6.18496,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 7
-    },
-    {
-      "location": "Paris",
-      "title": "Frappes américaines à Cuba : réactions politiques en France",
-      "summary": "Après les frappes américaines à La Havane, des élus et militants se sont rassemblés à Paris pour protester et critiquer la position du gouvernement français.",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html#xtor=RSS-3-%5Bpolitique%5D",
-      "published_at": "2026-12-29T06:48:18+00:00",
-      "sources": "franceinfo Politique, Le Monde Politique, franceinfo France, L'Humanité, Le Figaro",
-      "source_refs": [
-        {
-          "source": "franceinfo Politique",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/la-preuve-que-notre-reaction-n-est-pas-si-anodine-apres-les-critiques-de-donald-trump-l-entourage-d-emmanuel-macron-defend-une-position-tres-claire-sur-cuba_8348234.html#xtor=RSS-3-%5Bpolitique%5D",
-          "published_at": "2026-12-29T06:48:18+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html",
-          "published_at": "2026-12-29T04:00:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-28T22:01:14+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/-/-/des-rassemblements-dans-toute-la-france",
-          "published_at": "2026-12-28T12:11:45+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/attaque-inacceptable-enieme-violation-du-droit-international-la-gauche-appelle-paris-et-l-ue-a-condamner-l-attaque-americaine-contre-cuba-20261228",
-          "published_at": "2026-12-28T09:53:15+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 8
-    },
-    {
-      "location": "Montpellier",
-      "title": "Interpellations dans une supérette à Montpellier",
-      "summary": "Un homme a été interpellé après avoir volé des marchandises dans une supérette du boulevard de Strasbourg et a été remis à la police.",
-      "url": "https://www.midilibre.fr/2026/12/29/alcoolise-et-avec-une-veste-encore-sous-antivol-un-homme-surpris-la-main-dans-le-sac-dans-une-superette-de-montpellier-13722849.php",
-      "published_at": "2026-12-29T05:31:04+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/29/alcoolise-et-avec-une-veste-encore-sous-antivol-un-homme-surpris-la-main-dans-le-sac-dans-une-superette-de-montpellier-13722849.php",
-          "published_at": "2026-12-29T05:31:04+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.61093,
-      "lon": 3.87635,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "Trappes",
-      "title": "Débats sur l'antiracisme à gauche après un attentat",
-      "summary": "L'attentat de Trappes met en lumière des divergences au sein de la gauche concernant la conception de la lutte contre le antiracisme.",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
-      "published_at": "2026-12-29T05:00:40+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
-          "published_at": "2026-12-29T05:00:40+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.77413,
-      "lon": 2.01781,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Défis du modèle social face au vieillissement de la population",
-      "summary": "Le vieillissement de la population et un nombre de décès supérieur aux naissances font peser une menace sur le financement de la protection sociale française.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-      "published_at": "2026-12-29T05:00:23+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-          "published_at": "2026-12-29T05:00:23+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "France",
-      "title": "Baisse du remboursement des soins dentaires",
-      "summary": "Le remboursement de certains soins dentaires par l'Assurance-maladie diminue, ce qui accentue le renoncement aux soins pour des raisons de pouvoir d'achat.",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/29/les-besoins-de-soins-dentaires-sont-la-mais-la-baisse-du-pouvoir-d-achat-guide-les-choix-ces-francais-obliges-de-renoncer-a-soigner-leurs-dents_6826193_1651302.html",
-      "published_at": "2026-12-29T05:00:15+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/29/les-besoins-de-soins-dentaires-sont-la-mais-la-baisse-du-pouvoir-d-achat-guide-les-choix-ces-francais-obliges-de-renoncer-a-soigner-leurs-dents_6826193_1651302.html",
-          "published_at": "2026-12-29T05:00:15+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Condamnations internationales et escalade autour de l'attaque américaine contre Cuba",
-      "analysis": "La frappe militaire menée par les États-Unis contre Cuba a provoqué une vague de condamnations unanimes sur la scène internationale. Des dirigeants et diplomates, notamment en France, en Russie et auprès de l'ONU, ont dénoncé une violation caractérisée du droit international et une atteinte inacceptable à la souveraineté cubaine.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-      "published_at": "2026-12-28T11:43:04+00:00",
-      "sources": "Al Jazeera, Le Monde International",
+      "title": "Tensions internationales accrues et condamnations à l'ONU suite aux frappes américaines sur Cuba",
+      "analysis": "Les frappes militaires menées par les États-Unis contre Cuba ont provoqué une crise diplomatique majeure, marquée par une réunion d'urgence du Conseil de sécurité de l'ONU. Washington tente de justifier son action par des motifs sécuritaires, s'attirant les condamnations de l'ONU, de la Russie, de la Chine et de nombreux acteurs internationaux.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T06:20:15+00:00",
+      "sources": "BBC World, NY Times, France 24, Le Monde International",
       "source_refs": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-          "published_at": "2026-12-28T11:43:04+00:00",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T06:20:15+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+          "published_at": "2026-12-30T05:12:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+          "published_at": "2026-12-30T05:05:18+00:00",
           "date_kind": "published"
         },
         {
           "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
-          "published_at": "2026-12-28T11:35:17+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
-          "published_at": "2026-12-28T11:00:17+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-donald-trump-annonce-que-les-etats-unis-ont-mene-une-frappe-de-precision-dans-le-port-de-la-havane_6826037_3210.html",
-          "published_at": "2026-12-28T07:29:03+00:00",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
+          "published_at": "2026-12-30T05:00:20+00:00",
           "date_kind": "published"
         }
       ],
@@ -1163,94 +1191,76 @@
       "id": 1
     },
     {
-      "title": "Transition politique et élection présidentielle en Serbie",
-      "analysis": "L'élection du professeur Radomir Saicic à la présidence de la Serbie marque l'aboutissement d'une transition politique majeure portée par le mouvement étudiant. Ce changement institutionnel intervient dans un climat sécuritaire et géopolitique complexe, alourdi par de récentes explosions dans une usine d'armement et les défis diplomatiques face à la Russie.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-      "published_at": "2026-12-28T11:40:55+00:00",
-      "sources": "Al Jazeera, NY Times, France 24 · Europe",
+      "title": "Violences et contestations autour des retours d'exil politiques contrariés",
+      "analysis": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, s'est vu refuser l'entrée dans son pays natal alors qu'elle tentait de revenir d'exil depuis l'Inde. Cette tentative a exacerbé les tensions politiques locales, provoquant des heurts violents et des pertes en vies humaines aux abords de la frontière.",
+      "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+      "published_at": "2026-12-28T06:27:01+00:00",
+      "sources": "The Guardian · Asie-Pacifique, France 24 · Asie-Pacifique, RFI · Asie-Pacifique",
       "source_refs": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-          "published_at": "2026-12-28T11:40:55+00:00",
+          "source": "The Guardian · Asie-Pacifique",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "published_at": "2026-12-28T06:27:01+00:00",
           "date_kind": "published"
         },
         {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "published_at": "2026-12-28T10:13:06+00:00",
+          "source": "France 24 · Asie-Pacifique",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
+          "published_at": "2026-12-28T06:01:40+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/europe/20261226-serbie-le-candidat-des-%C3%A9tudiants-favori-de-la-pr%C3%A9sidentielle-apr%C3%A8s-le-choc-de-l-explosion-%C3%A0-baric",
-          "published_at": "2026-12-26T12:21:54+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-radomir-saicic-le-professeur-de-65-ans-fait-figure-de-grand-favori",
-          "published_at": "2026-12-26T09:58:19+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Diplomatie · 4/5",
-      "id": 2
-    },
-    {
-      "title": "Poursuite des hostilités et frappes énergétiques en Ukraine après l'échec des trêves",
-      "analysis": "Malgré de brefs accords de trêve observés pendant les fêtes de fin d'année, les combats et les frappes russes ont immédiatement repris en Ukraine. Les bombardements massifs ciblent de manière systématique les réseaux de production d'électricité et de chauffage, plongeant plusieurs régions dans des coupures d'urgence.",
-      "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html",
-      "published_at": "2026-12-28T10:03:16+00:00",
-      "sources": "Le Monde International, RFI · Europe, France 24 · Europe",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html",
-          "published_at": "2026-12-28T10:03:16+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
-          "published_at": "2026-12-26T11:09:25+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus",
-          "published_at": "2026-12-26T10:11:32+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261226-missile-russe-en-finlande-la-russie-joue-avec-le-feu-estime-le-g%C3%A9n%C3%A9ral-dominique-trinquand",
-          "published_at": "2026-12-26T09:15:37+00:00",
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+          "published_at": "2026-12-28T03:27:58+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "tag": "Securite · 4/5",
-      "id": 3
+      "id": 2
     },
     {
-      "title": "Violences politiques et troubles préélectoraux au Bangladesh",
-      "analysis": "Le Bangladesh connaît une recrudescence de violences urbaines menées par des partisans de l'ancienne cheffe du gouvernement Sheikh Hasina. Ces heurts traduisent les fortes tensions qui divisent le pays à l'approche de son retour d'exil et font redouter une instabilité durable.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
-      "published_at": "2026-12-26T10:53:35+00:00",
-      "sources": "France 24 · Asie-Pacifique",
+      "title": "Enjeux sécuritaires et incidents autour des infrastructures du Hezbollah au Liban",
+      "analysis": "De puissantes explosions ont secoué la banlieue sud de Beyrouth, fief du Hezbollah. Le mouvement pro-iranien a attribué ces détonations à un accident industriel, survenant dans un contexte sécuritaire déjà hautement volatil marqué par des blocages de routes et des frappes israéliennes récentes.",
+      "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+      "published_at": "2026-12-28T05:27:25+00:00",
+      "sources": "RFI · Moyen-Orient, France 24 · Moyen-Orient",
       "source_refs": [
         {
-          "source": "France 24 · Asie-Pacifique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
-          "published_at": "2026-12-26T10:53:35+00:00",
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
+          "published_at": "2026-12-28T05:27:25+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24 · Asie-Pacifique",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
-          "published_at": "2026-12-26T09:09:53+00:00",
+          "source": "France 24 · Moyen-Orient",
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+          "published_at": "2026-12-28T03:39:22+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Securite · 3/5",
+      "id": 3
+    },
+    {
+      "title": "Conséquences dramatiques des mouvements de foule lors de concerts en Afrique",
+      "analysis": "Une bousculade mortelle survenue lors d'un concert à Yaoundé, au Cameroun, a entraîné la mort de plusieurs dizaines de personnes et conduit à l'interpellation des organisateurs. Ce drame a poussé les artistes concernés à annuler la suite de leurs tournées dans la région.",
+      "url": "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
+      "published_at": "2026-12-28T06:32:15+00:00",
+      "sources": "France 24 · Afrique, BBC · Afrique",
+      "source_refs": [
+        {
+          "source": "France 24 · Afrique",
+          "url": "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
+          "published_at": "2026-12-28T06:32:15+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC · Afrique",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T01:13:42+00:00",
           "date_kind": "published"
         }
       ],
@@ -2599,5 +2609,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-29T18:40:16.179419+00:00"
+  "globe_checked_at": "2026-12-30T06:51:36.668799+00:00"
 }
