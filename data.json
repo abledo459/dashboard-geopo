@@ -1,22 +1,93 @@
 {
   "schema_version": 2,
-  "updated_at": "30/12/2026 06:51 UTC",
+  "updated_at": "30/12/2026 23:29 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-30T06:51:36.668799+00:00",
+    "daily_facts": "2026-12-30T23:29:11.689939+00:00",
     "weekly_facts": "2026-12-30T06:51:36.668799+00:00",
-    "france_facts": "2026-12-30T06:51:36.668799+00:00",
+    "france_facts": "2026-12-30T23:29:11.689939+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
     {
-      "location": "New York",
-      "title": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
-      "analysis": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. Washington a justifié son intervention par la nécessité de protéger son territoire face à une menace militaire, tandis que les représentants cubains, russes et chinois ont vivement contesté cette agression jugée contraire au droit international.",
-      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "published_at": "2026-12-30T05:12:18+00:00",
-      "sources": "NY Times, France 24, Le Monde International",
+      "location": "La Havane",
+      "title": "Frappe américaine sur le port de La Havane",
+      "analysis": "Les États-Unis ont mené une frappe aérienne sur le port et une infrastructure navale de La Havane, constituant la première offensive américaine contre Cuba depuis l'année 1961. L'administration américaine justifie cette intervention par la nécessité de neutraliser une menace militaire offensive et de protéger le territoire national, tandis que les autorités cubaines et de nombreux experts jugent ces motifs infondés et dénoncent une agression.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:43:44+00:00",
+      "sources": "BBC World, RFI · Amérique latine, The Guardian · Amérique latine, The Guardian World, MercoPress · Amérique latine",
       "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T11:43:44+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261230-%C3%A9mission-sp%C3%A9ciale-cuba-vos-questions-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
+          "published_at": "2026-12-30T08:45:27+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique latine",
+          "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+          "published_at": "2026-12-30T08:00:13+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-l-arm%C3%A9e-cubaine-pourrait-elle-faire-le-poids-face-aux-forces-am%C3%A9ricaines",
+          "published_at": "2026-12-30T06:32:03+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "published_at": "2026-12-30T06:05:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "MercoPress · Amérique latine",
+          "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "published_at": "2026-12-30T06:04:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CU",
+      "lat": 23.13302,
+      "lon": -82.38304,
+      "geo_precision": "ville",
+      "region": "Amérique latine",
+      "domain": "Securite",
+      "score": "5/5",
+      "target_location": "La Havane",
+      "target_lat": 23.13302,
+      "target_lon": -82.38304,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "New York",
+      "title": "Réunion d'urgence au Conseil de sécurité de l'ONU et réactions internationales après les frappes américaines sur Cuba",
+      "analysis": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. Le représentant américain Mike Waltz a affirmé que les frappes visaient à protéger le territoire américain face à une menace militaire offensive grandissante, déclarant ne pas vouloir faire de Cuba les Houthis des Caraïbes. La Russie a accusé Washington d'imposer ses diktats néocoloniaux à des États souverains. Par ailleurs, le président argentin Javier Milei a exprimé son soutien ferme à l'action américaine, qualifiant le gouvernement cubain de dictature meurtrière lors d'un dîner en Floride.",
+      "url": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "published_at": "2026-12-30T05:51:00+00:00",
+      "sources": "MercoPress · Amérique latine, NY Times, France 24, Le Monde International, Buenos Aires Times · Amérique latine",
+      "source_refs": [
+        {
+          "source": "MercoPress · Amérique latine",
+          "url": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "published_at": "2026-12-30T05:51:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "MercoPress · Amérique latine",
+          "url": "https://en.mercopress.com/2026/12/30/trump-tells-shield-of-the-americas-allies-us-will-do-whatever-is-necessary-on-cuba?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "published_at": "2026-12-30T05:48:00+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "NY Times",
           "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
@@ -34,6 +105,18 @@
           "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
           "published_at": "2026-12-30T05:00:20+00:00",
           "date_kind": "published"
+        },
+        {
+          "source": "Buenos Aires Times · Amérique latine",
+          "url": "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml",
+          "published_at": "2026-12-30T03:37:31+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
+          "published_at": "2026-12-29T11:02:25+00:00",
+          "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
@@ -48,122 +131,152 @@
       "target_lat": 23.13302,
       "target_lon": -82.38304,
       "is_new": true,
-      "id": 1
+      "id": 2,
+      "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+      "editorial_mode": "fusion"
     },
     {
-      "location": "Havana",
-      "title": "Frappes militaires américaines contre Cuba",
-      "analysis": "Les États-Unis ont mené une frappe militaire de précision contre des installations à La Havane, notamment un site militaire et un chantier naval. Le président américain a justifié cette action par la nécessité de cibler le programme de drones et de missiles du pays. Le président cubain a dénoncé une attaque injustifiée reposant sur des prétextes fallacieux, tandis que des élus américains ont critiqué l'absence d'autorisation du Congrès pour cette opération.",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "published_at": "2026-12-28T12:36:03+00:00",
-      "sources": "NY Times, BBC World, The Guardian · Amérique du Nord, The Guardian World, France 24, RFI · Amérique latine",
+      "location": "Riyadh",
+      "title": "Attaques de rebelles houthis contre des sites en Arabie saoudite",
+      "analysis": "Les rebelles houthis du Yémen ont revendiqué des attaques contre quatre sites en Arabie saoudite, incluant deux ports, l'aéroport d'Abha et une centrale électrique à Riyad. Une agence maritime britannique a également rapporté qu'un pétrolier a été touché par un projectile sur la côte de la mer Rouge, sans confirmation immédiate des autorités saoudiennes.",
+      "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "published_at": "2026-12-30T22:30:00+00:00",
+      "sources": "The Guardian World",
       "source_refs": [
         {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "published_at": "2026-12-28T12:36:03+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T12:28:29+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique du Nord",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
-          "published_at": "2026-12-28T12:27:04+00:00",
-          "date_kind": "published"
-        },
-        {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-          "published_at": "2026-12-28T12:15:53+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-washington-frappe-des-installations-soup%C3%A7onn%C3%A9es-d-abriter-du-mat%C3%A9riel-militaire",
-          "published_at": "2026-12-28T09:40:57+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-          "published_at": "2026-12-28T09:04:27+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261228-cuba-presque-70-ans-de-tentatives-am%C3%A9ricaines-pour-faire-tomber-le-r%C3%A9gime",
-          "published_at": "2026-12-28T08:30:11+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
-          "published_at": "2026-12-28T07:27:36+00:00",
+          "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+          "published_at": "2026-12-30T22:30:00+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "CU",
-      "lat": 23.13302,
-      "lon": -82.38304,
+      "country_code": "SA",
+      "lat": 24.68773,
+      "lon": 46.72185,
       "geo_precision": "ville",
-      "region": "Amérique latine",
+      "region": "Moyen-Orient",
       "domain": "Securite",
-      "score": "5/5",
-      "target_location": "Havana",
-      "target_lat": 23.13302,
-      "target_lon": -82.38304,
-      "is_new": false,
-      "id": 2
+      "score": "4/5",
+      "target_location": "Riyadh",
+      "target_lat": 24.68773,
+      "target_lon": 46.72185,
+      "is_new": true,
+      "id": 3
     },
     {
-      "location": "Kherson",
-      "title": "Frappes et situation humanitaire en Ukraine",
-      "analysis": "L'Ukraine a intensifié l'utilisation de ses missiles balistiques et de croisière de fabrication nationale pour frapper des cibles liées à l'armée russe. En parallèle, les infrastructures énergétiques subissent de multiples attaques, privant de nombreux foyers de chauffage et d'électricité, notamment à Kherson et Kiev. Les habitants font face à des conditions hivernales difficiles sur fond de bombardements constants et d'appels à l'évacuation.",
-      "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html",
-      "published_at": "2026-12-28T10:03:16+00:00",
-      "sources": "Le Monde International, BBC World, RFI · Europe, France 24 · Europe",
+      "location": "Tripoli",
+      "title": "Frappe israélienne au nord du Liban contre un véhicule civil",
+      "analysis": "L'armée israélienne a mené une frappe aérienne visant un car civil dans la région de Tripoli au nord du Liban, affirmant qu'il transportait des armements destinés au Hezbollah. Cette version a été formellement démentie tant par le mouvement libanais que par l'armée du Liban, qui n'ont relevé aucune arme lors de l'inspection.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "published_at": "2026-12-30T20:40:36+00:00",
+      "sources": "Al Jazeera, RFI · Moyen-Orient",
       "source_refs": [
         {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html",
-          "published_at": "2026-12-28T10:03:16+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+          "published_at": "2026-12-30T20:40:36+00:00",
           "date_kind": "published"
         },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah",
+          "published_at": "2026-12-30T15:59:53+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "LB",
+      "lat": 34.43352,
+      "lon": 35.84415,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Ankara",
+      "title": "La Turquie se sépare de ses systèmes S-400 dans l'optique d'acquérir des F-35",
+      "analysis": "Le ministère turc de la Défense a officialisé le retrait du territoire turc du système de défense antiaérienne russe S-400. Cette décision majeure constitue un rapprochement avec Washington visant à réintégrer le programme d'avions de chasse F-35 et à normaliser les liens avec les partenaires de l'Otan.",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+      "published_at": "2026-12-30T19:59:42+00:00",
+      "sources": "NY Times, RFI · Moyen-Orient",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+          "published_at": "2026-12-30T19:59:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
+          "published_at": "2026-12-30T17:23:46+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "TR",
+      "lat": 39.91987,
+      "lon": 32.85427,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "Washington",
+      "target_lat": 38.89511,
+      "target_lon": -77.03637,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "Kiev",
+      "title": "Échange de prisonniers et frappes entre la Russie et l'Ukraine avant le Nouvel An",
+      "analysis": "L'Ukraine et la Russie ont annoncé un échange de 1400 prisonniers, soit 700 de chaque camp, prévu pour le mercredi 30 décembre. Ce développement intervient alors que des frappes russes et ukrainiennes se poursuivent. De multiples explosions ont retenti à Kiev et des attaques sur des infrastructures ont privé des villes d'électricité, bloquant notamment des mineurs sous terre.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T11:29:11+00:00",
+      "sources": "BBC World, France 24, France 24 · Europe, RFI · Europe",
+      "source_refs": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T23:05:52+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T11:29:11+00:00",
           "date_kind": "published"
         },
         {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261227-ukraine-des-habitants-de-kherson-pris-au-pi%C3%A8ge-de-l-hiver-et-des-drones",
-          "published_at": "2026-12-27T23:00:05+00:00",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
+          "published_at": "2026-12-30T04:55:03+00:00",
           "date_kind": "published"
         },
         {
           "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
-          "published_at": "2026-12-27T21:16:33+00:00",
+          "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+          "published_at": "2026-12-30T00:09:55+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
+          "published_at": "2026-12-29T12:54:36+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "UA",
-      "lat": 46.63695,
-      "lon": 32.61458,
+      "lat": 50.45466,
+      "lon": 30.5238,
       "geo_precision": "ville",
       "region": "Europe",
       "domain": "Securite",
-      "score": "5/5",
-      "is_new": false,
-      "id": 3
+      "score": "4/5",
+      "target_location": "Moscou",
+      "target_lat": 55.75204,
+      "target_lon": 37.61781,
+      "is_new": true,
+      "id": 6
     },
     {
       "location": "Séoul",
@@ -197,8 +310,8 @@
       "target_location": "Pyongyang",
       "target_lat": 39.03385,
       "target_lon": 125.75432,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Corée du Nord",
@@ -226,8 +339,8 @@
       "target_location": "États-Unis",
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 8
     },
     {
       "location": "Yaoundé",
@@ -271,7 +384,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 6
+      "id": 9
     },
     {
       "location": "Côte d'Ivoire",
@@ -300,7 +413,7 @@
       "target_lat": 18.98035,
       "target_lon": -72.28037784598214,
       "is_new": false,
-      "id": 7
+      "id": 10
     },
     {
       "location": "Dacca",
@@ -347,7 +460,7 @@
       "target_lat": 28.62137,
       "target_lon": 77.2148,
       "is_new": false,
-      "id": 8
+      "id": 11
     },
     {
       "location": "Finlande",
@@ -376,7 +489,7 @@
       "target_lat": 64.93895,
       "target_lon": 27.42220129478817,
       "is_new": false,
-      "id": 9
+      "id": 12
     },
     {
       "location": "Khartoum",
@@ -417,33 +530,7 @@
       "target_lat": 9.16385,
       "target_lon": 36.94892803677328,
       "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "Israël",
-      "title": "Demande d'enquête contre Benyamin Netanyahu en Israël",
-      "analysis": "Le ministre de la Défense Avigdor Liberman demande une enquête pénale contre l'ancien Premier ministre Benyamin Netanyahu, l'accusant d'avoir ordonné des préparatifs de frappes contre l'Iran sans l'aval du gouvernement. Netanyahu rejette ces accusations, affirmant que ses successeurs ont annulé l'opération.",
-      "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261229-isra%C3%ABl-netanyahu-a-t-il-pr%C3%A9par%C3%A9-une-attaque-contre-l-iran-avant-son-d%C3%A9part",
-      "published_at": "2026-12-29T09:05:55+00:00",
-      "sources": "RFI · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261229-isra%C3%ABl-netanyahu-a-t-il-pr%C3%A9par%C3%A9-une-attaque-contre-l-iran-avant-son-d%C3%A9part",
-          "published_at": "2026-12-29T09:05:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IL",
-      "lat": 31.44395,
-      "lon": 34.66453903061225,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 11
+      "id": 13
     },
     {
       "location": "Benghazi",
@@ -469,192 +556,44 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 12
-    },
-    {
-      "location": "Téhéran",
-      "title": "Réaction de l'Iran à une proposition de dialogue direct des États-Unis",
-      "analysis": "L'Iran a qualifié de « propagande » une proposition de dialogue direct transmise début décembre par les États-Unis. Téhéran accueille froidement cette initiative et y voit une préparation en vue d'une nouvelle attaque, rappelant de précédentes offensives en pleines négociations.",
-      "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-      "published_at": "2026-12-28T17:16:46+00:00",
-      "sources": "The Guardian · Moyen-Orient, RFI · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "The Guardian · Moyen-Orient",
-          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-          "published_at": "2026-12-28T17:16:46+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-iran-washington-propose-un-dialogue-direct-t%C3%A9h%C3%A9ran-d%C3%A9nonce-une-guerre-psychologique",
-          "published_at": "2026-12-28T15:39:39+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IR",
-      "lat": 35.69439,
-      "lon": 51.42151,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "target_location": "Washington",
-      "target_lat": 38.89511,
-      "target_lon": -77.03637,
-      "is_new": false,
-      "id": 13
-    },
-    {
-      "location": "Schwäbisch Gmünd",
-      "title": "Importations de machines chinoises en Allemagne",
-      "analysis": "Le fabricant de robots chinois Estun s'est implanté dans les anciens locaux de Bosch en Bade-Wurtemberg, illustrant un tournant économique majeur. En raison de la crise industrielle qu'elle traverse, l'Allemagne devrait pour la première fois importer davantage de machines industrielles de Chine qu'elle n'en exporte vers ce pays, marquant un renversement historique dans la balance commerciale bilatérale de ce secteur clé.",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
-      "published_at": "2026-12-28T12:38:31+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
-          "published_at": "2026-12-28T12:38:31+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "DE",
-      "lat": 48.79947,
-      "lon": 9.79809,
-      "geo_precision": "ville",
-      "region": "Europe",
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "target_location": "Chine",
-      "target_lat": 36.90565,
-      "target_lon": 91.35051014313387,
-      "is_new": false,
       "id": 14
     },
     {
-      "location": "Serbie",
-      "title": "Élection présidentielle en Serbie",
-      "analysis": "Radomir Saicic, candidat de la Liste étudiante, a remporté l'élection présidentielle anticipée en Serbie dès le premier tour avec une large majorité des suffrages, selon des données préliminaires et officielles. Ce scrutin, marqué par une faible participation, fait suite à une période de mobilisation contre la corruption et à des explosions survenues dans une usine d'armement.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
-      "published_at": "2026-12-28T10:30:17+00:00",
-      "sources": "France 24, BBC World, France 24 · Europe, RFI · Europe",
+      "location": "Cuba",
+      "title": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
+      "analysis": "Le président américain Donald Trump a défendu mardi soir sa décision d'attaquer Cuba lors d'un sommet en Floride réunissant des alliés d'Amérique latine. Il a promis d'éradiquer le communisme dans la région et de libérer l'île caraïbéenne. Cette intervention a provoqué des réactions contrastées et l'isolement des États-Unis, souligné lors d'une réunion d'urgence du Conseil de sécurité de l'ONU, tandis que Washington affirme être en pourparlers avec La Havane et que le président Miguel Diaz-Canel assure que Cuba ne se rendra pas.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
+      "published_at": "2026-12-30T12:01:41+00:00",
+      "sources": "France 24, RFI · Amérique latine, Le Monde International",
       "source_refs": [
         {
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
-          "published_at": "2026-12-28T10:30:17+00:00",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
+          "published_at": "2026-12-30T12:01:41+00:00",
           "date_kind": "published"
         },
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T03:10:33+00:00",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
+          "published_at": "2026-12-30T11:08:05+00:00",
           "date_kind": "published"
         },
         {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
-          "published_at": "2026-12-27T20:38:08+00:00",
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+          "published_at": "2026-12-30T05:18:49+00:00",
           "date_kind": "published"
         },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
-          "published_at": "2026-12-27T20:29:26+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "RS",
-      "lat": 44.19829415090177,
-      "lon": 19.900707742361366,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": false,
-      "id": 15
-    },
-    {
-      "location": "Pékin",
-      "title": "Implantation croissante de la Chine en Antarctique",
-      "analysis": "La Chine accélère son implantation en Antarctique avec le projet d'ouvrir une sixième station de recherche d'ici 2028. Cette montée en puissance suscite l'inquiétude des Occidentaux, États-Unis en tête, en raison des convoitises stratégiques et économiques associées au continent blanc, au-delà de la simple recherche scientifique.",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-en-antarctique-les-ambitions-grandissantes-de-la-chine-inqui%C3%A8tent-les-occidentaux",
-      "published_at": "2026-12-28T09:46:22+00:00",
-      "sources": "RFI · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-en-antarctique-les-ambitions-grandissantes-de-la-chine-inqui%C3%A8tent-les-occidentaux",
-          "published_at": "2026-12-28T09:46:22+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CN",
-      "lat": 39.9075,
-      "lon": 116.39723,
-      "geo_precision": "ville",
-      "region": "Asie-Pacifique",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "target_location": "États-Unis",
-      "target_lat": 37.2472,
-      "target_lon": -104.32884017577709,
-      "is_new": false,
-      "id": 16
-    },
-    {
-      "location": "États-Unis",
-      "title": "Le président américain refuse de signer la loi sur les puces électroniques tout en la laissant avancer",
-      "analysis": "Le président américain a annoncé qu'il ne signerait pas la loi de modernisation des contrôles à l'exportation de 2026, qu'il juge inutile et dommageable pour les relations avec la Chine. Toutefois, il a choisi de ne pas y apposer son veto, permettant ainsi à cette législation visant à durcir les contrôles sur les exportations de puces d'entrer en vigueur.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-28T08:29:23+00:00",
-      "sources": "BBC World, The Guardian · Amérique du Nord",
-      "source_refs": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T08:29:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique du Nord",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-          "published_at": "2026-12-28T00:39:46+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "target_location": "China",
-      "target_lat": 36.90565,
-      "target_lon": 91.35051014313387,
-      "is_new": false,
-      "id": 17
-    },
-    {
-      "location": "Cuba",
-      "title": "EN DIRECT, Cuba : « Le peuple cubain mérite de pouvoir déterminer qui le dirige », selon Marco Rubio",
-      "analysis": "Extrait RSS dans sa langue originale : « Nous ne voulons pas de mainmise. Nous ne voulons pas de domination », a déclaré le chef de la…",
-      "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html",
-      "published_at": "2026-12-30T06:47:12+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
         {
           "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-selon-marco-rubio_6826037_3210.html",
-          "published_at": "2026-12-30T06:47:12+00:00",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/30/guy-sorman-essayiste-ce-que-recherche-donald-trump-a-cuba-c-est-une-splendide-petite-guerre-qui-ferait-oublier-tous-ses-autres-echecs_6826557_3232.html",
+          "published_at": "2026-12-30T05:00:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
+          "published_at": "2026-12-29T20:52:58+00:00",
           "date_kind": "published"
         }
       ],
@@ -666,51 +605,127 @@
       "region": "Amérique latine",
       "domain": "Diplomatie",
       "score": "3/5",
-      "editorial_mode": "rss_excerpt",
+      "editorial_mode": "fusion",
       "is_new": true,
-      "id": 18
+      "id": 15,
+      "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun"
     },
     {
-      "location": "Mokha",
-      "title": "Frappes aériennes saoudiennes à Mokha au Yémen",
-      "analysis": "Des frappes attribuées à l'Arabie saoudite ont touché la ville portuaire de Mokha au Yémen, faisant des dizaines de morts selon les Houthis. L'Arabie saoudite n'a pas commenté ces affirmations dans un contexte d'opérations soutenues par Riyad.",
-      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-      "published_at": "2026-12-29T16:47:42+00:00",
-      "sources": "NY Times",
+      "location": "La Guaira",
+      "title": "Situation humanitaire critique au Venezuela six mois après un séisme",
+      "analysis": "Six mois après le double tremblement de terre ayant frappé l'État de La Guaira dans le nord du Venezuela, des centaines de personnes continuent de vivre sous des tentes faute de logement stable. Bien que la présidente par intérim Delcy Rodriguez ait promis un relogement total, les associations et les habitants constatent sur place l'absence d'amélioration concrète de leurs conditions de vie.",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-vivre-ici-c-est-un-cauchemar-six-mois-apr%C3%A8s-le-s%C3%A9isme-les-v%C3%A9n%C3%A9zu%C3%A9liens-toujours-sans-logement-stable",
+      "published_at": "2026-12-30T11:03:13+00:00",
+      "sources": "RFI · Amérique latine",
       "source_refs": [
         {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-          "published_at": "2026-12-29T16:47:42+00:00",
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-vivre-ici-c-est-un-cauchemar-six-mois-apr%C3%A8s-le-s%C3%A9isme-les-v%C3%A9n%C3%A9zu%C3%A9liens-toujours-sans-logement-stable",
+          "published_at": "2026-12-30T11:03:13+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "YE",
-      "lat": 13.31814,
-      "lon": 43.24991,
+      "country_code": "VE",
+      "lat": 10.60156,
+      "lon": -66.93293,
       "geo_precision": "ville",
-      "region": "Moyen-Orient",
+      "region": "Amérique latine",
       "domain": "Securite",
       "score": "3/5",
-      "target_location": "Mokha",
-      "target_lat": 13.31814,
-      "target_lon": 43.24991,
-      "is_new": false,
+      "is_new": true,
+      "id": 16
+    },
+    {
+      "location": "Espagne",
+      "title": "Investiture du conservateur Alberto Núñez Feijóo en Espagne",
+      "analysis": "Le roi d'Espagne Felipe VI a chargé le conservateur Alberto Núñez Feijóo, vainqueur des élections législatives de fin novembre, de former un gouvernement. Les négociations ont été lancées avec le parti Vox afin de déterminer si et dans quelle mesure les extrémistes entreront au gouvernement, en vue d'une soumission à l'investiture les 12 et 13 janvier.",
+      "url": "https://www.rfi.fr/fr/europe/20261230-espagne-charg%C3%A9-de-former-un-gouvernement-par-le-roi-le-conservateur-alberto-nu%C3%B1ez-feijoo-lance-les-n%C3%A9gociations-avec-vox",
+      "published_at": "2026-12-30T08:55:54+00:00",
+      "sources": "RFI · Europe",
+      "source_refs": [
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261230-espagne-charg%C3%A9-de-former-un-gouvernement-par-le-roi-le-conservateur-alberto-nu%C3%B1ez-feijoo-lance-les-n%C3%A9gociations-avec-vox",
+          "published_at": "2026-12-30T08:55:54+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "ES",
+      "lat": 39.91257373738061,
+      "lon": -2.37893436145349,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 17
+    },
+    {
+      "location": "Naypyidaw",
+      "title": "Consultations de paix en Birmanie sur fond de boycott et d'offensives",
+      "analysis": "À l'approche d'une conférence nationale de paix, le régime militaire birman multiplie des consultations locales dans plusieurs villes. Cette démarche du dirigeant Min Aung Hlaing se heurte toutefois au boycott de puissants groupes armés ethniques et à la poursuite des combats sur le terrain.",
+      "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
+      "published_at": "2026-12-29T16:08:00+00:00",
+      "sources": "RFI · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
+          "published_at": "2026-12-29T16:08:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "MM",
+      "lat": 19.745,
+      "lon": 96.12972,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 18
+    },
+    {
+      "location": "Royaume-Uni",
+      "title": "Intention de mise sous administration pour Poundstretcher au Royaume-Uni",
+      "analysis": "La chaîne de distribution britannique Poundstretcher, propriété d'une entreprise américaine, a déposé un avis d'intention de nommer des administrateurs après l'échec de la recherche d'un repreneur, menaçant des milliers d'emplois dans le commerce de détail.",
+      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "published_at": "2026-12-29T11:27:12+00:00",
+      "sources": "The Guardian World",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+          "published_at": "2026-12-29T11:27:12+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "GB",
+      "lat": 54.2991,
+      "lon": -1.3576822315855188,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Commerce/Tech",
+      "score": "3/5",
+      "is_new": true,
       "id": 19
     },
     {
       "location": "États-Unis",
-      "title": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
-      "analysis": "Extrait RSS dans sa langue originale : 🇨🇺 Quelques heures après les frappes américaines sur Cuba, le président Miguel Diaz-Canel a pris la parole lors d’un rassemblement…",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
-      "published_at": "2026-12-29T11:02:25+00:00",
+      "title": "Cuba : des manifestations contre l'intervention américaine",
+      "analysis": "Extrait RSS dans sa langue originale : Des milliers de personnes ont manifesté dans plusieurs grandes villes des États-Unis et d'Europe pour dénoncer l'intervention militaire américaine à…",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine",
+      "published_at": "2026-12-29T09:40:49+00:00",
       "sources": "France 24",
       "source_refs": [
         {
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-ici-personne-ne-se-rend-merde-le-message-de-cuba-aux-%C3%A9tats-unis-apr%C3%A8s-les-frappes",
-          "published_at": "2026-12-29T11:02:25+00:00",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine",
+          "published_at": "2026-12-29T09:40:49+00:00",
           "date_kind": "published"
         }
       ],
@@ -720,102 +735,53 @@
       "lon": -104.32884017577709,
       "geo_precision": "pays",
       "region": "Amérique du Nord",
-      "domain": "Diplomatie",
+      "domain": "Securite",
       "score": "3/5",
       "editorial_mode": "rss_excerpt",
       "is_new": true,
       "id": 20
     },
     {
-      "location": "Melbourne",
-      "title": "Risques d'incendies extrêmes en Australie",
-      "analysis": "Une vague de chaleur extrême entraîne des prévisions de risques d'incendies de forêt catastrophiques dans les États de Victoria et d'Australie-Méridionale. Les autorités locales alertent sur des conditions météorologiques ingérables, conduisant à l'annulation partielle de festivals de musique et à des appels pressants à l'évacuation.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "published_at": "2026-12-28T09:07:05+00:00",
-      "sources": "The Guardian World, The Guardian · Océanie",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-          "published_at": "2026-12-28T09:07:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Océanie",
-          "url": "https://www.theguardian.com/australia-news/video/2026/dec/28/uncontrollable-unpredictable-fire-conditions-expected-for-victoria-commissioner-says-video",
-          "published_at": "2026-12-28T04:27:50+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "AU",
-      "lat": -37.814,
-      "lon": 144.96332,
-      "geo_precision": "ville",
-      "region": "Océanie",
-      "domain": "Climat",
-      "score": "3/5",
-      "is_new": false,
-      "id": 21
-    },
-    {
-      "location": "Haïti",
-      "title": "Élections en Haïti : publication des listes provisoires",
-      "analysis": "Le Conseil électoral provisoire d'Haïti a franchi une nouvelle étape dans le processus électoral en publiant la liste préliminaire des candidats agréés pour les scrutins à venir. Dix-neuf candidats à la présidence ont été retenus sur un total de trente et un inscrits, tandis que plusieurs personnalités ont été écartées.",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-ha%C3%AFti-les-autorit%C3%A9s-publient-la-liste-des-candidats-autoris%C3%A9s-aux-%C3%A9lections-pr%C3%A9sidentielles-et-l%C3%A9gislatives",
-      "published_at": "2026-12-28T08:13:11+00:00",
+      "location": "Canada",
+      "title": "Pourquoi le Canada est l’autre victime des frappes américaines sur Cuba",
+      "analysis": "Extrait RSS dans sa langue originale : Les frappes américaines sur Cuba ajoutent à l'incertitude pour des centaines de travailleurs canadiens. Contrairement aux États-Unis, le Canada n'a…",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
+      "published_at": "2026-12-29T08:31:01+00:00",
       "sources": "RFI · Amérique latine",
       "source_refs": [
         {
           "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-ha%C3%AFti-les-autorit%C3%A9s-publient-la-liste-des-candidats-autoris%C3%A9s-aux-%C3%A9lections-pr%C3%A9sidentielles-et-l%C3%A9gislatives",
-          "published_at": "2026-12-28T08:13:11+00:00",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
+          "published_at": "2026-12-29T08:31:01+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "HT",
-      "lat": 18.98035,
-      "lon": -72.28037784598214,
+      "country_code": "CA",
+      "lat": 56.83665,
+      "lon": -110.44116172824923,
       "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Diplomatie",
+      "region": "Amérique du Nord",
+      "domain": "Securite",
       "score": "3/5",
-      "is_new": false,
-      "id": 22
+      "editorial_mode": "rss_excerpt",
+      "is_new": true,
+      "id": 21
     }
   ],
   "france_facts": [
     {
       "location": "France",
-      "title": "Cyril Hanouna élu animateur préféré des Français",
-      "summary": "L'animateur Cyril Hanouna a été élu animateur préféré des Français dans le cadre d'un sondage de référence. Il apparaît également aux côtés de Karine Le Marchand à la suite d'une réconciliation saluée.",
-      "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-elu-animateur-prefere-j-aime-la-france-et-les-francais-20261230",
-      "published_at": "2026-12-30T06:49:16+00:00",
-      "sources": "Le Figaro",
+      "title": "Oppositions sur le Farm Bill américain et les appellations protégées",
+      "summary": "La ministre de l'Agriculture s'oppose à la nouvelle loi américaine menaçant les indications géographiques françaises.",
+      "url": "https://www.sudouest.fr/economie/camembert-tomme-et-munster-les-fromages-francais-et-le-gouvernement-s-opposent-a-la-farm-bill-de-trump-qui-autorise-l-utilisation-des-noms-d-appellations-protegees-32067498.php",
+      "published_at": "2026-12-30T22:11:31+00:00",
+      "sources": "Sud Ouest",
       "source_refs": [
         {
-          "source": "Le Figaro",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-elu-animateur-prefere-j-aime-la-france-et-les-francais-20261230",
-          "published_at": "2026-12-30T06:49:16+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-et-karine-le-marchand-on-s-est-faches-tres-fort-et-on-a-eu-du-mal-a-revenir-en-arriere-20261230",
-          "published_at": "2026-12-30T06:45:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/cyril-hanouna-karine-le-marchand-du-triomphe-a-la-reconciliation-20261230",
-          "published_at": "2026-12-30T06:33:10+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/sondage-tv-magazine-decouvrez-le-classement-complet-des-personnalites-tele-preferees-des-francais-en-2026-20261230",
-          "published_at": "2026-12-30T06:32:47+00:00",
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/economie/camembert-tomme-et-munster-les-fromages-francais-et-le-gouvernement-s-opposent-a-la-farm-bill-de-trump-qui-autorise-l-utilisation-des-noms-d-appellations-protegees-32067498.php",
+          "published_at": "2026-12-30T22:11:31+00:00",
           "date_kind": "published"
         }
       ],
@@ -831,16 +797,34 @@
     },
     {
       "location": "France",
-      "title": "La rentrée littéraire de janvier sous le signe de la fiction",
-      "summary": "Plus de 550 romans sont publiés pour la rentrée littéraire d'hiver afin de distraire des lecteurs engagés dans la campagne présidentielle. Cette offre vise à offrir une parenthèse de déconnexion.",
-      "url": "https://www.sudouest.fr/culture/litterature/rentree-litteraire-de-janvier-550-romans-pour-se-deconnecter-de-l-actualite-en-se-plongeant-dans-la-fiction-32061737.php",
-      "published_at": "2026-12-30T06:36:16+00:00",
-      "sources": "Sud Ouest",
+      "title": "Disparition d'un narcotrafiquant libéré par erreur",
+      "summary": "Un important narcotrafiquant libéré à la suite d'une erreur judiciaire est introuvable depuis Noël, suscitant de vives réactions.",
+      "url": "https://www.bfmtv.com/police-justice/video-s-il-se-prend-un-nouveau-telephone-c-est-la-que-sera-la-faille-david-desclos-ancien-detenu-devenu-comedien-reagit-a-l-affaire-du-narcotrafiquant-libere-en-raison-d-une-erreur-judiciaire_VN-202612300542.html",
+      "published_at": "2026-12-30T22:11:07+00:00",
+      "sources": "BFMTV Police Justice, Le Figaro",
       "source_refs": [
         {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/culture/litterature/rentree-litteraire-de-janvier-550-romans-pour-se-deconnecter-de-l-actualite-en-se-plongeant-dans-la-fiction-32061737.php",
-          "published_at": "2026-12-30T06:36:16+00:00",
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-s-il-se-prend-un-nouveau-telephone-c-est-la-que-sera-la-faille-david-desclos-ancien-detenu-devenu-comedien-reagit-a-l-affaire-du-narcotrafiquant-libere-en-raison-d-une-erreur-judiciaire_VN-202612300542.html",
+          "published_at": "2026-12-30T22:11:07+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-narcotrafiquant-libere-de-prison-en-raison-d-un-erreur-judiciaire-on-euphemise-en-parlant-de-dysfonctionnement-alors-que-c-est-une-faute-grave-estime-maitre-carbon-de-seze-avocat-penaliste_VN-202612300537.html",
+          "published_at": "2026-12-30T21:58:11+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-liberation-par-erreur-d-un-narcotrafiquant-il-y-a-eu-manifestement-un-dysfonctionnement-explique-natacha-aubeneau-presidente-de-l-union-syndicale-des-magistrats_VN-202612300538.html",
+          "published_at": "2026-12-30T21:57:17+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230",
+          "published_at": "2026-12-30T21:12:00+00:00",
           "date_kind": "published"
         }
       ],
@@ -856,28 +840,34 @@
     },
     {
       "location": "France",
-      "title": "Cyberattaque des sites de l'Assemblée nationale et du cadastre",
-      "summary": "Les sites de l'Assemblée nationale et des élections législatives ont été victimes d'une cyberattaque. Par ailleurs, des millions de propriétaires pourraient être concernés par le piratage des services du cadastre.",
-      "url": "https://www.midilibre.fr/2026/12/30/un-ecran-noir-et-un-etrange-message-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dune-cyberattaque-en-pleine-nuit-13724859.php",
-      "published_at": "2026-12-30T06:28:22+00:00",
-      "sources": "Midi Libre, Le Figaro, franceinfo Politique",
+      "title": "Validation du budget 2027 par le Conseil constitutionnel",
+      "summary": "Le Conseil constitutionnel a validé l'essentiel du budget de l'État pour 2027 tout en censurant la taxe lapin.",
+      "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+      "published_at": "2026-12-30T22:01:06+00:00",
+      "sources": "RFI France, Le Monde Politique, Sud Ouest, L'Indépendant",
       "source_refs": [
         {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/30/un-ecran-noir-et-un-etrange-message-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dune-cyberattaque-en-pleine-nuit-13724859.php",
-          "published_at": "2026-12-30T06:28:22+00:00",
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+          "published_at": "2026-12-30T22:01:06+00:00",
           "date_kind": "published"
         },
         {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229",
-          "published_at": "2026-12-30T06:24:15+00:00",
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+          "published_at": "2026-12-30T19:39:41+00:00",
           "date_kind": "published"
         },
         {
-          "source": "franceinfo Politique",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D",
-          "published_at": "2026-12-30T05:21:43+00:00",
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/economie/finances/budget-2027-le-conseil-constitutionnel-valide-l-essentiel-des-textes-et-des-mesures-mais-censure-la-taxe-lapin-32066714.php",
+          "published_at": "2026-12-30T19:25:49+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/30/budgets-de-letat-et-de-la-secu-2027-les-textes-valides-par-le-conseil-constitutionnel-la-taxe-lapin-censuree-13725648.php",
+          "published_at": "2026-12-30T19:18:38+00:00",
           "date_kind": "published"
         }
       ],
@@ -892,85 +882,72 @@
       "id": 3
     },
     {
-      "location": "France",
-      "title": "Débat sur la raréfaction des distributeurs de billets dans les communes",
-      "summary": "La diminution du nombre de distributeurs de billets en métropole inquiète les commerçants et les habitants des zones rurales. Le Sénat a récemment rejeté une proposition de loi garantissant l'accès aux espèces.",
-      "url": "https://www.midilibre.fr/2026/12/30/disparition-des-distributeurs-de-billets-sils-nous-lenlevent-tous-les-commercants-sont-morts-pourquoi-les-villages-ne-sont-pas-prets-a-se-passer-des-13703090.php",
-      "published_at": "2026-12-30T06:02:02+00:00",
-      "sources": "Midi Libre",
+      "location": "Lorient",
+      "title": "Placement d'un enfant des gens du voyage à Lorient",
+      "summary": "Le tribunal de Lorient a ordonné le placement d'un enfant de neuf ans chez sa tante.",
+      "url": "https://www.bfmtv.com/police-justice/le-tribunal-de-lorient-ordonne-le-placement-de-denzel-enfant-issu-de-la-communaute-des-gens-du-voyage-chez-sa-tante_AD-202612300539.html",
+      "published_at": "2026-12-30T22:00:18+00:00",
+      "sources": "BFMTV Police Justice",
       "source_refs": [
         {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/30/disparition-des-distributeurs-de-billets-sils-nous-lenlevent-tous-les-commercants-sont-morts-pourquoi-les-villages-ne-sont-pas-prets-a-se-passer-des-13703090.php",
-          "published_at": "2026-12-30T06:02:02+00:00",
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/le-tribunal-de-lorient-ordonne-le-placement-de-denzel-enfant-issu-de-la-communaute-des-gens-du-voyage-chez-sa-tante_AD-202612300539.html",
+          "published_at": "2026-12-30T22:00:18+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
+      "lat": 47.74817,
+      "lon": -3.37177,
+      "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": true,
       "id": 4
     },
     {
-      "location": "Cannes",
-      "title": "Assassinat de Joseph Menconi à Cannes",
-      "summary": "Joseph Menconi, figure du grand banditisme corse, a été assassiné par balles en plein centre-ville de Cannes au volant de son véhicule. Son passager a été hospitalisé sous escorte et un suspect a été interpellé.",
-      "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
-      "published_at": "2026-12-30T05:20:46+00:00",
-      "sources": "Le Figaro, Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
-          "published_at": "2026-12-30T05:20:46+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
-          "published_at": "2026-12-30T04:00:02+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229",
-          "published_at": "2026-12-29T23:33:49+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.55135,
-      "lon": 7.01275,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 5
-    },
-    {
       "location": "France",
-      "title": "Hausse des prix du tabac et nouvelles règles de stationnement",
-      "summary": "Plusieurs mesures entrent en vigueur, incluant l'augmentation du prix de certaines marques de cigarettes ainsi qu'une contravention pour les stationnements à proximité des passages piétons.",
-      "url": "https://www.lindependant.fr/2026/12/30/stationnement-a-partir-du-1er-janvier-2027-vous-risquez-une-amende-de-135-euros-si-vous-vous-garez-sur-ces-places-pourtant-tracees-au-sol-13724087.php",
-      "published_at": "2026-12-30T05:05:02+00:00",
-      "sources": "L'Indépendant",
+      "title": "Vague de cyberattaques contre des sites institutionnels français",
+      "summary": "Après le cadastre et le ministère de l'Intérieur, les sites de l'Assemblée nationale ont été visés par une vague de cyberattaques d'une ampleur inédite.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+      "published_at": "2026-12-30T20:54:23+00:00",
+      "sources": "France 24 France, franceinfo Faits divers, franceinfo Politique, BFMTV Police Justice, Midi Libre, Le Figaro",
       "source_refs": [
         {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/30/stationnement-a-partir-du-1er-janvier-2027-vous-risquez-une-amende-de-135-euros-si-vous-vous-garez-sur-ces-places-pourtant-tracees-au-sol-13724087.php",
-          "published_at": "2026-12-30T05:05:02+00:00",
+          "source": "France 24 France",
+          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
+          "published_at": "2026-12-30T20:54:23+00:00",
           "date_kind": "published"
         },
         {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/30/jusqua-140-euro-en-plus-marlboro-philip-morris-camelle-prix-de-ces-marques-de-cigarettes-augmente-au-1er-janvier-2027-13724038.php",
-          "published_at": "2026-12-30T05:04:02+00:00",
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-30T11:52:33+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-30T11:43:48+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-site-de-l-assemblee-nationale-cadastre-les-cyberattaques-se-multiplient-en-france_VN-202612300290.html",
+          "published_at": "2026-12-30T11:08:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/30/un-ecran-noir-et-un-etrange-message-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dune-cyberattaque-en-pleine-nuit-13724859.php",
+          "published_at": "2026-12-30T06:28:22+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229",
+          "published_at": "2026-12-30T06:24:15+00:00",
           "date_kind": "published"
         }
       ],
@@ -979,6 +956,31 @@
       "lat": 46.707908051514636,
       "lon": 4.872993640960336,
       "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 5
+    },
+    {
+      "location": "Lunel",
+      "title": "Reconnaissance de l'état de catastrophe naturelle à Lunel",
+      "summary": "La commune de Lunel a été reconnue en état de catastrophe naturelle à la suite d'inondations survenues en octobre.",
+      "url": "https://www.midilibre.fr/2026/12/30/cest-desormais-officiel-lunel-reconnue-en-etat-de-catastrophe-naturelle-apres-les-inondations-du-20-octobre-dernier-13725631.php",
+      "published_at": "2026-12-30T20:42:57+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/30/cest-desormais-officiel-lunel-reconnue-en-etat-de-catastrophe-naturelle-apres-les-inondations-du-20-octobre-dernier-13725631.php",
+          "published_at": "2026-12-30T20:42:57+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.67778,
+      "lon": 4.13611,
+      "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
       "is_new": true,
@@ -986,16 +988,22 @@
     },
     {
       "location": "France",
-      "title": "Prévisions de la tempête Eric et perturbations climatiques",
-      "summary": "Une tempête nommée Eric est annoncée avec des vents violents attendus sur les côtes atlantiques. Cette perturbation marque une fin de semaine très agitée sur le territoire.",
-      "url": "https://www.lindependant.fr/2026/12/30/une-tempete-eric-en-preparation-pour-le-nouvel-an-vents-a-250-kmh-neige-en-plaine-le-1er-janvier-prevoit-detre-la-journee-la-plus-agitee-de-la-semaine-13723944.php",
-      "published_at": "2026-12-30T05:02:02+00:00",
-      "sources": "L'Indépendant",
+      "title": "Loi élargissant l'indemnisation des victimes d'essais nucléaires",
+      "summary": "Le Conseil constitutionnel a validé l'essentiel de la loi prévoyant une présomption d'exposition pour les victimes des essais nucléaires.",
+      "url": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2026-12-30T20:08:32+00:00",
+      "sources": "franceinfo France, Le Monde Société",
       "source_refs": [
         {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/30/une-tempete-eric-en-preparation-pour-le-nouvel-an-vents-a-250-kmh-neige-en-plaine-le-1er-janvier-prevoit-detre-la-journee-la-plus-agitee-de-la-semaine-13723944.php",
-          "published_at": "2026-12-30T05:02:02+00:00",
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-30T20:08:32+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
+          "published_at": "2026-12-30T20:02:13+00:00",
           "date_kind": "published"
         }
       ],
@@ -1004,23 +1012,91 @@
       "lat": 46.707908051514636,
       "lon": 4.872993640960336,
       "geo_precision": "pays",
-      "category": "fait_divers",
+      "category": "importante",
       "is_abroad": false,
       "is_new": true,
       "id": 7
     },
     {
-      "location": "France",
-      "title": "Vœux d'Emmanuel Macron pour la nouvelle année",
-      "summary": "Le président Emmanuel Macron s'apprête à présenter ses vœux aux Français dans un exercice sans promesse directe. Cette allocution s'inscrit dans la lignée des traditions observées par ses prédécesseurs.",
-      "url": "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "sources": "Sud Ouest",
+      "location": "Valence",
+      "title": "Fusillade mortelle à Valence sur fond de narcotrafic",
+      "summary": "Trois jeunes ont été placés en détention provisoire après des tirs mortels visant à intimider la population dans un quartier.",
+      "url": "https://www.bfmtv.com/police-justice/l-ouverture-du-feu-avait-pour-but-l-intimidation-trois-jeunes-places-en-detention-provisoire-apres-la-mort-d-un-homme-a-valence_AD-202612300501.html",
+      "published_at": "2026-12-30T19:44:56+00:00",
+      "sources": "BFMTV Police Justice, franceinfo France",
       "source_refs": [
         {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/politique/emmanuel-macron/derniers-voeux-de-macron-aux-francais-comme-pour-mitterrand-et-hollande-avant-lui-une-bonne-annee-sans-promesse-32058989.php",
-          "published_at": "2026-12-30T05:00:00+00:00",
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/l-ouverture-du-feu-avait-pour-but-l-intimidation-trois-jeunes-places-en-detention-provisoire-apres-la-mort-d-un-homme-a-valence_AD-202612300501.html",
+          "published_at": "2026-12-30T19:44:56+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-30T19:12:48+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 44.9256,
+      "lon": 4.90956,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "location": "Nantes",
+      "title": "Accident mortel de parking à Nantes",
+      "summary": "Une jeune femme de vingt-cinq ans est décédée, écrasée par la porte de son parking à la sortie du travail.",
+      "url": "https://www.midilibre.fr/2026/12/30/la-porte-du-parking-se-referme-sur-elle-a-la-sortie-du-travail-une-jeune-femme-de-25-ans-meurt-ecrasee-sous-les-yeux-de-passants-13725196.php",
+      "published_at": "2026-12-30T12:25:23+00:00",
+      "sources": "Midi Libre, franceinfo France",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/30/la-porte-du-parking-se-referme-sur-elle-a-la-sortie-du-travail-une-jeune-femme-de-25-ans-meurt-ecrasee-sous-les-yeux-de-passants-13725196.php",
+          "published_at": "2026-12-30T12:25:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-30T11:08:47+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 47.21725,
+      "lon": -1.55336,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 9
+    },
+    {
+      "location": "France",
+      "title": "Prévention routière pour le réveillon",
+      "summary": "La Prévention routière tire la sonnette d'alarme concernant la consommation d'alcool des conducteurs prévoyant de reprendre le volant pour le Nouvel An.",
+      "url": "https://www.lefigaro.fr/actualite-france/soiree-du-nouvel-an-les-conducteurs-comptent-boire-davantage-d-alcool-deplore-la-prevention-routiere-20261230",
+      "published_at": "2026-12-30T12:15:05+00:00",
+      "sources": "Le Figaro, Midi Libre",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/soiree-du-nouvel-an-les-conducteurs-comptent-boire-davantage-d-alcool-deplore-la-prevention-routiere-20261230",
+          "published_at": "2026-12-30T12:15:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/30/les-francais-comptent-boire-moins-dalcool-au-reveillon-du-nouvel-an-sauf-ceux-qui-reprendront-le-volant-la-prevention-routiere-tire-la-sonnette-13725183.php",
+          "published_at": "2026-12-30T12:07:14+00:00",
           "date_kind": "published"
         }
       ],
@@ -1032,20 +1108,20 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": true,
-      "id": 8
+      "id": 10
     },
     {
       "location": "France",
-      "title": "Nouvelles mesures de sécurité incendie en France",
-      "summary": "Le ministère de l'Intérieur envisage un nouvel affichage pour la sécurité incendie des lieux de fête dans quatre départements français.",
-      "url": "https://www.lefigaro.fr/actualite-france/un-an-apres-le-drame-de-crans-montana-de-nouvelles-mesures-envisagees-en-france-pour-la-securite-incendie-des-lieux-de-fete-20261229",
-      "published_at": "2026-12-29T11:29:53+00:00",
+      "title": "Sécurisation des systèmes de l'État",
+      "summary": "Matignon s'apprête à fixer des priorités pour accélérer la sécurisation des outils informatiques des administrations.",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
+      "published_at": "2026-12-30T12:08:36+00:00",
       "sources": "Le Figaro",
       "source_refs": [
         {
           "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/un-an-apres-le-drame-de-crans-montana-de-nouvelles-mesures-envisagees-en-france-pour-la-securite-incendie-des-lieux-de-fete-20261229",
-          "published_at": "2026-12-29T11:29:53+00:00",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
+          "published_at": "2026-12-30T12:08:36+00:00",
           "date_kind": "published"
         }
       ],
@@ -1056,89 +1132,27 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": false,
-      "id": 9
-    },
-    {
-      "location": "France",
-      "title": "Alerte du Quai d'Orsay suite aux frappes américaines à Cuba",
-      "summary": "Le Quai d'Orsay a invité les ressortissants français présents à Cuba à rester joignables après les frappes américaines menées sur l'île.",
-      "url": "https://www.humanite.fr/-/-/une-politique-hegemonique-en-amerique-du-nord",
-      "published_at": "2026-12-29T11:20:00+00:00",
-      "sources": "L'Humanité, Midi Libre",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/-/-/une-politique-hegemonique-en-amerique-du-nord",
-          "published_at": "2026-12-29T11:20:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/29/en-direct-frappes-americaines-a-cuba-lile-refuse-de-se-rendre-le-conseil-de-securite-de-lonu-convoque-une-reunion-durgence-les-dernieres-infos-13723610.php",
-          "published_at": "2026-12-29T10:54:58+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "Martinique",
-      "title": "Campagne présidentielle de Teddy Riner en Martinique",
-      "summary": "Le candidat à l'élection présidentielle Teddy Riner a rencontré des élus locaux en Martinique afin de relancer sa campagne.",
-      "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
-      "published_at": "2026-12-29T11:08:55+00:00",
-      "sources": "RFI France",
-      "source_refs": [
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-en-france-en-martinique-teddy-riner-veut-propulser-sa-campagne-malgr%C3%A9-un-accueil-mitig%C3%A9",
-          "published_at": "2026-12-29T11:08:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 14.649550000000001,
-      "lon": -61.01707950819672,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
+      "is_new": true,
       "id": 11
     },
     {
       "location": "France",
-      "title": "Maintien du plan Vigipirate pour la période hiver-printemps",
-      "summary": "Le gouvernement a annoncé le maintien du plan Vigipirate au niveau \"vigilance renforcée\" pour la période hiver-printemps, couvrant notamment les échéances électorales.",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
-      "published_at": "2026-12-29T11:07:34+00:00",
-      "sources": "Le Monde Société, BFMTV Police Justice, Sud Ouest",
+      "title": "Évolution du classement des personnalités",
+      "summary": "Teddy Riner connaît une forte baisse dans le baromètre des personnalités préférées des Français établi par l'Ifop.",
+      "url": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-teddy-riner-degringole-dans-le-classement-des-personnalites-preferees-des-francais-32062951.php",
+      "published_at": "2026-12-30T12:01:51+00:00",
+      "sources": "Sud Ouest, L'Indépendant",
       "source_refs": [
         {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
-          "published_at": "2026-12-29T11:07:34+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/presidentielle-fetes-religieuses-le-plan-vigipirate-maintenu-en-2027-au-niveau-intermediaire-vigilance-renforcee-pour-la-periode-hiver-printemps_AD-202612290254.html",
-          "published_at": "2026-12-29T11:06:45+00:00",
-          "date_kind": "published"
-        },
-        {
           "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/justice/securite-les-niveaux-d-alerte-actuels-seront-maintenus-jusqu-a-l-election-presidentielle-annonce-matignon-32054862.php",
-          "published_at": "2026-12-29T10:58:40+00:00",
+          "url": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-teddy-riner-degringole-dans-le-classement-des-personnalites-preferees-des-francais-32062951.php",
+          "published_at": "2026-12-30T12:01:51+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/30/cest-la-degringolade-pour-teddy-riner-candidat-a-lelection-presidentielle-le-judoka-disparait-du-classement-des-personnalites-preferees-des-francais-13725134.php",
+          "published_at": "2026-12-30T11:15:20+00:00",
           "date_kind": "published"
         }
       ],
@@ -1149,7 +1163,7 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": false,
+      "is_new": true,
       "id": 12
     }
   ],
@@ -2609,5 +2623,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-30T06:51:36.668799+00:00"
+  "globe_checked_at": "2026-12-30T23:29:11.689939+00:00"
 }
