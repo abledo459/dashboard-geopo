@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "31/12/2026 12:43 UTC",
+  "updated_at": "31/12/2026 18:36 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-31T12:43:03.027914+00:00",
+    "daily_facts": "2026-12-31T18:36:21.584157+00:00",
     "weekly_facts": "2026-12-31T12:43:03.027914+00:00",
-    "france_facts": "2026-12-31T12:43:03.027914+00:00",
+    "france_facts": "2026-12-31T18:36:21.584157+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -53,7 +53,7 @@
       "target_location": "Cuba",
       "target_lat": 21.5262,
       "target_lon": -77.95520495839112,
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
@@ -124,6 +124,41 @@
       "editorial_mode": "fusion"
     },
     {
+      "location": "États-Unis",
+      "title": "Loi américaine interdisant les véhicules chinois pour des motifs de sécurité",
+      "analysis": "Les États-Unis ont promulgué une loi interdisant l'importation et la vente de véhicules en provenance de plusieurs pays, dont la Chine, pour une durée d'au moins quinze ans. Cette législation, qui étend les restrictions dans l'industrie automobile sur fond de craintes sécuritaires, a suscité de vives critiques de la part de Pékin.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "published_at": "2026-12-31T18:20:35+00:00",
+      "sources": "Al Jazeera, Le Monde International",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+          "published_at": "2026-12-31T18:20:35+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+          "published_at": "2026-12-31T14:37:45+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "Beijing",
+      "target_lat": 39.9075,
+      "target_lon": 116.39723,
+      "is_new": true,
+      "id": 3
+    },
+    {
       "location": "Soudan",
       "title": "Frappes au Soudan et risques d'élargissement du conflit avec l'Éthiopie",
       "analysis": "Les forces armées soudanaises ont mené leurs premières frappes au-delà de la frontière le 29 décembre en réponse à une offensive paramilitaire lancée depuis le territoire éthiopien. Ces opérations font courir le risque d'une escalade et d'un élargissement du conflit entre les deux États voisins, tout en illustrant la dégradation sécuritaire persistante dans la région.",
@@ -155,8 +190,8 @@
       "target_location": "Éthiopie",
       "target_lat": 9.16385,
       "target_lon": 36.94892803677328,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 4
     },
     {
       "location": "Iran",
@@ -190,8 +225,8 @@
       "target_location": "États-Unis",
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 5
     },
     {
       "location": "Ankara",
@@ -231,8 +266,8 @@
       "target_location": "Washington",
       "target_lat": 38.89511,
       "target_lon": -77.03637,
-      "is_new": true,
-      "id": 5,
+      "is_new": false,
+      "id": 6,
       "primary_url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
       "editorial_mode": "fusion"
     },
@@ -274,45 +309,8 @@
       "target_location": "Russie",
       "target_lat": 59.464,
       "target_lon": 87.58074202717796,
-      "is_new": true,
-      "id": 6
-    },
-    {
-      "location": "Washington",
-      "title": "Interdiction de la vente de véhicules chinois aux États-Unis",
-      "analysis": "Donald Trump a signé une législation visant à interdire la vente, la fabrication ou l'importation de voitures et de certains composants ou logiciels automobiles liés à la Chine, à la Russie, à l'Iran ou à la Corée du Nord. Cette mesure, qui s'applique au moins jusqu'en 2042, est présentée comme une démarche visant à protéger le secteur automobile américain face aux véhicules électriques bon marché et à dissiper des inquiétudes en matière de sécurité nationale et d'emplois.",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "published_at": "2026-12-31T10:27:05+00:00",
-      "sources": "The Guardian World, BBC World",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-          "published_at": "2026-12-31T10:27:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T05:26:06+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 38.89511,
-      "lon": -77.03637,
-      "geo_precision": "ville",
-      "region": "Amérique du Nord",
-      "domain": "Commerce/Tech",
-      "score": "4/5",
-      "target_location": "Chine",
-      "target_lat": 36.90565,
-      "target_lon": 91.35051014313387,
-      "is_new": true,
-      "id": 7,
-      "primary_url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "editorial_mode": "fusion"
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Helsinki",
@@ -340,7 +338,7 @@
       "target_location": "Moscou",
       "target_lat": 55.75204,
       "target_lon": 37.61781,
-      "is_new": true,
+      "is_new": false,
       "id": 8
     },
     {
@@ -408,6 +406,35 @@
       "id": 10
     },
     {
+      "location": "Chine",
+      "title": "Construction d'une piste militaire chinoise sur le récif des Antilopes en mer de Chine méridionale",
+      "analysis": "La Chine poursuit la construction d'une nouvelle piste d'atterrissage militaire sur une île de la mer de Chine méridionale, à proximité des côtes vietnamiennes. Selon les experts, cette infrastructure permettra à Pékin de consolider son contrôle stratégique sur la voie navigable et de faire pression sur le Vietnam.",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "published_at": "2026-12-30T04:00:10+00:00",
+      "sources": "The Guardian · Asie-Pacifique",
+      "source_refs": [
+        {
+          "source": "The Guardian · Asie-Pacifique",
+          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+          "published_at": "2026-12-30T04:00:10+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CN",
+      "lat": 36.90565,
+      "lon": 91.35051014313387,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Viêt Nam",
+      "target_lat": 15.9527,
+      "target_lon": 107.86328518594499,
+      "is_new": true,
+      "id": 11
+    },
+    {
       "location": "Corée du Nord",
       "title": "Réaction du dirigeant nord-coréen après l'attaque américaine contre Cuba",
       "analysis": "Le dirigeant nord-coréen Kim Jong-un a affirmé que l'attaque américaine contre Cuba incitait son pays à déployer davantage de missiles à longue portée pour renforcer son arsenal nucléaire face à ce qu'il qualifie de sauvagerie américaine.",
@@ -434,127 +461,39 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Yaoundé",
-      "title": "Cameroun : arrestation des organisateurs après une bousculade mortelle lors d'un concert",
-      "analysis": "Suite à une bousculade survenue lors d'un concert de l'artiste Tiakola ayant fait au moins 21 morts et des dizaines de blessés, les organisateurs ont été interpellés pour les besoins de l'enquête menée par le gouvernement camerounais. Des défaillances d'organisation ont été publiquement dénoncées face à l'affluence dépassant la capacité du site, plongeant le pays dans le deuil et conduisant l'artiste à annuler la suite de sa tournée en Afrique.",
-      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
-      "published_at": "2026-12-29T18:24:09+00:00",
-      "sources": "France 24 · Afrique, BBC World",
-      "source_refs": [
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
-          "published_at": "2026-12-29T18:24:09+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
-          "published_at": "2026-12-29T12:25:22+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
-          "published_at": "2026-12-28T13:16:18+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T01:13:42+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CM",
-      "lat": 3.86667,
-      "lon": 11.51667,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
       "id": 12
     },
     {
-      "location": "Côte d'Ivoire",
-      "title": "Déploiement de soldats ivoiriens en Haïti pour la lutte anti-gang",
-      "analysis": "Plus de 700 soldats ivoiriens s'apprêtent à être déployés en Haïti afin de participer à la lutte contre les gangs armés. Cette opération représente le premier engagement militaire d'une telle envergure mené par l'armée ivoirienne en dehors du continent africain, marquant une nouvelle étape dans sa participation aux efforts internationaux de sécurité.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
-      "published_at": "2026-12-29T18:15:46+00:00",
-      "sources": "France 24 · Afrique",
+      "location": "Oulan-Bator",
+      "title": "Intronisation du nouveau chef spirituel bouddhiste en Mongolie",
+      "analysis": "Un garçon de onze ans a été intronisé à Oulan-Bator en tant que nouveau chef spirituel bouddhiste, après avoir été reconnu par le Dalaï Lama. Cet événement risque de raviver les tensions diplomatiques avec Pékin, qui accuse le dirigeant tibétain de séparatisme.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-30T02:07:07+00:00",
+      "sources": "BBC · Asie-Pacifique, RFI · Asie-Pacifique",
       "source_refs": [
         {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-c%C3%B4te-d-ivoire-plus-de-700-soldats-d%C3%A9ploy%C3%A9s-en-ha%C3%AFti-pour-la-lutte-anti-gang",
-          "published_at": "2026-12-29T18:15:46+00:00",
+          "source": "BBC · Asie-Pacifique",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T02:07:07+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Asie-Pacifique",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-en-mongolie-un-gar%C3%A7on-de-11-ans-intronis%C3%A9-nouveau-chef-spirituel-bouddhiste",
+          "published_at": "2026-12-29T19:31:50+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "CI",
-      "lat": 7.5318000000000005,
-      "lon": -4.336959887568147,
-      "geo_precision": "pays",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Haïti",
-      "target_lat": 18.98035,
-      "target_lon": -72.28037784598214,
-      "is_new": false,
-      "id": 13
-    },
-    {
-      "location": "Dacca",
-      "title": "Le retour de Sheikh Hasina au Bangladesh bloqué à la frontière et contesté",
-      "analysis": "L'ancienne Première ministre Sheikh Hasina, condamnée à mort par contumace, a tenté de regagner le Bangladesh depuis l'Inde mais s'est vu refuser l'entrée au poste-frontière. Dacca a accusé New Delhi d'avoir facilité sa venue, ce que l'Inde a démenti tout en évoquant des précautions de protection. Cet épisode a provoqué des affrontements et ravivé les tensions politiques dans le pays.",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment",
-      "published_at": "2026-12-29T16:38:34+00:00",
-      "sources": "RFI · Asie-Pacifique, France 24 · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment",
-          "published_at": "2026-12-29T16:38:34+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
-          "published_at": "2026-12-29T11:34:15+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Asie-Pacifique",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-l-apparition-d-hasina-%C3%A0-la-fronti%C3%A8re",
-          "published_at": "2026-12-29T06:43:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle",
-          "published_at": "2026-12-28T16:31:16+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "BD",
-      "lat": 23.7104,
-      "lon": 90.40744,
+      "country_code": "MN",
+      "lat": 47.90771,
+      "lon": 106.88324,
       "geo_precision": "ville",
       "region": "Asie-Pacifique",
       "domain": "Diplomatie",
       "score": "4/5",
-      "target_location": "New Delhi",
-      "target_lat": 28.62137,
-      "target_lon": 77.2148,
-      "is_new": false,
-      "id": 14
+      "is_new": true,
+      "id": 13
     },
     {
       "location": "États-Unis",
@@ -582,8 +521,8 @@
       "target_location": "Brésil",
       "target_lat": -14.23735,
       "target_lon": -44.971711707572496,
-      "is_new": true,
-      "id": 15
+      "is_new": false,
+      "id": 14
     },
     {
       "location": "Hongrie",
@@ -614,8 +553,8 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 16
+      "is_new": false,
+      "id": 15
     },
     {
       "location": "Rabat",
@@ -640,8 +579,8 @@
       "region": "Afrique",
       "domain": "Diplomatie",
       "score": "3/5",
-      "is_new": true,
-      "id": 17
+      "is_new": false,
+      "id": 16
     },
     {
       "location": "Sofia",
@@ -666,34 +605,8 @@
       "region": "Europe",
       "domain": "Diplomatie",
       "score": "3/5",
-      "is_new": true,
-      "id": 18
-    },
-    {
-      "location": "Indonésie",
-      "title": "Appel à la paix de dirigeants papouans après des violences meurtrières",
-      "analysis": "Des responsables de la province indonésienne de Papouasie ont lancé un appel à l'ouverture de pourparlers de paix à la suite de violentes émeutes ayant causé la mort d'au moins 62 personnes, dans un conflit persistant depuis la fin de la période coloniale néerlandaise.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-      "published_at": "2026-12-31T02:33:12+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-          "published_at": "2026-12-31T02:33:12+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "ID",
-      "lat": 0.12625,
-      "lon": 113.32810356636767,
-      "geo_precision": "pays",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "3/5",
       "is_new": false,
-      "id": 19
+      "id": 17
     },
     {
       "location": "Brésil",
@@ -719,7 +632,7 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 20
+      "id": 18
     },
     {
       "location": "La Guaira",
@@ -745,68 +658,88 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
+      "id": 19
+    },
+    {
+      "location": "Égypte",
+      "title": "Procès en appel du site d'information indépendant Mada Masr en Égypte",
+      "analysis": "Le média indépendant égyptien Mada Masr joue sa survie lors d'un procès en appel après une décision de première instance ordonnant sa fermeture, dans un contexte de harcèlement persistant orchestré par les autorités à l'encontre de la presse libre.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
+      "published_at": "2026-12-30T05:00:31+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
+          "published_at": "2026-12-30T05:00:31+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "EG",
+      "lat": 26.770559517753355,
+      "lon": 29.463575241330982,
+      "geo_precision": "pays",
+      "region": "Afrique",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 20
+    },
+    {
+      "location": "Nigeria",
+      "title": "Accident tragique de camion au centre du Nigéria",
+      "analysis": "Au moins quarante et une personnes ont perdu la vie dans le centre du Nigéria à la suite d'un accident impliquant un camion qui transportait du bétail, des marchandises ainsi qu'une centaine de passagers.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+      "published_at": "2026-12-30T04:05:12+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+          "published_at": "2026-12-30T04:05:12+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "NG",
+      "lat": 9.0868,
+      "lon": 10.196438818565937,
+      "geo_precision": "pays",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
       "id": 21
     }
   ],
   "france_facts": [
     {
-      "location": "Reims",
-      "title": "Condamnation dans une affaire familiale à Reims",
-      "summary": "Un jeune homme réclamant une forte somme à sa mère après son départ du domicile a été débouté par la justice et condamné à verser des frais.",
-      "url": "https://www.midilibre.fr/2026/12/31/il-reclame-plus-de-90-000-euros-a-sa-mere-pour-lavoir-mis-a-la-porte-la-justice-le-condamne-a-lui-verser-2-000-euros-de-frais-de-justice-13726224.php",
-      "published_at": "2026-12-31T12:31:03+00:00",
-      "sources": "Midi Libre",
+      "location": "France",
+      "title": "Vœux d'Emmanuel Macron et échéance présidentielle",
+      "summary": "Le président Emmanuel Macron adresse ses derniers vœux aux Français depuis l'Élysée, quatre mois avant l'élection présidentielle.",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
+      "published_at": "2026-12-31T18:31:02+00:00",
+      "sources": "Le Figaro, RFI France, franceinfo Politique, Midi Libre, L'Indépendant, Le Monde Politique",
       "source_refs": [
         {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/31/il-reclame-plus-de-90-000-euros-a-sa-mere-pour-lavoir-mis-a-la-porte-la-justice-le-condamne-a-lui-verser-2-000-euros-de-frais-de-justice-13726224.php",
-          "published_at": "2026-12-31T12:31:03+00:00",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-presente-ses-derniers-voeux-aux-francais-quatre-mois-avant-de-quitter-l-elysee-20261231",
+          "published_at": "2026-12-31T18:31:02+00:00",
           "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 49.26526,
-      "lon": 4.02853,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 1
-    },
-    {
-      "location": "France",
-      "title": "Dépistage néonatal élargi à deux maladies rares",
-      "summary": "Le dépistage néonatal en France sera élargi à compter du 1er septembre 2027 pour y inclure deux nouvelles maladies rares.",
-      "url": "https://www.sudouest.fr/societe/parentalite/depistage-a-la-naissance-deux-nouvelles-maladies-rares-recherchees-a-partir-de-septembre-2027-32071672.php",
-      "published_at": "2026-12-31T12:29:37+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
+        },
         {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/societe/parentalite/depistage-a-la-naissance-deux-nouvelles-maladies-rares-recherchees-a-partir-de-septembre-2027-32071672.php",
-          "published_at": "2026-12-31T12:29:37+00:00",
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
+          "published_at": "2026-12-31T18:22:37+00:00",
           "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 2
-    },
-    {
-      "location": "France",
-      "title": "Vœux de fin d'année d'Emmanuel Macron",
-      "summary": "Le président de la République Emmanuel Macron prononce ses derniers vœux aux Français pour le réveillon de la Saint-Sylvestre.",
-      "url": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
-      "published_at": "2026-12-31T12:15:24+00:00",
-      "sources": "RFI France, franceinfo Politique, Midi Libre, L'Indépendant, Le Monde Politique",
-      "source_refs": [
+        },
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-31T18:01:00+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "RFI France",
           "url": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
@@ -852,45 +785,26 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 3
-    },
-    {
-      "location": "Vienne",
-      "title": "Suspension de permis pour usage de stupéfiants dans la Vienne",
-      "summary": "Le département de la Vienne expérimente la suspension du permis de conduire pour les consommateurs de stupéfiants interpellés hors de leur véhicule, dans le cadre de la loi Ripost.",
-      "url": "https://www.sudouest.fr/vienne/la-vienne-experimente-la-suspension-de-permis-pour-usage-repete-de-drogues-meme-loin-du-volant-une-mesure-controversee-de-la-loi-ripost-32071545.php",
-      "published_at": "2026-12-31T12:13:57+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/vienne/la-vienne-experimente-la-suspension-de-permis-pour-usage-repete-de-drogues-meme-loin-du-volant-une-mesure-controversee-de-la-loi-ripost-32071545.php",
-          "published_at": "2026-12-31T12:13:57+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 45.52569,
-      "lon": 4.87484,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 4
+      "id": 1
     },
     {
       "location": "France",
-      "title": "Rappel de chips vendues chez Intermarché et Netto",
-      "summary": "Des chips vendues dans toute la France font l'objet d'un rappel en raison de teneurs élevées potentielles en glycoalcaloïdes.",
-      "url": "https://www.lefigaro.fr/flash-eco/vomissements-maux-de-ventre-rappel-de-chips-vendues-chez-intermarche-et-netto-dans-toute-la-france-20261231",
-      "published_at": "2026-12-31T12:02:16+00:00",
-      "sources": "Le Figaro",
+      "title": "Cyberattaques contre les services publics et l'Assemblée nationale",
+      "summary": "Plusieurs sites gouvernementaux et le site de l'Assemblée nationale ont subi des attaques informatiques entraînant des compromissions de données de visiteurs.",
+      "url": "https://www.lefigaro.fr/flash-actu/parcoursup-assemblee-nationale-beauvau-la-semaine-noire-des-services-publics-cribles-par-les-cyberattaques-20261231",
+      "published_at": "2026-12-31T18:06:26+00:00",
+      "sources": "Le Figaro, Le Monde Société",
       "source_refs": [
         {
           "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/flash-eco/vomissements-maux-de-ventre-rappel-de-chips-vendues-chez-intermarche-et-netto-dans-toute-la-france-20261231",
-          "published_at": "2026-12-31T12:02:16+00:00",
+          "url": "https://www.lefigaro.fr/flash-actu/parcoursup-assemblee-nationale-beauvau-la-semaine-noire-des-services-publics-cribles-par-les-cyberattaques-20261231",
+          "published_at": "2026-12-31T18:06:26+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+          "published_at": "2026-12-31T17:50:25+00:00",
           "date_kind": "published"
         }
       ],
@@ -899,23 +813,85 @@
       "lat": 46.707908051514636,
       "lon": 4.872993640960336,
       "geo_precision": "pays",
-      "category": "fait_divers",
+      "category": "importante",
       "is_abroad": false,
       "is_new": true,
-      "id": 5
+      "id": 2
     },
     {
       "location": "France",
-      "title": "Arrivée de la tempête Eric et vigilance orange",
-      "summary": "Une grande partie du territoire français est placée en vigilance orange en raison du passage de la tempête Eric, entraînant d'importantes perturbations dans les transports.",
+      "title": "Sébastien Lecornu demande de la bienveillance fiscale sur les indemnités de rupture",
+      "summary": "Matignon annonce que les contribuables en difficulté financière pourront étaler le paiement de l'impôt sur leurs indemnités de licenciement ou de rupture conventionnelle.",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+      "published_at": "2026-12-31T18:01:20+00:00",
+      "sources": "Le Monde Politique",
+      "source_refs": [
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+          "published_at": "2026-12-31T18:01:20+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Paris",
+      "title": "Interdiction de rassemblements près des lycées et universités à Paris",
+      "summary": "La préfecture de police de Paris interdit les rassemblements non déclarés aux abords de certains établissements scolaires et universitaires pour la rentrée.",
+      "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-annonce-l-interdiction-des-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-20261231",
+      "published_at": "2026-12-31T18:00:10+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-annonce-l-interdiction-des-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-20261231",
+          "published_at": "2026-12-31T18:00:10+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "France",
+      "title": "Tempête Éric : 63 départements en vigilance orange",
+      "summary": "La tempête Éric entraîne le placement de 63 départements en vigilance orange avec d'importantes perturbations prévues dans les transports.",
       "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
-      "published_at": "2026-12-31T11:49:06+00:00",
-      "sources": "Le Figaro, L'Humanité, L'Indépendant, Sud Ouest",
+      "published_at": "2026-12-31T17:56:02+00:00",
+      "sources": "Le Figaro, Midi Libre, L'Indépendant, L'Humanité, Sud Ouest",
       "source_refs": [
         {
           "source": "Le Figaro",
           "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
-          "published_at": "2026-12-31T11:49:06+00:00",
+          "published_at": "2026-12-31T17:56:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/la-tempete-eric-va-frapper-la-france-le-1er-janvier-ter-suspendus-bains-du-nouvel-an-annules-six-departements-de-louest-en-vigilance-orange-13726120.php",
+          "published_at": "2026-12-31T17:04:36+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/31/tempete-eric-pour-le-nouvel-an-circulation-ferroviaire-retours-de-reveillon-acces-aux-stations-de-ski-de-nombreuses-perturbations-a-prevoir-13726499.php",
+          "published_at": "2026-12-31T16:00:25+00:00",
           "date_kind": "published"
         },
         {
@@ -957,16 +933,65 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
+      "id": 5
+    },
+    {
+      "location": "France",
+      "title": "Suspension de France Titres (ANTS) suite à une cyberattaque",
+      "summary": "Le ministère de l'Intérieur annonce la suspension des services en ligne de France Titres après un vol de données personnelles.",
+      "url": "https://www.midilibre.fr/2026/12/31/nouvelle-cyberattaque-contre-lants-cartes-didentite-passeports-permis-de-conduire-france-titres-suspend-tous-ses-services-apres-un-vol-de-donnees-13726585.php",
+      "published_at": "2026-12-31T17:50:05+00:00",
+      "sources": "Midi Libre, BFMTV Police Justice, Le Figaro, L'Indépendant",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/nouvelle-cyberattaque-contre-lants-cartes-didentite-passeports-permis-de-conduire-france-titres-suspend-tous-ses-services-apres-un-vol-de-donnees-13726585.php",
+          "published_at": "2026-12-31T17:50:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/video-cyberattaque-le-site-france-titres-ex-ants-sera-ferme-pendant-les-trois-prochains-jours-annonce-laurent-nunez_VN-202612310410.html",
+          "published_at": "2026-12-31T17:13:23+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231",
+          "published_at": "2026-12-31T15:52:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/31/cartes-didentite-passeports-et-permis-de-conduire-une-nouvelle-cyberattaque-frappe-un-site-officiel-france-titres-suspendu-apres-un-vol-de-donnees-13726572.php",
+          "published_at": "2026-12-31T15:41:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
       "id": 6
     },
     {
       "location": "Valence",
-      "title": "Homicide par armes à feu à Valence",
-      "summary": "Trois jeunes ont été mis en examen et écroués après la mort par balles d'un père de famille, sur fond de narcotrafic.",
-      "url": "https://www.midilibre.fr/2026/12/31/recrutes-pour-intimider-la-population-trois-jeunes-ouvrent-le-feu-en-rafale-et-tuent-thierry-un-pere-de-famille-de-51-ans-13726267.php",
-      "published_at": "2026-12-31T11:45:03+00:00",
-      "sources": "Midi Libre, franceinfo France",
+      "title": "Interpellations après une fusillade mortelle à Valence",
+      "summary": "Un père de famille a été tué par une balle perdue lors d'une action visant à terroriser un quartier, menée par des suspects arrêtés par la suite.",
+      "url": "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2026-12-31T16:05:41+00:00",
+      "sources": "franceinfo France, Midi Libre",
       "source_refs": [
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-31T16:05:41+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "Midi Libre",
           "url": "https://www.midilibre.fr/2026/12/31/recrutes-pour-intimider-la-population-trois-jeunes-ouvrent-le-feu-en-rafale-et-tuent-thierry-un-pere-de-famille-de-51-ans-13726267.php",
@@ -987,131 +1012,27 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
+      "is_new": false,
       "id": 7
     },
     {
       "location": "France",
-      "title": "Mobilisation policière pour le Nouvel An",
-      "summary": "Le ministre de l'Intérieur a annoncé la mobilisation de 93 000 policiers et gendarmes en France pour la nuit de la Saint-Sylvestre.",
-      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2026-12-31T10:36:30+00:00",
-      "sources": "franceinfo Faits divers, franceinfo France",
+      "title": "Dépistage de deux nouvelles maladies rares à la naissance",
+      "summary": "Le déficit en biotinidase et la galactosémie s'ajouteront aux maladies recherchées lors des dépistages néonataux à partir de septembre 2027.",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html",
+      "published_at": "2026-12-31T15:09:04+00:00",
+      "sources": "Le Monde Société, Sud Ouest",
       "source_refs": [
         {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-31T10:36:30+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/france/nouvel-an-2027-93-000-policiers-et-gendarmes-mobilises-en-france_8351159.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-31T10:08:34+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 8
-    },
-    {
-      "location": "France",
-      "title": "Fin des importations de gaz russe par l'Union européenne",
-      "summary": "L'Union européenne met un terme aux importations de gaz naturel liquéfié de provenance russe, ce qui affecte notamment la France.",
-      "url": "https://www.lefigaro.fr/conjoncture/a-compter-du-1er-janvier-l-europe-cesse-ses-importations-de-gaz-naturel-liquefie-de-russie-20261231",
-      "published_at": "2026-12-31T10:30:00+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/a-compter-du-1er-janvier-l-europe-cesse-ses-importations-de-gaz-naturel-liquefie-de-russie-20261231",
-          "published_at": "2026-12-31T10:30:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 9
-    },
-    {
-      "location": "France",
-      "title": "Validation du budget 2027",
-      "summary": "Après la validation par le Conseil constitutionnel, les budgets de l'État et de la Sécurité sociale pour 2027 sont publiés au Journal officiel.",
-      "url": "https://www.humanite.fr/politique/algerie/lindemnisation-des-victimes-dessais-nucleaires-validee-par-le-conseil-constitutionnel",
-      "published_at": "2026-12-31T10:30:00+00:00",
-      "sources": "L'Humanité, Le Figaro, Le Monde Politique, Midi Libre, Sud Ouest, RFI France, L'Indépendant",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/politique/algerie/lindemnisation-des-victimes-dessais-nucleaires-validee-par-le-conseil-constitutionnel",
-          "published_at": "2026-12-31T10:30:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/politique/assemblee-nationale/apres-laval-du-conseil-constitutionnel-le-budget-2027-publie-au-journal-officiel",
-          "published_at": "2026-12-31T09:40:07+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/apres-la-validation-du-conseil-constitutionnel-le-budget-2027-promulgue-au-journal-officiel-20261231",
-          "published_at": "2026-12-31T06:40:34+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
-          "published_at": "2026-12-31T06:31:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/31/budget-2027-une-premiere-depuis-la-dissolution-de-2024-la-quasi-totalite-des-deux-textes-validee-ils-rentreront-en-vigueur-des-le-1er-janvier-13726090.php",
-          "published_at": "2026-12-31T06:30:25+00:00",
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html",
+          "published_at": "2026-12-31T15:09:04+00:00",
           "date_kind": "published"
         },
         {
           "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/economie/finances/budget-2027-le-texte-promulgue-au-journal-officiel-32069383.php",
-          "published_at": "2026-12-31T06:15:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
-          "published_at": "2026-12-30T22:01:06+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
-          "published_at": "2026-12-30T19:39:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/economie/finances/budget-2027-le-conseil-constitutionnel-valide-l-essentiel-des-textes-et-des-mesures-mais-censure-la-taxe-lapin-32066714.php",
-          "published_at": "2026-12-30T19:25:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/30/budgets-de-letat-et-de-la-secu-2027-les-textes-valides-par-le-conseil-constitutionnel-la-taxe-lapin-censuree-13725648.php",
-          "published_at": "2026-12-30T19:18:38+00:00",
+          "url": "https://www.sudouest.fr/societe/parentalite/depistage-a-la-naissance-deux-nouvelles-maladies-rares-recherchees-a-partir-de-septembre-2027-32071672.php",
+          "published_at": "2026-12-31T12:29:37+00:00",
           "date_kind": "published"
         }
       ],
@@ -1123,20 +1044,70 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
+      "id": 8
+    },
+    {
+      "location": "Reims",
+      "title": "Condamnation dans une affaire familiale à Reims",
+      "summary": "Un jeune homme réclamant une forte somme à sa mère après son départ du domicile a été débouté par la justice et condamné à verser des frais.",
+      "url": "https://www.midilibre.fr/2026/12/31/il-reclame-plus-de-90-000-euros-a-sa-mere-pour-lavoir-mis-a-la-porte-la-justice-le-condamne-a-lui-verser-2-000-euros-de-frais-de-justice-13726224.php",
+      "published_at": "2026-12-31T12:31:03+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/il-reclame-plus-de-90-000-euros-a-sa-mere-pour-lavoir-mis-a-la-porte-la-justice-le-condamne-a-lui-verser-2-000-euros-de-frais-de-justice-13726224.php",
+          "published_at": "2026-12-31T12:31:03+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.26526,
+      "lon": 4.02853,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 9
+    },
+    {
+      "location": "Vienne",
+      "title": "Suspension de permis pour usage de stupéfiants dans la Vienne",
+      "summary": "Le département de la Vienne expérimente la suspension du permis de conduire pour les consommateurs de stupéfiants interpellés hors de leur véhicule, dans le cadre de la loi Ripost.",
+      "url": "https://www.sudouest.fr/vienne/la-vienne-experimente-la-suspension-de-permis-pour-usage-repete-de-drogues-meme-loin-du-volant-une-mesure-controversee-de-la-loi-ripost-32071545.php",
+      "published_at": "2026-12-31T12:13:57+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/vienne/la-vienne-experimente-la-suspension-de-permis-pour-usage-repete-de-drogues-meme-loin-du-volant-une-mesure-controversee-de-la-loi-ripost-32071545.php",
+          "published_at": "2026-12-31T12:13:57+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 45.52569,
+      "lon": 4.87484,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
       "id": 10
     },
     {
       "location": "France",
-      "title": "Changements sociaux et fiscaux au 1er janvier 2027",
-      "summary": "Plusieurs évolutions tarifaires et fiscales entrent en vigueur au 1er janvier 2027, impactant notamment le Smic, les prix du gaz et divers abattements.",
-      "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
-      "published_at": "2026-12-31T06:51:00+00:00",
-      "sources": "L'Humanité",
+      "title": "Rappel de chips vendues chez Intermarché et Netto",
+      "summary": "Des chips vendues dans toute la France font l'objet d'un rappel en raison de teneurs élevées potentielles en glycoalcaloïdes.",
+      "url": "https://www.lefigaro.fr/flash-eco/vomissements-maux-de-ventre-rappel-de-chips-vendues-chez-intermarche-et-netto-dans-toute-la-france-20261231",
+      "published_at": "2026-12-31T12:02:16+00:00",
+      "sources": "Le Figaro",
       "source_refs": [
         {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
-          "published_at": "2026-12-31T06:51:00+00:00",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-eco/vomissements-maux-de-ventre-rappel-de-chips-vendues-chez-intermarche-et-netto-dans-toute-la-france-20261231",
+          "published_at": "2026-12-31T12:02:16+00:00",
           "date_kind": "published"
         }
       ],
@@ -1145,7 +1116,7 @@
       "lat": 46.707908051514636,
       "lon": 4.872993640960336,
       "geo_precision": "pays",
-      "category": "importante",
+      "category": "fait_divers",
       "is_abroad": false,
       "is_new": false,
       "id": 11
@@ -2542,5 +2513,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-31T12:43:03.027914+00:00"
+  "globe_checked_at": "2026-12-31T18:36:21.584157+00:00"
 }
