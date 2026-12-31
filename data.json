@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "30/12/2026 23:29 UTC",
+  "updated_at": "31/12/2026 06:52 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-30T23:29:11.689939+00:00",
+    "daily_facts": "2026-12-31T06:52:18.540120+00:00",
     "weekly_facts": "2026-12-30T06:51:36.668799+00:00",
-    "france_facts": "2026-12-30T23:29:11.689939+00:00",
+    "france_facts": "2026-12-31T06:52:18.540120+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -65,7 +65,7 @@
       "target_location": "La Havane",
       "target_lat": 23.13302,
       "target_lon": -82.38304,
-      "is_new": true,
+      "is_new": false,
       "id": 1
     },
     {
@@ -130,10 +130,39 @@
       "target_location": "La Havane",
       "target_lat": 23.13302,
       "target_lon": -82.38304,
-      "is_new": true,
+      "is_new": false,
       "id": 2,
       "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
       "editorial_mode": "fusion"
+    },
+    {
+      "location": "Washington",
+      "title": "Législation américaine interdisant les voitures chinoises sur le marché national",
+      "analysis": "Le président américain a signé une législation visant à interdire les véhicules chinois sur le marché des Etats-Unis. Cette mesure majeure pour l'industrie automobile fait suite à des préoccupations liées à la sécurité nationale et à la protection des emplois.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T05:26:06+00:00",
+      "sources": "BBC World",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T05:26:06+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "US",
+      "lat": 38.89511,
+      "lon": -77.03637,
+      "geo_precision": "ville",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
+      "target_location": "Chine",
+      "target_lat": 36.90565,
+      "target_lon": 91.35051014313387,
+      "is_new": true,
+      "id": 3
     },
     {
       "location": "Riyadh",
@@ -161,8 +190,8 @@
       "target_location": "Riyadh",
       "target_lat": 24.68773,
       "target_lon": 46.72185,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 4
     },
     {
       "location": "Tripoli",
@@ -193,8 +222,8 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 5
     },
     {
       "location": "Ankara",
@@ -228,8 +257,8 @@
       "target_location": "Washington",
       "target_lat": 38.89511,
       "target_lon": -77.03637,
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Kiev",
@@ -275,8 +304,8 @@
       "target_location": "Moscou",
       "target_lat": 55.75204,
       "target_lon": 37.61781,
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Séoul",
@@ -311,7 +340,7 @@
       "target_lat": 39.03385,
       "target_lon": 125.75432,
       "is_new": false,
-      "id": 7
+      "id": 8
     },
     {
       "location": "Corée du Nord",
@@ -340,7 +369,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 8
+      "id": 9
     },
     {
       "location": "Yaoundé",
@@ -384,7 +413,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 9
+      "id": 10
     },
     {
       "location": "Côte d'Ivoire",
@@ -413,7 +442,7 @@
       "target_lat": 18.98035,
       "target_lon": -72.28037784598214,
       "is_new": false,
-      "id": 10
+      "id": 11
     },
     {
       "location": "Dacca",
@@ -460,7 +489,7 @@
       "target_lat": 28.62137,
       "target_lon": 77.2148,
       "is_new": false,
-      "id": 11
+      "id": 12
     },
     {
       "location": "Finlande",
@@ -489,7 +518,7 @@
       "target_lat": 64.93895,
       "target_lon": 27.42220129478817,
       "is_new": false,
-      "id": 12
+      "id": 13
     },
     {
       "location": "Khartoum",
@@ -530,85 +559,85 @@
       "target_lat": 9.16385,
       "target_lon": 36.94892803677328,
       "is_new": false,
-      "id": 13
-    },
-    {
-      "location": "Benghazi",
-      "title": "Libye : Saddam Haftar prend officiellement le commandement de l'Armée nationale libyenne",
-      "analysis": "Saddam Haftar a prêté serment devant la Chambre des représentants à Benghazi pour succéder à son père Khalifa Haftar à la tête de l'Armée nationale libyenne. Cette transition intervient dans un contexte de division institutionnelle persistante entre les factions de l'Est et le gouvernement reconnu de l'Ouest.",
-      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261229-libye-saddam-haftar-un-h%C3%A9ritier-associ%C3%A9-%C3%A0-de-nombreuses-exactions-selon-la-chercheuse-virginie-collombier",
-      "published_at": "2026-12-29T06:30:43+00:00",
-      "sources": "RFI · Afrique",
-      "source_refs": [
-        {
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261229-libye-saddam-haftar-un-h%C3%A9ritier-associ%C3%A9-%C3%A0-de-nombreuses-exactions-selon-la-chercheuse-virginie-collombier",
-          "published_at": "2026-12-29T06:30:43+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "LY",
-      "lat": 32.11486,
-      "lon": 20.06859,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
       "id": 14
     },
     {
-      "location": "Cuba",
-      "title": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
-      "analysis": "Le président américain Donald Trump a défendu mardi soir sa décision d'attaquer Cuba lors d'un sommet en Floride réunissant des alliés d'Amérique latine. Il a promis d'éradiquer le communisme dans la région et de libérer l'île caraïbéenne. Cette intervention a provoqué des réactions contrastées et l'isolement des États-Unis, souligné lors d'une réunion d'urgence du Conseil de sécurité de l'ONU, tandis que Washington affirme être en pourparlers avec La Havane et que le président Miguel Diaz-Canel assure que Cuba ne se rendra pas.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
-      "published_at": "2026-12-30T12:01:41+00:00",
-      "sources": "France 24, RFI · Amérique latine, Le Monde International",
+      "location": "Grèce",
+      "title": "Interdiction de témoignage pour les ministres grecs dans l'affaire des écoutes téléphoniques",
+      "analysis": "Le gouvernement grec a interdit aux ministres du cabinet de témoigner au procès concernant le scandale des logiciels espions Predator. Cette décision, motivée par la protection de la sécurité nationale selon les lois en vigueur, survient à l'approche des élections parlementaires et alors que la procédure d'appel du fondateur de la société de surveillance est examinée.",
+      "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+      "published_at": "2026-12-31T06:00:43+00:00",
+      "sources": "The Guardian World",
       "source_refs": [
         {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
-          "published_at": "2026-12-30T12:01:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
-          "published_at": "2026-12-30T11:08:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
-          "published_at": "2026-12-30T05:18:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/30/guy-sorman-essayiste-ce-que-recherche-donald-trump-a-cuba-c-est-une-splendide-petite-guerre-qui-ferait-oublier-tous-ses-autres-echecs_6826557_3232.html",
-          "published_at": "2026-12-30T05:00:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
-          "published_at": "2026-12-29T20:52:58+00:00",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+          "published_at": "2026-12-31T06:00:43+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "CU",
-      "lat": 21.5262,
-      "lon": -77.95520495839112,
+      "country_code": "GR",
+      "lat": 39.07115,
+      "lon": 21.968496094264985,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 15
+    },
+    {
+      "location": "Indonésie",
+      "title": "Appel à la paix de dirigeants papouans après des violences meurtrières",
+      "analysis": "Des responsables de la province indonésienne de Papouasie ont lancé un appel à l'ouverture de pourparlers de paix à la suite de violentes émeutes ayant causé la mort d'au moins 62 personnes, dans un conflit persistant depuis la fin de la période coloniale néerlandaise.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "published_at": "2026-12-31T02:33:12+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+          "published_at": "2026-12-31T02:33:12+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "ID",
+      "lat": 0.12625,
+      "lon": 113.32810356636767,
+      "geo_precision": "pays",
+      "region": "Asie-Pacifique",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 16
+    },
+    {
+      "location": "Brésil",
+      "title": "Rejet de la demande de réduction de peine de l'ancien président Jair Bolsonaro au Brésil",
+      "analysis": "Un juge de la Cour suprême du Brésil a rejeté la requête formulée par la défense de Jair Bolsonaro visant à réduire sa peine de prison de 27 à 22 ans en invoquant une nouvelle disposition législative.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "published_at": "2026-12-31T02:27:02+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+          "published_at": "2026-12-31T02:27:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BR",
+      "lat": -14.23735,
+      "lon": -44.971711707572496,
       "geo_precision": "pays",
       "region": "Amérique latine",
-      "domain": "Diplomatie",
+      "domain": "Securite",
       "score": "3/5",
-      "editorial_mode": "fusion",
       "is_new": true,
-      "id": 15,
-      "primary_url": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun"
+      "id": 17
     },
     {
       "location": "La Guaira",
@@ -633,8 +662,8 @@
       "region": "Amérique latine",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 16
+      "is_new": false,
+      "id": 18
     },
     {
       "location": "Espagne",
@@ -659,60 +688,34 @@
       "region": "Europe",
       "domain": "Diplomatie",
       "score": "3/5",
-      "is_new": true,
-      "id": 17
-    },
-    {
-      "location": "Naypyidaw",
-      "title": "Consultations de paix en Birmanie sur fond de boycott et d'offensives",
-      "analysis": "À l'approche d'une conférence nationale de paix, le régime militaire birman multiplie des consultations locales dans plusieurs villes. Cette démarche du dirigeant Min Aung Hlaing se heurte toutefois au boycott de puissants groupes armés ethniques et à la poursuite des combats sur le terrain.",
-      "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
-      "published_at": "2026-12-29T16:08:00+00:00",
-      "sources": "RFI · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
-          "published_at": "2026-12-29T16:08:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "MM",
-      "lat": 19.745,
-      "lon": 96.12972,
-      "geo_precision": "ville",
-      "region": "Asie-Pacifique",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": true,
-      "id": 18
-    },
-    {
-      "location": "Royaume-Uni",
-      "title": "Intention de mise sous administration pour Poundstretcher au Royaume-Uni",
-      "analysis": "La chaîne de distribution britannique Poundstretcher, propriété d'une entreprise américaine, a déposé un avis d'intention de nommer des administrateurs après l'échec de la recherche d'un repreneur, menaçant des milliers d'emplois dans le commerce de détail.",
-      "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-      "published_at": "2026-12-29T11:27:12+00:00",
-      "sources": "The Guardian World",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-          "published_at": "2026-12-29T11:27:12+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "GB",
-      "lat": 54.2991,
-      "lon": -1.3576822315855188,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Commerce/Tech",
-      "score": "3/5",
-      "is_new": true,
+      "is_new": false,
       "id": 19
+    },
+    {
+      "location": "Égypte",
+      "title": "Procès en appel du site d'information indépendant Mada Masr en Égypte",
+      "analysis": "Le média indépendant égyptien Mada Masr joue sa survie lors d'un procès en appel après une décision de première instance ordonnant sa fermeture, dans un contexte de harcèlement persistant orchestré par les autorités à l'encontre de la presse libre.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
+      "published_at": "2026-12-30T05:00:31+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
+          "published_at": "2026-12-30T05:00:31+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "EG",
+      "lat": 26.770559517753355,
+      "lon": 29.463575241330982,
+      "geo_precision": "pays",
+      "region": "Afrique",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 20
     },
     {
       "location": "États-Unis",
@@ -738,38 +741,302 @@
       "domain": "Securite",
       "score": "3/5",
       "editorial_mode": "rss_excerpt",
-      "is_new": true,
-      "id": 20
-    },
-    {
-      "location": "Canada",
-      "title": "Pourquoi le Canada est l’autre victime des frappes américaines sur Cuba",
-      "analysis": "Extrait RSS dans sa langue originale : Les frappes américaines sur Cuba ajoutent à l'incertitude pour des centaines de travailleurs canadiens. Contrairement aux États-Unis, le Canada n'a…",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
-      "published_at": "2026-12-29T08:31:01+00:00",
-      "sources": "RFI · Amérique latine",
-      "source_refs": [
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
-          "published_at": "2026-12-29T08:31:01+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CA",
-      "lat": 56.83665,
-      "lon": -110.44116172824923,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Securite",
-      "score": "3/5",
-      "editorial_mode": "rss_excerpt",
-      "is_new": true,
+      "is_new": false,
       "id": 21
     }
   ],
   "france_facts": [
+    {
+      "location": "France",
+      "title": "Changements sociaux et fiscaux au 1er janvier 2027",
+      "summary": "Plusieurs évolutions tarifaires et fiscales entrent en vigueur au 1er janvier 2027, impactant notamment le Smic, les prix du gaz et divers abattements.",
+      "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
+      "published_at": "2026-12-31T06:51:00+00:00",
+      "sources": "L'Humanité",
+      "source_refs": [
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
+          "published_at": "2026-12-31T06:51:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "France",
+      "title": "Promulgation du budget 2027",
+      "summary": "Après la validation du Conseil constitutionnel, le budget 2027 a été publié au Journal officiel. La France se trouve ainsi dotée d'un budget dès le 1er janvier.",
+      "url": "https://www.lefigaro.fr/conjoncture/apres-la-validation-du-conseil-constitutionnel-le-budget-2027-promulgue-au-journal-officiel-20261231",
+      "published_at": "2026-12-31T06:40:34+00:00",
+      "sources": "Le Figaro, Le Monde Politique, Midi Libre, Sud Ouest, RFI France, L'Indépendant",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/apres-la-validation-du-conseil-constitutionnel-le-budget-2027-promulgue-au-journal-officiel-20261231",
+          "published_at": "2026-12-31T06:40:34+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+          "published_at": "2026-12-31T06:31:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/budget-2027-une-premiere-depuis-la-dissolution-de-2024-la-quasi-totalite-des-deux-textes-validee-ils-rentreront-en-vigueur-des-le-1er-janvier-13726090.php",
+          "published_at": "2026-12-31T06:30:25+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/economie/finances/budget-2027-le-texte-promulgue-au-journal-officiel-32069383.php",
+          "published_at": "2026-12-31T06:15:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+          "published_at": "2026-12-30T22:01:06+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
+          "published_at": "2026-12-30T19:39:41+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/economie/finances/budget-2027-le-conseil-constitutionnel-valide-l-essentiel-des-textes-et-des-mesures-mais-censure-la-taxe-lapin-32066714.php",
+          "published_at": "2026-12-30T19:25:49+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/30/budgets-de-letat-et-de-la-secu-2027-les-textes-valides-par-le-conseil-constitutionnel-la-taxe-lapin-censuree-13725648.php",
+          "published_at": "2026-12-30T19:18:38+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 2
+    },
+    {
+      "location": "Marseille",
+      "title": "Tombola géante à Marseille pour relancer les commerces",
+      "summary": "À Marseille, des commerçants ont organisé une grande tombola pour redynamiser la fréquentation du centre-ville, affectée après de récentes difficultés. Les fonds récoltés doivent être reversés à un hôpital.",
+      "url": "https://www.franceinfo.fr/marseille/il-faut-qu-on-retrouve-une-dynamique-une-tombola-geante-a-marseille-a-offert-65-000-euros-de-cadeaux-pour-relancer-la-frequentation-des-magasins_8350886.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2026-12-31T06:29:42+00:00",
+      "sources": "franceinfo France",
+      "source_refs": [
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/marseille/il-faut-qu-on-retrouve-une-dynamique-une-tombola-geante-a-marseille-a-offert-65-000-euros-de-cadeaux-pour-relancer-la-frequentation-des-magasins_8350886.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-31T06:29:42+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.29695,
+      "lon": 5.38107,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Guyane",
+      "title": "Déplacement de Sébastien Lecornu en Guyane",
+      "summary": "Le Premier ministre Sébastien Lecornu est attendu en Guyane pour passer le réveillon du Nouvel An auprès des militaires et gendarmes engagés notamment contre l'orpaillage illégal.",
+      "url": "https://www.sudouest.fr/politique/sebastien-lecornu/gouvernement-sebastien-lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees-32069265.php",
+      "published_at": "2026-12-31T06:06:55+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/politique/sebastien-lecornu/gouvernement-sebastien-lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees-32069265.php",
+          "published_at": "2026-12-31T06:06:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 3.9242,
+      "lon": -53.03850803964758,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "France",
+      "title": "Derniers vœux et bilan d'Emmanuel Macron",
+      "summary": "Le président de la République Emmanuel Macron doit prononcer ses derniers vœux aux Français à l'approche de la fin de son mandat. Ces ultimes interventions dressent le bilan de ses années à l'Elysée.",
+      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D",
+      "published_at": "2026-12-31T06:04:48+00:00",
+      "sources": "franceinfo Politique, Midi Libre, L'Indépendant, Le Monde Politique",
+      "source_refs": [
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-31T06:04:48+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/bilan-perspectives-annonces-que-faut-il-attendre-des-tout-derniers-voeux-a-la-nation-demmanuel-macron-13724994.php",
+          "published_at": "2026-12-31T05:46:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/31/ce-jeudi-soir-emmanuel-macron-fera-ses-derniers-voeux-aux-francais-a-quoi-faut-il-sattendre-pour-cette-ultime-allocution-13725437.php",
+          "published_at": "2026-12-31T05:02:03+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
+          "published_at": "2026-12-31T05:00:46+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "Gironde",
+      "title": "Vigilance orange pour la tempête Éric",
+      "summary": "Plusieurs départements français, dont la Gironde et la Dordogne, sont placés en vigilance orange à l'approche de la tempête Éric. Ce phénomène météorologique menace l'arc atlantique avec de fortes pluies et des vents violents.",
+      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempete-eric-6-departements-en-vigilance-orange-vendredi-1er-janvier-dont-la-gironde-et-la-dordogne-32069222.php",
+      "published_at": "2026-12-31T05:21:41+00:00",
+      "sources": "Sud Ouest, L'Indépendant",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempete-eric-6-departements-en-vigilance-orange-vendredi-1er-janvier-dont-la-gironde-et-la-dordogne-32069222.php",
+          "published_at": "2026-12-31T05:21:41+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/31/tempete-eric-pour-le-nouvel-an-une-possible-bombe-meteorologique-en-approche-a-quoi-faut-il-sattendre-ces-prochains-jours-13725383.php",
+          "published_at": "2026-12-31T05:04:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 44.88815,
+      "lon": -0.6066111401660034,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "Vaulx-en-Velin",
+      "title": "Affaire judiciaire autour du signalement d'un ancien élu en fuite",
+      "summary": "Un ancien adjoint au maire de Vaulx-en-Velin fait l'objet d'une notice rouge d'Interpol après sa condamnation pour des faits de agressions sexuelles et de viol.",
+      "url": "https://www.bfmtv.com/police-justice/c-est-l-aneantissement-d-une-vie-morad-aggoun-un-ex-elu-en-fuite-apres-une-condamnation-pour-viol-et-agressions-sexuelles_AN-202612310015.html",
+      "published_at": "2026-12-31T05:07:00+00:00",
+      "sources": "BFMTV Police Justice",
+      "source_refs": [
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/c-est-l-aneantissement-d-une-vie-morad-aggoun-un-ex-elu-en-fuite-apres-une-condamnation-pour-viol-et-agressions-sexuelles_AN-202612310015.html",
+          "published_at": "2026-12-31T05:07:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 45.78693,
+      "lon": 4.9251,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "location": "Agde",
+      "title": "Renvoi en jugement pour la mort d'un adolescent dans un manège à Agde",
+      "summary": "Le gérant d'un Luna Park et un opérateur vont être jugés à la suite de l'accident mortel survenu en août 2023 dans un manège, qui avait coûté la vie à un adolescent de dix-sept ans.",
+      "url": "https://www.midilibre.fr/2026/12/31/mon-fils-nest-plus-la-mais-la-verite-est-etablie-le-gerant-du-luna-park-dagde-et-le-responsable-du-manege-seront-juges-pour-la-mort-de-sami-13720940.php",
+      "published_at": "2026-12-31T05:01:02+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/mon-fils-nest-plus-la-mais-la-verite-est-etablie-le-gerant-du-luna-park-dagde-et-le-responsable-du-manege-seront-juges-pour-la-mort-de-sami-13720940.php",
+          "published_at": "2026-12-31T05:01:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.31083,
+      "lon": 3.47583,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "location": "France",
+      "title": "Débat politique sur la position de La France insoumise concernant Cuba",
+      "summary": "Les réactions françaises aux frappes américaines à Cuba s'invitent dans le débat politique national. Jean-Luc Mélenchon est la cible de critiques à droite et au centre en raison de sa défense du régime cubain.",
+      "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+      "published_at": "2026-12-30T23:14:38+00:00",
+      "sources": "RFI France",
+      "source_refs": [
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
+          "published_at": "2026-12-30T23:14:38+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 9
+    },
     {
       "location": "France",
       "title": "Oppositions sur le Farm Bill américain et les appellations protégées",
@@ -792,8 +1059,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 1
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "France",
@@ -835,51 +1102,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 2
-    },
-    {
-      "location": "France",
-      "title": "Validation du budget 2027 par le Conseil constitutionnel",
-      "summary": "Le Conseil constitutionnel a validé l'essentiel du budget de l'État pour 2027 tout en censurant la taxe lapin.",
-      "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
-      "published_at": "2026-12-30T22:01:06+00:00",
-      "sources": "RFI France, Le Monde Politique, Sud Ouest, L'Indépendant",
-      "source_refs": [
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
-          "published_at": "2026-12-30T22:01:06+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html",
-          "published_at": "2026-12-30T19:39:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/economie/finances/budget-2027-le-conseil-constitutionnel-valide-l-essentiel-des-textes-et-des-mesures-mais-censure-la-taxe-lapin-32066714.php",
-          "published_at": "2026-12-30T19:25:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/30/budgets-de-letat-et-de-la-secu-2027-les-textes-valides-par-le-conseil-constitutionnel-la-taxe-lapin-censuree-13725648.php",
-          "published_at": "2026-12-30T19:18:38+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "Lorient",
@@ -903,267 +1127,7 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 4
-    },
-    {
-      "location": "France",
-      "title": "Vague de cyberattaques contre des sites institutionnels français",
-      "summary": "Après le cadastre et le ministère de l'Intérieur, les sites de l'Assemblée nationale ont été visés par une vague de cyberattaques d'une ampleur inédite.",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-      "published_at": "2026-12-30T20:54:23+00:00",
-      "sources": "France 24 France, franceinfo Faits divers, franceinfo Politique, BFMTV Police Justice, Midi Libre, Le Figaro",
-      "source_refs": [
-        {
-          "source": "France 24 France",
-          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-          "published_at": "2026-12-30T20:54:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2026-12-30T11:52:33+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo Politique",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-%5Bpolitique%5D",
-          "published_at": "2026-12-30T11:43:48+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/video-site-de-l-assemblee-nationale-cadastre-les-cyberattaques-se-multiplient-en-france_VN-202612300290.html",
-          "published_at": "2026-12-30T11:08:18+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/30/un-ecran-noir-et-un-etrange-message-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-victimes-dune-cyberattaque-en-pleine-nuit-13724859.php",
-          "published_at": "2026-12-30T06:28:22+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229",
-          "published_at": "2026-12-30T06:24:15+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
       "is_new": false,
-      "id": 5
-    },
-    {
-      "location": "Lunel",
-      "title": "Reconnaissance de l'état de catastrophe naturelle à Lunel",
-      "summary": "La commune de Lunel a été reconnue en état de catastrophe naturelle à la suite d'inondations survenues en octobre.",
-      "url": "https://www.midilibre.fr/2026/12/30/cest-desormais-officiel-lunel-reconnue-en-etat-de-catastrophe-naturelle-apres-les-inondations-du-20-octobre-dernier-13725631.php",
-      "published_at": "2026-12-30T20:42:57+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/30/cest-desormais-officiel-lunel-reconnue-en-etat-de-catastrophe-naturelle-apres-les-inondations-du-20-octobre-dernier-13725631.php",
-          "published_at": "2026-12-30T20:42:57+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.67778,
-      "lon": 4.13611,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 6
-    },
-    {
-      "location": "France",
-      "title": "Loi élargissant l'indemnisation des victimes d'essais nucléaires",
-      "summary": "Le Conseil constitutionnel a validé l'essentiel de la loi prévoyant une présomption d'exposition pour les victimes des essais nucléaires.",
-      "url": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-%5Bfrance%5D",
-      "published_at": "2026-12-30T20:08:32+00:00",
-      "sources": "franceinfo France, Le Monde Société",
-      "source_refs": [
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-30T20:08:32+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
-          "published_at": "2026-12-30T20:02:13+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 7
-    },
-    {
-      "location": "Valence",
-      "title": "Fusillade mortelle à Valence sur fond de narcotrafic",
-      "summary": "Trois jeunes ont été placés en détention provisoire après des tirs mortels visant à intimider la population dans un quartier.",
-      "url": "https://www.bfmtv.com/police-justice/l-ouverture-du-feu-avait-pour-but-l-intimidation-trois-jeunes-places-en-detention-provisoire-apres-la-mort-d-un-homme-a-valence_AD-202612300501.html",
-      "published_at": "2026-12-30T19:44:56+00:00",
-      "sources": "BFMTV Police Justice, franceinfo France",
-      "source_refs": [
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/l-ouverture-du-feu-avait-pour-but-l-intimidation-trois-jeunes-places-en-detention-provisoire-apres-la-mort-d-un-homme-a-valence_AD-202612300501.html",
-          "published_at": "2026-12-30T19:44:56+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-30T19:12:48+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 44.9256,
-      "lon": 4.90956,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 8
-    },
-    {
-      "location": "Nantes",
-      "title": "Accident mortel de parking à Nantes",
-      "summary": "Une jeune femme de vingt-cinq ans est décédée, écrasée par la porte de son parking à la sortie du travail.",
-      "url": "https://www.midilibre.fr/2026/12/30/la-porte-du-parking-se-referme-sur-elle-a-la-sortie-du-travail-une-jeune-femme-de-25-ans-meurt-ecrasee-sous-les-yeux-de-passants-13725196.php",
-      "published_at": "2026-12-30T12:25:23+00:00",
-      "sources": "Midi Libre, franceinfo France",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/30/la-porte-du-parking-se-referme-sur-elle-a-la-sortie-du-travail-une-jeune-femme-de-25-ans-meurt-ecrasee-sous-les-yeux-de-passants-13725196.php",
-          "published_at": "2026-12-30T12:25:23+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/faits-divers/une-jeune-femme-meurt-ecrasee-par-une-porte-de-parking-a-nantes-les-pompiers-impuissants_8349758.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-30T11:08:47+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 47.21725,
-      "lon": -1.55336,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 9
-    },
-    {
-      "location": "France",
-      "title": "Prévention routière pour le réveillon",
-      "summary": "La Prévention routière tire la sonnette d'alarme concernant la consommation d'alcool des conducteurs prévoyant de reprendre le volant pour le Nouvel An.",
-      "url": "https://www.lefigaro.fr/actualite-france/soiree-du-nouvel-an-les-conducteurs-comptent-boire-davantage-d-alcool-deplore-la-prevention-routiere-20261230",
-      "published_at": "2026-12-30T12:15:05+00:00",
-      "sources": "Le Figaro, Midi Libre",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/soiree-du-nouvel-an-les-conducteurs-comptent-boire-davantage-d-alcool-deplore-la-prevention-routiere-20261230",
-          "published_at": "2026-12-30T12:15:05+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/30/les-francais-comptent-boire-moins-dalcool-au-reveillon-du-nouvel-an-sauf-ceux-qui-reprendront-le-volant-la-prevention-routiere-tire-la-sonnette-13725183.php",
-          "published_at": "2026-12-30T12:07:14+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Sécurisation des systèmes de l'État",
-      "summary": "Matignon s'apprête à fixer des priorités pour accélérer la sécurisation des outils informatiques des administrations.",
-      "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
-      "published_at": "2026-12-30T12:08:36+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
-          "published_at": "2026-12-30T12:08:36+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 11
-    },
-    {
-      "location": "France",
-      "title": "Évolution du classement des personnalités",
-      "summary": "Teddy Riner connaît une forte baisse dans le baromètre des personnalités préférées des Français établi par l'Ifop.",
-      "url": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-teddy-riner-degringole-dans-le-classement-des-personnalites-preferees-des-francais-32062951.php",
-      "published_at": "2026-12-30T12:01:51+00:00",
-      "sources": "Sud Ouest, L'Indépendant",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-teddy-riner-degringole-dans-le-classement-des-personnalites-preferees-des-francais-32062951.php",
-          "published_at": "2026-12-30T12:01:51+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/30/cest-la-degringolade-pour-teddy-riner-candidat-a-lelection-presidentielle-le-judoka-disparait-du-classement-des-personnalites-preferees-des-francais-13725134.php",
-          "published_at": "2026-12-30T11:15:20+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
       "id": 12
     }
   ],
@@ -2623,5 +2587,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-30T23:29:11.689939+00:00"
+  "globe_checked_at": "2026-12-31T06:52:18.540120+00:00"
 }
