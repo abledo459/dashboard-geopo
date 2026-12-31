@@ -1,71 +1,59 @@
 {
   "schema_version": 2,
-  "updated_at": "31/12/2026 06:52 UTC",
+  "updated_at": "31/12/2026 12:43 UTC",
   "section_updated_at": {
-    "daily_facts": "2026-12-31T06:52:18.540120+00:00",
-    "weekly_facts": "2026-12-30T06:51:36.668799+00:00",
-    "france_facts": "2026-12-31T06:52:18.540120+00:00",
+    "daily_facts": "2026-12-31T12:43:03.027914+00:00",
+    "weekly_facts": "2026-12-31T12:43:03.027914+00:00",
+    "france_facts": "2026-12-31T12:43:03.027914+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
     {
-      "location": "La Havane",
-      "title": "Frappe américaine sur le port de La Havane",
-      "analysis": "Les États-Unis ont mené une frappe aérienne sur le port et une infrastructure navale de La Havane, constituant la première offensive américaine contre Cuba depuis l'année 1961. L'administration américaine justifie cette intervention par la nécessité de neutraliser une menace militaire offensive et de protéger le territoire national, tandis que les autorités cubaines et de nombreux experts jugent ces motifs infondés et dénoncent une agression.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T11:43:44+00:00",
-      "sources": "BBC World, RFI · Amérique latine, The Guardian · Amérique latine, The Guardian World, MercoPress · Amérique latine",
+      "location": "Cuba",
+      "title": "Intervention militaire américaine à La Havane et réactions diplomatiques",
+      "analysis": "Le président américain Donald Trump a confirmé des frappes aériennes sur une installation navale à La Havane, affirmant que des discussions se poursuivent avec des responsables cubains. Le président cubain Miguel Díaz-Canel a condamné une volonté de domination géopolitique américaine et rejeté toute soumission. Par ailleurs, des responsables politiques américains s'interrogent sur la portée de cette stratégie par rapport au modèle vénézuélien.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+      "published_at": "2026-12-31T11:56:18+00:00",
+      "sources": "The Guardian World, The Guardian · Amérique latine, BBC · Amérique latine",
       "source_refs": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T11:43:44+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261230-%C3%A9mission-sp%C3%A9ciale-cuba-vos-questions-apr%C3%A8s-les-frappes-am%C3%A9ricaines-sur-la-havane",
-          "published_at": "2026-12-30T08:45:27+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Amérique latine",
-          "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-          "published_at": "2026-12-30T08:00:13+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-l-arm%C3%A9e-cubaine-pourrait-elle-faire-le-poids-face-aux-forces-am%C3%A9ricaines",
-          "published_at": "2026-12-30T06:32:03+00:00",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+          "published_at": "2026-12-31T11:56:18+00:00",
           "date_kind": "published"
         },
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "published_at": "2026-12-30T06:05:02+00:00",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+          "published_at": "2026-12-31T11:00:49+00:00",
           "date_kind": "published"
         },
         {
-          "source": "MercoPress · Amérique latine",
-          "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "published_at": "2026-12-30T06:04:00+00:00",
+          "source": "The Guardian · Amérique latine",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+          "published_at": "2026-12-30T16:48:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC · Amérique latine",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T16:12:12+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "country_code": "CU",
-      "lat": 23.13302,
-      "lon": -82.38304,
-      "geo_precision": "ville",
+      "lat": 21.5262,
+      "lon": -77.95520495839112,
+      "geo_precision": "pays",
       "region": "Amérique latine",
       "domain": "Securite",
       "score": "5/5",
-      "target_location": "La Havane",
-      "target_lat": 23.13302,
-      "target_lon": -82.38304,
-      "is_new": false,
+      "target_location": "Cuba",
+      "target_lat": 21.5262,
+      "target_lon": -77.95520495839112,
+      "is_new": true,
       "id": 1
     },
     {
@@ -136,13 +124,173 @@
       "editorial_mode": "fusion"
     },
     {
-      "location": "Washington",
-      "title": "Législation américaine interdisant les voitures chinoises sur le marché national",
-      "analysis": "Le président américain a signé une législation visant à interdire les véhicules chinois sur le marché des Etats-Unis. Cette mesure majeure pour l'industrie automobile fait suite à des préoccupations liées à la sécurité nationale et à la protection des emplois.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T05:26:06+00:00",
-      "sources": "BBC World",
+      "location": "Soudan",
+      "title": "Frappes au Soudan et risques d'élargissement du conflit avec l'Éthiopie",
+      "analysis": "Les forces armées soudanaises ont mené leurs premières frappes au-delà de la frontière le 29 décembre en réponse à une offensive paramilitaire lancée depuis le territoire éthiopien. Ces opérations font courir le risque d'une escalade et d'un élargissement du conflit entre les deux États voisins, tout en illustrant la dégradation sécuritaire persistante dans la région.",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+      "published_at": "2026-12-31T12:21:41+00:00",
+      "sources": "NY Times, Le Monde International",
       "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+          "published_at": "2026-12-31T12:21:41+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/31/le-soudan-et-l-ethiopie-entraines-dans-la-spirale-de-la-guerre_6826969_3212.html",
+          "published_at": "2026-12-31T10:06:42+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "SD",
+      "lat": 15.4635,
+      "lon": 29.771961540363847,
+      "geo_precision": "pays",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Éthiopie",
+      "target_lat": 9.16385,
+      "target_lon": 36.94892803677328,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "Iran",
+      "title": "Avertissements iraniens face à de possibles frappes américaines",
+      "analysis": "Le chef de la diplomatie iranienne, Abbas Araghchi, a déclaré que son pays était prêt à une reprise de la guerre avec les États-Unis. Ces déclarations interviennent alors que des informations de presse font état de réflexions de l'administration de Donald Trump sur de nouvelles actions militaires contre l'Iran, dans le prolongement de tensions déjà marquées par des opérations ciblées.",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+      "published_at": "2026-12-31T12:18:57+00:00",
+      "sources": "NY Times, France 24",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+          "published_at": "2026-12-31T12:18:57+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
+          "published_at": "2026-12-31T11:46:57+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 32.4022,
+      "lon": 55.28226431313324,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Ankara",
+      "title": "La Turquie se sépare de ses systèmes S-400 dans l'optique d'acquérir des F-35",
+      "analysis": "Le ministère turc de la Défense a annoncé que le système de défense aérienne russe S-400 a quitté le territoire turc. Ankara indique s'attendre à ce que les États-Unis lèvent les sanctions et restrictions visant la Turquie, et espère un retour dans le programme d'avions de chasse F-35 dont elle était privée tant que les armes russes se trouvaient sur son sol. Ce départ est perçu comme un pas vers la restauration des relations diplomatiques avec les alliés de l'Otan et a été salué par les États-Unis.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "published_at": "2026-12-31T11:29:04+00:00",
+      "sources": "Al Jazeera, NY Times, RFI · Moyen-Orient",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+          "published_at": "2026-12-31T11:29:04+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+          "published_at": "2026-12-30T19:59:42+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Moyen-Orient",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
+          "published_at": "2026-12-30T17:23:46+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "TR",
+      "lat": 39.91987,
+      "lon": 32.85427,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "target_location": "Washington",
+      "target_lat": 38.89511,
+      "target_lon": -77.03637,
+      "is_new": true,
+      "id": 5,
+      "primary_url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
+      "editorial_mode": "fusion"
+    },
+    {
+      "location": "Kiev",
+      "title": "Trêve du Nouvel An et échange de prisonniers entre la Russie et l'Ukraine",
+      "analysis": "Une trêve de quarante-huit heures négociée sous médiation américaine est entrée en vigueur entre l'Ukraine et la Russie, précédée et suivie d'accusations mutuelles de violations par des tirs de drones et d'artillerie. Parallèlement, les deux pays ont procédé à un échange de prisonniers de guerre impliquant des centaines de personnes de chaque camp.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T11:25:36+00:00",
+      "sources": "BBC World, RFI · Europe, France 24",
+      "source_refs": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T11:25:36+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+          "published_at": "2026-12-31T10:18:24+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
+          "published_at": "2026-12-31T06:28:32+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "UA",
+      "lat": 50.45466,
+      "lon": 30.5238,
+      "geo_precision": "ville",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Russie",
+      "target_lat": 59.464,
+      "target_lon": 87.58074202717796,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "Washington",
+      "title": "Interdiction de la vente de véhicules chinois aux États-Unis",
+      "analysis": "Donald Trump a signé une législation visant à interdire la vente, la fabrication ou l'importation de voitures et de certains composants ou logiciels automobiles liés à la Chine, à la Russie, à l'Iran ou à la Corée du Nord. Cette mesure, qui s'applique au moins jusqu'en 2042, est présentée comme une démarche visant à protéger le secteur automobile américain face aux véhicules électriques bon marché et à dissiper des inquiétudes en matière de sécurité nationale et d'emplois.",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "published_at": "2026-12-31T10:27:05+00:00",
+      "sources": "The Guardian World, BBC World",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "published_at": "2026-12-31T10:27:05+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -162,7 +310,38 @@
       "target_lat": 36.90565,
       "target_lon": 91.35051014313387,
       "is_new": true,
-      "id": 3
+      "id": 7,
+      "primary_url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "editorial_mode": "fusion"
+    },
+    {
+      "location": "Helsinki",
+      "title": "Excuses de Vladimir Poutine après l'incursion d'un missile en Finlande",
+      "analysis": "Le président russe Vladimir Poutine a présenté ses excuses à son homologue finlandais Alexander Stubb et a reconnu la responsabilité de la Russie après qu'un missile de croisière chargé d'explosifs a pénétré l'espace aérien finlandais avant d'être abattu, invoquant un dysfonctionnement technique.",
+      "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261231-russie-finlande-pourquoi-poutine-pr%C3%A9sente-t-il-ses-excuses-apr%C3%A8s-l-incident-du-missile",
+      "published_at": "2026-12-31T09:00:55+00:00",
+      "sources": "RFI · Europe",
+      "source_refs": [
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261231-russie-finlande-pourquoi-poutine-pr%C3%A9sente-t-il-ses-excuses-apr%C3%A8s-l-incident-du-missile",
+          "published_at": "2026-12-31T09:00:55+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FI",
+      "lat": 60.16952,
+      "lon": 24.93545,
+      "geo_precision": "ville",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Moscou",
+      "target_lat": 55.75204,
+      "target_lon": 37.61781,
+      "is_new": true,
+      "id": 8
     },
     {
       "location": "Riyadh",
@@ -191,121 +370,7 @@
       "target_lat": 24.68773,
       "target_lon": 46.72185,
       "is_new": false,
-      "id": 4
-    },
-    {
-      "location": "Tripoli",
-      "title": "Frappe israélienne au nord du Liban contre un véhicule civil",
-      "analysis": "L'armée israélienne a mené une frappe aérienne visant un car civil dans la région de Tripoli au nord du Liban, affirmant qu'il transportait des armements destinés au Hezbollah. Cette version a été formellement démentie tant par le mouvement libanais que par l'armée du Liban, qui n'ont relevé aucune arme lors de l'inspection.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "published_at": "2026-12-30T20:40:36+00:00",
-      "sources": "Al Jazeera, RFI · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-          "published_at": "2026-12-30T20:40:36+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah",
-          "published_at": "2026-12-30T15:59:53+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "LB",
-      "lat": 34.43352,
-      "lon": 35.84415,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 5
-    },
-    {
-      "location": "Ankara",
-      "title": "La Turquie se sépare de ses systèmes S-400 dans l'optique d'acquérir des F-35",
-      "analysis": "Le ministère turc de la Défense a officialisé le retrait du territoire turc du système de défense antiaérienne russe S-400. Cette décision majeure constitue un rapprochement avec Washington visant à réintégrer le programme d'avions de chasse F-35 et à normaliser les liens avec les partenaires de l'Otan.",
-      "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-      "published_at": "2026-12-30T19:59:42+00:00",
-      "sources": "NY Times, RFI · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-          "published_at": "2026-12-30T19:59:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
-          "published_at": "2026-12-30T17:23:46+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "TR",
-      "lat": 39.91987,
-      "lon": 32.85427,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "target_location": "Washington",
-      "target_lat": 38.89511,
-      "target_lon": -77.03637,
-      "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Kiev",
-      "title": "Échange de prisonniers et frappes entre la Russie et l'Ukraine avant le Nouvel An",
-      "analysis": "L'Ukraine et la Russie ont annoncé un échange de 1400 prisonniers, soit 700 de chaque camp, prévu pour le mercredi 30 décembre. Ce développement intervient alors que des frappes russes et ukrainiennes se poursuivent. De multiples explosions ont retenti à Kiev et des attaques sur des infrastructures ont privé des villes d'électricité, bloquant notamment des mineurs sous terre.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T11:29:11+00:00",
-      "sources": "BBC World, France 24, France 24 · Europe, RFI · Europe",
-      "source_refs": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T11:29:11+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-nuit-%C3%A0-haut-risque-en-ukraine-avant-la-tr%C3%AAve-du-nouvel-an",
-          "published_at": "2026-12-30T04:55:03+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
-          "published_at": "2026-12-30T00:09:55+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
-          "published_at": "2026-12-29T12:54:36+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "UA",
-      "lat": 50.45466,
-      "lon": 30.5238,
-      "geo_precision": "ville",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Moscou",
-      "target_lat": 55.75204,
-      "target_lon": 37.61781,
-      "is_new": false,
-      "id": 7
+      "id": 9
     },
     {
       "location": "Séoul",
@@ -340,7 +405,7 @@
       "target_lat": 39.03385,
       "target_lon": 125.75432,
       "is_new": false,
-      "id": 8
+      "id": 10
     },
     {
       "location": "Corée du Nord",
@@ -369,7 +434,7 @@
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
       "is_new": false,
-      "id": 9
+      "id": 11
     },
     {
       "location": "Yaoundé",
@@ -413,7 +478,7 @@
       "domain": "Securite",
       "score": "4/5",
       "is_new": false,
-      "id": 10
+      "id": 12
     },
     {
       "location": "Côte d'Ivoire",
@@ -442,7 +507,7 @@
       "target_lat": 18.98035,
       "target_lon": -72.28037784598214,
       "is_new": false,
-      "id": 11
+      "id": 13
     },
     {
       "location": "Dacca",
@@ -489,103 +554,120 @@
       "target_lat": 28.62137,
       "target_lon": 77.2148,
       "is_new": false,
-      "id": 12
-    },
-    {
-      "location": "Finlande",
-      "title": "Regret du président russe suite à l'incursion d'un missile en Finlande",
-      "analysis": "Le président russe s'est entretenu par téléphone avec son homologue finlandais pour exprimer ses regrets après qu'un missile de croisière russe a pénétré dans l'espace aérien de la Finlande. Cet incident, attribué par Moscou à un dysfonctionnement technique rarissime, concerne un pays membre de l'OTAN et fait l'objet d'attentions diplomatiques particulières.",
-      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-      "published_at": "2026-12-29T12:08:45+00:00",
-      "sources": "The Guardian World",
-      "source_refs": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
-          "published_at": "2026-12-29T12:08:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FI",
-      "lat": 64.93895,
-      "lon": 27.42220129478817,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Finlande",
-      "target_lat": 64.93895,
-      "target_lon": 27.42220129478817,
-      "is_new": false,
-      "id": 13
-    },
-    {
-      "location": "Khartoum",
-      "title": "Tensions diplomatiques accrues entre le Soudan et l'Éthiopie",
-      "analysis": "Le Soudan accuse l'Éthiopie de servir de base arrière et de soutenir les paramilitaires des Forces de soutien rapide dans le cadre du conflit civil. Alors que des milliers de personnes fuient les combats près de la frontière, le Conseil de sécurité de l'ONU s'est réuni d'urgence face aux risques d'embrasement régional.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-29T11:22:35+00:00",
-      "sources": "BBC World, France 24 · Afrique, BBC · Afrique",
-      "source_refs": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T11:22:35+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
-          "published_at": "2026-12-29T06:09:20+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC · Afrique",
-          "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T06:34:34+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "SD",
-      "lat": 15.55177,
-      "lon": 32.53241,
-      "geo_precision": "ville",
-      "region": "Afrique",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "target_location": "Éthiopie",
-      "target_lat": 9.16385,
-      "target_lon": 36.94892803677328,
-      "is_new": false,
       "id": 14
     },
     {
-      "location": "Grèce",
-      "title": "Interdiction de témoignage pour les ministres grecs dans l'affaire des écoutes téléphoniques",
-      "analysis": "Le gouvernement grec a interdit aux ministres du cabinet de témoigner au procès concernant le scandale des logiciels espions Predator. Cette décision, motivée par la protection de la sécurité nationale selon les lois en vigueur, survient à l'approche des élections parlementaires et alors que la procédure d'appel du fondateur de la société de surveillance est examinée.",
-      "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-      "published_at": "2026-12-31T06:00:43+00:00",
-      "sources": "The Guardian World",
+      "location": "États-Unis",
+      "title": "Demande d'exclusion de taxes sur les jets brésiliens aux États-Unis",
+      "analysis": "Plusieurs compagnies aériennes et groupes industriels américains ont exhorté Donald Trump à renoncer au projet d'imposer des tarifs douaniers de dix pour cent sur les aéronefs en provenance du Brésil. Le secteur avertit qu'une telle mesure risquerait de perturber fortement les opérations aériennes et d'entraîner une hausse des prix des billets.",
+      "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "published_at": "2026-12-31T12:00:50+00:00",
+      "sources": "NY Times",
       "source_refs": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-          "published_at": "2026-12-31T06:00:43+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+          "published_at": "2026-12-31T12:00:50+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "GR",
-      "lat": 39.07115,
-      "lon": 21.968496094264985,
+      "country_code": "US",
+      "lat": 37.2472,
+      "lon": -104.32884017577709,
+      "geo_precision": "pays",
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "3/5",
+      "target_location": "Brésil",
+      "target_lat": -14.23735,
+      "target_lon": -44.971711707572496,
+      "is_new": true,
+      "id": 15
+    },
+    {
+      "location": "Hongrie",
+      "title": "Assassinat d'une fillette rom en Hongrie et réactions du gouvernement",
+      "analysis": "Un homme de cinquante-six ans, soupçonné d'avoir publié des messages menaçants à caractère raciste sur Internet, a abattu une fillette rom de neuf ans à l'aide d'un fusil possédé illégalement. Le Premier ministre hongrois Péter Magyar est rentré de vacances pour réagir à ce meurtre qui suscite une vive émotion et des condamnations unanimes dans le pays.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+      "published_at": "2026-12-31T11:28:13+00:00",
+      "sources": "Al Jazeera, The Guardian World",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+          "published_at": "2026-12-31T11:28:13+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+          "published_at": "2026-12-31T11:05:31+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "HU",
+      "lat": 47.157,
+      "lon": 20.006714288994637,
       "geo_precision": "pays",
       "region": "Europe",
       "domain": "Securite",
       "score": "3/5",
       "is_new": true,
-      "id": 15
+      "id": 16
+    },
+    {
+      "location": "Rabat",
+      "title": "Démission de l'archevêque de Rabat sur fond d'accusations d'agressions",
+      "analysis": "Le cardinal espagnol Cristobal Lopez Romero a présenté sa démission du poste d'archevêque de Rabat au Vatican, qui l'a acceptée. C'est la première fois qu'un responsable ecclésiastique de ce rang quitte ses fonctions au Maroc à la suite d'accusations d'agressions sexuelles portées par plusieurs femmes.",
+      "url": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html",
+      "published_at": "2026-12-31T11:00:05+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html",
+          "published_at": "2026-12-31T11:00:05+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "MA",
+      "lat": 34.01325,
+      "lon": -6.83255,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 17
+    },
+    {
+      "location": "Sofia",
+      "title": "Projet de loi en Bulgarie concernant la commission sur les archives secrètes",
+      "analysis": "Le gouvernement bulgare a déposé un projet de loi visant à fermer la Comdos, la commission chargée de conserver les archives de l'ancienne police secrète communiste et d'en révéler les liens. Les autorités estiment que cet organisme n'est plus utile, tandis que les milieux pro-européens s'inquiètent d'un risque d'effacement de la mémoire des crimes d'État.",
+      "url": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+      "published_at": "2026-12-31T10:50:57+00:00",
+      "sources": "France 24",
+      "source_refs": [
+        {
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/billet-retour/20261231-en-bulgarie-la-bataille-pour-les-archives-de-la-police-secr%C3%A8te-communiste-comdos-radev",
+          "published_at": "2026-12-31T10:50:57+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "BG",
+      "lat": 42.69751,
+      "lon": 23.32415,
+      "geo_precision": "ville",
+      "region": "Europe",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
+      "id": 18
     },
     {
       "location": "Indonésie",
@@ -610,8 +692,8 @@
       "region": "Asie-Pacifique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 16
+      "is_new": false,
+      "id": 19
     },
     {
       "location": "Brésil",
@@ -636,8 +718,8 @@
       "region": "Amérique latine",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 17
+      "is_new": false,
+      "id": 20
     },
     {
       "location": "La Guaira",
@@ -663,101 +745,47 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 18
-    },
-    {
-      "location": "Espagne",
-      "title": "Investiture du conservateur Alberto Núñez Feijóo en Espagne",
-      "analysis": "Le roi d'Espagne Felipe VI a chargé le conservateur Alberto Núñez Feijóo, vainqueur des élections législatives de fin novembre, de former un gouvernement. Les négociations ont été lancées avec le parti Vox afin de déterminer si et dans quelle mesure les extrémistes entreront au gouvernement, en vue d'une soumission à l'investiture les 12 et 13 janvier.",
-      "url": "https://www.rfi.fr/fr/europe/20261230-espagne-charg%C3%A9-de-former-un-gouvernement-par-le-roi-le-conservateur-alberto-nu%C3%B1ez-feijoo-lance-les-n%C3%A9gociations-avec-vox",
-      "published_at": "2026-12-30T08:55:54+00:00",
-      "sources": "RFI · Europe",
-      "source_refs": [
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261230-espagne-charg%C3%A9-de-former-un-gouvernement-par-le-roi-le-conservateur-alberto-nu%C3%B1ez-feijoo-lance-les-n%C3%A9gociations-avec-vox",
-          "published_at": "2026-12-30T08:55:54+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "ES",
-      "lat": 39.91257373738061,
-      "lon": -2.37893436145349,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "is_new": false,
-      "id": 19
-    },
-    {
-      "location": "Égypte",
-      "title": "Procès en appel du site d'information indépendant Mada Masr en Égypte",
-      "analysis": "Le média indépendant égyptien Mada Masr joue sa survie lors d'un procès en appel après une décision de première instance ordonnant sa fermeture, dans un contexte de harcèlement persistant orchestré par les autorités à l'encontre de la presse libre.",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
-      "published_at": "2026-12-30T05:00:31+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
-          "published_at": "2026-12-30T05:00:31+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "EG",
-      "lat": 26.770559517753355,
-      "lon": 29.463575241330982,
-      "geo_precision": "pays",
-      "region": "Afrique",
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "is_new": true,
-      "id": 20
-    },
-    {
-      "location": "États-Unis",
-      "title": "Cuba : des manifestations contre l'intervention américaine",
-      "analysis": "Extrait RSS dans sa langue originale : Des milliers de personnes ont manifesté dans plusieurs grandes villes des États-Unis et d'Europe pour dénoncer l'intervention militaire américaine à…",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine",
-      "published_at": "2026-12-29T09:40:49+00:00",
-      "sources": "France 24",
-      "source_refs": [
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-des-manifestations-contre-l-intervention-am%C3%A9ricaine",
-          "published_at": "2026-12-29T09:40:49+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "US",
-      "lat": 37.2472,
-      "lon": -104.32884017577709,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Securite",
-      "score": "3/5",
-      "editorial_mode": "rss_excerpt",
-      "is_new": false,
       "id": 21
     }
   ],
   "france_facts": [
     {
-      "location": "France",
-      "title": "Changements sociaux et fiscaux au 1er janvier 2027",
-      "summary": "Plusieurs évolutions tarifaires et fiscales entrent en vigueur au 1er janvier 2027, impactant notamment le Smic, les prix du gaz et divers abattements.",
-      "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
-      "published_at": "2026-12-31T06:51:00+00:00",
-      "sources": "L'Humanité",
+      "location": "Reims",
+      "title": "Condamnation dans une affaire familiale à Reims",
+      "summary": "Un jeune homme réclamant une forte somme à sa mère après son départ du domicile a été débouté par la justice et condamné à verser des frais.",
+      "url": "https://www.midilibre.fr/2026/12/31/il-reclame-plus-de-90-000-euros-a-sa-mere-pour-lavoir-mis-a-la-porte-la-justice-le-condamne-a-lui-verser-2-000-euros-de-frais-de-justice-13726224.php",
+      "published_at": "2026-12-31T12:31:03+00:00",
+      "sources": "Midi Libre",
       "source_refs": [
         {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
-          "published_at": "2026-12-31T06:51:00+00:00",
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/il-reclame-plus-de-90-000-euros-a-sa-mere-pour-lavoir-mis-a-la-porte-la-justice-le-condamne-a-lui-verser-2-000-euros-de-frais-de-justice-13726224.php",
+          "published_at": "2026-12-31T12:31:03+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.26526,
+      "lon": 4.02853,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 1
+    },
+    {
+      "location": "France",
+      "title": "Dépistage néonatal élargi à deux maladies rares",
+      "summary": "Le dépistage néonatal en France sera élargi à compter du 1er septembre 2027 pour y inclure deux nouvelles maladies rares.",
+      "url": "https://www.sudouest.fr/societe/parentalite/depistage-a-la-naissance-deux-nouvelles-maladies-rares-recherchees-a-partir-de-septembre-2027-32071672.php",
+      "published_at": "2026-12-31T12:29:37+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/societe/parentalite/depistage-a-la-naissance-deux-nouvelles-maladies-rares-recherchees-a-partir-de-septembre-2027-32071672.php",
+          "published_at": "2026-12-31T12:29:37+00:00",
           "date_kind": "published"
         }
       ],
@@ -769,16 +797,275 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": true,
-      "id": 1
+      "id": 2
     },
     {
       "location": "France",
-      "title": "Promulgation du budget 2027",
-      "summary": "Après la validation du Conseil constitutionnel, le budget 2027 a été publié au Journal officiel. La France se trouve ainsi dotée d'un budget dès le 1er janvier.",
-      "url": "https://www.lefigaro.fr/conjoncture/apres-la-validation-du-conseil-constitutionnel-le-budget-2027-promulgue-au-journal-officiel-20261231",
-      "published_at": "2026-12-31T06:40:34+00:00",
-      "sources": "Le Figaro, Le Monde Politique, Midi Libre, Sud Ouest, RFI France, L'Indépendant",
+      "title": "Vœux de fin d'année d'Emmanuel Macron",
+      "summary": "Le président de la République Emmanuel Macron prononce ses derniers vœux aux Français pour le réveillon de la Saint-Sylvestre.",
+      "url": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
+      "published_at": "2026-12-31T12:15:24+00:00",
+      "sources": "RFI France, franceinfo Politique, Midi Libre, L'Indépendant, Le Monde Politique",
       "source_refs": [
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
+          "published_at": "2026-12-31T12:15:24+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-31T10:09:10+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo Politique",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D",
+          "published_at": "2026-12-31T06:04:48+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/bilan-perspectives-annonces-que-faut-il-attendre-des-tout-derniers-voeux-a-la-nation-demmanuel-macron-13724994.php",
+          "published_at": "2026-12-31T05:46:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/31/ce-jeudi-soir-emmanuel-macron-fera-ses-derniers-voeux-aux-francais-a-quoi-faut-il-sattendre-pour-cette-ultime-allocution-13725437.php",
+          "published_at": "2026-12-31T05:02:03+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
+          "published_at": "2026-12-31T05:00:46+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 3
+    },
+    {
+      "location": "Vienne",
+      "title": "Suspension de permis pour usage de stupéfiants dans la Vienne",
+      "summary": "Le département de la Vienne expérimente la suspension du permis de conduire pour les consommateurs de stupéfiants interpellés hors de leur véhicule, dans le cadre de la loi Ripost.",
+      "url": "https://www.sudouest.fr/vienne/la-vienne-experimente-la-suspension-de-permis-pour-usage-repete-de-drogues-meme-loin-du-volant-une-mesure-controversee-de-la-loi-ripost-32071545.php",
+      "published_at": "2026-12-31T12:13:57+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/vienne/la-vienne-experimente-la-suspension-de-permis-pour-usage-repete-de-drogues-meme-loin-du-volant-une-mesure-controversee-de-la-loi-ripost-32071545.php",
+          "published_at": "2026-12-31T12:13:57+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 45.52569,
+      "lon": 4.87484,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "France",
+      "title": "Rappel de chips vendues chez Intermarché et Netto",
+      "summary": "Des chips vendues dans toute la France font l'objet d'un rappel en raison de teneurs élevées potentielles en glycoalcaloïdes.",
+      "url": "https://www.lefigaro.fr/flash-eco/vomissements-maux-de-ventre-rappel-de-chips-vendues-chez-intermarche-et-netto-dans-toute-la-france-20261231",
+      "published_at": "2026-12-31T12:02:16+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-eco/vomissements-maux-de-ventre-rappel-de-chips-vendues-chez-intermarche-et-netto-dans-toute-la-france-20261231",
+          "published_at": "2026-12-31T12:02:16+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "France",
+      "title": "Arrivée de la tempête Eric et vigilance orange",
+      "summary": "Une grande partie du territoire français est placée en vigilance orange en raison du passage de la tempête Eric, entraînant d'importantes perturbations dans les transports.",
+      "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
+      "published_at": "2026-12-31T11:49:06+00:00",
+      "sources": "Le Figaro, L'Humanité, L'Indépendant, Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
+          "published_at": "2026-12-31T11:49:06+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
+          "published_at": "2026-12-31T11:48:34+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/environnement/intemperies/une-partie-de-la-france-passera-le-reveillon-et-la-nouvelle-annee-sous-les-rafales-de-la-tempete-eric",
+          "published_at": "2026-12-31T10:21:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/31/tempete-eric-pour-le-nouvel-an-des-rafales-a-130-kmh-des-cumuls-superieurs-a-70-mm-en-24-heures-meteo-france-place-6-departements-en-vigilance-orange-13726103.php",
+          "published_at": "2026-12-31T09:51:04+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempete-eric-6-departements-en-vigilance-orange-vendredi-1er-janvier-dont-la-gironde-et-la-dordogne-32069222.php",
+          "published_at": "2026-12-31T05:21:41+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Indépendant",
+          "url": "https://www.lindependant.fr/2026/12/31/tempete-eric-pour-le-nouvel-an-une-possible-bombe-meteorologique-en-approche-a-quoi-faut-il-sattendre-ces-prochains-jours-13725383.php",
+          "published_at": "2026-12-31T05:04:02+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 6
+    },
+    {
+      "location": "Valence",
+      "title": "Homicide par armes à feu à Valence",
+      "summary": "Trois jeunes ont été mis en examen et écroués après la mort par balles d'un père de famille, sur fond de narcotrafic.",
+      "url": "https://www.midilibre.fr/2026/12/31/recrutes-pour-intimider-la-population-trois-jeunes-ouvrent-le-feu-en-rafale-et-tuent-thierry-un-pere-de-famille-de-51-ans-13726267.php",
+      "published_at": "2026-12-31T11:45:03+00:00",
+      "sources": "Midi Libre, franceinfo France",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2026/12/31/recrutes-pour-intimider-la-population-trois-jeunes-ouvrent-le-feu-en-rafale-et-tuent-thierry-un-pere-de-famille-de-51-ans-13726267.php",
+          "published_at": "2026-12-31T11:45:03+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-31T10:26:13+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 44.9256,
+      "lon": 4.90956,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "location": "France",
+      "title": "Mobilisation policière pour le Nouvel An",
+      "summary": "Le ministre de l'Intérieur a annoncé la mobilisation de 93 000 policiers et gendarmes en France pour la nuit de la Saint-Sylvestre.",
+      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2026-12-31T10:36:30+00:00",
+      "sources": "franceinfo Faits divers, franceinfo France",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2026-12-31T10:36:30+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/france/nouvel-an-2027-93-000-policiers-et-gendarmes-mobilises-en-france_8351159.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2026-12-31T10:08:34+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "location": "France",
+      "title": "Fin des importations de gaz russe par l'Union européenne",
+      "summary": "L'Union européenne met un terme aux importations de gaz naturel liquéfié de provenance russe, ce qui affecte notamment la France.",
+      "url": "https://www.lefigaro.fr/conjoncture/a-compter-du-1er-janvier-l-europe-cesse-ses-importations-de-gaz-naturel-liquefie-de-russie-20261231",
+      "published_at": "2026-12-31T10:30:00+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/a-compter-du-1er-janvier-l-europe-cesse-ses-importations-de-gaz-naturel-liquefie-de-russie-20261231",
+          "published_at": "2026-12-31T10:30:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 9
+    },
+    {
+      "location": "France",
+      "title": "Validation du budget 2027",
+      "summary": "Après la validation par le Conseil constitutionnel, les budgets de l'État et de la Sécurité sociale pour 2027 sont publiés au Journal officiel.",
+      "url": "https://www.humanite.fr/politique/algerie/lindemnisation-des-victimes-dessais-nucleaires-validee-par-le-conseil-constitutionnel",
+      "published_at": "2026-12-31T10:30:00+00:00",
+      "sources": "L'Humanité, Le Figaro, Le Monde Politique, Midi Libre, Sud Ouest, RFI France, L'Indépendant",
+      "source_refs": [
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/politique/algerie/lindemnisation-des-victimes-dessais-nucleaires-validee-par-le-conseil-constitutionnel",
+          "published_at": "2026-12-31T10:30:00+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/politique/assemblee-nationale/apres-laval-du-conseil-constitutionnel-le-budget-2027-publie-au-journal-officiel",
+          "published_at": "2026-12-31T09:40:07+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "Le Figaro",
           "url": "https://www.lefigaro.fr/conjoncture/apres-la-validation-du-conseil-constitutionnel-le-budget-2027-promulgue-au-journal-officiel-20261231",
@@ -836,7 +1123,32 @@
       "category": "importante",
       "is_abroad": false,
       "is_new": false,
-      "id": 2
+      "id": 10
+    },
+    {
+      "location": "France",
+      "title": "Changements sociaux et fiscaux au 1er janvier 2027",
+      "summary": "Plusieurs évolutions tarifaires et fiscales entrent en vigueur au 1er janvier 2027, impactant notamment le Smic, les prix du gaz et divers abattements.",
+      "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
+      "published_at": "2026-12-31T06:51:00+00:00",
+      "sources": "L'Humanité",
+      "source_refs": [
+        {
+          "source": "L'Humanité",
+          "url": "https://www.humanite.fr/social-et-economie/fiscalite/smic-prix-du-gaz-cadmium-ce-qui-change-au-1er-janvier-2027",
+          "published_at": "2026-12-31T06:51:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "Marseille",
@@ -860,391 +1172,34 @@
       "geo_precision": "ville",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 3
-    },
-    {
-      "location": "Guyane",
-      "title": "Déplacement de Sébastien Lecornu en Guyane",
-      "summary": "Le Premier ministre Sébastien Lecornu est attendu en Guyane pour passer le réveillon du Nouvel An auprès des militaires et gendarmes engagés notamment contre l'orpaillage illégal.",
-      "url": "https://www.sudouest.fr/politique/sebastien-lecornu/gouvernement-sebastien-lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees-32069265.php",
-      "published_at": "2026-12-31T06:06:55+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/politique/sebastien-lecornu/gouvernement-sebastien-lecornu-en-guyane-pour-le-reveillon-aupres-des-forces-armees-32069265.php",
-          "published_at": "2026-12-31T06:06:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 3.9242,
-      "lon": -53.03850803964758,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 4
-    },
-    {
-      "location": "France",
-      "title": "Derniers vœux et bilan d'Emmanuel Macron",
-      "summary": "Le président de la République Emmanuel Macron doit prononcer ses derniers vœux aux Français à l'approche de la fin de son mandat. Ces ultimes interventions dressent le bilan de ses années à l'Elysée.",
-      "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D",
-      "published_at": "2026-12-31T06:04:48+00:00",
-      "sources": "franceinfo Politique, Midi Libre, L'Indépendant, Le Monde Politique",
-      "source_refs": [
-        {
-          "source": "franceinfo Politique",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/dix-ans-apres-on-se-pose-toujours-la-question-de-la-doctrine-le-macronisme-pourra-t-il-survivre-au-depart-d-emmanuel-macron-de-l-elysee_8333166.html#xtor=RSS-3-%5Bpolitique%5D",
-          "published_at": "2026-12-31T06:04:48+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/31/bilan-perspectives-annonces-que-faut-il-attendre-des-tout-derniers-voeux-a-la-nation-demmanuel-macron-13724994.php",
-          "published_at": "2026-12-31T05:46:02+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/31/ce-jeudi-soir-emmanuel-macron-fera-ses-derniers-voeux-aux-francais-a-quoi-faut-il-sattendre-pour-cette-ultime-allocution-13725437.php",
-          "published_at": "2026-12-31T05:02:03+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
-          "published_at": "2026-12-31T05:00:46+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 5
-    },
-    {
-      "location": "Gironde",
-      "title": "Vigilance orange pour la tempête Éric",
-      "summary": "Plusieurs départements français, dont la Gironde et la Dordogne, sont placés en vigilance orange à l'approche de la tempête Éric. Ce phénomène météorologique menace l'arc atlantique avec de fortes pluies et des vents violents.",
-      "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempete-eric-6-departements-en-vigilance-orange-vendredi-1er-janvier-dont-la-gironde-et-la-dordogne-32069222.php",
-      "published_at": "2026-12-31T05:21:41+00:00",
-      "sources": "Sud Ouest, L'Indépendant",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempete-eric-6-departements-en-vigilance-orange-vendredi-1er-janvier-dont-la-gironde-et-la-dordogne-32069222.php",
-          "published_at": "2026-12-31T05:21:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "L'Indépendant",
-          "url": "https://www.lindependant.fr/2026/12/31/tempete-eric-pour-le-nouvel-an-une-possible-bombe-meteorologique-en-approche-a-quoi-faut-il-sattendre-ces-prochains-jours-13725383.php",
-          "published_at": "2026-12-31T05:04:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 44.88815,
-      "lon": -0.6066111401660034,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 6
-    },
-    {
-      "location": "Vaulx-en-Velin",
-      "title": "Affaire judiciaire autour du signalement d'un ancien élu en fuite",
-      "summary": "Un ancien adjoint au maire de Vaulx-en-Velin fait l'objet d'une notice rouge d'Interpol après sa condamnation pour des faits de agressions sexuelles et de viol.",
-      "url": "https://www.bfmtv.com/police-justice/c-est-l-aneantissement-d-une-vie-morad-aggoun-un-ex-elu-en-fuite-apres-une-condamnation-pour-viol-et-agressions-sexuelles_AN-202612310015.html",
-      "published_at": "2026-12-31T05:07:00+00:00",
-      "sources": "BFMTV Police Justice",
-      "source_refs": [
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/c-est-l-aneantissement-d-une-vie-morad-aggoun-un-ex-elu-en-fuite-apres-une-condamnation-pour-viol-et-agressions-sexuelles_AN-202612310015.html",
-          "published_at": "2026-12-31T05:07:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 45.78693,
-      "lon": 4.9251,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 7
-    },
-    {
-      "location": "Agde",
-      "title": "Renvoi en jugement pour la mort d'un adolescent dans un manège à Agde",
-      "summary": "Le gérant d'un Luna Park et un opérateur vont être jugés à la suite de l'accident mortel survenu en août 2023 dans un manège, qui avait coûté la vie à un adolescent de dix-sept ans.",
-      "url": "https://www.midilibre.fr/2026/12/31/mon-fils-nest-plus-la-mais-la-verite-est-etablie-le-gerant-du-luna-park-dagde-et-le-responsable-du-manege-seront-juges-pour-la-mort-de-sami-13720940.php",
-      "published_at": "2026-12-31T05:01:02+00:00",
-      "sources": "Midi Libre",
-      "source_refs": [
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/31/mon-fils-nest-plus-la-mais-la-verite-est-etablie-le-gerant-du-luna-park-dagde-et-le-responsable-du-manege-seront-juges-pour-la-mort-de-sami-13720940.php",
-          "published_at": "2026-12-31T05:01:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.31083,
-      "lon": 3.47583,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 8
-    },
-    {
-      "location": "France",
-      "title": "Débat politique sur la position de La France insoumise concernant Cuba",
-      "summary": "Les réactions françaises aux frappes américaines à Cuba s'invitent dans le débat politique national. Jean-Luc Mélenchon est la cible de critiques à droite et au centre en raison de sa défense du régime cubain.",
-      "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
-      "published_at": "2026-12-30T23:14:38+00:00",
-      "sources": "RFI France",
-      "source_refs": [
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20261230-pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-attaqu%C3%A9-pour-son-deux-poids-deux-mesures-sur-cuba",
-          "published_at": "2026-12-30T23:14:38+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 9
-    },
-    {
-      "location": "France",
-      "title": "Oppositions sur le Farm Bill américain et les appellations protégées",
-      "summary": "La ministre de l'Agriculture s'oppose à la nouvelle loi américaine menaçant les indications géographiques françaises.",
-      "url": "https://www.sudouest.fr/economie/camembert-tomme-et-munster-les-fromages-francais-et-le-gouvernement-s-opposent-a-la-farm-bill-de-trump-qui-autorise-l-utilisation-des-noms-d-appellations-protegees-32067498.php",
-      "published_at": "2026-12-30T22:11:31+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/economie/camembert-tomme-et-munster-les-fromages-francais-et-le-gouvernement-s-opposent-a-la-farm-bill-de-trump-qui-autorise-l-utilisation-des-noms-d-appellations-protegees-32067498.php",
-          "published_at": "2026-12-30T22:11:31+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 10
-    },
-    {
-      "location": "France",
-      "title": "Disparition d'un narcotrafiquant libéré par erreur",
-      "summary": "Un important narcotrafiquant libéré à la suite d'une erreur judiciaire est introuvable depuis Noël, suscitant de vives réactions.",
-      "url": "https://www.bfmtv.com/police-justice/video-s-il-se-prend-un-nouveau-telephone-c-est-la-que-sera-la-faille-david-desclos-ancien-detenu-devenu-comedien-reagit-a-l-affaire-du-narcotrafiquant-libere-en-raison-d-une-erreur-judiciaire_VN-202612300542.html",
-      "published_at": "2026-12-30T22:11:07+00:00",
-      "sources": "BFMTV Police Justice, Le Figaro",
-      "source_refs": [
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/video-s-il-se-prend-un-nouveau-telephone-c-est-la-que-sera-la-faille-david-desclos-ancien-detenu-devenu-comedien-reagit-a-l-affaire-du-narcotrafiquant-libere-en-raison-d-une-erreur-judiciaire_VN-202612300542.html",
-          "published_at": "2026-12-30T22:11:07+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/video-narcotrafiquant-libere-de-prison-en-raison-d-un-erreur-judiciaire-on-euphemise-en-parlant-de-dysfonctionnement-alors-que-c-est-une-faute-grave-estime-maitre-carbon-de-seze-avocat-penaliste_VN-202612300537.html",
-          "published_at": "2026-12-30T21:58:11+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/video-liberation-par-erreur-d-un-narcotrafiquant-il-y-a-eu-manifestement-un-dysfonctionnement-explique-natacha-aubeneau-presidente-de-l-union-syndicale-des-magistrats_VN-202612300538.html",
-          "published_at": "2026-12-30T21:57:17+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/narcotrafiquant-libere-par-erreur-le-ministere-de-la-justice-juge-les-faits-incomprehensibles-20261230",
-          "published_at": "2026-12-30T21:12:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "Lorient",
-      "title": "Placement d'un enfant des gens du voyage à Lorient",
-      "summary": "Le tribunal de Lorient a ordonné le placement d'un enfant de neuf ans chez sa tante.",
-      "url": "https://www.bfmtv.com/police-justice/le-tribunal-de-lorient-ordonne-le-placement-de-denzel-enfant-issu-de-la-communaute-des-gens-du-voyage-chez-sa-tante_AD-202612300539.html",
-      "published_at": "2026-12-30T22:00:18+00:00",
-      "sources": "BFMTV Police Justice",
-      "source_refs": [
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/le-tribunal-de-lorient-ordonne-le-placement-de-denzel-enfant-issu-de-la-communaute-des-gens-du-voyage-chez-sa-tante_AD-202612300539.html",
-          "published_at": "2026-12-30T22:00:18+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 47.74817,
-      "lon": -3.37177,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
       "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Tensions internationales accrues et condamnations à l'ONU suite aux frappes américaines sur Cuba",
-      "analysis": "Les frappes militaires menées par les États-Unis contre Cuba ont provoqué une crise diplomatique majeure, marquée par une réunion d'urgence du Conseil de sécurité de l'ONU. Washington tente de justifier son action par des motifs sécuritaires, s'attirant les condamnations de l'ONU, de la Russie, de la Chine et de nombreux acteurs internationaux.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-30T06:20:15+00:00",
-      "sources": "BBC World, NY Times, France 24, Le Monde International",
+      "title": "Multiplication des interventions militaires et tensions géopolitiques sous l'administration Trump",
+      "analysis": "L'année s'achève sur une série d'interventions militaires et de frappes menées par les États-Unis, notamment contre Cuba et en lien avec l'Iran, contrastant avec les promesses initiales de non-intervention de Donald Trump. Ces actions unilatérales provoquent des réactions contrastées au sein de la communauté internationale et des divergences internes au gouvernement américain.",
+      "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261229-de-l-iran-%C3%A0-cuba-les-interventions-militaires-de-donald-trump-qui-promettait-d-%C3%AAtre-un-pr%C3%A9sident-de-la-paix",
+      "published_at": "2026-12-29T10:23:33+00:00",
+      "sources": "RFI · Amérique latine",
       "source_refs": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T06:20:15+00:00",
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261229-de-l-iran-%C3%A0-cuba-les-interventions-militaires-de-donald-trump-qui-promettait-d-%C3%AAtre-un-pr%C3%A9sident-de-la-paix",
+          "published_at": "2026-12-29T10:23:33+00:00",
           "date_kind": "published"
         },
         {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-          "published_at": "2026-12-30T05:12:18+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
-          "published_at": "2026-12-30T05:05:18+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
-          "published_at": "2026-12-30T05:00:20+00:00",
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-derri%C3%A8re-les-frappes-am%C3%A9ricaines-sur-cuba-les-motivations-divergentes-de-donald-trump-et-de-marco-rubio",
+          "published_at": "2026-12-29T06:48:45+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "tag": "Diplomatie · 5/5",
+      "tag": "Securite · 5/5",
       "id": 1
-    },
-    {
-      "title": "Violences et contestations autour des retours d'exil politiques contrariés",
-      "analysis": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, s'est vu refuser l'entrée dans son pays natal alors qu'elle tentait de revenir d'exil depuis l'Inde. Cette tentative a exacerbé les tensions politiques locales, provoquant des heurts violents et des pertes en vies humaines aux abords de la frontière.",
-      "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-      "published_at": "2026-12-28T06:27:01+00:00",
-      "sources": "The Guardian · Asie-Pacifique, France 24 · Asie-Pacifique, RFI · Asie-Pacifique",
-      "source_refs": [
-        {
-          "source": "The Guardian · Asie-Pacifique",
-          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-          "published_at": "2026-12-28T06:27:01+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Asie-Pacifique",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261228-bangladesh-apres-plus-de-deux-ans-exil-ex-premiere-ministre-sheikh-hasina-arrive-frontiere",
-          "published_at": "2026-12-28T06:01:40+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Asie-Pacifique",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
-          "published_at": "2026-12-28T03:27:58+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Securite · 4/5",
-      "id": 2
-    },
-    {
-      "title": "Enjeux sécuritaires et incidents autour des infrastructures du Hezbollah au Liban",
-      "analysis": "De puissantes explosions ont secoué la banlieue sud de Beyrouth, fief du Hezbollah. Le mouvement pro-iranien a attribué ces détonations à un accident industriel, survenant dans un contexte sécuritaire déjà hautement volatil marqué par des blocages de routes et des frappes israéliennes récentes.",
-      "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-      "published_at": "2026-12-28T05:27:25+00:00",
-      "sources": "RFI · Moyen-Orient, France 24 · Moyen-Orient",
-      "source_refs": [
-        {
-          "source": "RFI · Moyen-Orient",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-des-explosions-retentissent-au-sud-de-beyrouth-le-hezbollah-invoque-un-accident-industriel",
-          "published_at": "2026-12-28T05:27:25+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Moyen-Orient",
-          "url": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
-          "published_at": "2026-12-28T03:39:22+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Securite · 3/5",
-      "id": 3
-    },
-    {
-      "title": "Conséquences dramatiques des mouvements de foule lors de concerts en Afrique",
-      "analysis": "Une bousculade mortelle survenue lors d'un concert à Yaoundé, au Cameroun, a entraîné la mort de plusieurs dizaines de personnes et conduit à l'interpellation des organisateurs. Ce drame a poussé les artistes concernés à annuler la suite de leurs tournées dans la région.",
-      "url": "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
-      "published_at": "2026-12-28T06:32:15+00:00",
-      "sources": "France 24 · Afrique, BBC · Afrique",
-      "source_refs": [
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/afrique/20261228-apr%C3%A8s-la-bousculade-mortelle-au-cameroun-les-organisateurs-du-concert-de-tiakola-appr%C3%A9hend%C3%A9s",
-          "published_at": "2026-12-28T06:32:15+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BBC · Afrique",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T01:13:42+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Securite · 3/5",
-      "id": 4
     }
   ],
   "conflict_zones": [
@@ -2587,5 +2542,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2026-12-31T06:52:18.540120+00:00"
+  "globe_checked_at": "2026-12-31T12:43:03.027914+00:00"
 }
