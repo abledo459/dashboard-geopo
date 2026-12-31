@@ -2,7 +2,7 @@
   "registry": {
     "version": 1,
     "week": "2026-53",
-    "checked_at": "2026-12-30T08:29:29.904242+00:00",
+    "checked_at": "2026-12-31T08:29:01.666810+00:00",
     "dossiers": [
       {
         "id": "ua",
@@ -78,11 +78,99 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T06:49:42+00:00",
+            "event": "New year ceasefire between Russia and Ukraine appears to be holding",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T06:28:32+00:00",
+            "event": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T05:59:36+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T02:46:44+00:00",
+            "event": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T21:07:10+00:00",
+            "event": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+            "source": "NY Times",
+            "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T17:51:53+00:00",
+            "event": "Guerre en Ukraine: à qui profitent vraiment les trêves entre Kiev et Moscou?",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T17:30:06+00:00",
+            "event": "Guerre en Ukraine : « Pendant que des missiles tombent sur Kiev, des femmes accouchent dans les abris »",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/article/2026/12/30/guerre-en-ukraine-pendant-que-des-missiles-tombent-sur-kiev-des-femmes-accouchent-dans-les-abris_6826628_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T17:02:08+00:00",
+            "event": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T14:15:56+00:00",
+            "event": "La Russie affirme avoir échangé avec l'Ukraine 350 prisonniers de guerre de chaque camp",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/europe/20261230-russie-dit-avoir-%C3%A9chang%C3%A9-ukraine-350-prisonniers-guerre-chaque-camp"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-30",
             "published_at": "2026-12-30T04:15:25+00:00",
             "event": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
             "source": "Le Monde International",
             "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T00:50:18+00:00",
+            "event": "Début de la trêve du Nouvel An entre la Russie et l'Ukraine après de nouvelles frappes meurtrières",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T00:09:55+00:00",
+            "event": "Frappes meurtrières entre l'Ukraine et la Russie à quelques heures de la trêve du Nouvel An",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions"
           },
           {
             "kind": "press",
@@ -382,35 +470,35 @@
         "recent_timeline": [
           {
             "kind": "press",
-            "date": "2026-12-30",
-            "published_at": "2026-12-30T04:15:25+00:00",
-            "event": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T06:49:42+00:00",
+            "event": "New year ceasefire between Russia and Ukraine appears to be holding",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T06:28:32+00:00",
+            "event": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T05:59:36+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
             "source": "Le Monde International",
-            "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html"
+            "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html"
           },
           {
             "kind": "press",
-            "date": "2026-12-29",
-            "published_at": "2026-12-29T22:46:36+00:00",
-            "event": "DIRECT - Guerre en Ukraine: plus de 200 mineurs bloqués sous terre après des frappes russes, au moins un mort",
-            "source": "RFI · Europe",
-            "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-29",
-            "published_at": "2026-12-29T20:10:54+00:00",
-            "event": "Ukraine: la guerre brûle les livres et tue leurs auteurs",
-            "source": "RFI · Europe",
-            "url": "https://www.rfi.fr/fr/podcasts/accents-d-europe/20261229-ukraine-la-guerre-br%C3%BBle-les-livres-et-tue-leurs-auteurs"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-29",
-            "published_at": "2026-12-29T14:31:38+00:00",
-            "event": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins cinq morts",
-            "source": "France 24 · Europe",
-            "url": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts"
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T02:46:44+00:00",
+            "event": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve"
           },
           {
             "date": "2026-11",
@@ -491,6 +579,14 @@
         "geometry_kind": "country_point",
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_entre_Isra%C3%ABl_et_le_Hamas_(depuis_2023)",
         "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T18:00:08+00:00",
+            "event": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html"
+          },
           {
             "kind": "press",
             "date": "2026-12-30",
@@ -630,6 +726,14 @@
           {
             "kind": "press",
             "date": "2026-12-30",
+            "published_at": "2026-12-30T18:00:08+00:00",
+            "event": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-30",
             "published_at": "2026-12-30T07:24:08+00:00",
             "event": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
             "source": "Al Jazeera",
@@ -650,14 +754,6 @@
             "event": "Morocco’s Israel ties face public opposition over Gaza war",
             "source": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-28",
-            "published_at": "2026-12-28T06:40:12+00:00",
-            "event": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-            "source": "The Guardian · Moyen-Orient",
-            "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
           },
           {
             "date": "2026-11",
@@ -754,6 +850,22 @@
         "geometry_kind": "country_point",
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_civile_soudanaise_(depuis_2023)",
         "archive": [
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T07:14:10+00:00",
+            "event": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T00:40:05+00:00",
+            "event": "Soudan: des images satellites témoignent de l'ampleur de l'attaque des FSR à Qadarif",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261231-soudan-des-images-satellites-t%C3%A9moignent-de-l-ampleur-de-l-attaque-des-fsr-%C3%A0-qadarif"
+          },
           {
             "kind": "press",
             "date": "2026-12-30",
@@ -892,6 +1004,22 @@
         "recent_timeline": [
           {
             "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T07:14:10+00:00",
+            "event": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+            "source": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T00:40:05+00:00",
+            "event": "Soudan: des images satellites témoignent de l'ampleur de l'attaque des FSR à Qadarif",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261231-soudan-des-images-satellites-t%C3%A9moignent-de-l-ampleur-de-l-attaque-des-fsr-%C3%A0-qadarif"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-30",
             "published_at": "2026-12-30T05:46:39+00:00",
             "event": "Sudan’s year of war in numbers: Drones, displacement and hunger",
@@ -905,22 +1033,6 @@
             "event": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
             "source": "France 24 · Afrique",
             "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-29",
-            "published_at": "2026-12-29T02:11:39+00:00",
-            "event": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-28",
-            "published_at": "2026-12-28T14:24:26+00:00",
-            "event": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
-            "source": "RFI · Afrique",
-            "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
           },
           {
             "date": "2026-11",
@@ -1327,6 +1439,14 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T22:30:00+00:00",
+            "event": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+            "source": "The Guardian · Moyen-Orient",
+            "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-26",
             "published_at": "2026-12-26T16:23:08+00:00",
             "event": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
@@ -1405,6 +1525,14 @@
           }
         ],
         "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-30",
+            "published_at": "2026-12-30T22:30:00+00:00",
+            "event": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+            "source": "The Guardian · Moyen-Orient",
+            "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+          },
           {
             "kind": "press",
             "date": "2026-12-26",
@@ -2277,6 +2405,14 @@
         "wikipedia_url": "",
         "archive": [
           {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T03:00:08+00:00",
+            "event": "Mozambique: condamnations internationales après une nouvelle série d'attaques dans le nord du pays",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261231-mozambique-condamnations-internationales-apr%C3%A8s-une-nouvelle-s%C3%A9rie-d-attaques-dans-le-nord-du-pays"
+          },
+          {
             "date": "2026-11",
             "published_at": "2026-11-30",
             "source": "UCDP Candidate · CSV",
@@ -2332,6 +2468,14 @@
           }
         ],
         "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T03:00:08+00:00",
+            "event": "Mozambique: condamnations internationales après une nouvelle série d'attaques dans le nord du pays",
+            "source": "RFI · Afrique",
+            "url": "https://www.rfi.fr/fr/afrique/20261231-mozambique-condamnations-internationales-apr%C3%A8s-une-nouvelle-s%C3%A9rie-d-attaques-dans-le-nord-du-pays"
+          },
           {
             "date": "2026-11",
             "published_at": "2026-11-30",
