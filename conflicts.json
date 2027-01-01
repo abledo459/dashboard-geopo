@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "checked_at": "2026-12-31T08:29:01.666810+00:00",
+  "checked_at": "2027-01-01T08:29:54.779733+00:00",
   "dossiers": [
     {
       "id": "ua",
@@ -80,35 +80,35 @@
         },
         {
           "kind": "press",
+          "date": "2027-01-01",
+          "event": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+          "published_at": "2027-01-01T05:54:42+00:00"
+        },
+        {
+          "kind": "press",
+          "date": "2027-01-01",
+          "event": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html",
+          "published_at": "2027-01-01T05:45:05+00:00"
+        },
+        {
+          "kind": "press",
           "date": "2026-12-31",
-          "event": "New year ceasefire between Russia and Ukraine appears to be holding",
+          "event": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+          "published_at": "2026-12-31T22:05:03+00:00"
+        },
+        {
+          "kind": "press",
+          "date": "2026-12-31",
+          "event": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T06:49:42+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-31",
-          "event": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
-          "published_at": "2026-12-31T06:28:32+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-31",
-          "event": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html",
-          "published_at": "2026-12-31T05:59:36+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-31",
-          "event": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
-          "published_at": "2026-12-31T02:46:44+00:00"
+          "published_at": "2026-12-31T20:15:31+00:00"
         }
       ],
       "signal_month": "2026-11",
@@ -462,35 +462,35 @@
         },
         {
           "kind": "press",
+          "date": "2027-01-01",
+          "event": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+          "published_at": "2027-01-01T07:10:27+00:00"
+        },
+        {
+          "kind": "press",
+          "date": "2027-01-01",
+          "event": "Soudan: des soldats ukrainiens auraient prêté main-forte aux FSR lors de la chute d'El-Fasher",
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20270101-soudan-des-soldats-ukrainiens-auraient-pr%C3%AAt%C3%A9-main-forte-aux-fsr-lors-de-la-chute-d-el-fasher",
+          "published_at": "2027-01-01T00:22:40+00:00"
+        },
+        {
+          "kind": "press",
+          "date": "2026-12-31",
+          "event": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
+          "published_at": "2026-12-31T18:47:59+00:00"
+        },
+        {
+          "kind": "press",
           "date": "2026-12-31",
           "event": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
           "published_at": "2026-12-31T07:14:10+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-31",
-          "event": "Soudan: des images satellites témoignent de l'ampleur de l'attaque des FSR à Qadarif",
-          "source": "RFI · Afrique",
-          "url": "https://www.rfi.fr/fr/afrique/20261231-soudan-des-images-satellites-t%C3%A9moignent-de-l-ampleur-de-l-attaque-des-fsr-%C3%A0-qadarif",
-          "published_at": "2026-12-31T00:40:05+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-30",
-          "event": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-          "published_at": "2026-12-30T05:46:39+00:00"
-        },
-        {
-          "kind": "press",
-          "date": "2026-12-29",
-          "event": "Guerre au Soudan : derrière le soutien éthiopien aux FSR, l'engrenage régional",
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/afrique/20261229-guerre-soudan-derri%C3%A8re-soutien-%C3%A9thiopien-fsr-engrenage-r%C3%A9gional",
-          "published_at": "2026-12-29T06:09:20+00:00"
         }
       ],
       "signal_month": "2026-11",
