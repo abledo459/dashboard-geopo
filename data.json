@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "updated_at": "01/01/2027 12:41 UTC",
+  "updated_at": "01/01/2027 18:32 UTC",
   "section_updated_at": {
-    "daily_facts": "2027-01-01T12:41:55.447441+00:00",
-    "weekly_facts": "2027-01-01T12:41:55.447441+00:00",
-    "france_facts": "2027-01-01T12:41:55.447441+00:00",
+    "daily_facts": "2027-01-01T18:32:35.598817+00:00",
+    "weekly_facts": "2027-01-01T18:32:35.598817+00:00",
+    "france_facts": "2027-01-01T18:32:35.598817+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
@@ -57,6 +57,108 @@
       "id": 1
     },
     {
+      "location": "Tehran",
+      "title": "Pourparlers régionaux sur l'Iran à Téhéran",
+      "analysis": "Le ministère iranien des Affaires étrangères a annoncé qu'il accueillerait des responsables de plusieurs pays de la région, alors que le président américain Donald Trump envisage de nouvelles frappes après des mois d'impasse.",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "published_at": "2027-01-01T18:14:21+00:00",
+      "sources": "NY Times",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+          "published_at": "2027-01-01T18:14:21+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IR",
+      "lat": 35.69439,
+      "lon": 51.42151,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Diplomatie",
+      "score": "4/5",
+      "is_new": false,
+      "id": 2
+    },
+    {
+      "location": "Gaza",
+      "title": "Frappes israéliennes et tensions régionales",
+      "analysis": "Des frappes israéliennes à Gaza ont causé la mort de plusieurs personnes, tandis que des chars israéliens ont avancé dans le sud de la Syrie et que des colons ont blessé des enfants palestiniens en Cisjordanie, sur fond de poursuite des opérations militaires.",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "published_at": "2027-01-01T18:04:27+00:00",
+      "sources": "NY Times, Al Jazeera",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+          "published_at": "2027-01-01T18:04:27+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+          "published_at": "2027-01-01T17:06:40+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+          "published_at": "2027-01-01T16:47:45+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "PS",
+      "lat": 31.50161,
+      "lon": 34.46672,
+      "geo_precision": "ville",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "Daraa",
+      "target_lat": 32.61889,
+      "target_lon": 36.10213,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "La Havane",
+      "title": "Tensions autour des drones à Cuba et liens avec la Chine",
+      "analysis": "Un rapport du renseignement américain met en cause les liens militaires croissants entre La Havane et Pékin dans le développement de drones. L'entreprise militaire granma a indiqué que des dizaines de drones défensifs étaient en construction dans les installations bombardées par les États-Unis.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "published_at": "2027-01-01T17:42:13+00:00",
+      "sources": "Al Jazeera, Le Monde International",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+          "published_at": "2027-01-01T17:42:13+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+          "published_at": "2027-01-01T16:53:05+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CU",
+      "lat": 23.13302,
+      "lon": -82.38304,
+      "geo_precision": "ville",
+      "region": "Amérique latine",
+      "domain": "Securite",
+      "score": "4/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "is_new": true,
+      "id": 4
+    },
+    {
       "location": "Royaume-Uni",
       "title": "Au Royaume-Uni, interdiction à vie de la vente de cigarettes pour la génération née dès 2009",
       "analysis": "Une loi est entrée en vigueur au Royaume-Uni pour interdire de façon permanente la vente ou la fourniture de cigarettes et d'autres produits du tabac à toute personne née à compter du 1er janvier 2009. Cette mesure historique, adoptée par le Parlement en avril précédent, vise à créer la première génération sans tabac du pays. Le Royaume-Uni devient ainsi le deuxième État au monde à mettre en place une telle interdiction générationnelle, saluée par les responsables de la santé publique et les hommes politiques.",
@@ -85,36 +187,10 @@
       "region": "Europe",
       "domain": "Diplomatie",
       "score": "4/5",
-      "is_new": true,
-      "id": 2,
+      "is_new": false,
+      "id": 5,
       "primary_url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
       "editorial_mode": "fusion"
-    },
-    {
-      "location": "Iran",
-      "title": "L'Iran accueille des pourparlers régionaux tandis que Washington évalue des frappes",
-      "analysis": "Le ministère iranien des Affaires étrangères a annoncé la tenue de pourparlers avec des représentants de plusieurs puissances régionales, dont l'Égypte, le Pakistan, le Qatar, l'Arabie saoudite et la Turquie, alors que le président américain envisage de renouveler des attaques après plusieurs mois de statu quo.",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "published_at": "2027-01-01T11:31:28+00:00",
-      "sources": "NY Times",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-          "published_at": "2027-01-01T11:31:28+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "IR",
-      "lat": 32.4022,
-      "lon": 55.28226431313324,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": true,
-      "id": 3
     },
     {
       "location": "Ukraine",
@@ -145,8 +221,8 @@
       "region": "Europe",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 6
     },
     {
       "location": "Arabie saoudite",
@@ -171,8 +247,8 @@
       "region": "Moyen-Orient",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "Russie",
@@ -200,8 +276,8 @@
       "target_location": "Ukraine",
       "target_lat": 48.7925184263647,
       "target_lon": 30.555543103203096,
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 8
     },
     {
       "location": "Khartoum",
@@ -235,8 +311,8 @@
       "target_location": "Addis-Abeba",
       "target_lat": 9.02497,
       "target_lon": 38.74689,
-      "is_new": true,
-      "id": 7
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "États-Unis",
@@ -264,8 +340,8 @@
       "target_location": "Afrique du Sud",
       "target_lat": -28.4757,
       "target_lon": 26.095824016107507,
-      "is_new": true,
-      "id": 8
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "Washington",
@@ -299,8 +375,8 @@
       "target_location": "Ottawa",
       "target_lat": 45.41117,
       "target_lon": -75.69812,
-      "is_new": true,
-      "id": 9
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "El-Fasher",
@@ -325,34 +401,8 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 10
-    },
-    {
-      "location": "Ankara",
-      "title": "La Turquie se sépare de ses batteries antiaériennes russes S-400",
-      "analysis": "Après une décennie de tensions avec Washington, la Turquie a décidé de se séparer de ses systèmes de défense antiaérienne russes S-400 afin de lever les doutes sur son rôle au au sein de l'OTAN et d'espérer l'acquisition d'avions de combat américains F-35.",
-      "url": "https://www.lemonde.fr/international/article/2026/12/31/apres-dix-ans-de-tensions-avec-les-etats-unis-la-turquie-se-separe-de-ses-missiles-russes-s-400_6826984_3210.html",
-      "published_at": "2026-12-31T13:12:36+00:00",
-      "sources": "Le Monde International",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/apres-dix-ans-de-tensions-avec-les-etats-unis-la-turquie-se-separe-de-ses-missiles-russes-s-400_6826984_3210.html",
-          "published_at": "2026-12-31T13:12:36+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "TR",
-      "lat": 39.91987,
-      "lon": 32.85427,
-      "geo_precision": "ville",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": true,
-      "id": 11
+      "is_new": false,
+      "id": 12
     },
     {
       "location": "Niger",
@@ -389,8 +439,8 @@
       "region": "Afrique",
       "domain": "Securite",
       "score": "4/5",
-      "is_new": true,
-      "id": 12
+      "is_new": false,
+      "id": 13
     },
     {
       "location": "Kiev",
@@ -430,37 +480,34 @@
       "target_location": "Russie",
       "target_lat": 59.464,
       "target_lon": 87.58074202717796,
-      "is_new": true,
-      "id": 13
+      "is_new": false,
+      "id": 14
     },
     {
-      "location": "Mogadiscio",
-      "title": "Projet américain d'interdiction des transferts d'fonds vers la Somalie",
-      "analysis": "La Somalie exprime de vives inquiétudes face au projet de l'administration américaine de bloquer les transferts d'argent de la diaspora vers le pays, Washington alléguant des risques de détournement des fonds au profit de groupes terroristes.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-donald-trump-veut-interdire-les-transferts-d-argent-vers-la-somalie",
-      "published_at": "2026-12-30T17:01:19+00:00",
-      "sources": "France 24 · Afrique",
+      "location": "Zimbabwe",
+      "title": "Mise en œuvre de l'embargo zimbabwéen sur le lithium",
+      "analysis": "L'embargo du Zimbabwe sur l'exportation de concentré de lithium entre en vigueur afin de stimuler la transformation locale en sulfate de lithium. Toutefois, la majorité des industriels n'ayant pas les capacités nécessaires, l'État devrait octroyer des dérogations assorties de taxes accrues.",
+      "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+      "published_at": "2027-01-01T15:58:04+00:00",
+      "sources": "Le Monde International",
       "source_refs": [
         {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-donald-trump-veut-interdire-les-transferts-d-argent-vers-la-somalie",
-          "published_at": "2026-12-30T17:01:19+00:00",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+          "published_at": "2027-01-01T15:58:04+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "SO",
-      "lat": 2.03711,
-      "lon": 45.34375,
-      "geo_precision": "ville",
+      "country_code": "ZW",
+      "lat": -19.006,
+      "lon": 30.818574448863345,
+      "geo_precision": "pays",
       "region": "Afrique",
       "domain": "Commerce/Tech",
-      "score": "4/5",
-      "target_location": "États-Unis",
-      "target_lat": 37.2472,
-      "target_lon": -104.32884017577709,
+      "score": "3/5",
       "is_new": true,
-      "id": 14
+      "id": 15
     },
     {
       "location": "Beijing",
@@ -485,8 +532,8 @@
       "region": "Asie-Pacifique",
       "domain": "Diplomatie",
       "score": "3/5",
-      "is_new": true,
-      "id": 15
+      "is_new": false,
+      "id": 16
     },
     {
       "location": "Cambodge",
@@ -511,8 +558,8 @@
       "region": "Asie-Pacifique",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
-      "id": 16
+      "is_new": false,
+      "id": 17
     },
     {
       "location": "Pyongyang",
@@ -540,8 +587,8 @@
       "target_location": "Cuba",
       "target_lat": 21.5262,
       "target_lon": -77.95520495839112,
-      "is_new": true,
-      "id": 17
+      "is_new": false,
+      "id": 18
     },
     {
       "location": "Inde",
@@ -572,8 +619,8 @@
       "region": "Asie-Pacifique",
       "domain": "Climat",
       "score": "3/5",
-      "is_new": true,
-      "id": 18
+      "is_new": false,
+      "id": 19
     },
     {
       "location": "Panama",
@@ -597,32 +644,6 @@
       "geo_precision": "pays",
       "region": "Amérique latine",
       "domain": "Diplomatie",
-      "score": "3/5",
-      "is_new": true,
-      "id": 19
-    },
-    {
-      "location": "Brésil",
-      "title": "Rejet de la demande de réduction de peine de l'ancien président Jair Bolsonaro au Brésil",
-      "analysis": "Un juge de la Cour suprême du Brésil a rejeté la requête formulée par la défense de Jair Bolsonaro visant à réduire sa peine de prison de 27 à 22 ans en invoquant une nouvelle disposition législative.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-      "published_at": "2026-12-31T02:27:02+00:00",
-      "sources": "Al Jazeera",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-          "published_at": "2026-12-31T02:27:02+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "BR",
-      "lat": -14.23735,
-      "lon": -44.971711707572496,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Securite",
       "score": "3/5",
       "is_new": false,
       "id": 20
@@ -650,73 +671,41 @@
       "region": "Amérique du Nord",
       "domain": "Securite",
       "score": "3/5",
-      "is_new": true,
+      "is_new": false,
       "id": 21
     }
   ],
   "france_facts": [
     {
-      "location": "Canada",
-      "title": "Classement des universités au Canada",
-      "summary": "Un classement présente les établissements universitaires canadiens les plus adaptés pour les étudiants français selon les filières.",
-      "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101",
-      "published_at": "2027-01-01T12:16:19+00:00",
-      "sources": "Le Figaro",
+      "location": "France",
+      "title": "La tempête Éric perturbe le début d'année en France",
+      "summary": "La tempête Éric balaie la France avec des vents violents et de fortes pluies, plaçant la Gironde et les Landes en vigilance rouge et privant des centaines de milliers de foyers d'électricité.",
+      "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+      "published_at": "2027-01-01T18:28:10+00:00",
+      "sources": "RFI France, Le Figaro, Midi Libre, France 24 France, Le Monde Société, L'Indépendant, Sud Ouest",
       "source_refs": [
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+          "published_at": "2027-01-01T18:28:10+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101",
-          "published_at": "2027-01-01T12:16:19+00:00",
+          "url": "https://www.lefigaro.fr/meteo/vents-violents-pluies-exceptionnelles-avalanches-la-france-entame-l-annee-sous-les-assauts-de-la-tempete-eric-20270101",
+          "published_at": "2027-01-01T18:27:42+00:00",
           "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CA",
-      "lat": 56.83665,
-      "lon": -110.44116172824923,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": true,
-      "is_new": true,
-      "id": 1
-    },
-    {
-      "location": "Nanterre",
-      "title": "Incendie dans un immeuble à Nanterre",
-      "summary": "Un incendie s'est déclaré dans un immeuble de Nanterre, blessant sept personnes, parmi lesquelles trois jeunes enfants. Le parquet a indiqué qu'aucune hypothèse sur l'origine du feu n'était privilégiée à ce stade.",
-      "url": "https://www.franceinfo.fr/faits-divers/un-incendie-dans-un-immeuble-a-nanterre-fait-sept-blesses-dont-trois-enfants-en-bas-age_8352443.html#xtor=RSS-3-%5Bfaits-divers%5D",
-      "published_at": "2027-01-01T12:06:52+00:00",
-      "sources": "franceinfo Faits divers",
-      "source_refs": [
-        {
-          "source": "franceinfo Faits divers",
-          "url": "https://www.franceinfo.fr/faits-divers/un-incendie-dans-un-immeuble-a-nanterre-fait-sept-blesses-dont-trois-enfants-en-bas-age_8352443.html#xtor=RSS-3-%5Bfaits-divers%5D",
-          "published_at": "2027-01-01T12:06:52+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.89198,
-      "lon": 2.20675,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 2
-    },
-    {
-      "location": "France",
-      "title": "La tempête Éric balaie la France",
-      "summary": "La tempête Éric traverse la France, entraînant le placement de nombreux départements en vigilance orange ainsi que des alertes rouges pluie-inondation dans le Sud-Ouest. Les vents violents et les intempéries perturbent fortement les transports et l'alimentation électrique.",
-      "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
-      "published_at": "2027-01-01T11:48:02+00:00",
-      "sources": "Le Figaro, France 24 France, Midi Libre, Le Monde Société, L'Indépendant, Sud Ouest",
-      "source_refs": [
+        },
         {
           "source": "Le Figaro",
           "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
-          "published_at": "2027-01-01T11:48:02+00:00",
+          "published_at": "2027-01-01T18:22:02+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2027/01/01/tempete-eric-400-000-foyers-prives-delectricite-un-blesse-grave-et-deux-departements-qui-sappretent-a-basculer-en-vigilance-rouge-13727415.php",
+          "published_at": "2027-01-01T18:09:59+00:00",
           "date_kind": "published"
         },
         {
@@ -763,8 +752,276 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
+      "is_new": false,
+      "id": 1
+    },
+    {
+      "location": "France",
+      "title": "Bilan de la nuit de la Saint-Sylvestre par le ministère de l'Intérieur",
+      "summary": "Le ministère de l'Intérieur a recensé des centaines de véhicules brûlés et des interpellations lors de la nuit du Nouvel An, marquant une baisse des incendies de voitures mais une hausse des interpellations.",
+      "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2027-01-01T18:26:53+00:00",
+      "sources": "franceinfo Faits divers, Le Figaro",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2027-01-01T18:26:53+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/nouvel-an-821-voitures-brulees-et-des-violences-urbaines-lors-de-la-nuit-du-reveillon-20270101",
+          "published_at": "2027-01-01T17:50:19+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "France",
+      "title": "Reprise du championnat de Ligue 1 en 2027",
+      "summary": "Le championnat de France de football reprend ce week-end avec notamment une affiche entre Lens et le Paris SG.",
+      "url": "https://www.lefigaro.fr/sports/football/ligue-1/vrai-faux-suspense-spectacle-droits-tv-les-enjeux-de-la-ligue-1-en-2027-20270101",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/football/ligue-1/vrai-faux-suspense-spectacle-droits-tv-les-enjeux-de-la-ligue-1-en-2027-20270101",
+          "published_at": "2027-01-01T18:00:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
       "is_new": true,
       "id": 3
+    },
+    {
+      "location": "Yvelines",
+      "title": "Maison louée pour le réveillon retrouvée saccagée dans les Yvelines",
+      "summary": "Une maison louée via une plateforme en ligne pour une soirée de réveillon a été saccagée, entraînant l'intervention de la police et la découverte de nombreuses dégradations.",
+      "url": "https://www.lefigaro.fr/faits-divers/trous-dans-les-murs-invites-voles-porte-arrachee-dans-les-yvelines-une-maison-louee-pour-le-reveillon-est-retrouvee-saccagee-20270101",
+      "published_at": "2027-01-01T17:58:29+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/trous-dans-les-murs-invites-voles-porte-arrachee-dans-les-yvelines-une-maison-louee-pour-le-reveillon-est-retrouvee-saccagee-20270101",
+          "published_at": "2027-01-01T17:58:29+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.76445,
+      "lon": 1.8740081813156388,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Oise",
+      "title": "Explosion d'un feu de joie dans l'Oise lors du Nouvel An",
+      "summary": "L'explosion d'un feu de joie durant la nuit du Nouvel An a fait plusieurs dizaines de blessés, dont plusieurs graves, conduisant l'ouverture d'une enquête par le parquet.",
+      "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
+      "published_at": "2027-01-01T17:55:26+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
+          "published_at": "2027-01-01T17:55:26+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 49.38485,
+      "lon": 2.4085622537659326,
+      "geo_precision": "région",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "Guyane",
+      "title": "Déclarations de Sébastien Lecornu depuis la Guyane",
+      "summary": "En déplacement en Guyane auprès des forces françaises, le chef du gouvernement s'est exprimé sur la situation politique et l'élection présidentielle à venir.",
+      "url": "https://www.franceinfo.fr/elections/il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-depuis-la-guyane-sebastien-lecornu-defend-le-bilan-d-emmanuel-macron_8352197.html#xtor=RSS-3-%5Bfrance%5D",
+      "published_at": "2027-01-01T17:12:40+00:00",
+      "sources": "franceinfo France",
+      "source_refs": [
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/elections/il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-depuis-la-guyane-sebastien-lecornu-defend-le-bilan-d-emmanuel-macron_8352197.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2027-01-01T17:12:40+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 3.9242,
+      "lon": -53.03850803964758,
+      "geo_precision": "région",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
+      "location": "France",
+      "title": "Cyberattaque contre le groupe Michelin",
+      "summary": "Le fabricant de pneumatiques Michelin fait face à un incident de cybersécurité qui perturbe ses systèmes informatiques et certains de ses services.",
+      "url": "https://www.sudouest.fr/economie/cybersecurite/cyberattaque-le-groupe-michelin-touche-par-une-attaque-qui-perturbe-ses-systemes-informatiques-32081597.php",
+      "published_at": "2027-01-01T17:07:31+00:00",
+      "sources": "Sud Ouest, Midi Libre",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/economie/cybersecurite/cyberattaque-le-groupe-michelin-touche-par-une-attaque-qui-perturbe-ses-systemes-informatiques-32081597.php",
+          "published_at": "2027-01-01T17:07:31+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2027/01/01/michelin-victime-dune-cyberattaque-le-geant-francais-du-pneumatique-alerte-ses-clients-sur-de-possibles-perturbations-de-ses-services-13727473.php",
+          "published_at": "2027-01-01T17:02:24+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 7
+    },
+    {
+      "location": "Nanterre",
+      "title": "Sauvetage héroïque d'enfants lors d'un incendie à Nanterre",
+      "summary": "Des agents municipaux sont intervenus pour sauver des enfants lors d'un incendie d'immeuble survenu la veille du Nouvel An.",
+      "url": "https://www.bfmtv.com/police-justice/un-acte-heroique-trois-enfants-sauves-d-un-incendie-a-nanterre-grace-a-des-agents-municipaux_AD-202701010283.html",
+      "published_at": "2027-01-01T16:29:19+00:00",
+      "sources": "BFMTV Police Justice, Sud Ouest",
+      "source_refs": [
+        {
+          "source": "BFMTV Police Justice",
+          "url": "https://www.bfmtv.com/police-justice/un-acte-heroique-trois-enfants-sauves-d-un-incendie-a-nanterre-grace-a-des-agents-municipaux_AD-202701010283.html",
+          "published_at": "2027-01-01T16:29:19+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/faits-divers/nanterre-trois-enfants-sauves-d-un-incendie-par-des-agents-municipaux-32081073.php",
+          "published_at": "2027-01-01T15:57:07+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.89198,
+      "lon": 2.20675,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 8
+    },
+    {
+      "location": "Marseille",
+      "title": "Corps calciné découvert à Marseille",
+      "summary": "Le corps calciné retrouvé au bas d'une cité marseillaise est celui d'un adolescent portant des traces de coups de couteau.",
+      "url": "https://www.sudouest.fr/faits-divers/marseille-le-corps-calcine-retrouve-mercredi-au-bas-d-une-cite-est-celui-d-un-adolescent-de-15-ans-32081203.php",
+      "published_at": "2027-01-01T16:20:01+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/faits-divers/marseille-le-corps-calcine-retrouve-mercredi-au-bas-d-une-cite-est-celui-d-un-adolescent-de-15-ans-32081203.php",
+          "published_at": "2027-01-01T16:20:01+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.29695,
+      "lon": 5.38107,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 9
+    },
+    {
+      "location": "Paris",
+      "title": "Interdiction des rassemblements près des lycées et universités à Paris",
+      "summary": "La préfecture de police de Paris a interdit tout rassemblement non déclaré à proximité de plusieurs établissements scolaires et universitaires de la capitale dès la rentrée.",
+      "url": "https://www.sudouest.fr/politique/education/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-32080859.php",
+      "published_at": "2027-01-01T15:46:00+00:00",
+      "sources": "Sud Ouest",
+      "source_refs": [
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/politique/education/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-32080859.php",
+          "published_at": "2027-01-01T15:46:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 10
+    },
+    {
+      "location": "Canada",
+      "title": "Classement des universités au Canada",
+      "summary": "Un classement présente les établissements universitaires canadiens les plus adaptés pour les étudiants français selon les filières.",
+      "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101",
+      "published_at": "2027-01-01T12:16:19+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101",
+          "published_at": "2027-01-01T12:16:19+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CA",
+      "lat": 56.83665,
+      "lon": -110.44116172824923,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": true,
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "France",
@@ -818,251 +1075,76 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 4
-    },
-    {
-      "location": "Gironde",
-      "title": "Tempête Eric en France",
-      "summary": "La tempête Eric entraîne des perturbations en France, avec des dizaines de milliers de foyers privés d'électricité et plusieurs départements en vigilance rouge.",
-      "url": "https://www.lefigaro.fr/societes/tempete-eric-52-000-foyers-prives-d-electricite-en-france-selon-enedis-20270101",
-      "published_at": "2027-01-01T11:33:59+00:00",
-      "sources": "Le Figaro, Midi Libre",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/tempete-eric-52-000-foyers-prives-d-electricite-en-france-selon-enedis-20270101",
-          "published_at": "2027-01-01T11:33:59+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2027/01/01/tempete-eric-la-gironde-et-les-landes-placees-en-vigilance-rouge-un-episode-pluvieux-exceptionnel-attendu-des-18-heures-13727246.php",
-          "published_at": "2027-01-01T11:24:20+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/meteo/on-a-connu-pire-ca-devrait-aller-dans-le-cotentin-les-habitants-se-preparent-sans-inquietude-particuliere-a-la-tempete-eric-20270101",
-          "published_at": "2027-01-01T09:25:24+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 44.88815,
-      "lon": -0.6066111401660034,
-      "geo_precision": "région",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 5
-    },
-    {
-      "location": "Marseille",
-      "title": "Corps carbonisé découvert à Marseille",
-      "summary": "Le corps sans vie d'un adolescent de quinze ans a été retrouvé carbonisé sur un terrain de basket situé dans le onzième arrondissement de Marseille. Une enquête est en cours pour faire toute la lumière sur ces faits.",
-      "url": "https://www.bfmtv.com/police-justice/info-bfmtv-corps-retrouve-carbonise-a-marseille-la-victime-est-un-adolescent-de-15-ans_AN-202701010209.html",
-      "published_at": "2027-01-01T11:28:55+00:00",
-      "sources": "BFMTV Police Justice",
-      "source_refs": [
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/info-bfmtv-corps-retrouve-carbonise-a-marseille-la-victime-est-un-adolescent-de-15-ans_AN-202701010209.html",
-          "published_at": "2027-01-01T11:28:55+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.29695,
-      "lon": 5.38107,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 6
-    },
-    {
-      "location": "France",
-      "title": "Match de Ligue des nations entre l'Espagne et la France",
-      "summary": "L'équipe de France de football se prépare à affronter l'Espagne en quart de finale de la Ligue des nations en mars.",
-      "url": "https://www.lefigaro.fr/sports/football/ligue-des-nations/le-meilleur-est-a-venir-l-espagne-et-luis-de-la-fuente-impatients-a-l-idee-de-retrouver-les-bleus-de-zidane-20270101",
-      "published_at": "2027-01-01T11:07:59+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/sports/football/ligue-des-nations/le-meilleur-est-a-venir-l-espagne-et-luis-de-la-fuente-impatients-a-l-idee-de-retrouver-les-bleus-de-zidane-20270101",
-          "published_at": "2027-01-01T11:07:59+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 7
-    },
-    {
-      "location": "Paris",
-      "title": "Loi sur la protection de l'enfance adoptée",
-      "summary": "À la suite de l'adoption définitive du projet de loi par le Parlement, des professionnels expriment des inquiétudes concernant les risques de systématisation des placements en pratique. Le texte soulève des interrogations sur les moyens d'investigation disponibles.",
-      "url": "https://www.lemonde.fr/idees/article/2027/01/01/adoption-de-la-loi-sur-la-protection-de-l-enfance-le-placement-n-est-pas-automatique-en-droit-il-risque-de-le-devenir-en-pratique_6827300_3232.html",
-      "published_at": "2027-01-01T11:00:05+00:00",
-      "sources": "Le Monde Société",
-      "source_refs": [
-        {
-          "source": "Le Monde Société",
-          "url": "https://www.lemonde.fr/idees/article/2027/01/01/adoption-de-la-loi-sur-la-protection-de-l-enfance-le-placement-n-est-pas-automatique-en-droit-il-risque-de-le-devenir-en-pratique_6827300_3232.html",
-          "published_at": "2027-01-01T11:00:05+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 8
-    },
-    {
-      "location": "France",
-      "title": "Vague de cyberattaques en France",
-      "summary": "Plusieurs services publics français font face à une vague de cyberattaques d'une ampleur inédite, entraînant la suspension précautionneuse de certains services en ligne. Une cellule interministérielle de crise doit se réunir pour faire le point.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
-      "published_at": "2027-01-01T10:46:41+00:00",
-      "sources": "France 24 France, BFMTV Police Justice, franceinfo Politique, RFI France",
-      "source_refs": [
-        {
-          "source": "France 24 France",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
-          "published_at": "2027-01-01T10:46:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/cyberattaques-sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-lundi-matin_AD-202701010179.html",
-          "published_at": "2027-01-01T09:59:51+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo Politique",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/sebastien-lecornu-presidera-une-cellule-interministerielle-de-crise-sur-les-cyberattaques-lundi-matin_8352227.html#xtor=RSS-3-%5Bpolitique%5D",
-          "published_at": "2027-01-01T09:50:07+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-          "published_at": "2026-12-31T23:53:06+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 9
-    },
-    {
-      "location": "Paris",
-      "title": "Interdiction de rassemblements à Paris",
-      "summary": "La préfecture de police de Paris interdit tout rassemblement devant plusieurs lycées et sites universitaires parisiens pour la rentrée. Cette mesure de restriction fait suite à des arrêtés similaires déjà contestés par le passé.",
-      "url": "https://www.humanite.fr/social-et-economie/mouvement-lyceen/a-paris-la-prefecture-de-police-reprime-encore-35-lycees-et-facs-sous-cloche-pour-la-rentree",
-      "published_at": "2027-01-01T10:43:13+00:00",
-      "sources": "L'Humanité",
-      "source_refs": [
-        {
-          "source": "L'Humanité",
-          "url": "https://www.humanite.fr/social-et-economie/mouvement-lyceen/a-paris-la-prefecture-de-police-reprime-encore-35-lycees-et-facs-sous-cloche-pour-la-rentree",
-          "published_at": "2027-01-01T10:43:13+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 10
-    },
-    {
-      "location": "Valence",
-      "title": "Interpellations après une fusillade mortelle à Valence",
-      "summary": "Un père de famille a été tué par une balle perdue lors d'une action visant à terroriser un quartier, menée par des suspects arrêtés par la suite.",
-      "url": "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html#xtor=RSS-3-%5Bfrance%5D",
-      "published_at": "2026-12-31T16:05:41+00:00",
-      "sources": "franceinfo France, Midi Libre",
-      "source_refs": [
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/faits-divers/ils-devaient-impressionner-la-population-locale-par-cette-ouverture-de-feu-un-pere-de-famille-tue-par-une-balle-perdue-a-valence_8351396.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-31T16:05:41+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2026/12/31/recrutes-pour-intimider-la-population-trois-jeunes-ouvrent-le-feu-en-rafale-et-tuent-thierry-un-pere-de-famille-de-51-ans-13726267.php",
-          "published_at": "2026-12-31T11:45:03+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2026-12-31T10:26:13+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 44.9256,
-      "lon": 4.90956,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
       "is_new": false,
-      "id": 11
+      "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "L'expansion des infrastructures numériques et de l'intelligence artificielle pose des défis énergétiques et réglementaires",
-      "analysis": "En Grande-Bretagne, la consommation d'électricité a progressé pour la troisième année consécutive en raison de l'essor des véhicules électriques, des centres de données et de l'intelligence artificielle. Les parlementaires soulignent la nécessité de concevoir des cadres stricts pour encadrer ces installations et préserver les objectifs climatiques.",
-      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-      "published_at": "2027-01-01T06:00:13+00:00",
-      "sources": "The Guardian World",
+      "title": "Tensions persistantes autour de Cuba après les frappes américaines",
+      "analysis": "Les suites de l'attaque américaine contre des installations à La Havane continuent de susciter des réactions officielles de défi de la part de Cuba, tandis que des discussions indirectes se poursuivent avec Washington et que des rapports soulignent les liens technologiques de l'île avec la Chine.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "published_at": "2027-01-01T17:42:13+00:00",
+      "sources": "Al Jazeera, Le Monde International, The Guardian · Amérique latine, BBC · Amérique latine",
       "source_refs": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-          "published_at": "2027-01-01T06:00:13+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+          "published_at": "2027-01-01T17:42:13+00:00",
           "date_kind": "published"
         },
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
-          "published_at": "2027-01-01T06:00:11+00:00",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+          "published_at": "2027-01-01T16:53:05+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian · Amérique latine",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+          "published_at": "2026-12-30T16:48:18+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "BBC · Amérique latine",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-30T16:12:12+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "tag": "Energie · 3/5",
+      "tag": "Securite · 4/5",
       "id": 1
+    },
+    {
+      "title": "Trêve précaire en Ukraine et échanges de prisonniers",
+      "analysis": "Malgré des accusations mutuelles de violations de la trêve du Nouvel An et des frappes signalées, le cessez-le-feu global semble se maintenir, complété par la dernière phase d'un important échange de prisonniers entre Kiev et Moscou sous médiation américaine.",
+      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
+      "published_at": "2027-01-01T14:46:35+00:00",
+      "sources": "Le Monde International, RFI · Europe, France 24 · Europe",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
+          "published_at": "2027-01-01T14:46:35+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou",
+          "published_at": "2026-12-30T17:51:53+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie",
+          "published_at": "2026-12-30T17:02:08+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "tag": "Securite · 4/5",
+      "id": 2
     }
   ],
   "conflict_zones": [
@@ -2405,5 +2487,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2027-01-01T12:41:55.447441+00:00"
+  "globe_checked_at": "2027-01-01T18:32:35.598817+00:00"
 }
