@@ -1,69 +1,46 @@
 {
   "schema_version": 2,
-  "updated_at": "01/01/2027 18:32 UTC",
+  "updated_at": "02/01/2027 12:33 UTC",
   "section_updated_at": {
-    "daily_facts": "2027-01-01T18:32:35.598817+00:00",
-    "weekly_facts": "2027-01-01T18:32:35.598817+00:00",
-    "france_facts": "2027-01-01T18:32:35.598817+00:00",
+    "daily_facts": "2027-01-02T12:33:19.673692+00:00",
+    "weekly_facts": "2027-01-02T12:33:19.673692+00:00",
+    "france_facts": "2027-01-02T12:33:19.673692+00:00",
     "conflict_zones": "2026-12-27T06:36:40.496654+00:00"
   },
   "geo_attribution": "GeoNames (CC BY, https://www.geonames.org/) • Natural Earth 5.1.1, limites administratives simplifiées",
   "daily_facts": [
     {
-      "location": "Cuba",
-      "title": "Intervention militaire américaine à La Havane et réactions diplomatiques",
-      "analysis": "Le président américain Donald Trump a confirmé des frappes aériennes sur une installation navale à La Havane, affirmant que des discussions se poursuivent avec des responsables cubains. Le président cubain Miguel Díaz-Canel a condamné une volonté de domination géopolitique américaine et rejeté toute soumission. Par ailleurs, des responsables politiques américains s'interrogent sur la portée de cette stratégie par rapport au modèle vénézuélien.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-      "published_at": "2026-12-31T11:56:18+00:00",
-      "sources": "The Guardian World, The Guardian · Amérique latine, BBC · Amérique latine",
+      "location": "Téhéran",
+      "title": "Frappes massives des &Eacute;tats-Unis et d'Isra&euml;l en Iran et riposte de T&eacute;h&eacute;ran",
+      "analysis": "Le minist&egrave;re de la sant&eacute; iranien a recens&eacute; au moins 97 morts et 389 bless&eacute;s, parmi lesquels figurent des femmes et des enfants, &agrave; la suite de bombardements attribu&eacute;s &agrave; Isra&euml;l et aux &Eacute;tats-Unis. Des explosions ont retenti notamment &agrave; T&eacute;h&eacute;ran, Mashhad et Isfahan, suscitant des craintes d'escalade. En riposte, T&eacute;h&eacute;ran a lanc&eacute; des frappes visant des cibles militaires am&eucirc;ricaines dans la r&eacute;gion, et des tirs de missiles ont &eacute;t&eacute; signal&eacute;s par au moins six pays.",
+      "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "published_at": "2027-01-02T12:28:53+00:00",
+      "sources": "NY Times, Al Jazeera, Le Monde International",
       "source_refs": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-          "published_at": "2026-12-31T11:56:18+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+          "published_at": "2027-01-02T12:28:53+00:00",
           "date_kind": "published"
         },
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-          "published_at": "2026-12-31T11:00:49+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+          "published_at": "2027-01-02T12:14:08+00:00",
           "date_kind": "published"
         },
         {
-          "source": "The Guardian · Amérique latine",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-          "published_at": "2026-12-30T16:48:18+00:00",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+          "published_at": "2027-01-02T12:08:01+00:00",
           "date_kind": "published"
         },
         {
-          "source": "BBC · Amérique latine",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T16:12:12+00:00",
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+          "published_at": "2027-01-02T09:20:04+00:00",
           "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CU",
-      "lat": 21.5262,
-      "lon": -77.95520495839112,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Securite",
-      "score": "5/5",
-      "target_location": "Cuba",
-      "target_lat": 21.5262,
-      "target_lon": -77.95520495839112,
-      "is_new": false,
-      "id": 1
-    },
-    {
-      "location": "Tehran",
-      "title": "Pourparlers régionaux sur l'Iran à Téhéran",
-      "analysis": "Le ministère iranien des Affaires étrangères a annoncé qu'il accueillerait des responsables de plusieurs pays de la région, alors que le président américain Donald Trump envisage de nouvelles frappes après des mois d'impasse.",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "published_at": "2027-01-01T18:14:21+00:00",
-      "sources": "NY Times",
-      "source_refs": [
+        },
         {
           "source": "NY Times",
           "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
@@ -77,51 +54,120 @@
       "lon": 51.42151,
       "geo_precision": "ville",
       "region": "Moyen-Orient",
-      "domain": "Diplomatie",
-      "score": "4/5",
-      "is_new": false,
-      "id": 2
+      "domain": "Securite",
+      "score": "5/5",
+      "target_location": "États-Unis",
+      "target_lat": 37.2472,
+      "target_lon": -104.32884017577709,
+      "primary_url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+      "editorial_mode": "fusion",
+      "is_new": true,
+      "id": 1
     },
     {
-      "location": "Gaza",
-      "title": "Frappes israéliennes et tensions régionales",
-      "analysis": "Des frappes israéliennes à Gaza ont causé la mort de plusieurs personnes, tandis que des chars israéliens ont avancé dans le sud de la Syrie et que des colons ont blessé des enfants palestiniens en Cisjordanie, sur fond de poursuite des opérations militaires.",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-      "published_at": "2027-01-01T18:04:27+00:00",
-      "sources": "NY Times, Al Jazeera",
+      "location": "Tehran",
+      "title": "Frappes américho-israéliennes contre l'Iran",
+      "analysis": "Les États-Unis et Israël ont lancé une nouvelle campagne de frappes aériennes et de missiles contre l'Iran, ciblant notamment le guide suprême Mojtaba Khamenei. L'armée américaine a notamment employé la munition GBU-43, qualifiée de bombe non nucléaire la plus puissante de son arsenal. Téhéran a riposté en ciblant Israël ainsi que des alliés des États-Unis dans le Golfe. Cette escalade dans un conflit de plusieurs mois suscite de vives critiques et des initiatives de blocage de la part de législateurs démocrates au Congrès américain.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:21:36+00:00",
+      "sources": "BBC World, The Guardian World",
       "source_refs": [
         {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-          "published_at": "2027-01-01T18:04:27+00:00",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T06:21:36+00:00",
           "date_kind": "published"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-          "published_at": "2027-01-01T17:06:40+00:00",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "published_at": "2027-01-02T06:07:13+00:00",
           "date_kind": "published"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-          "published_at": "2027-01-01T16:47:45+00:00",
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "published_at": "2027-01-02T02:14:50+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+          "published_at": "2027-01-02T00:30:16+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "PS",
-      "lat": 31.50161,
-      "lon": 34.46672,
+      "country_code": "IR",
+      "lat": 35.69439,
+      "lon": 51.42151,
       "geo_precision": "ville",
       "region": "Moyen-Orient",
       "domain": "Securite",
+      "score": "5/5",
+      "target_location": "Israël",
+      "target_lat": 31.44395,
+      "target_lon": 34.66453903061225,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "Irak",
+      "title": "Alerte après des frappes près du quartier général des Hachd al-Chaabi à Bagdad",
+      "analysis": "Des explosions et des panaches de fumée ont été signalés dans la zone verte de Bagdad à la suite d'attaques ayant visé des sites et un quartier général appartenant aux forces de mobilisation populaire, affiliées à des milices liées à l'Iran, dans le contexte de l'embrasement régional en cours.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+      "published_at": "2027-01-02T05:08:25+00:00",
+      "sources": "NY Times, Al Jazeera",
+      "source_refs": [
+        {
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+          "published_at": "2027-01-02T05:08:25+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+          "published_at": "2027-01-02T02:47:19+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "IQ",
+      "lat": 33.2064,
+      "lon": 41.5450499828591,
+      "geo_precision": "pays",
+      "region": "Moyen-Orient",
+      "domain": "Securite",
       "score": "4/5",
-      "target_location": "Daraa",
-      "target_lat": 32.61889,
-      "target_lon": 36.10213,
       "is_new": true,
       "id": 3
+    },
+    {
+      "location": "Ukraine",
+      "title": "Fin du cessez-le-feu temporaire en Ukraine",
+      "analysis": "La deuxième trêve observée dans le cadre de la guerre en Ukraine a officiellement pris fin vendredi soir après une période de calme précaire de quarante-huit heures. Ce cessez-le-feu temporaire intervenait alors que le conflit approche de son cinquième anniversaire, marqué par des violations répétées de part et d'autre.",
+      "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html",
+      "published_at": "2027-01-02T04:01:27+00:00",
+      "sources": "Le Monde International",
+      "source_refs": [
+        {
+          "source": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html",
+          "published_at": "2027-01-02T04:01:27+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "UA",
+      "lat": 48.7925184263647,
+      "lon": 30.555543103203096,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Securite",
+      "score": "4/5",
+      "is_new": true,
+      "id": 4
     },
     {
       "location": "La Havane",
@@ -155,8 +201,34 @@
       "target_location": "États-Unis",
       "target_lat": 37.2472,
       "target_lon": -104.32884017577709,
+      "is_new": false,
+      "id": 5
+    },
+    {
+      "location": "Beijing",
+      "title": "Projet de loi en Chine pour encadrer les modèles d'intelligence artificielle",
+      "analysis": "La Chine a proposé un projet de loi visant à réguler les systèmes d'intelligence artificielle avancés, conférant aux autorités des pouvoirs pour neutraliser les modèles échappant au contrôle humain ou présentant des risques extrêmes. Les experts estiment que cette initiative pourrait favoriser l'émergence d'un pacte de sécurité entre Washington et Pékin dans ce domaine technologique stratégique.",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "published_at": "2027-01-01T14:11:33+00:00",
+      "sources": "The Guardian World",
+      "source_refs": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "published_at": "2027-01-01T14:11:33+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CN",
+      "lat": 39.9075,
+      "lon": 116.39723,
+      "geo_precision": "ville",
+      "region": "Asie-Pacifique",
+      "domain": "Commerce/Tech",
+      "score": "4/5",
       "is_new": true,
-      "id": 4
+      "id": 6
     },
     {
       "location": "Royaume-Uni",
@@ -188,67 +260,9 @@
       "domain": "Diplomatie",
       "score": "4/5",
       "is_new": false,
-      "id": 5,
+      "id": 7,
       "primary_url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
       "editorial_mode": "fusion"
-    },
-    {
-      "location": "Ukraine",
-      "title": "Poursuite des attaques de drones et de bombardements en Ukraine malgré la trêve",
-      "analysis": "L'armée ukrainienne rapporte que six civils ont été tués en raison de violations commises par la Russie depuis le début de la trêve du Nouvel An. Les combats se poursuivent sur certaines portions du front malgré le cessez-le-feu censé préserver les populations civiles.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-      "published_at": "2027-01-01T10:43:59+00:00",
-      "sources": "Al Jazeera, Le Monde International",
-      "source_refs": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-          "published_at": "2027-01-01T10:43:59+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
-          "published_at": "2027-01-01T10:19:12+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "UA",
-      "lat": 48.7925184263647,
-      "lon": 30.555543103203096,
-      "geo_precision": "pays",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 6
-    },
-    {
-      "location": "Arabie saoudite",
-      "title": "Conséquences humaines et matérielles des attaques de drones et de missiles à Riyad",
-      "analysis": "Des attaques de missiles et de drones menées par la milice houthis du Yémen ont touché la capitale saoudite, faisant des dizaines de victimes parmi les civils et endommageant plusieurs tours de la ville.",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-      "published_at": "2027-01-01T10:08:46+00:00",
-      "sources": "NY Times",
-      "source_refs": [
-        {
-          "source": "NY Times",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-          "published_at": "2027-01-01T10:08:46+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "SA",
-      "lat": 24.2275,
-      "lon": 45.08884777824344,
-      "geo_precision": "pays",
-      "region": "Moyen-Orient",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
-      "id": 7
     },
     {
       "location": "Russie",
@@ -405,83 +419,111 @@
       "id": 12
     },
     {
-      "location": "Niger",
-      "title": "Expulsion et fuite de la minorité arabe Mahamid au Niger",
-      "analysis": "Des dizaines de milliers de membres de la communauté arabe Mahamid ont fui le Niger avant l'expiration d'un ultimatum fixé au 31 décembre par le régime militaire. Les autorités accusent cette population de soutenir des groupes armés djihadistes opérant dans le bassin du lac Tchad, une mesure qualifiée d'illégale par des organisations de défense des droits humains.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
-      "published_at": "2026-12-31T12:10:00+00:00",
-      "sources": "France 24 · Afrique, The Guardian · Afrique",
+      "location": "Canada",
+      "title": "Retour du paiement en espèces face aux cyberattaques au Canada",
+      "analysis": "Des distributeurs automatiques et des agences bancaires connaissent des pénuries de billets au Canada dans un contexte de préoccupations croissantes concernant la sécurité et la disponibilité des services bancaires, sur fond d'attaques informatiques assistées par intelligence artificielle.",
+      "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+      "published_at": "2027-01-02T11:00:10+00:00",
+      "sources": "NY Times",
       "source_refs": [
         {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
-          "published_at": "2026-12-31T12:10:00+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "The Guardian · Afrique",
-          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-          "published_at": "2026-12-31T05:00:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Afrique",
-          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
-          "published_at": "2026-12-30T21:20:23+00:00",
+          "source": "NY Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+          "published_at": "2027-01-02T11:00:10+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "NE",
-      "lat": 17.49795,
-      "lon": 9.877632761547487,
+      "country_code": "CA",
+      "lat": 56.83665,
+      "lon": -110.44116172824923,
       "geo_precision": "pays",
-      "region": "Afrique",
-      "domain": "Securite",
-      "score": "4/5",
-      "is_new": false,
+      "region": "Amérique du Nord",
+      "domain": "Commerce/Tech",
+      "score": "3/5",
+      "is_new": true,
       "id": 13
     },
     {
-      "location": "Kiev",
-      "title": "Trêve du Nouvel An et échange de prisonniers entre la Russie et l'Ukraine",
-      "analysis": "Une trêve de quarante-huit heures négociée sous médiation américaine est entrée en vigueur entre l'Ukraine et la Russie, précédée et suivie d'accusations mutuelles de violations par des tirs de drones et d'artillerie. Parallèlement, les deux pays ont procédé à un échange de prisonniers de guerre impliquant des centaines de personnes de chaque camp.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T11:25:36+00:00",
-      "sources": "BBC World, RFI · Europe, France 24",
+      "location": "Cuba",
+      "title": "Crainte d'un durcissement de la répression à Cuba après une frappe américaine",
+      "analysis": "Des organisations de défense des droits humains rapportent l'arrestation d'au moins sept opposants à Cuba à la suite d'une frappe américaine. Le pouvoir cubain cherche à contenir la contestation intérieure sous la pression de Washington.",
+      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+      "published_at": "2027-01-02T10:26:36+00:00",
+      "sources": "RFI · Amérique latine",
       "source_refs": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T11:25:36+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
-          "published_at": "2026-12-31T10:18:24+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp",
-          "published_at": "2026-12-31T06:28:32+00:00",
+          "source": "RFI · Amérique latine",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+          "published_at": "2027-01-02T10:26:36+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "UA",
-      "lat": 50.45466,
-      "lon": 30.5238,
-      "geo_precision": "ville",
-      "region": "Europe",
-      "domain": "Securite",
-      "score": "4/5",
-      "target_location": "Russie",
-      "target_lat": 59.464,
-      "target_lon": 87.58074202717796,
-      "is_new": false,
+      "country_code": "CU",
+      "lat": 21.5262,
+      "lon": -77.95520495839112,
+      "geo_precision": "pays",
+      "region": "Amérique latine",
+      "domain": "Diplomatie",
+      "score": "3/5",
+      "is_new": true,
       "id": 14
+    },
+    {
+      "location": "La Guajira",
+      "title": "Opération militaire américaine en Colombie contre un groupe de trafic de drogue",
+      "analysis": "Le président colombien a annoncé qu'une frappe menée contre un groupe de trafic de drogue dans le département septentrional de La Guajira avait entraîné la mort de plusieurs dizaines de personnes, illustrant la poursuite des opérations armées ciblées dans la région.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "published_at": "2027-01-02T09:48:13+00:00",
+      "sources": "Al Jazeera",
+      "source_refs": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+          "published_at": "2027-01-02T09:48:13+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "CO",
+      "lat": 11.47155,
+      "lon": -72.5729950547584,
+      "geo_precision": "région",
+      "region": "Amérique latine",
+      "domain": "Securite",
+      "score": "3/5",
+      "is_new": true,
+      "id": 15
+    },
+    {
+      "location": "Mogadiscio",
+      "title": "Inquiétudes en Somalie face au décret américain sur les transferts d'fonds",
+      "analysis": "Le gouvernement somalien exprime de vives inquiétudes à la suite de la ratification d'un décret américain interdisant les transferts d'argent vers la Somalie. Si Washington justifie cette mesure par la lutte contre le financement des shebab, Mogadiscio redoute qu'elle ne prive de nombreuses familles d'un soutien financier vital.",
+      "url": "https://www.rfi.fr/fr/afrique/20270102-la-somalie-s-inqui%C3%A8te-des-cons%C3%A9quences-de-l-interdiction-am%C3%A9ricaine-des-transferts-d-argent",
+      "published_at": "2027-01-02T05:47:39+00:00",
+      "sources": "RFI · Afrique",
+      "source_refs": [
+        {
+          "source": "RFI · Afrique",
+          "url": "https://www.rfi.fr/fr/afrique/20270102-la-somalie-s-inqui%C3%A8te-des-cons%C3%A9quences-de-l-interdiction-am%C3%A9ricaine-des-transferts-d-argent",
+          "published_at": "2027-01-02T05:47:39+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "SO",
+      "lat": 2.03711,
+      "lon": 45.34375,
+      "geo_precision": "ville",
+      "region": "Afrique",
+      "domain": "Securite",
+      "score": "3/5",
+      "target_location": "Washington",
+      "target_lat": 38.89511,
+      "target_lon": -77.03637,
+      "is_new": true,
+      "id": 16
     },
     {
       "location": "Zimbabwe",
@@ -506,34 +548,34 @@
       "region": "Afrique",
       "domain": "Commerce/Tech",
       "score": "3/5",
-      "is_new": true,
-      "id": 15
+      "is_new": false,
+      "id": 17
     },
     {
-      "location": "Beijing",
-      "title": "Nouvelles règles linguistiques pour le mandarin au Xinjiang",
-      "analysis": "De nouvelles mesures adoptées par Pékin mettent fin au statut d'égalité de la langue ouïghoure avec le mandarin dans la région du Xinjiang, imposant l'usage prioritaire de ce dernier dans le cadre d'une politique linguistique renforcée.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-      "published_at": "2027-01-01T11:49:00+00:00",
-      "sources": "Al Jazeera",
+      "location": "France",
+      "title": "La tempête Éric frappe la France et perturbe les transports",
+      "analysis": "La tempête Éric a balayé la France avec des vents violents atteignant jusqu'à 130 km/h sur les côtes ouest, accompagnés de précipitations et de neige. Soixante-huit départements ont été placés en vigilance orange par Météo-France, affectant fortement les transports.",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-la-temp%C3%AAte-%C3%A9ric-balaye-la-france-les-transports-fortement-affect%C3%A9s",
+      "published_at": "2027-01-01T11:34:38+00:00",
+      "sources": "France 24",
       "source_refs": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-          "published_at": "2027-01-01T11:49:00+00:00",
+          "source": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-la-temp%C3%AAte-%C3%A9ric-balaye-la-france-les-transports-fortement-affect%C3%A9s",
+          "published_at": "2027-01-01T11:34:38+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
-      "country_code": "CN",
-      "lat": 39.9075,
-      "lon": 116.39723,
-      "geo_precision": "ville",
-      "region": "Asie-Pacifique",
-      "domain": "Diplomatie",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "region": "Europe",
+      "domain": "Climat",
       "score": "3/5",
-      "is_new": false,
-      "id": 16
+      "is_new": true,
+      "id": 18
     },
     {
       "location": "Cambodge",
@@ -559,7 +601,7 @@
       "domain": "Securite",
       "score": "3/5",
       "is_new": false,
-      "id": 17
+      "id": 19
     },
     {
       "location": "Pyongyang",
@@ -588,7 +630,7 @@
       "target_lat": 21.5262,
       "target_lon": -77.95520495839112,
       "is_new": false,
-      "id": 18
+      "id": 20
     },
     {
       "location": "Inde",
@@ -620,70 +662,42 @@
       "domain": "Climat",
       "score": "3/5",
       "is_new": false,
-      "id": 19
-    },
-    {
-      "location": "Panama",
-      "title": "Condamnation de l'ancien président panaméen Ricardo Martinelli",
-      "analysis": "L'ancien président du Panama a été condamné à dix ans de prison pour blanchiment d'argent dans le cadre de la vaste affaire de corruption Odebrecht, qui a impliqué de nombreux responsables politiques latino-américains et la justice américaine.",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-affaire-odebrecht-l-ex-pr%C3%A9sident-panam%C3%A9en-ricardo-martinelli-condamn%C3%A9-%C3%A0-10-ans-de-prison",
-      "published_at": "2026-12-31T13:49:20+00:00",
-      "sources": "RFI · Amérique latine",
-      "source_refs": [
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-affaire-odebrecht-l-ex-pr%C3%A9sident-panam%C3%A9en-ricardo-martinelli-condamn%C3%A9-%C3%A0-10-ans-de-prison",
-          "published_at": "2026-12-31T13:49:20+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "PA",
-      "lat": 8.4143,
-      "lon": -81.46584058738542,
-      "geo_precision": "pays",
-      "region": "Amérique latine",
-      "domain": "Diplomatie",
-      "score": "3/5",
-      "is_new": false,
-      "id": 20
-    },
-    {
-      "location": "Canada",
-      "title": "Des lieux, des vies: au Canada, l'univers fantastique du Duché de Bicolline",
-      "analysis": "Extrait RSS dans sa langue originale : Au Duché de Bicolline, ce sont des milliers de joueurs, venus des quatre coins du globe, qui se réunissent amicalement…",
-      "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261230-des-lieux-des-vies-au-canada-l-univers-fantastique-du-duch%C3%A9-de-bicolline",
-      "published_at": "2026-12-30T23:37:45+00:00",
-      "sources": "RFI · Amérique latine",
-      "source_refs": [
-        {
-          "source": "RFI · Amérique latine",
-          "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261230-des-lieux-des-vies-au-canada-l-univers-fantastique-du-duch%C3%A9-de-bicolline",
-          "published_at": "2026-12-30T23:37:45+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CA",
-      "lat": 56.83665,
-      "lon": -110.44116172824923,
-      "geo_precision": "pays",
-      "region": "Amérique du Nord",
-      "domain": "Securite",
-      "score": "3/5",
-      "is_new": false,
       "id": 21
     }
   ],
   "france_facts": [
     {
       "location": "France",
-      "title": "La tempête Éric perturbe le début d'année en France",
-      "summary": "La tempête Éric balaie la France avec des vents violents et de fortes pluies, plaçant la Gironde et les Landes en vigilance rouge et privant des centaines de milliers de foyers d'électricité.",
-      "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
-      "published_at": "2027-01-01T18:28:10+00:00",
-      "sources": "RFI France, Le Figaro, Midi Libre, France 24 France, Le Monde Société, L'Indépendant, Sud Ouest",
+      "title": "Tempête Eric : privations d'électricité et vigilance orange",
+      "summary": "La tempête Eric a touché la France, privant des centaines de milliers de foyers d'électricité et plaçant plusieurs départements en vigilance orange ou rouge. Des blessés ont également été signalés.",
+      "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
+      "published_at": "2027-01-02T06:20:50+00:00",
+      "sources": "Le Figaro, Sud Ouest, Le Monde Société, franceinfo France, RFI France, Midi Libre, France 24 France, L'Indépendant",
       "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
+          "published_at": "2027-01-02T06:20:50+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Sud Ouest",
+          "url": "https://www.sudouest.fr/environnement/meteo/intemperies/tempetes/direct-tempete-eric-12-departements-encore-en-vigilance-orange-la-gironde-et-les-landes-toujours-en-rouge-5-blesses-suivez-l-evolution-de-la-situation-ce-samedi-2-janvier-32084394.php",
+          "published_at": "2027-01-02T06:17:37+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "Le Monde Société",
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+          "published_at": "2027-01-01T22:24:01+00:00",
+          "date_kind": "published"
+        },
+        {
+          "source": "franceinfo France",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/tempete-eric-au-moins-deux-blesses-et-550-000-foyers-prives-d-electricite_8352833.html#xtor=RSS-3-%5Bfrance%5D",
+          "published_at": "2027-01-01T21:00:42+00:00",
+          "date_kind": "published"
+        },
         {
           "source": "RFI France",
           "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
@@ -694,12 +708,6 @@
           "source": "Le Figaro",
           "url": "https://www.lefigaro.fr/meteo/vents-violents-pluies-exceptionnelles-avalanches-la-france-entame-l-annee-sous-les-assauts-de-la-tempete-eric-20270101",
           "published_at": "2027-01-01T18:27:42+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101",
-          "published_at": "2027-01-01T18:22:02+00:00",
           "date_kind": "published"
         },
         {
@@ -756,6 +764,131 @@
       "id": 1
     },
     {
+      "location": "Nantes",
+      "title": "Le Pacs supplante le mariage à Nantes",
+      "summary": "À rebours des tendances nationales, les habitants de Nantes privilégient largement le pacte civil de solidarité au mariage. Une singularité locale liée au profil sociologique de la population.",
+      "url": "https://www.lefigaro.fr/nantes/a-nantes-le-pacs-supplante-largement-le-mariage-les-ressorts-d-une-singularite-locale-20270102",
+      "published_at": "2027-01-02T06:20:00+00:00",
+      "sources": "Le Figaro",
+      "source_refs": [
+        {
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/nantes/a-nantes-le-pacs-supplante-largement-le-mariage-les-ressorts-d-une-singularite-locale-20270102",
+          "published_at": "2027-01-02T06:20:00+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 47.21725,
+      "lon": -1.55336,
+      "geo_precision": "ville",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 2
+    },
+    {
+      "location": "Montpellier",
+      "title": "Procès pour proxénétisme à Montpellier",
+      "summary": "Un homme a été jugé pour avoir aidé deux jeunes sœurs mineures placées en foyer à se prostituer. Le prévenu a affirmé qu'il souhaitait les protéger.",
+      "url": "https://www.midilibre.fr/2027/01/02/juge-pour-avoir-aide-deux-soeurs-de-15-et-17-ans-a-se-prostituer-un-montpellierain-de-35-ans-assure-quil-voulait-les-proteger-trois-ans-de-prison-13727482.php",
+      "published_at": "2027-01-02T05:01:03+00:00",
+      "sources": "Midi Libre",
+      "source_refs": [
+        {
+          "source": "Midi Libre",
+          "url": "https://www.midilibre.fr/2027/01/02/juge-pour-avoir-aide-deux-soeurs-de-15-et-17-ans-a-se-prostituer-un-montpellierain-de-35-ans-assure-quil-voulait-les-proteger-trois-ans-de-prison-13727482.php",
+          "published_at": "2027-01-02T05:01:03+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 43.61093,
+      "lon": 3.87635,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 3
+    },
+    {
+      "location": "France",
+      "title": "Budget 2027 : adoption d'un compromis gouvernemental",
+      "summary": "Le premier ministre Sébastien Lecornu est parvenu à faire adopter le budget 2027 grâce à un compromis. Cette issue laisse toutefois le gouvernement dans l'incertitude avant l'élection présidentielle.",
+      "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+      "published_at": "2027-01-02T04:30:12+00:00",
+      "sources": "Le Monde Politique",
+      "source_refs": [
+        {
+          "source": "Le Monde Politique",
+          "url": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html",
+          "published_at": "2027-01-02T04:30:12+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 4
+    },
+    {
+      "location": "Annemasse",
+      "title": "Meurtre d'une femme en Haute-Savoie la nuit du Nouvel An",
+      "summary": "Une femme a été tuée à l'arme blanche à son domicile en Haute-Savoie pendant la nuit du Nouvel An. Son conjoint a été placé en garde à vue.",
+      "url": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-%5Bfaits-divers%5D",
+      "published_at": "2027-01-01T21:45:04+00:00",
+      "sources": "franceinfo Faits divers",
+      "source_refs": [
+        {
+          "source": "franceinfo Faits divers",
+          "url": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-%5Bfaits-divers%5D",
+          "published_at": "2027-01-01T21:45:04+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.19439,
+      "lon": 6.23775,
+      "geo_precision": "ville",
+      "category": "fait_divers",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 5
+    },
+    {
+      "location": "France",
+      "title": "Ventes de voitures neuves en hausse en France en 2026",
+      "summary": "Les ventes de voitures neuves en France ont progressé en 2026, portées par l'essor des véhicules électriques. Cette hausse marque un rebond pour le secteur automobile.",
+      "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
+      "published_at": "2027-01-01T20:37:26+00:00",
+      "sources": "RFI France",
+      "source_refs": [
+        {
+          "source": "RFI France",
+          "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
+          "published_at": "2027-01-01T20:37:26+00:00",
+          "date_kind": "published"
+        }
+      ],
+      "verification": "rss_reviewed",
+      "country_code": "FR",
+      "lat": 46.707908051514636,
+      "lon": 4.872993640960336,
+      "geo_precision": "pays",
+      "category": "importante",
+      "is_abroad": false,
+      "is_new": true,
+      "id": 6
+    },
+    {
       "location": "France",
       "title": "Bilan de la nuit de la Saint-Sylvestre par le ministère de l'Intérieur",
       "summary": "Le ministère de l'Intérieur a recensé des centaines de véhicules brûlés et des interpellations lors de la nuit du Nouvel An, marquant une baisse des incendies de voitures mais une hausse des interpellations.",
@@ -783,8 +916,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 2
+      "is_new": false,
+      "id": 7
     },
     {
       "location": "France",
@@ -808,8 +941,8 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 3
+      "is_new": false,
+      "id": 8
     },
     {
       "location": "Yvelines",
@@ -833,8 +966,8 @@
       "geo_precision": "région",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 4
+      "is_new": false,
+      "id": 9
     },
     {
       "location": "Oise",
@@ -858,8 +991,8 @@
       "geo_precision": "région",
       "category": "fait_divers",
       "is_abroad": false,
-      "is_new": true,
-      "id": 5
+      "is_new": false,
+      "id": 10
     },
     {
       "location": "Guyane",
@@ -883,8 +1016,8 @@
       "geo_precision": "région",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 6
+      "is_new": false,
+      "id": 11
     },
     {
       "location": "France",
@@ -914,237 +1047,40 @@
       "geo_precision": "pays",
       "category": "importante",
       "is_abroad": false,
-      "is_new": true,
-      "id": 7
-    },
-    {
-      "location": "Nanterre",
-      "title": "Sauvetage héroïque d'enfants lors d'un incendie à Nanterre",
-      "summary": "Des agents municipaux sont intervenus pour sauver des enfants lors d'un incendie d'immeuble survenu la veille du Nouvel An.",
-      "url": "https://www.bfmtv.com/police-justice/un-acte-heroique-trois-enfants-sauves-d-un-incendie-a-nanterre-grace-a-des-agents-municipaux_AD-202701010283.html",
-      "published_at": "2027-01-01T16:29:19+00:00",
-      "sources": "BFMTV Police Justice, Sud Ouest",
-      "source_refs": [
-        {
-          "source": "BFMTV Police Justice",
-          "url": "https://www.bfmtv.com/police-justice/un-acte-heroique-trois-enfants-sauves-d-un-incendie-a-nanterre-grace-a-des-agents-municipaux_AD-202701010283.html",
-          "published_at": "2027-01-01T16:29:19+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/faits-divers/nanterre-trois-enfants-sauves-d-un-incendie-par-des-agents-municipaux-32081073.php",
-          "published_at": "2027-01-01T15:57:07+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.89198,
-      "lon": 2.20675,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 8
-    },
-    {
-      "location": "Marseille",
-      "title": "Corps calciné découvert à Marseille",
-      "summary": "Le corps calciné retrouvé au bas d'une cité marseillaise est celui d'un adolescent portant des traces de coups de couteau.",
-      "url": "https://www.sudouest.fr/faits-divers/marseille-le-corps-calcine-retrouve-mercredi-au-bas-d-une-cite-est-celui-d-un-adolescent-de-15-ans-32081203.php",
-      "published_at": "2027-01-01T16:20:01+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/faits-divers/marseille-le-corps-calcine-retrouve-mercredi-au-bas-d-une-cite-est-celui-d-un-adolescent-de-15-ans-32081203.php",
-          "published_at": "2027-01-01T16:20:01+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 43.29695,
-      "lon": 5.38107,
-      "geo_precision": "ville",
-      "category": "fait_divers",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 9
-    },
-    {
-      "location": "Paris",
-      "title": "Interdiction des rassemblements près des lycées et universités à Paris",
-      "summary": "La préfecture de police de Paris a interdit tout rassemblement non déclaré à proximité de plusieurs établissements scolaires et universitaires de la capitale dès la rentrée.",
-      "url": "https://www.sudouest.fr/politique/education/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-32080859.php",
-      "published_at": "2027-01-01T15:46:00+00:00",
-      "sources": "Sud Ouest",
-      "source_refs": [
-        {
-          "source": "Sud Ouest",
-          "url": "https://www.sudouest.fr/politique/education/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-32080859.php",
-          "published_at": "2027-01-01T15:46:00+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 48.85341,
-      "lon": 2.3488,
-      "geo_precision": "ville",
-      "category": "importante",
-      "is_abroad": false,
-      "is_new": true,
-      "id": 10
-    },
-    {
-      "location": "Canada",
-      "title": "Classement des universités au Canada",
-      "summary": "Un classement présente les établissements universitaires canadiens les plus adaptés pour les étudiants français selon les filières.",
-      "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101",
-      "published_at": "2027-01-01T12:16:19+00:00",
-      "sources": "Le Figaro",
-      "source_refs": [
-        {
-          "source": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/ou-etudier-au-canada-notre-classement-2027-des-meilleures-universites-filiere-par-filiere-20270101",
-          "published_at": "2027-01-01T12:16:19+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "CA",
-      "lat": 56.83665,
-      "lon": -110.44116172824923,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": true,
-      "is_new": false,
-      "id": 11
-    },
-    {
-      "location": "France",
-      "title": "Derniers vœux présidentiels d'Emmanuel Macron",
-      "summary": "Emmanuel Macron a adressé ses derniers vœux télévisés aux Français avant la fin de son mandat, dressant le bilan de ses dix années à l'Élysée. L'allocution a attiré des millions de téléspectateurs tout en suscitant de vives réactions au sein de la classe politique.",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
-      "published_at": "2027-01-01T11:38:49+00:00",
-      "sources": "France 24 France, Midi Libre, RFI France, franceinfo France, Le Monde Politique",
-      "source_refs": [
-        {
-          "source": "France 24 France",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
-          "published_at": "2027-01-01T11:38:49+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 France",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-conc%C3%A8de-n-avoir-pas-tout-r%C3%A9ussi-mais-proclame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france",
-          "published_at": "2027-01-01T10:43:29+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Midi Libre",
-          "url": "https://www.midilibre.fr/2027/01/01/emmanuel-macron-reunit-95-millions-de-telespectateurs-pour-ses-derniers-voeux-une-audience-loin-du-record-de-lannee-du-covid-13727209.php",
-          "published_at": "2027-01-01T10:20:48+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI France",
-          "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
-          "published_at": "2027-01-01T10:15:47+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "franceinfo France",
-          "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/emmanuel-macron-ses-derniers-v-ux-aux-francais_8352221.html#xtor=RSS-3-%5Bfrance%5D",
-          "published_at": "2027-01-01T06:49:02+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
-          "published_at": "2026-12-31T23:41:17+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "country_code": "FR",
-      "lat": 46.707908051514636,
-      "lon": 4.872993640960336,
-      "geo_precision": "pays",
-      "category": "importante",
-      "is_abroad": false,
       "is_new": false,
       "id": 12
     }
   ],
   "weekly_facts": [
     {
-      "title": "Tensions persistantes autour de Cuba après les frappes américaines",
-      "analysis": "Les suites de l'attaque américaine contre des installations à La Havane continuent de susciter des réactions officielles de défi de la part de Cuba, tandis que des discussions indirectes se poursuivent avec Washington et que des rapports soulignent les liens technologiques de l'île avec la Chine.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-      "published_at": "2027-01-01T17:42:13+00:00",
-      "sources": "Al Jazeera, Le Monde International, The Guardian · Amérique latine, BBC · Amérique latine",
+      "title": "Violations répétées et fragilité des trêves successives entre la Russie et l'Ukraine",
+      "analysis": "Les trêves de fin d'année conclues entre la Russie et la Ukraine ont volé en éclats sous le poids de milliers de violations mutuelles et de combats persistants, malgré quelques accalmies relatives observées sur le terrain. Ces suspensions temporaires des hostilités peinent à s'inscrire dans la durée en raison de la persistance du front et de l'absence d'accord politique global.",
+      "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
+      "published_at": "2027-01-02T09:40:05+00:00",
+      "sources": "Le Monde International, France 24 · Europe, RFI · Europe",
       "source_refs": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-          "published_at": "2027-01-01T17:42:13+00:00",
-          "date_kind": "published"
-        },
-        {
           "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
-          "published_at": "2027-01-01T16:53:05+00:00",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
+          "published_at": "2027-01-02T09:40:05+00:00",
           "date_kind": "published"
         },
         {
-          "source": "The Guardian · Amérique latine",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-          "published_at": "2026-12-30T16:48:18+00:00",
+          "source": "France 24 · Europe",
+          "url": "https://www.france24.com/fr/europe/20261231-fin-de-la-fragile-tr%C3%AAve-de-nouvel-an-entre-l-ukraine-et-la-russie",
+          "published_at": "2026-12-31T10:42:23+00:00",
           "date_kind": "published"
         },
         {
-          "source": "BBC · Amérique latine",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-30T16:12:12+00:00",
+          "source": "RFI · Europe",
+          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+          "published_at": "2026-12-31T10:18:24+00:00",
           "date_kind": "published"
         }
       ],
       "verification": "rss_reviewed",
       "tag": "Securite · 4/5",
       "id": 1
-    },
-    {
-      "title": "Trêve précaire en Ukraine et échanges de prisonniers",
-      "analysis": "Malgré des accusations mutuelles de violations de la trêve du Nouvel An et des frappes signalées, le cessez-le-feu global semble se maintenir, complété par la dernière phase d'un important échange de prisonniers entre Kiev et Moscou sous médiation américaine.",
-      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
-      "published_at": "2027-01-01T14:46:35+00:00",
-      "sources": "Le Monde International, RFI · Europe, France 24 · Europe",
-      "source_refs": [
-        {
-          "source": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
-          "published_at": "2027-01-01T14:46:35+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "RFI · Europe",
-          "url": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou",
-          "published_at": "2026-12-30T17:51:53+00:00",
-          "date_kind": "published"
-        },
-        {
-          "source": "France 24 · Europe",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-ukraine-derni%C3%A8re-phase-du-plus-grand-%C3%A9change-de-prisonniers-avec-la-russie",
-          "published_at": "2026-12-30T17:02:08+00:00",
-          "date_kind": "published"
-        }
-      ],
-      "verification": "rss_reviewed",
-      "tag": "Securite · 4/5",
-      "id": 2
     }
   ],
   "conflict_zones": [
@@ -2487,5 +2423,5 @@
       "id": 7
     }
   ],
-  "globe_checked_at": "2027-01-01T18:32:35.598817+00:00"
+  "globe_checked_at": "2027-01-02T12:33:19.673692+00:00"
 }
