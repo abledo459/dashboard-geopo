@@ -2,7 +2,7 @@
   "registry": {
     "version": 1,
     "week": "2026-53",
-    "checked_at": "2027-01-01T08:29:54.779733+00:00",
+    "checked_at": "2027-01-02T08:19:26.641356+00:00",
     "dossiers": [
       {
         "id": "ua",
@@ -78,6 +78,46 @@
         "archive": [
           {
             "kind": "press",
+            "date": "2027-01-02",
+            "published_at": "2027-01-02T04:01:27+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
+            "source": "Le Monde International",
+            "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html"
+          },
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T15:34:31+00:00",
+            "event": "Guerre en Ukraine : une trêve de Nouvel an fragile",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile"
+          },
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T13:53:16+00:00",
+            "event": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front"
+          },
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T08:15:48+00:00",
+            "event": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-fragile-tr%C3%AAve-de-nouvel-an-entre-l-ukraine-et-la-russie"
+          },
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T07:52:07+00:00",
+            "event": "L'Ukraine et la Russie s'accusent mutuellement de centaines de violations de la trêve",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026"
+          },
+          {
+            "kind": "press",
             "date": "2027-01-01",
             "published_at": "2027-01-01T05:54:42+00:00",
             "event": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
@@ -97,7 +137,7 @@
             "date": "2026-12-31",
             "published_at": "2026-12-31T22:05:03+00:00",
             "event": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
-            "source": "France 24",
+            "source": "France 24 · Europe",
             "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie"
           },
           {
@@ -105,7 +145,7 @@
             "date": "2026-12-31",
             "published_at": "2026-12-31T20:15:31+00:00",
             "event": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-            "source": "BBC World",
+            "source": "BBC · Europe",
             "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -121,8 +161,16 @@
             "date": "2026-12-31",
             "published_at": "2026-12-31T13:24:57+00:00",
             "event": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
-            "source": "France 24",
+            "source": "France 24 · Europe",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-tr%C3%AAve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie"
+          },
+          {
+            "kind": "press",
+            "date": "2026-12-31",
+            "published_at": "2026-12-31T10:42:23+00:00",
+            "event": "Fin de la fragile trêve du Nouvel An entre l'Ukraine et la Russie, alerte aérienne à Kiev",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/europe/20261231-fin-de-la-fragile-tr%C3%AAve-de-nouvel-an-entre-l-ukraine-et-la-russie"
           },
           {
             "kind": "press",
@@ -526,35 +574,35 @@
         "recent_timeline": [
           {
             "kind": "press",
-            "date": "2027-01-01",
-            "published_at": "2027-01-01T05:54:42+00:00",
-            "event": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss"
-          },
-          {
-            "kind": "press",
-            "date": "2027-01-01",
-            "published_at": "2027-01-01T05:45:05+00:00",
-            "event": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
+            "date": "2027-01-02",
+            "published_at": "2027-01-02T04:01:27+00:00",
+            "event": "EN DIRECT, guerre en Ukraine : la deuxième trêve a pris fin vendredi soir",
             "source": "Le Monde International",
-            "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html"
+            "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-deuxieme-treve-a-pris-fin-vendredi-soir_6825724_3210.html"
           },
           {
             "kind": "press",
-            "date": "2026-12-31",
-            "published_at": "2026-12-31T22:05:03+00:00",
-            "event": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T15:34:31+00:00",
+            "event": "Guerre en Ukraine : une trêve de Nouvel an fragile",
             "source": "France 24",
-            "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie"
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-guerre-en-ukraine-une-tr%C3%AAve-de-nouvel-an-fragile"
           },
           {
             "kind": "press",
-            "date": "2026-12-31",
-            "published_at": "2026-12-31T20:15:31+00:00",
-            "event": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-            "source": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T13:53:16+00:00",
+            "event": "Guerre en Ukraine: une trêve du Nouvel An fragile et des accusations de violations sur la ligne de front",
+            "source": "RFI · Europe",
+            "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front"
+          },
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T08:15:48+00:00",
+            "event": "Fragile trêve de Nouvel An entre l'Ukraine et la Russie",
+            "source": "France 24 · Europe",
+            "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-fragile-tr%C3%AAve-de-nouvel-an-entre-l-ukraine-et-la-russie"
           },
           {
             "date": "2026-11",
@@ -635,6 +683,22 @@
         "geometry_kind": "country_point",
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_entre_Isra%C3%ABl_et_le_Hamas_(depuis_2023)",
         "archive": [
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T22:20:53+00:00",
+            "event": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T15:56:35+00:00",
+            "event": "Israeli strikes in Gaza kill at least 20 Palestinians",
+            "source": "The Guardian · Moyen-Orient",
+            "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+          },
           {
             "kind": "press",
             "date": "2026-12-30",
@@ -781,6 +845,22 @@
         "recent_timeline": [
           {
             "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T22:20:53+00:00",
+            "event": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+            "source": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T15:56:35+00:00",
+            "event": "Israeli strikes in Gaza kill at least 20 Palestinians",
+            "source": "The Guardian · Moyen-Orient",
+            "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+          },
+          {
+            "kind": "press",
             "date": "2026-12-30",
             "published_at": "2026-12-30T18:00:08+00:00",
             "event": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
@@ -794,22 +874,6 @@
             "event": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
             "source": "Al Jazeera",
             "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-29",
-            "published_at": "2026-12-29T07:47:15+00:00",
-            "event": "Bande de Gaza : 75 000 personnes ont été tuées depuis le début de la guerre, selon le ministère de la santé du Hamas",
-            "source": "Le Monde International",
-            "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/29/bande-de-gaza-75-000-personnes-ont-ete-tuees-depuis-le-debut-de-la-guerre-selon-le-ministere-de-la-sante-du-hamas_6826223_6325529.html"
-          },
-          {
-            "kind": "press",
-            "date": "2026-12-29",
-            "published_at": "2026-12-29T00:11:14+00:00",
-            "event": "Morocco’s Israel ties face public opposition over Gaza war",
-            "source": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
           },
           {
             "date": "2026-11",
@@ -927,7 +991,7 @@
             "date": "2026-12-31",
             "published_at": "2026-12-31T18:47:59+00:00",
             "event": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-            "source": "France 24",
+            "source": "France 24 · Afrique",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr"
           },
           {
@@ -1103,7 +1167,7 @@
             "date": "2026-12-31",
             "published_at": "2026-12-31T18:47:59+00:00",
             "event": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-            "source": "France 24",
+            "source": "France 24 · Afrique",
             "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr"
           },
           {
@@ -1377,6 +1441,14 @@
         "wikipedia_url": "https://fr.wikipedia.org/wiki/Guerre_du_Kivu",
         "archive": [
           {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T21:57:37+00:00",
+            "event": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre"
+          },
+          {
             "date": "2026-11",
             "published_at": "2026-11-30",
             "source": "UCDP Candidate · CSV",
@@ -1432,6 +1504,14 @@
           }
         ],
         "recent_timeline": [
+          {
+            "kind": "press",
+            "date": "2027-01-01",
+            "published_at": "2027-01-01T21:57:37+00:00",
+            "event": "RD Congo : trêve d'un mois dans l'est entre les forces gouvernementales et les rebelles du FRN",
+            "source": "France 24",
+            "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20270101-rd-congo-une-tr%C3%AAve-d-un-mois-dans-l-est-entre"
+          },
           {
             "date": "2026-11",
             "published_at": "2026-11-30",
